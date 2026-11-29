@@ -99,6 +99,13 @@
    "perTier": 10
   },
   {
+   "slug": "disney",
+   "name": "Disney",
+   "group": "Entertainment",
+   "count": 69,
+   "perTier": 10
+  },
+  {
    "slug": "harry-potter",
    "name": "Harry Potter",
    "group": "Entertainment",
@@ -183,6 +190,13 @@
    "perTier": 10
   },
   {
+   "slug": "hockey",
+   "name": "Hockey",
+   "group": "Sports",
+   "count": 68,
+   "perTier": 10
+  },
+  {
    "slug": "lacrosse",
    "name": "Lacrosse",
    "group": "Sports",
@@ -246,6 +260,13 @@
    "perTier": 10
   },
   {
+   "slug": "dogs",
+   "name": "Dogs",
+   "group": "Science",
+   "count": 73,
+   "perTier": 10
+  },
+  {
    "slug": "scientists",
    "name": "Famous Scientists",
    "group": "Science",
@@ -295,10 +316,24 @@
    "perTier": 10
   },
   {
+   "slug": "volcanoes-earthquakes",
+   "name": "Volcanoes & Earthquakes",
+   "group": "Science",
+   "count": 72,
+   "perTier": 10
+  },
+  {
    "slug": "weather",
    "name": "Weather",
    "group": "Science",
    "count": 71,
+   "perTier": 10
+  },
+  {
+   "slug": "cars",
+   "name": "Cars & Transportation",
+   "group": "Tech",
+   "count": 72,
    "perTier": 10
   },
   {
@@ -330,6 +365,13 @@
    "perTier": 10
   },
   {
+   "slug": "robots-ai",
+   "name": "Robots & AI",
+   "group": "Tech",
+   "count": 70,
+   "perTier": 10
+  },
+  {
    "slug": "landmarks",
    "name": "Famous Landmarks",
    "group": "Geography",
@@ -355,6 +397,13 @@
    "name": "Mountains, Rivers & Deserts",
    "group": "Geography",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "national-parks",
+   "name": "US National Parks",
+   "group": "Geography",
+   "count": 69,
    "perTier": 10
   },
   {
@@ -400,10 +449,24 @@
    "perTier": 10
   },
   {
+   "slug": "pirates",
+   "name": "Pirates",
+   "group": "History",
+   "count": 69,
+   "perTier": 10
+  },
+  {
    "slug": "presidents",
    "name": "Presidents",
    "group": "History",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "middle-ages",
+   "name": "The Middle Ages",
+   "group": "History",
+   "count": 69,
    "perTier": 10
   },
   {
@@ -425,6 +488,13 @@
    "name": "Candy & Snacks",
    "group": "Everyday Life",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "brands",
+   "name": "Famous Brands & Logos",
+   "group": "Everyday Life",
+   "count": 69,
    "perTier": 10
   },
   {
@@ -488,6 +558,20 @@
    "name": "Musical Instruments",
    "group": "Arts & Language",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "mythical-creatures",
+   "name": "Mythical Creatures",
+   "group": "Arts & Language",
+   "count": 71,
+   "perTier": 10
+  },
+  {
+   "slug": "shakespeare",
+   "name": "Shakespeare",
+   "group": "Arts & Language",
+   "count": 69,
    "perTier": 10
   },
   {

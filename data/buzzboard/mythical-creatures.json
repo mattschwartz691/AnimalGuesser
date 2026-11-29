@@ -1,0 +1,583 @@
+{
+ "category": "Mythical Creatures",
+ "slug": "mythical-creatures",
+ "group": "Arts & Language",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "mythical-creatures-01",
+   "q": "Of the 12 animals of the Chinese zodiac, this is the only one that is a legendary creature rather than a real animal",
+   "a": "What is the dragon?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-02",
+   "q": "In heraldry this one-horned white creature is a symbol of Scotland; medieval traders sold narwhal tusks as its horns",
+   "a": "What is a unicorn?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-03",
+   "q": "This sacred firebird is said to gain new life by rising from the ashes of its predecessor",
+   "a": "What is a phoenix?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-04",
+   "q": "The Greek hero Bellerophon rode this winged horse to defeat the fire-breathing Chimera",
+   "a": "What is Pegasus?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-05",
+   "q": "In 1493 Columbus reported seeing three of these off Hispaniola and said they weren't as pretty as in paintings; they were likely manatees",
+   "a": "What are mermaids?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-06",
+   "q": "Nicknamed the Abominable Snowman, this large, hairy ape-like creature is said to roam the Himalayas",
+   "a": "What is the yeti?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-07",
+   "q": "A famous 1934 'surgeon's photograph' of this long-necked Scottish cryptid was later shown to be a hoax",
+   "a": "What is the Loch Ness Monster (Nessie)?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-08",
+   "q": "In folklore, this shape-shifter is a person who turns into a wolf, often under a full moon",
+   "a": "What is a werewolf?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-09",
+   "q": "Chiron, the wise teacher of Achilles and Jason, was one of these half-human, half-horse beings",
+   "a": "What is a centaur?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-10",
+   "q": "This Irish fairy, often shown as a shoemaker, supposedly hides a pot of gold at the end of the rainbow",
+   "a": "What is a leprechaun?",
+   "tier": 1
+  },
+  {
+   "id": "mythical-creatures-11",
+   "q": "A famous 1967 film shot at Bluff Creek, California, by Roger Patterson and Bob Gimlin claims to show this hairy forest giant",
+   "a": "What is Bigfoot (Sasquatch)?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-12",
+   "q": "This giant tentacled sea monster from Norwegian legend gives its name to Seattle's NHL team, which began play in 2021",
+   "a": "What is the kraken?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-13",
+   "q": "With a lion's body and an eagle's head and wings, this creature was said by Greek writers to guard gold in Central Asia",
+   "a": "What is a griffin?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-14",
+   "q": "In Japanese folklore, this clever, shape-shifting fox spirit can grow as many as nine tails",
+   "a": "What is a kitsune?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-15",
+   "q": "Guarding Thebes, this winged lion-woman asked travelers a riddle about four, two and three feet until Oedipus solved it",
+   "a": "What is the Sphinx?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-16",
+   "q": "Odysseus outwits Polyphemus, a cave-dwelling, one-eyed giant who is one of these",
+   "a": "What is a Cyclops?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-17",
+   "q": "From the Irish for 'woman of the fairy mound', this spirit wails or keens to warn that a family member will soon die",
+   "a": "What is a banshee?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-18",
+   "q": "On Gothic cathedrals, this carved grotesque creature doubles as a spout that carries rainwater away from the walls",
+   "a": "What is a gargoyle?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-19",
+   "q": "The English name for this wish-granting spirit, like the one in Aladdin's lamp, comes from the Arabic word jinni",
+   "a": "What is a genie (jinn)?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-20",
+   "q": "Mr. Tumnus, whom Lucy meets carrying an umbrella through a snowy wood in Narnia, is one of these goat-legged beings",
+   "a": "What is a faun?",
+   "tier": 2
+  },
+  {
+   "id": "mythical-creatures-21",
+   "q": "Its Greek name means 'little king'; Pliny wrote that this deadly serpent had one weakness, the smell of a weasel",
+   "a": "What is a basilisk?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-22",
+   "q": "Odysseus was tied to his ship's mast to safely hear these singers; a twin-tailed one appears in the Starbucks logo",
+   "a": "What are sirens?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-23",
+   "q": "In Jewish folklore, this being is shaped from clay or mud and brought to life; the most famous tale involves a rabbi of Prague",
+   "a": "What is a golem?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-24",
+   "q": "Named in 1995 on a Puerto Rican radio show, this livestock-attacking cryptid's name means 'goat-sucker'",
+   "a": "What is the chupacabra?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-25",
+   "q": "Hunters in Douglas, Wyoming, popularized this joke creature in the 1930s by grafting deer antlers onto a jackrabbit",
+   "a": "What is a jackalope?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-26",
+   "q": "Invented by Ariosto in the poem Orlando Furioso, this half-eagle, half-horse beast includes Buckbeak in Harry Potter",
+   "a": "What is a hippogriff?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-27",
+   "q": "This fire-breathing monster from Lycia was a lion with a goat's head on its back and a tail ending in a snake's head",
+   "a": "What is the Chimera?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-28",
+   "q": "This Japanese water creature keeps a water-filled 'dish' on its head, loves cucumbers and enjoys sumo wrestling",
+   "a": "What is a kappa?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-29",
+   "q": "Legend says people began wearing red and setting off firecrackers at Lunar New Year to scare away this beast",
+   "a": "What is the nian?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-30",
+   "q": "In the folklore of Scotland's Northern Isles, this seal can shed its skin to become human on land",
+   "a": "What is a selkie?",
+   "tier": 3
+  },
+  {
+   "id": "mythical-creatures-31",
+   "q": "In many Indigenous North American traditions, this giant spirit bird makes the sky rumble by flapping its wings",
+   "a": "What is the thunderbird?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-32",
+   "q": "The bird-like mount of the Hindu god Vishnu, this figure appears on the coats of arms of Indonesia and Thailand",
+   "a": "Who is Garuda?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-33",
+   "q": "On his second voyage, Sinbad the Sailor meets this bird of prey, so enormous it could carry off elephants",
+   "a": "What is the roc?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-34",
+   "q": "Its name comes from Persian for 'man-eater': this beast has a human face, a lion's body and a scorpion's tail",
+   "a": "What is a manticore?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-35",
+   "q": "Poseidon's sea-horses with fishy tails share their name with a seahorse-shaped part of the human brain",
+   "a": "What is a hippocampus (hippocampi)?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-36",
+   "q": "Popular in heraldry and as a school mascot, this kind of dragon has wings but only two legs",
+   "a": "What is a wyvern?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-37",
+   "q": "This Norse squirrel runs up and down the world tree carrying messages between an eagle at the top and a dragon below",
+   "a": "Who is Ratatoskr?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-38",
+   "q": "Pedro Linares began making these brightly painted papier-mâché fantasy creatures in Mexico City in 1936 after a dream he had while ill",
+   "a": "What are alebrijes?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-39",
+   "q": "Said to haunt the Pine Barrens, this winged cryptid gave its name in 1982 to an NHL team now based in Newark",
+   "a": "What is the Jersey Devil?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-40",
+   "q": "Two 30-meter steel horse heads near Falkirk, Scotland, are named for these shape-shifting water spirits of Scottish lochs",
+   "a": "What are kelpies?",
+   "tier": 4
+  },
+  {
+   "id": "mythical-creatures-41",
+   "q": "Slain by the hero Sigurd, this dragon of Norse legend helped inspire Tolkien's Smaug",
+   "a": "Who is Fafnir?",
+   "tier": 5
+  },
+  {
+   "id": "mythical-creatures-42",
+   "q": "In Norse myth, this dragon gnaws at the roots of the world tree Yggdrasil",
+   "a": "What is Nidhogg (Níðhöggr)?",
+   "tier": 5
+  },
+  {
+   "id": "mythical-creatures-43",
+   "q": "In Ferdowsi's Persian epic Shahnameh, this wise giant bird rescues and raises the abandoned albino prince Zal",
+   "a": "What is the simurgh?",
+   "tier": 5
+  },
+  {
+   "id": "mythical-creatures-44",
+   "q": "Canadian folklore places this lake monster in Okanagan Lake, British Columbia",
+   "a": "What is Ogopogo?",
+   "tier": 5
+  },
+  {
+   "id": "mythical-creatures-45",
+   "q": "This Japanese creature from Chinese legend is said to devour nightmares",
+   "a": "What is the baku?",
+   "tier": 5
+  },
+  {
+   "id": "mythical-creatures-46",
+   "q": "In Māori tradition, these powerful water beings may be protective guardians, or kaitiaki, of people and places",
+   "a": "What are taniwha?",
+   "tier": 5
+  },
+  {
+   "id": "mythical-creatures-47",
+   "q": "This mythical serpent has a head at each end of its body",
+   "a": "What is an amphisbaena?",
+   "tier": 5
+  },
+  {
+   "id": "mythical-creatures-48",
+   "q": "Legend says Saint Martha tamed this six-legged, turtle-shelled monster with holy water near what is now Tarascon, France",
+   "a": "What is the Tarasque?",
+   "tier": 5
+  },
+  {
+   "id": "mythical-creatures-49",
+   "q": "This serpent-like dragon coiled around the tree of golden apples in the Garden of the Hesperides",
+   "a": "Who is Ladon?",
+   "tier": 5
+  },
+  {
+   "id": "mythical-creatures-50",
+   "q": "After Zheng He's voyages brought a giraffe to Ming China, the animal was linked to this hoofed creature of legend",
+   "a": "What is the qilin (kirin)?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "mythical-creatures-m01",
+   "tier": 1,
+   "q": "Name the white, one-horned creature penned inside the fence in this famous medieval tapestry",
+   "a": "What is a unicorn?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/The_Unicorn_in_Captivity_%28from_the_Unicorn_Tapestries%29_MET_DP118991.jpg/960px-The_Unicorn_in_Captivity_%28from_the_Unicorn_Tapestries%29_MET_DP118991.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Unicorn_in_Captivity_(from_the_Unicorn_Tapestries)_MET_DP118991.jpg",
+    "credit": "The Metropolitan Museum of Art (Unicorn Tapestries, c. 1495–1505)",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m02",
+   "tier": 1,
+   "q": "A medieval bestiary shows this sacred bird amid flames, ready to be reborn. Name it",
+   "a": "What is a phoenix?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Phoenix_detail_from_Aberdeen_Bestiary.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Phoenix_detail_from_Aberdeen_Bestiary.jpg",
+    "credit": "Aberdeen Bestiary (12th century)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "mythical-creatures-m03",
+   "tier": 1,
+   "q": "This 1934 'surgeon's photograph', later exposed as a hoax, supposedly showed which Scottish cryptid?",
+   "a": "What is the Loch Ness Monster (Nessie)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Loch_Ness_Monster_Surgeon%27s_photograph.jpg/960px-Loch_Ness_Monster_Surgeon%27s_photograph.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Loch_Ness_Monster_Surgeon's_photograph.jpg",
+    "credit": "M. A. Wetherell",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "mythical-creatures-m04",
+   "tier": 1,
+   "q": "This Copenhagen statue honors Hans Christian Andersen's heroine, a sea maiden with a fish's tail. What is she?",
+   "a": "What is a mermaid?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Denmark%2C_Copenhagen%2C_Little_Mermaid%2C_Langelinie_Promenade_150422-25.jpg/960px-Denmark%2C_Copenhagen%2C_Little_Mermaid%2C_Langelinie_Promenade_150422-25.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Denmark,_Copenhagen,_Little_Mermaid,_Langelinie_Promenade_150422-25.jpg",
+    "credit": "Richardmaackphotography",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m05",
+   "tier": 1,
+   "q": "The hero Bellerophon rides which winged horse in this Tiepolo ceiling painting?",
+   "a": "What is Pegasus?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Giovanni_Battista_Tiepolo_-_Bellerophon_on_Pegasus_-_WGA22315.jpg/960px-Giovanni_Battista_Tiepolo_-_Bellerophon_on_Pegasus_-_WGA22315.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Tiepolo_-_Bellerophon_on_Pegasus_-_WGA22315.jpg",
+    "credit": "Giovanni Battista Tiepolo",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "mythical-creatures-m06",
+   "tier": 2,
+   "q": "Raphael painted which patron of England, a knight on a white horse, spearing a dragon?",
+   "a": "Who is Saint George?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Raphael%2C_Saint_George_and_the_Dragon%2C_c._1506%2C_NGA_28.jpg/960px-Raphael%2C_Saint_George_and_the_Dragon%2C_c._1506%2C_NGA_28.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Raphael,_Saint_George_and_the_Dragon,_c._1506,_NGA_28.jpg",
+    "credit": "Raphael",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m07",
+   "tier": 2,
+   "q": "Name this heraldic beast with an eagle's head and wings and a lion's body",
+   "a": "What is a griffin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Silver-Gold_Griffin_Sejant_%28Heraldry%29.svg/960px-Silver-Gold_Griffin_Sejant_%28Heraldry%29.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Silver-Gold_Griffin_Sejant_(Heraldry).svg",
+    "credit": "ProfAuthor",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m08",
+   "tier": 2,
+   "q": "These carved stone creatures jutting from Notre-Dame de Paris double as rain spouts. What are they?",
+   "a": "What are gargoyles?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Gargouilles_gargoyles_Notre_Dame_de_Paris.jpg/960px-Gargouilles_gargoyles_Notre_Dame_de_Paris.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gargouilles_gargoyles_Notre_Dame_de_Paris.jpg",
+    "credit": "Jebulon",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m09",
+   "tier": 2,
+   "q": "This horned, hairy figure of Alpine folklore visits with Saint Nicholas on the night of 5 December. Name him",
+   "a": "Who is Krampus?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Krampus_Salzburg_5.jpg/960px-Krampus_Salzburg_5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Krampus_Salzburg_5.jpg",
+    "credit": "MatthiasKabel",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "mythical-creatures-m10",
+   "tier": 3,
+   "q": "This ancient bronze found at Arezzo shows which monster with a lion's head, a goat's head on its back and a snake tail?",
+   "a": "What is the Chimera?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/The_Chimera_of_Arezzo%2C_400_BC%2C_224239.jpg/960px-The_Chimera_of_Arezzo%2C_400_BC%2C_224239.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Chimera_of_Arezzo,_400_BC,_224239.jpg",
+    "credit": "Zde",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m11",
+   "tier": 3,
+   "q": "This 1640 woodcut shows the crowned 'little king' of serpents, said to fear weasels. Name it",
+   "a": "What is a basilisk?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Basilisk_%281640%29.png/960px-Basilisk_%281640%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilisk_(1640).png",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "mythical-creatures-m12",
+   "tier": 3,
+   "q": "On Sinbad's fifth voyage, merchants break open the giant egg of which enormous bird?",
+   "a": "What is the roc?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sinbad_the_Sailor_%285th_Voyage%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinbad_the_Sailor_(5th_Voyage).jpg",
+    "credit": "Gustave Doré",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "mythical-creatures-m13",
+   "tier": 3,
+   "q": "In Gustave Doré's illustration for Orlando Furioso, a knight flies on which half-eagle, half-horse beast?",
+   "a": "What is a hippogriff?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Orlando_Furioso_hippogriff_battle.png/960px-Orlando_Furioso_hippogriff_battle.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Orlando_Furioso_hippogriff_battle.png",
+    "credit": "Gustave Dore (1832-1883)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "mythical-creatures-m14",
+   "tier": 4,
+   "q": "These 30-meter steel horse heads near Falkirk are named after which Scottish shape-shifting water spirits?",
+   "a": "What are kelpies?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg/960px-The_Kelpies_at_The_Helix_in_Falkirk%2C_Scotland%2C_June_2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Kelpies_at_The_Helix_in_Falkirk,_Scotland,_June_2014.jpg",
+    "credit": "Steven Straiton",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m15",
+   "tier": 4,
+   "q": "Indonesia's national emblem shows which bird-like mount of the Hindu god Vishnu?",
+   "a": "Who is Garuda?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/National_emblem_of_Indonesia_Garuda_Pancasila.svg/960px-National_emblem_of_Indonesia_Garuda_Pancasila.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:National_emblem_of_Indonesia_Garuda_Pancasila.svg",
+    "credit": "Gunawan Kartapranata",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "mythical-creatures-m16",
+   "tier": 4,
+   "q": "This Roman mosaic shows a half-horse, half-fish sea creature that pulled Poseidon's chariot. Name it",
+   "a": "What is a hippocampus?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Mosaic_with_Hippocamp%2C_a_mythological_creature_with_hybrid_body%2C_half_horse_and_half_fish%2C_from_S%C3%A3o_Sebasti%C3%A3o_do_Freixo%2C_National_Archaeology_Museum_of_Lisbon%2C_Portugal_%2813188929355%29.jpg/960px-thumbnail.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mosaic_with_Hippocamp,_a_mythological_creature_with_hybrid_body,_half_horse_and_half_fish,_from_S%C3%A3o_Sebasti%C3%A3o_do_Freixo,_National_Archaeology_Museum_of_Lisbon,_Portugal_(13188929355).jpg",
+    "credit": "Carole Raddato from FRANKFURT, Germany",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m17",
+   "tier": 4,
+   "q": "A Kwakwaka'wakw totem pole is topped by which spirit bird that makes thunder with its wings?",
+   "a": "What is the thunderbird?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Thunderbird_on_Kwakwaka%27wakw_Totem_Pole%2C_Victoria%2C_British_Columbia%2C_Canada_03.jpg/960px-Thunderbird_on_Kwakwaka%27wakw_Totem_Pole%2C_Victoria%2C_British_Columbia%2C_Canada_03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Thunderbird_on_Kwakwaka'wakw_Totem_Pole,_Victoria,_British_Columbia,_Canada_03.jpg",
+    "credit": "Michal Klajban",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m18",
+   "tier": 5,
+   "q": "This playful park statue in Kelowna, British Columbia, depicts which lake monster?",
+   "a": "What is Ogopogo?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Statue_of_Ogopogo_in_a_Kelowna_park..jpg/960px-Statue_of_Ogopogo_in_a_Kelowna_park..jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Ogopogo_in_a_Kelowna_park..jpg",
+    "credit": "Hamedog at English Wikipedia",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m19",
+   "tier": 5,
+   "q": "This parade effigy in a southern French town depicts which monster that Saint Martha tamed?",
+   "a": "What is the Tarasque?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Tarasque_in_Tarascon_01.jpg/960px-Tarasque_in_Tarascon_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tarasque_in_Tarascon_01.jpg",
+    "credit": "Olivier",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m20",
+   "tier": 5,
+   "q": "This bronze at Beijing's Summer Palace shows which hoofed creature of Chinese legend, linked to giraffes in the Ming era?",
+   "a": "What is the qilin (kirin)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Qilin_Statue_at_the_Summer_Palace_in_Beijing.jpg/960px-Qilin_Statue_at_the_Summer_Palace_in_Beijing.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Qilin_Statue_at_the_Summer_Palace_in_Beijing.jpg",
+    "credit": "Mr. Tickle",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "mythical-creatures-m21",
+   "tier": 5,
+   "q": "This fountain in Klagenfurt, Austria, shows which winged serpent-dragon of Germanic legend?",
+   "a": "What is a lindworm?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Lindwurmbrunnen_Klagenfurt_2020.jpg/960px-Lindwurmbrunnen_Klagenfurt_2020.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lindwurmbrunnen_Klagenfurt_2020.jpg",
+    "credit": "Michael Ruplitsch",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

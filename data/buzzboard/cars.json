@@ -1,0 +1,596 @@
+{
+ "category": "Cars & Transportation",
+ "slug": "cars",
+ "group": "Tech",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "cars-01",
+   "q": "Led by Elon Musk, this electric-car company makes the Model 3, the Model Y and the Cybertruck",
+   "a": "What is Tesla?",
+   "tier": 1
+  },
+  {
+   "id": "cars-02",
+   "q": "This Italian carmaker with a prancing-horse logo builds its famous red sports cars in Maranello",
+   "a": "What is Ferrari?",
+   "tier": 1
+  },
+  {
+   "id": "cars-03",
+   "q": "This rounded little German economy car, nicknamed after an insect, was built from 1938 to 2003",
+   "a": "What is the Beetle (Volkswagen Beetle)?",
+   "tier": 1
+  },
+  {
+   "id": "cars-04",
+   "q": "Japan's high-speed rail network opened in 1964, just before the Tokyo Olympics; its sleek trains are nicknamed for their speed and shape",
+   "a": "What is the Shinkansen (bullet train)?",
+   "tier": 1
+  },
+  {
+   "id": "cars-05",
+   "q": "This Ford 'pony car', introduced in April 1964, is named after a wild horse of the American West",
+   "a": "What is the Mustang?",
+   "tier": 1
+  },
+  {
+   "id": "cars-06",
+   "q": "Pedal-powered two-wheelers race in the Tour de France; this is the general name for one",
+   "a": "What is a bicycle?",
+   "tier": 1
+  },
+  {
+   "id": "cars-07",
+   "q": "Nicknamed 'the Tube', this British capital's subway system opened in 1863 as the world's first",
+   "a": "What is the London Underground?",
+   "tier": 1
+  },
+  {
+   "id": "cars-08",
+   "q": "Cars like the Toyota Prius, which combine a gasoline engine with an electric motor, are called this",
+   "a": "What is a hybrid?",
+   "tier": 1
+  },
+  {
+   "id": "cars-09",
+   "q": "This German luxury carmaker's logo is a silver three-pointed star",
+   "a": "What is Mercedes-Benz?",
+   "tier": 1
+  },
+  {
+   "id": "cars-10",
+   "q": "This aircraft uses spinning overhead rotor blades to take off straight up and hover in place",
+   "a": "What is a helicopter?",
+   "tier": 1
+  },
+  {
+   "id": "cars-11",
+   "q": "This Japanese automaker makes the Corolla, the best-selling car nameplate of all time",
+   "a": "What is Toyota?",
+   "tier": 2
+  },
+  {
+   "id": "cars-12",
+   "q": "A four-stroke engine's cycle goes intake, compression, power, and finally this stroke, which pushes out the burned gases",
+   "a": "What is exhaust?",
+   "tier": 2
+  },
+  {
+   "id": "cars-13",
+   "q": "Nicknamed the 'Queen of the Skies' and the original 'Jumbo Jet', this wide-body airliner first flew in February 1969",
+   "a": "What is the Boeing 747?",
+   "tier": 2
+  },
+  {
+   "id": "cars-14",
+   "q": "This supersonic British-French passenger jet carried travelers from 1976 until it was retired in 2003",
+   "a": "What is the Concorde?",
+   "tier": 2
+  },
+  {
+   "id": "cars-15",
+   "q": "In a car, this system of gears passes engine power to the wheels and can be 'manual' or 'automatic'",
+   "a": "What is the transmission (gearbox)?",
+   "tier": 2
+  },
+  {
+   "id": "cars-16",
+   "q": "Nicknamed the 'Tin Lizzie', this 1908 Henry Ford car put America on wheels",
+   "a": "What is the Model T?",
+   "tier": 2
+  },
+  {
+   "id": "cars-17",
+   "q": "This Italian scooter, made by Piaggio since 1946, gets its name from the Italian word for 'wasp'",
+   "a": "What is the Vespa?",
+   "tier": 2
+  },
+  {
+   "id": "cars-18",
+   "q": "Germany's famous highway network has long stretches with no general speed limit",
+   "a": "What is the Autobahn?",
+   "tier": 2
+  },
+  {
+   "id": "cars-19",
+   "q": "A ship's speed is measured in this unit, equal to one nautical mile per hour",
+   "a": "What is a knot?",
+   "tier": 2
+  },
+  {
+   "id": "cars-20",
+   "q": "This motorcycle company, famous for big cruiser bikes, was founded in Milwaukee, Wisconsin, in 1903",
+   "a": "What is Harley-Davidson?",
+   "tier": 2
+  },
+  {
+   "id": "cars-21",
+   "q": "On October 7, 1913, Henry Ford started this moving production method at his Highland Park plant to build Model Ts faster",
+   "a": "What is the assembly line?",
+   "tier": 3
+  },
+  {
+   "id": "cars-22",
+   "q": "This kind of motor, developed by a German engineer named Rudolf in the 1890s, ignites its fuel using only the heat of compression",
+   "a": "What is the diesel engine?",
+   "tier": 3
+  },
+  {
+   "id": "cars-23",
+   "q": "In a gasoline engine, this small part makes an electric arc to ignite the fuel-air mixture in the cylinder",
+   "a": "What is a spark plug?",
+   "tier": 3
+  },
+  {
+   "id": "cars-24",
+   "q": "Engineer Nils Bohlin invented the three-point seat belt in 1959 while working for this Swedish carmaker",
+   "a": "What is Volvo?",
+   "tier": 3
+  },
+  {
+   "id": "cars-25",
+   "q": "The Hindenburg, destroyed by fire while docking in Lakehurst, New Jersey, in 1937, was this type of giant hydrogen-filled aircraft",
+   "a": "What is a zeppelin (airship)?",
+   "tier": 3
+  },
+  {
+   "id": "cars-26",
+   "q": "Trains using this technology float above their guideway using powerful magnets instead of rolling on wheels",
+   "a": "What is maglev (magnetic levitation)?",
+   "tier": 3
+  },
+  {
+   "id": "cars-27",
+   "q": "Opened in 1869, this Egyptian waterway lets ships sail between the Mediterranean and the Red Sea",
+   "a": "What is the Suez Canal?",
+   "tier": 3
+  },
+  {
+   "id": "cars-28",
+   "q": "The Wright brothers made the first powered airplane flights in December 1903 near this North Carolina town",
+   "a": "What is Kitty Hawk?",
+   "tier": 3
+  },
+  {
+   "id": "cars-29",
+   "q": "This German engineer received a patent in 1886 for his three-wheeled Motorwagen, the first practical automobile",
+   "a": "Who is Karl Benz?",
+   "tier": 3
+  },
+  {
+   "id": "cars-30",
+   "q": "Popular in the 1870s and 1880s, this early bicycle had a huge front wheel and a tiny back wheel",
+   "a": "What is the penny-farthing?",
+   "tier": 3
+  },
+  {
+   "id": "cars-31",
+   "q": "Before building supercars, Ferruccio Lamborghini made his fortune manufacturing these farm vehicles",
+   "a": "What are tractors?",
+   "tier": 4
+  },
+  {
+   "id": "cars-32",
+   "q": "This Lockheed spy plane, named for a dark bird, is still the fastest crewed air-breathing jet aircraft",
+   "a": "What is the SR-71 Blackbird?",
+   "tier": 4
+  },
+  {
+   "id": "cars-33",
+   "q": "Based in Molsheim, France, this carmaker built the Veyron, which topped 400 km/h in 2005 tests",
+   "a": "What is Bugatti?",
+   "tier": 4
+  },
+  {
+   "id": "cars-34",
+   "q": "Mazda's RX-7 and RX-8 sports cars used this kind of motor, with a triangular spinning rotor instead of pistons",
+   "a": "What is the Wankel engine (rotary engine)?",
+   "tier": 4
+  },
+  {
+   "id": "cars-35",
+   "q": "The famous Orient Express train ran across Europe between Paris and this city at its southeastern end",
+   "a": "What is Istanbul (Constantinople)?",
+   "tier": 4
+  },
+  {
+   "id": "cars-36",
+   "q": "In 1966 Ford's GT40 won this French endurance race, ending Ferrari's long winning streak there",
+   "a": "What is the 24 Hours of Le Mans?",
+   "tier": 4
+  },
+  {
+   "id": "cars-37",
+   "q": "This British luxury carmaker's hood ornament is a graceful winged figure called the Spirit of Ecstasy",
+   "a": "What is Rolls-Royce?",
+   "tier": 4
+  },
+  {
+   "id": "cars-38",
+   "q": "This set of gears lets a car's left and right wheels spin at different speeds when it goes around a corner",
+   "a": "What is the differential?",
+   "tier": 4
+  },
+  {
+   "id": "cars-39",
+   "q": "This Bohemian-born engineer, whose name is on a Stuttgart sports-car brand, designed the original Volkswagen Beetle",
+   "a": "Who is Ferdinand Porsche?",
+   "tier": 4
+  },
+  {
+   "id": "cars-40",
+   "q": "In October 1947 Chuck Yeager flew this rocket plane, nicknamed Glamorous Glennis, faster than the speed of sound",
+   "a": "What is the Bell X-1?",
+   "tier": 4
+  },
+  {
+   "id": "cars-41",
+   "q": "This French military engineer built a three-wheeled steam 'fardier' in 1769 to haul cannons, often called the first self-propelled road vehicle",
+   "a": "Who is Nicolas-Joseph Cugnot?",
+   "tier": 5
+  },
+  {
+   "id": "cars-42",
+   "q": "In 1888 this woman drove her husband's Motorwagen about 106 km to Pforzheim, the first long-distance car trip",
+   "a": "Who is Bertha Benz?",
+   "tier": 5
+  },
+  {
+   "id": "cars-43",
+   "q": "This German engineer built the first practical four-stroke, compressed-charge internal combustion engine in 1876",
+   "a": "Who is Nicolaus Otto?",
+   "tier": 5
+  },
+  {
+   "id": "cars-44",
+   "q": "Driven by Andy Green in October 1997, this British jet car became the first land vehicle to officially break the sound barrier",
+   "a": "What is ThrustSSC (Thrust SSC)?",
+   "tier": 5
+  },
+  {
+   "id": "cars-45",
+   "q": "This marking on a ship's hull shows the legal limit to which the vessel may be loaded",
+   "a": "What is the Plimsoll line?",
+   "tier": 5
+  },
+  {
+   "id": "cars-46",
+   "q": "Built in 1885 by Gottlieb Daimler and Wilhelm Maybach, this wooden 'riding car' is widely called the first motorcycle",
+   "a": "What is the Reitwagen?",
+   "tier": 5
+  },
+  {
+   "id": "cars-47",
+   "q": "Opened on September 27, 1825, this was the world's first public rail line to use steam locomotives",
+   "a": "What is the Stockton and Darlington Railway?",
+   "tier": 5
+  },
+  {
+   "id": "cars-48",
+   "q": "This Scottish-born vet in Belfast developed a practical air-filled tire in 1888 for his child's tricycle; a tire brand still bears his name",
+   "a": "Who is John Boyd Dunlop?",
+   "tier": 5
+  },
+  {
+   "id": "cars-49",
+   "q": "This Turin carmaker's name began as an acronym for Fabbrica Italiana Automobili Torino",
+   "a": "What is Fiat?",
+   "tier": 5
+  },
+  {
+   "id": "cars-50",
+   "q": "In July 1938 this British LNER steam locomotive, named after a duck, set a world steam speed record of 126 mph that still stands",
+   "a": "What is Mallard?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "cars-m01",
+   "tier": 1,
+   "q": "Name this classic German economy car model, made famous in movies as #53, Herbie the Love Bug",
+   "a": "What is the Volkswagen Beetle (VW Beetle)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/63_Volkswagen_Beetle_%286252393976%29.jpg/960px-63_Volkswagen_Beetle_%286252393976%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:63_Volkswagen_Beetle_(6252393976).jpg",
+    "credit": "Greg Gjerdingen from Willmar, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "cars-m02",
+   "tier": 1,
+   "q": "Name the Italian carmaker, with a prancing-horse badge, that built this red F40 supercar",
+   "a": "What is Ferrari?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/1990_Ferrari_F40_front.jpg/960px-1990_Ferrari_F40_front.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1990_Ferrari_F40_front.jpg",
+    "credit": "TTTNIS",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "cars-m03",
+   "tier": 1,
+   "q": "Name this Ford 'pony car', shown here in its original 1965 form",
+   "a": "What is the Mustang?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/1965_Ford_Mustang_base_convertible.jpg/960px-1965_Ford_Mustang_base_convertible.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1965_Ford_Mustang_base_convertible.jpg",
+    "credit": "MercurySable99",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cars-m04",
+   "tier": 1,
+   "q": "Name this needle-nosed supersonic airliner, flown by British Airways and Air France until 2003",
+   "a": "What is the Concorde?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Aerospatiale-British_Aerospace_Concorde_102%2C_British_Airways_AN0380582.jpg/960px-Aerospatiale-British_Aerospace_Concorde_102%2C_British_Airways_AN0380582.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerospatiale-British_Aerospace_Concorde_102,_British_Airways_AN0380582.jpg",
+    "credit": "Konstantin von Wedelstaedt",
+    "license": "GFDL 1.2"
+   }
+  },
+  {
+   "id": "cars-m05",
+   "tier": 1,
+   "q": "Listen: this shrill whistle comes from what kind of old-fashioned railway engine?",
+   "a": "What is a steam locomotive (steam train)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/51/WWS_SteamWhistle.ogg/WWS_SteamWhistle.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:WWS_SteamWhistle.ogg",
+    "credit": "Work With Sounds / Konrad Gutkowski",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "cars-m06",
+   "tier": 2,
+   "q": "Name this Japanese high-speed rail system, whose original 0 Series 'bullet nose' train is shown",
+   "a": "What is the Shinkansen?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Shinkansen%2C_Serie_0%2C_Hakata%2C_Japan%2C_1996.jpg/960px-Shinkansen%2C_Serie_0%2C_Hakata%2C_Japan%2C_1996.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shinkansen,_Serie_0,_Hakata,_Japan,_1996.jpg",
+    "credit": "Llydia",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cars-m07",
+   "tier": 2,
+   "q": "Name this four-engine 'Jumbo Jet' airliner model with a hump on top, shown in Pan Am colors",
+   "a": "What is the Boeing 747?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Pan_Am_Boeing_747-121_N732PA_Bidini.jpg/960px-Pan_Am_Boeing_747-121_N732PA_Bidini.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pan_Am_Boeing_747-121_N732PA_Bidini.jpg",
+    "credit": "Aldo Bidini",
+    "license": "GFDL 1.2"
+   }
+  },
+  {
+   "id": "cars-m08",
+   "tier": 2,
+   "q": "Name this old-time bicycle with a giant front wheel and a tiny back one",
+   "a": "What is a penny-farthing?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Penny_Farthing_bicycle_%281455430%29.jpg/960px-Penny_Farthing_bicycle_%281455430%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Penny_Farthing_bicycle_(1455430).jpg",
+    "credit": "Geoff Charles",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cars-m09",
+   "tier": 2,
+   "q": "This 1903 photo shows the first powered airplane flight, near which North Carolina town?",
+   "a": "What is Kitty Hawk (Kill Devil Hills)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/960px-First_flight2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+    "credit": "John T. Daniels",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "cars-m10",
+   "tier": 2,
+   "q": "Listen: this 1996 Williams-Renault race car, roaring off the line, was built for which top racing series?",
+   "a": "What is Formula One (F1)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cd/Williams-Renault_FW18_%281996%29.ogg/Williams-Renault_FW18_%281996%29.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Williams-Renault_FW18_(1996).ogg",
+    "credit": "Edvvc",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "cars-m11",
+   "tier": 3,
+   "q": "Name the German engineer who built the original of this three-wheeled 1886 'Motorwagen', the first practical automobile",
+   "a": "Who is Karl Benz?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Benz_Patent_Motorwagen_%28replica%29_in_the_Deutsches_Technikmuseum_Berlin.jpg/960px-Benz_Patent_Motorwagen_%28replica%29_in_the_Deutsches_Technikmuseum_Berlin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Benz_Patent_Motorwagen_(replica)_in_the_Deutsches_Technikmuseum_Berlin.jpg",
+    "credit": "Nick.Pr",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cars-m12",
+   "tier": 3,
+   "q": "Name this black Lockheed spy plane, still the fastest crewed air-breathing jet",
+   "a": "What is the SR-71 Blackbird?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Lockheed_SR-71_Blackbird.jpg/960px-Lockheed_SR-71_Blackbird.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lockheed_SR-71_Blackbird.jpg",
+    "credit": "USAF / Judson Brohmer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "cars-m13",
+   "tier": 3,
+   "q": "This May 10, 1869 photo at Promontory Summit, Utah, celebrates the completion of what?",
+   "a": "What is the first transcontinental railroad?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Golden_Spike_ceremony%2C_Promontory%2C_Utah%2C_May_10%2C_1869.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Spike_ceremony,_Promontory,_Utah,_May_10,_1869.jpg",
+    "credit": "Andrew J. Russell",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "cars-m14",
+   "tier": 3,
+   "q": "Name the technology that lets this Shanghai airport train float above its track on magnets",
+   "a": "What is maglev (magnetic levitation)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/A_maglev_train_coming_out%2C_Pudong_International_Airport%2C_Shanghai.jpg/960px-A_maglev_train_coming_out%2C_Pudong_International_Airport%2C_Shanghai.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg",
+    "credit": "User Alex Needham (own photography) on en.wikipedia",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "cars-m15",
+   "tier": 3,
+   "q": "Seen from space, the giant ship Ever Given blocked this Egyptian waterway in March 2021. Name it.",
+   "a": "What is the Suez Canal?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg/960px-Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ever_Given_in_Suez_Canal_viewed_from_ISS.jpg",
+    "credit": "NASA JSC ISS image library",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "cars-m16",
+   "tier": 4,
+   "q": "Who flew this plane nonstop and solo from New York to Paris in 1927?",
+   "a": "Who is Charles Lindbergh?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Spirit_of_St_Louis_Smithsonian_01_2012_258.jpg/960px-Spirit_of_St_Louis_Smithsonian_01_2012_258.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spirit_of_St_Louis_Smithsonian_01_2012_258.jpg",
+    "credit": "Mariordo (Mario Roberto Durán Ortiz)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cars-m17",
+   "tier": 4,
+   "q": "In October 1947 which test pilot flew this orange rocket plane faster than the speed of sound?",
+   "a": "Who is Chuck Yeager?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Bell_X-1_Glamorous_Glennis_-_www.joyofmuseums.com_-_National_Air_and_Space_Museum.jpg/960px-Bell_X-1_Glamorous_Glennis_-_www.joyofmuseums.com_-_National_Air_and_Space_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bell_X-1_Glamorous_Glennis_-_www.joyofmuseums.com_-_National_Air_and_Space_Museum.jpg",
+    "credit": "Joyofmuseums",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cars-m18",
+   "tier": 4,
+   "q": "Electric 'mule' locomotives guide this ship through the Miraflores Locks on which Central American waterway?",
+   "a": "What is the Panama Canal?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Locomotives_Tow_Container_Ship_through_Miraflores_Locks_-_Panama_Canal.jpg/960px-Locomotives_Tow_Container_Ship_through_Miraflores_Locks_-_Panama_Canal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Locomotives_Tow_Container_Ship_through_Miraflores_Locks_-_Panama_Canal.jpg",
+    "credit": "Adam Jones",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "cars-m19",
+   "tier": 4,
+   "q": "Name this British jet car, the first land vehicle to officially break the sound barrier, in 1997",
+   "a": "What is ThrustSSC (Thrust SSC)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/ThrustSSC_at_Coventry_Transport_Museum.jpg/960px-ThrustSSC_at_Coventry_Transport_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ThrustSSC_at_Coventry_Transport_Museum.jpg",
+    "credit": "Tristan Surtel",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cars-m20",
+   "tier": 5,
+   "q": "This steam-powered cart in a Paris museum, built around 1770 to haul cannons, was designed by which French engineer?",
+   "a": "Who is Nicolas-Joseph Cugnot?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/L0657_-_Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_-_Fardier_%C3%A0_vapeur_Nicolas_Joseph_Cugnot_-_1770.jpg/960px-L0657_-_Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_-_Fardier_%C3%A0_vapeur_Nicolas_Joseph_Cugnot_-_1770.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:L0657_-_Mus%C3%A9e_des_Arts_et_M%C3%A9tiers_-_Fardier_%C3%A0_vapeur_Nicolas_Joseph_Cugnot_-_1770.jpg",
+    "credit": "Lomita",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cars-m21",
+   "tier": 5,
+   "q": "Name this wooden 1885 'riding car' by Gottlieb Daimler and Wilhelm Maybach, often called the first motorcycle",
+   "a": "What is the Reitwagen?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Daimler_Reitwagen%2C_Nachbau_von_1885.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daimler_Reitwagen,_Nachbau_von_1885.jpg",
+    "credit": "Thomas Ihle at de.wikipedia",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "cars-m22",
+   "tier": 5,
+   "q": "In 1938 this streamlined locomotive set a steam speed record that still stands. What speed, in miles per hour?",
+   "a": "What is 126 mph?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/LNER_Class_A4_4468_Mallard_National_Railway_Museum.jpg/960px-LNER_Class_A4_4468_Mallard_National_Railway_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LNER_Class_A4_4468_Mallard_National_Railway_Museum.jpg",
+    "credit": "BWard 1997",
+    "license": "CC BY 3.0"
+   }
+  }
+ ]
+}

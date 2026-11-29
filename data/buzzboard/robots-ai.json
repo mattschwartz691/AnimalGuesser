@@ -1,0 +1,570 @@
+{
+ "category": "Robots & AI",
+ "slug": "robots-ai",
+ "group": "Tech",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "robots-ai-01",
+   "q": "This OpenAI chatbot was released to the public on November 30, 2022",
+   "a": "What is ChatGPT?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-02",
+   "q": "This disc-shaped robot vacuum cleaner from iRobot first went on sale in September 2002",
+   "a": "What is the Roomba?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-03",
+   "q": "Amazon's voice assistant, she answers questions and plays music through Echo smart speakers",
+   "a": "Who is Alexa?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-04",
+   "q": "This word comes from a Czech term for forced labor and was first used in a 1920 science-fiction play called R.U.R.",
+   "a": "What is a robot?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-05",
+   "q": "In Big Hero 6, this huggable inflatable healthcare companion asks patients to rate their pain on a scale of 1 to 10",
+   "a": "Who is Baymax?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-06",
+   "q": "This car-sized NASA rover landed in Gale Crater on Mars in August 2012",
+   "a": "What is Curiosity?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-07",
+   "q": "This NASA rover landed in Mars's Jezero Crater in February 2021 to hunt for signs of ancient life",
+   "a": "What is Perseverance?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-08",
+   "q": "Paul Bettany voiced this AI butler who helps Tony Stark run his Iron Man suits in the Marvel movies",
+   "a": "Who is J.A.R.V.I.S. (JARVIS)?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-09",
+   "q": "In the live-action Transformers films, this yellow Autobot disguises himself as a Chevrolet Camaro",
+   "a": "Who is Bumblebee?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-10",
+   "q": "This heroic leader of the Autobots transforms into a red-and-blue semi-truck",
+   "a": "Who is Optimus Prime?",
+   "tier": 1
+  },
+  {
+   "id": "robots-ai-11",
+   "q": "In 2001: A Space Odyssey, this calm-voiced ship computer says 'I'm sorry, Dave. I'm afraid I can't do that.'",
+   "a": "Who is HAL 9000?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-12",
+   "q": "Boston Dynamics sells this yellow four-legged robot 'dog' that can climb stairs and open doors",
+   "a": "What is Spot?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-13",
+   "q": "Honda unveiled this white humanoid robot in 2000; it could walk, climb stairs and later even run",
+   "a": "What is ASIMO?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-14",
+   "q": "Isaac Asimov introduced these rules, starting with 'a robot may not injure a human being', in his 1942 story 'Runaround'",
+   "a": "What are the Three Laws of Robotics?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-15",
+   "q": "In October 2017 this humanoid robot from Hanson Robotics was granted citizenship by Saudi Arabia",
+   "a": "Who is Sophia?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-16",
+   "q": "In March 2016 this Google DeepMind program beat Go champion Lee Sedol 4 games to 1",
+   "a": "What is AlphaGo?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-17",
+   "q": "Proposed in 1950 as the 'imitation game', this challenge asks whether a machine's conversation can pass for a human's",
+   "a": "What is the Turing test?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-18",
+   "q": "This IBM computer beat champions Ken Jennings and Brad Rutter on the TV quiz show Jeopardy! in 2011",
+   "a": "What is Watson?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-19",
+   "q": "In a 2008 Pixar film, this sleek white probe robot is sent to Earth to look for plant life",
+   "a": "Who is EVE?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-20",
+   "q": "Set in 1957, this 1999 animated film follows a boy named Hogarth who befriends a 50-foot metal-eating robot from space",
+   "a": "What is The Iron Giant?",
+   "tier": 2
+  },
+  {
+   "id": "robots-ai-21",
+   "q": "Abbreviated LLM, this kind of AI, such as the ones behind modern chatbots, is trained on enormous amounts of text",
+   "a": "What is a large language model?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-22",
+   "q": "The first wheeled rover on the Red Planet, Sojourner, rolled off this NASA lander mission in July 1997",
+   "a": "What is Mars Pathfinder (Pathfinder)?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-23",
+   "q": "Twin NASA rovers Spirit and this one landed on Mars in 2004; this one kept roving until 2018",
+   "a": "What is Opportunity?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-24",
+   "q": "Fritz Lang's 1927 German silent film features a robot built to look exactly like a woman named Maria",
+   "a": "What is Metropolis?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-25",
+   "q": "This AI approach, behind modern image and speech recognition, stacks many layers of artificial neurons",
+   "a": "What is deep learning?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-26",
+   "q": "This computer scientist co-wrote the 1956 Dartmouth workshop proposal that coined the term 'artificial intelligence', and created Lisp",
+   "a": "Who is John McCarthy?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-27",
+   "q": "In Interstellar, this blocky, slab-shaped robot joins Cooper's crew through the wormhole along with fellow robot CASE",
+   "a": "Who is TARS?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-28",
+   "q": "This OpenAI image generator's name blends surrealist painter Salvador Dalí with a Pixar robot",
+   "a": "What is DALL-E?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-29",
+   "q": "When a chatbot confidently makes up false facts, it's called this, after the word for seeing things that aren't there",
+   "a": "What is a hallucination?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-30",
+   "q": "On April 19, 2021, this small NASA helicopter made the first powered, controlled flight on another planet",
+   "a": "What is Ingenuity?",
+   "tier": 3
+  },
+  {
+   "id": "robots-ai-31",
+   "q": "Developed at MIT in the mid-1960s by Joseph Weizenbaum, this early chatbot could imitate a psychotherapist",
+   "a": "What is ELIZA?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-32",
+   "q": "Developed at SRI from about 1966 to 1972, this wobbly robot was the first mobile robot able to reason about its own actions",
+   "a": "What is Shakey?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-33",
+   "q": "The 2017 Google paper 'Attention Is All You Need' introduced this AI architecture, the 'T' in GPT",
+   "a": "What is the transformer?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-34",
+   "q": "In 1997 he became the first reigning world chess champion to lose a match to a computer, IBM's Deep Blue",
+   "a": "Who is Garry Kasparov?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-35",
+   "q": "Described by Masahiro Mori in 1970, this term names the eerie feeling caused by robots that look almost, but not quite, human",
+   "a": "What is the uncanny valley?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-36",
+   "q": "This mechanical servant from the 1956 film Forbidden Planet became one of Hollywood's most famous movie machines",
+   "a": "Who is Robby the Robot?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-37",
+   "q": "George Devol invented this first industrial robot, which started work at a General Motors plant in New Jersey in 1961",
+   "a": "What is Unimate?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-38",
+   "q": "Wolfgang von Kempelen's chess-playing 'automaton', first shown in 1770, secretly hid a human chess master inside",
+   "a": "What is the Mechanical Turk (the Turk)?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-39",
+   "q": "Google DeepMind's AI that predicts the 3D shapes of proteins; two of its creators shared the 2024 Nobel Prize in Chemistry",
+   "a": "What is AlphaFold?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-40",
+   "q": "Notes suggest Leonardo da Vinci built a prototype of this armored humanoid automaton around 1495, in Milan",
+   "a": "What is the mechanical knight?",
+   "tier": 4
+  },
+  {
+   "id": "robots-ai-41",
+   "q": "Karel Čapek credited this brother, a painter, with suggesting the famous made-up word at the heart of his 1920 play",
+   "a": "Who is Josef Čapek?",
+   "tier": 5
+  },
+  {
+   "id": "robots-ai-42",
+   "q": "This 1st-century Greek engineer in Roman Egypt described a coin-operated holy-water dispenser and a spinning steam ball called the aeolipile",
+   "a": "Who is Hero of Alexandria (Heron)?",
+   "tier": 5
+  },
+  {
+   "id": "robots-ai-43",
+   "q": "In 1206 this engineer from Upper Mesopotamia wrote The Book of Knowledge of Ingenious Mechanical Devices, including an elephant clock",
+   "a": "Who is al-Jazari (Ismail al-Jazari)?",
+   "tier": 5
+  },
+  {
+   "id": "robots-ai-44",
+   "q": "This IBM researcher coined the term 'machine learning' in 1959, known for his self-improving checkers program",
+   "a": "Who is Arthur Samuel?",
+   "tier": 5
+  },
+  {
+   "id": "robots-ai-45",
+   "q": "This Cornell psychologist invented the perceptron, an early neural network that could learn by trial and error",
+   "a": "Who is Frank Rosenblatt?",
+   "tier": 5
+  },
+  {
+   "id": "robots-ai-46",
+   "q": "This chilly two-word term names periods when funding and interest in artificial intelligence research dried up",
+   "a": "What is an AI winter?",
+   "tier": 5
+  },
+  {
+   "id": "robots-ai-47",
+   "q": "Designed by Takanori Shibata, this furry baby harp seal robot from Japan is used to calm patients in hospitals and nursing homes",
+   "a": "What is Paro?",
+   "tier": 5
+  },
+  {
+   "id": "robots-ai-48",
+   "q": "Carried to the Moon by Luna 17 in 1970, this Soviet vehicle was the first robotic rover to roam another world",
+   "a": "What is Lunokhod 1?",
+   "tier": 5
+  },
+  {
+   "id": "robots-ai-49",
+   "q": "Jacques de Vaucanson's 18th-century automaton bird that seemed to eat grain and digest it is known by this name",
+   "a": "What is the Digesting Duck (Canard Digérateur)?",
+   "tier": 5
+  },
+  {
+   "id": "robots-ai-50",
+   "q": "This Princeton physicist shared the 2024 Nobel Prize in Physics with Geoffrey Hinton for work on artificial neural networks",
+   "a": "Who is John Hopfield?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "robots-ai-m01",
+   "tier": 1,
+   "q": "This car-sized NASA rover took this selfie in Gale Crater in 2012, a few months after landing. Name it.",
+   "a": "What is Curiosity?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Curiosity_rover_first_selfie_at_Rocknest_Sol_85_%2853095922486%29.jpg/960px-Curiosity_rover_first_selfie_at_Rocknest_Sol_85_%2853095922486%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Curiosity_rover_first_selfie_at_Rocknest_Sol_85_(53095922486).jpg",
+    "credit": "semeion.photo",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "robots-ai-m02",
+   "tier": 1,
+   "q": "Name this four-legged robot 'dog' that can trot along forest trails",
+   "a": "What is Spot?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Spot_by_Boston_Dynamics.jpg/960px-Spot_by_Boston_Dynamics.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spot_by_Boston_Dynamics.jpg",
+    "credit": "Jonte",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "robots-ai-m03",
+   "tier": 1,
+   "q": "Name this Honda humanoid robot, shown here walking down a flight of stairs",
+   "a": "What is ASIMO?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Honda_ASIMO_Walking_Stairs.JPG/960px-Honda_ASIMO_Walking_Stairs.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Honda_ASIMO_Walking_Stairs.JPG",
+    "credit": "Indolences (Wikimedia Commons user)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "robots-ai-m04",
+   "tier": 2,
+   "q": "Name this small NASA helicopter, photographed on Mars by its rover partner in 2021",
+   "a": "What is Ingenuity?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Mastcam-Z_Gives_Ingenuity_a_Close-up.jpg/960px-Mastcam-Z_Gives_Ingenuity_a_Close-up.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mastcam-Z_Gives_Ingenuity_a_Close-up.jpg",
+    "credit": "NASA/JPL-Caltech/ASU/MSSS",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "robots-ai-m05",
+   "tier": 2,
+   "q": "This NASA rover, which landed on Mars in February 2021, took this selfie. Name it.",
+   "a": "What is Perseverance?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/PIA26574-Mars-PerseveranceRover-Selfie-20250510.jpg/960px-PIA26574-Mars-PerseveranceRover-Selfie-20250510.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:PIA26574-Mars-PerseveranceRover-Selfie-20250510.jpg",
+    "credit": "NASA/JPL-Caltech/MSSS",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "robots-ai-m06",
+   "tier": 2,
+   "q": "Name this Boston Dynamics humanoid robot, unveiled in 2013 for DARPA and named after a Titan of Greek myth",
+   "a": "What is Atlas?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Atlas_frontview_2013.jpg/960px-Atlas_frontview_2013.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlas_frontview_2013.jpg",
+    "credit": "DARPA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "robots-ai-m07",
+   "tier": 2,
+   "q": "Name this humanoid robot from Hanson Robotics, granted Saudi Arabian citizenship in 2017",
+   "a": "Who is Sophia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Sophia_%28robot%29.jpg/960px-Sophia_%28robot%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sophia_(robot).jpg",
+    "credit": "ITU Pictures",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "robots-ai-m08",
+   "tier": 3,
+   "q": "This little solar-powered rover, the first to drive on Mars, arrived in 1997. Name it.",
+   "a": "What is Sojourner?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Sojourner_on_Mars_PIA01122.jpg/960px-Sojourner_on_Mars_PIA01122.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sojourner_on_Mars_PIA01122.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "robots-ai-m09",
+   "tier": 3,
+   "q": "This artist's view shows the design of NASA's twin rovers that landed on Mars in 2004. Name both.",
+   "a": "What are Spirit and Opportunity?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/NASA_Mars_Rover.jpg/960px-NASA_Mars_Rover.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:NASA_Mars_Rover.jpg",
+    "credit": "NASA/JPL/Cornell University, Maas Digital LLC",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "robots-ai-m10",
+   "tier": 3,
+   "q": "This IBM supercomputer beat world chess champion Garry Kasparov in a 1997 match. Name it.",
+   "a": "What is Deep Blue?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Deep_Blue.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg",
+    "credit": "James the photographer",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "robots-ai-m11",
+   "tier": 3,
+   "q": "Name this mechanical star of the 1956 sci-fi film Forbidden Planet",
+   "a": "Who is Robby the Robot?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Robby_the_Robot_replica_at_Atomic_Museum.jpg/960px-Robby_the_Robot_replica_at_Atomic_Museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Robby_the_Robot_replica_at_Atomic_Museum.jpg",
+    "credit": "RocketSci",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "robots-ai-m12",
+   "tier": 3,
+   "q": "Name this humanoid robot with a tablet on its chest, introduced by SoftBank in Tokyo in 2014",
+   "a": "What is Pepper?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/SoftBank_pepper.JPG/960px-SoftBank_pepper.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:SoftBank_pepper.JPG",
+    "credit": "Tokumeigakarinoaoshima",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "robots-ai-m13",
+   "tier": 4,
+   "q": "Name this machine, the first industrial robot, seen pouring coffee at a 1967 demonstration in Los Angeles",
+   "a": "What is Unimate?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Unimate_pouring_coffee_for_a_woman_at_Biltmore_Hotel%2C_1967.jpg/960px-Unimate_pouring_coffee_for_a_woman_at_Biltmore_Hotel%2C_1967.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Unimate_pouring_coffee_for_a_woman_at_Biltmore_Hotel,_1967.jpg",
+    "credit": "Frank Q. Brown, Los Angeles Times",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "robots-ai-m14",
+   "tier": 4,
+   "q": "Name this wobbly SRI robot from 1966 to 1972, the first mobile robot able to reason about its own actions",
+   "a": "What is Shakey?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Shakey_the_Robot_%28developed_between_1966-1972_at_SRI_International%29_-_Computer_History_Museum_%282007-11-10_23.16.01_by_Carlo_Nardone%29.jpg/960px-Shakey_the_Robot_%28developed_between_1966-1972_at_SRI_International%29_-_Computer_History_Museum_%282007-11-10_23.16.01_by_Carlo_Nardone%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shakey_the_Robot_(developed_between_1966-1972_at_SRI_International)_-_Computer_History_Museum_(2007-11-10_23.16.01_by_Carlo_Nardone).jpg",
+    "credit": "Carlo Nardone from Roma, Italy",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "robots-ai-m15",
+   "tier": 4,
+   "q": "This Soviet design became the first robotic rover to roam the Moon, starting in 1970. Name it.",
+   "a": "What is Lunokhod (Lunokhod 1)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Soviet_moonrover.JPG/960px-Soviet_moonrover.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Soviet_moonrover.JPG",
+    "credit": "Petar Milošević",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "robots-ai-m16",
+   "tier": 4,
+   "q": "This 18th-century engraving guesses how a hidden player secretly ran which famous chess-playing 'automaton'?",
+   "a": "What is the Mechanical Turk (the Turk)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Racknitz_-_The_Turk_3.jpg/960px-Racknitz_-_The_Turk_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_3.jpg",
+    "credit": "Joseph Racknitz",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "robots-ai-m17",
+   "tier": 4,
+   "q": "Watch: NASA's 2021 rover filmed its own parachute descent. Name the place on Mars where it touched down.",
+   "a": "What is Jezero Crater (Jezero)?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Perseverance_Entry_Descent_Landing.webm/Perseverance_Entry_Descent_Landing.webm.480p.vp9.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Perseverance_Entry_Descent_Landing.webm",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "robots-ai-m18",
+   "tier": 5,
+   "q": "Built at MIT by Cynthia Breazeal, this expressive robot head could imitate human emotions. Name it.",
+   "a": "What is Kismet?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Kismet-IMG_6007-white.jpg/960px-Kismet-IMG_6007-white.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kismet-IMG_6007-white.jpg",
+    "credit": "Rama",
+    "license": "CC BY-SA 3.0 fr"
+   }
+  },
+  {
+   "id": "robots-ai-m19",
+   "tier": 5,
+   "q": "This quill-writing boy automaton was built between 1768 and 1774 by which Swiss father-and-son watchmakers?",
+   "a": "Who are the Jaquet-Droz (Pierre and Henri-Louis Jaquet-Droz)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Jaquet_Droz_automata_-_Writer.jpg/960px-Jaquet_Droz_automata_-_Writer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaquet_Droz_automata_-_Writer.jpg",
+    "credit": "Gre regiment",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "robots-ai-m20",
+   "tier": 5,
+   "q": "This model is based on notes for an armored mechanical knight designed around 1495 by which Renaissance genius?",
+   "a": "Who is Leonardo da Vinci?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Leonardo-Robot3.jpg/960px-Leonardo-Robot3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Leonardo-Robot3.jpg",
+    "credit": "Erik Möller",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

@@ -1,0 +1,544 @@
+{
+ "category": "Hockey",
+ "slug": "hockey",
+ "group": "Sports",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "hockey-01",
+   "q": "This black disk of vulcanized rubber, 1 inch thick and 3 inches across, is what ice hockey players shoot at the net",
+   "a": "What is a puck?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-02",
+   "q": "Named for a governor general of Canada, this trophy is the oldest awarded to a pro sports team in North America",
+   "a": "What is the Stanley Cup?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-03",
+   "q": "Nicknamed 'the Great One', this Canadian is the NHL's all-time leading point scorer",
+   "a": "Who is Wayne Gretzky?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-04",
+   "q": "When a skater races in alone toward the goaltender with no defenders left to beat, the player is on this kind of rush",
+   "a": "What is a breakaway?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-05",
+   "q": "This move, using the hip or shoulder to knock an opponent off the puck, began to be removed from women's hockey in the mid-1980s",
+   "a": "What is body checking (checking)?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-06",
+   "q": "An NHL game's 60 minutes of regulation are split into three of these 20-minute segments",
+   "a": "What is a period?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-07",
+   "q": "Winding the stick up high and striking the ice just behind the puck produces this booming, powerful but less accurate blast",
+   "a": "What is a slapshot (slap shot)?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-08",
+   "q": "Nicknamed 'Sid the Kid', this Halifax-born Penguins captain scored the overtime winner for Canada in the 2010 Olympic final",
+   "a": "Who is Sidney Crosby?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-09",
+   "q": "Trailing late in a game, a team may do this, swapping its goaltender for an extra attacker and leaving an empty net",
+   "a": "What is pulling the goalie?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-10",
+   "q": "Disney's 1992 movie about a Twin Cities youth hockey team inspired the name of an NHL team Disney founded in Anaheim",
+   "a": "What is The Mighty Ducks?",
+   "tier": 1
+  },
+  {
+   "id": "hockey-11",
+   "q": "Nicknamed 'the Great 8', this Russian Washington Capitals star is the only NHL player with 900 regular-season goals",
+   "a": "Who is Alexander Ovechkin?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-12",
+   "q": "Drafted first overall by Edmonton in 2015, he became the youngest captain in NHL history at age 19",
+   "a": "Who is Connor McDavid?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-13",
+   "q": "Known as the Habs, this team has won the Stanley Cup a record 24 times",
+   "a": "Who are the Montreal Canadiens?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-14",
+   "q": "This California inventor built the first ice resurfacer in 1949, and his surname became its trademark",
+   "a": "Who is Frank Zamboni?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-15",
+   "q": "The NHL retired this jersey number league-wide to honour Wayne Gretzky",
+   "a": "What is 99?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-16",
+   "q": "Since 1952, Detroit Red Wings fans have thrown this eight-armed sea creature onto the ice at playoff games for luck",
+   "a": "What is an octopus?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-17",
+   "q": "Many hockey players stop shaving when the postseason starts, growing one of these until their team wins or is eliminated",
+   "a": "What is a playoff beard?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-18",
+   "q": "In 2023 this Nevada team, founded in 2017, became the fastest expansion team to win the Stanley Cup",
+   "a": "Who are the Vegas Golden Knights?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-19",
+   "q": "If an NHL regular-season game is still tied after overtime, it is settled by this contest of shooters going one-on-one against the goalie",
+   "a": "What is a shootout?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-20",
+   "q": "This Boston Bruins defenceman scored the Cup-clinching goals in 1970 and 1972 and is the only defenceman to win the NHL scoring title",
+   "a": "Who is Bobby Orr?",
+   "tier": 2
+  },
+  {
+   "id": "hockey-21",
+   "q": "Nicknamed 'Le Magnifique', he led Pittsburgh to Stanley Cups in 1991 and 1992, then bought the team in 1999",
+   "a": "Who is Mario Lemieux?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-22",
+   "q": "This term names the Bruins, Black Hawks, Red Wings, Canadiens, Rangers and Maple Leafs, the NHL's only teams from 1942 to 1967",
+   "a": "What is the Original Six?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-23",
+   "q": "Nicknamed 'Mr. Hockey', this Detroit Red Wings legend is the only player to compete in the NHL in five different decades",
+   "a": "Who is Gordie Howe?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-24",
+   "q": "Founded in Kingston, Ontario, this museum moved to Toronto, where it honours the sport's greats and displays the Stanley Cup",
+   "a": "What is the Hockey Hall of Fame?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-25",
+   "q": "First played in 2008 at the Buffalo Bills' stadium, this outdoor NHL game is held on or around New Year's Day",
+   "a": "What is the (NHL) Winter Classic?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-26",
+   "q": "An attacking skater is offside if he crosses this marking into the offensive zone before the puck does",
+   "a": "What is the blue line?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-27",
+   "q": "Legendary goalie Jacques Plante first put into print this term for the gap between a goaltender's legs",
+   "a": "What is the five-hole?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-28",
+   "q": "In 1944–45 this Montreal Canadiens star became the first NHL player to score 50 goals in a season, and he did it in 50 games",
+   "a": "Who is Maurice \"Rocket\" Richard?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-29",
+   "q": "Canada beat the United States 3–2 in overtime to win this February 2025 NHL tournament, which replaced that year's All-Star Game",
+   "a": "What is the 4 Nations Face-Off?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-30",
+   "q": "Short for 'decoy', this Canadian hockey term means a fake that draws a defender out of position",
+   "a": "What is a deke?",
+   "tier": 3
+  },
+  {
+   "id": "hockey-31",
+   "q": "Named for a longtime Toronto Maple Leafs owner, this award goes to the MVP of the entire Stanley Cup playoffs",
+   "a": "What is the Conn Smythe Trophy?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-32",
+   "q": "Donated in 1923 by the father of a longtime Canadiens coach, this award goes to the NHL's most valuable player",
+   "a": "What is the Hart Memorial Trophy (Hart Trophy)?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-33",
+   "q": "Named for a Montreal Canadiens goaltender who died in 1926, this award honours the NHL's best goalie each season",
+   "a": "What is the Vezina Trophy?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-34",
+   "q": "As governor general of Canada, this British aristocrat donated hockey's most famous trophy, commissioned in 1892",
+   "a": "Who is Lord Stanley (Frederick Stanley)?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-35",
+   "q": "This Montreal Canadiens goalie was the first in the NHL to wear a mask in games on a regular basis",
+   "a": "Who is Jacques Plante?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-36",
+   "q": "Sometimes called the 'Jackie Robinson of hockey', this winger from New Brunswick broke the NHL's colour barrier with the Boston Bruins",
+   "a": "Who is Willie O'Ree?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-37",
+   "q": "Popularized by Patrick Roy, this goaltending technique has the goalie drop to the knees and spread the pads like wings",
+   "a": "What is the butterfly style?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-38",
+   "q": "Florida Panthers fans in 1995–96 celebrated goals by throwing plastic rodents onto the ice, a pun on this hockey term",
+   "a": "What is the rat trick?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-39",
+   "q": "Paul Henderson's goal with 34 seconds left in the final game won this 1972 eight-game showdown between Canada and the Soviet Union",
+   "a": "What is the Summit Series?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-40",
+   "q": "This Salt Lake City NHL team started in 2024–25 with a temporary name, then took the name of an Ice Age beast after a fan vote",
+   "a": "What is the Utah Mammoth?",
+   "tier": 4
+  },
+  {
+   "id": "hockey-41",
+   "q": "The first recorded organized indoor ice hockey game was played on March 3, 1875, at this Montreal venue, opened in 1862",
+   "a": "What is the Victoria Skating Rink?",
+   "tier": 5
+  },
+  {
+   "id": "hockey-42",
+   "q": "In 1992 this Canadian goaltender became the first woman to play in an NHL exhibition game, for the Tampa Bay Lightning",
+   "a": "Who is Manon Rhéaume?",
+   "tier": 5
+  },
+  {
+   "id": "hockey-43",
+   "q": "Winner of four Olympic golds, this Canadian was the first woman to play full-time professional men's hockey at a position other than goalie",
+   "a": "Who is Hayley Wickenheiser?",
+   "tier": 5
+  },
+  {
+   "id": "hockey-44",
+   "q": "Played with a ball on an ice field about the size of a football pitch, this sport is sometimes considered hockey's predecessor",
+   "a": "What is bandy?",
+   "tier": 5
+  },
+  {
+   "id": "hockey-45",
+   "q": "Founded in 2008, this international circuit based mostly in Russia awards the Gagarin Cup to its playoff champion",
+   "a": "What is the Kontinental Hockey League (KHL)?",
+   "tier": 5
+  },
+  {
+   "id": "hockey-46",
+   "q": "The Professional Women's Hockey League, which began play in January 2024, awards this trophy to its playoff champion",
+   "a": "What is the Walter Cup?",
+   "tier": 5
+  },
+  {
+   "id": "hockey-47",
+   "q": "The 1998 Winter Olympics in this Japanese city were the first to include NHL players and a women's hockey tournament",
+   "a": "What is Nagano?",
+   "tier": 5
+  },
+  {
+   "id": "hockey-48",
+   "q": "She captained the U.S. women to gold at the 1998 Olympics and in 2010 was one of the first women inducted into the Hockey Hall of Fame",
+   "a": "Who is Cammi Granato?",
+   "tier": 5
+  },
+  {
+   "id": "hockey-49",
+   "q": "Nicknamed 'Captain Clutch', this Canadian scored the gold-medal-winning goal at the 2010, 2014 and 2022 Olympics",
+   "a": "Who is Marie-Philip Poulin?",
+   "tier": 5
+  },
+  {
+   "id": "hockey-50",
+   "q": "Its name dates to the 1936 founding of the CBC, and this broadcast of NHL games was a Saturday-evening fixture across the country for decades",
+   "a": "What is Hockey Night in Canada?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "hockey-m01",
+   "tier": 1,
+   "q": "Name this NHL legend known as 'the Great One'",
+   "a": "Who is Wayne Gretzky?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg/960px-Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Andrew_Scheer_with_Wayne_Gretzky_(48055697168)_(cropped).jpg",
+    "credit": "Andre Forget - Andrew Scheer",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "hockey-m02",
+   "tier": 1,
+   "q": "Name this Pittsburgh Penguins captain, 'Sid the Kid'",
+   "a": "Who is Sidney Crosby?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Sidney_Crosby_2019-01-06_1.jpg/960px-Sidney_Crosby_2019-01-06_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sidney_Crosby_2019-01-06_1.jpg",
+    "credit": "Michael Miller",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "hockey-m03",
+   "tier": 1,
+   "q": "Name this black rubber disk that ice hockey players shoot",
+   "a": "What is a puck?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Ice_hockey_puck_on_ice_20180112.jpg/960px-Ice_hockey_puck_on_ice_20180112.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ice_hockey_puck_on_ice_20180112.jpg",
+    "credit": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "hockey-m04",
+   "tier": 1,
+   "q": "Name this trophy, awarded to the NHL's playoff champion",
+   "a": "What is the Stanley Cup?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Stanley_Cup%2C_2015.jpg/960px-Stanley_Cup%2C_2015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stanley_Cup,_2015.jpg",
+    "credit": "Alex Goykhman",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "hockey-m05",
+   "tier": 2,
+   "q": "Name this Washington Capitals captain, the NHL's all-time leader in regular-season goals",
+   "a": "Who is Alexander Ovechkin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Alexander_Ovechkin_%2849479646361%29_%281%29.jpg/960px-Alexander_Ovechkin_%2849479646361%29_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexander_Ovechkin_(49479646361)_(1).jpg",
+    "credit": "All-Pro Reels from District of Columbia, USA",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "hockey-m06",
+   "tier": 2,
+   "q": "Name this Edmonton Oilers captain, wearing number 97",
+   "a": "Who is Connor McDavid?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Connor_McDavid_2-FEB-2022_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Connor_McDavid_2-FEB-2022_(cropped).jpg",
+    "credit": "All-Pro Reels",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "hockey-m07",
+   "tier": 2,
+   "q": "Name this protective gear, first worn regularly in the NHL by Jacques Plante",
+   "a": "What is a goalie mask?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/James_Reimer_Goalie_Mask.JPG/960px-James_Reimer_Goalie_Mask.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:James_Reimer_Goalie_Mask.JPG",
+    "credit": "Michael Miller",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "hockey-m08",
+   "tier": 2,
+   "q": "Name the booming, powerful strike this player is winding up for, stick raised high",
+   "a": "What is a slapshot (slap shot)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Weberslapshotwindup.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Weberslapshotwindup.jpg",
+    "credit": "somegeekintn",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "hockey-m09",
+   "tier": 3,
+   "q": "Name this 'Le Magnifique', who starred for the Pittsburgh Penguins and later owned them",
+   "a": "Who is Mario Lemieux?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Mario_Lemieux_2012-03-07_cropped.JPG/960px-Mario_Lemieux_2012-03-07_cropped.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Mario_Lemieux_2012-03-07_cropped.JPG",
+    "credit": "Michael Miller",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "hockey-m10",
+   "tier": 3,
+   "q": "Name this Boston Bruins legend, the only defenceman to win the NHL scoring title",
+   "a": "Who is Bobby Orr?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Bobby_Orr_2010_WinterCl_%283x4a%29.jpg/960px-Bobby_Orr_2010_WinterCl_%283x4a%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bobby_Orr_2010_WinterCl_(3x4a).jpg",
+    "credit": "Aaron Frutman",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "hockey-m11",
+   "tier": 3,
+   "q": "Name this goaltending technique: dropping to the knees with the pads spread out",
+   "a": "What is the butterfly style?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Roberto_Luongo_02-209.jpg/960px-Roberto_Luongo_02-209.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Roberto_Luongo_02-209.jpg",
+    "credit": "davidgsteadman",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "hockey-m12",
+   "tier": 3,
+   "q": "Name this Detroit Red Wings legend nicknamed 'Mr. Hockey'",
+   "a": "Who is Gordie Howe?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Gordie_Howe_%28cropped%29.jpg/960px-Gordie_Howe_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gordie_Howe_(cropped).jpg",
+    "credit": "Arnie Lee",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "hockey-m13",
+   "tier": 4,
+   "q": "Name this Montreal Canadiens star, the first NHLer to score 50 goals in a season",
+   "a": "Who is Maurice \"Rocket\" Richard?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Maurice_richard_profile.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Maurice_richard_profile.jpg",
+    "credit": "National Archives of Canada, Thomas Patrick Gorman fonds",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "hockey-m14",
+   "tier": 4,
+   "q": "Name this hockey-like sport, played with a small ball on an ice field the size of a football pitch",
+   "a": "What is bandy?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Kareby_IS-AIK%2C_13_mars_2015_32.jpg/960px-Kareby_IS-AIK%2C_13_mars_2015_32.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kareby_IS-AIK,_13_mars_2015_32.jpg",
+    "credit": "Arild Vågen",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "hockey-m15",
+   "tier": 4,
+   "q": "Name this governor general of Canada, who donated hockey's most famous trophy",
+   "a": "Who is Lord Stanley (Frederick Stanley)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Lord_Stanley_of_Preston.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lord_Stanley_of_Preston.jpg",
+    "credit": "William James Topley (1845–1930)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "hockey-m16",
+   "tier": 4,
+   "q": "Name this Canadian, shown with her Olympic medals, often called the greatest women's hockey player ever",
+   "a": "Who is Hayley Wickenheiser?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Hayley_Wickenheiser_%2817378332249%29.jpg/960px-Hayley_Wickenheiser_%2817378332249%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hayley_Wickenheiser_(17378332249).jpg",
+    "credit": "Simon Fraser University -  University Communications",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "hockey-m17",
+   "tier": 5,
+   "q": "Name this 'Jackie Robinson of hockey', the NHL's first Black player",
+   "a": "Who is Willie O'Ree?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Willie_O%27Ree_Film_Screening_-_49482753538_%28cropped%29.jpg/960px-Willie_O%27Ree_Film_Screening_-_49482753538_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Willie_O'Ree_Film_Screening_-_49482753538_(cropped).jpg",
+    "credit": "U.S. Embassy and Consulates in Canada",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "hockey-m18",
+   "tier": 5,
+   "q": "Name this Montreal Victoire captain, nicknamed 'Captain Clutch'",
+   "a": "Who is Marie-Philip Poulin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Marie-Philip_Poulin_Montreal_Victoire_2026_Takeover_Tour_%28cropped%29.jpg/960px-Marie-Philip_Poulin_Montreal_Victoire_2026_Takeover_Tour_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Marie-Philip_Poulin_Montreal_Victoire_2026_Takeover_Tour_(cropped).jpg",
+    "credit": "Rh723",
+    "license": "CC BY 4.0"
+   }
+  }
+ ]
+}

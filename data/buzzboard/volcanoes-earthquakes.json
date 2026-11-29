@@ -1,0 +1,596 @@
+{
+ "category": "Volcanoes & Earthquakes",
+ "slug": "volcanoes-earthquakes",
+ "group": "Science",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "volcanoes-earthquakes-01",
+   "q": "Once molten rock erupts onto Earth's surface, usually at 800 to 1,200 °C, it gets this name",
+   "a": "What is lava?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-02",
+   "q": "Its name from the Ancient Greek for 'thick unguent', this molten rock stays below Earth's surface in underground chambers",
+   "a": "What is magma?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-03",
+   "q": "About 90% of the world's earthquakes happen along this 40,000 km horseshoe-shaped belt that surrounds most of the Pacific Ocean",
+   "a": "What is the Ring of Fire?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-04",
+   "q": "From the Japanese for 'harbour wave', this series of giant waves is often wrongly called a tidal wave",
+   "a": "What is a tsunami?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-05",
+   "q": "Presented in 1935 by a seismologist working with Beno Gutenberg, this famous earthquake magnitude measure bears his name",
+   "a": "What is the Richter scale?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-06",
+   "q": "This instrument records ground shaking as a wiggly line on a graph called a seismogram",
+   "a": "What is a seismograph (seismometer)?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-07",
+   "q": "Earth's rigid outer shell is cracked into seven or eight major pieces called these, which drift up to about 10 cm a year",
+   "a": "What are tectonic plates?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-08",
+   "q": "This is the point on Earth's surface directly above the spot where an earthquake begins underground",
+   "a": "What is the epicenter?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-09",
+   "q": "This smaller earthquake follows a bigger one in the same area as the crust adjusts",
+   "a": "What is an aftershock?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-10",
+   "q": "Most volcanoes have this bowl-shaped hollow at their summit, where lava and gas often escape",
+   "a": "What is a crater?",
+   "tier": 1
+  },
+  {
+   "id": "volcanoes-earthquakes-11",
+   "q": "This roughly 750-mile crack in the crust slicing through California marks part of the boundary between the Pacific and North American plates",
+   "a": "What is the San Andreas Fault?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-12",
+   "q": "Erupting almost nonstop from 1983 to 2018, this Hawaiian shield volcano is among the most active on Earth",
+   "a": "What is Kīlauea (Kilauea)?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-13",
+   "q": "Its name means 'Long Mountain', and this Hawaiian volcano is Earth's largest active volcano by both mass and volume",
+   "a": "What is Mauna Loa?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-14",
+   "q": "This light, foamy volcanic rock is so full of gas bubbles that it can form floating 'rafts' on the sea",
+   "a": "What is pumice?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-15",
+   "q": "Lava that cools too fast to grow crystals becomes this dark volcanic glass, once chipped into razor-sharp tools",
+   "a": "What is obsidian?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-16",
+   "q": "This volcanic field under a famous U.S. national park last produced a super-eruption about 631,000 years ago",
+   "a": "What is the Yellowstone Caldera?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-17",
+   "q": "Fires raged for days after this magnitude 7.9 quake struck Northern California on April 18, 1906, destroying over 80% of a city",
+   "a": "What is the 1906 San Francisco earthquake?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-18",
+   "q": "This branch of science studies earthquakes and the waves they send through Earth and other planets",
+   "a": "What is seismology?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-19",
+   "q": "In Hawaiian religion, this goddess of volcanoes and fire is the creator of the Hawaiian Islands",
+   "a": "Who is Pele?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-20",
+   "q": "The tsunami from this March 11, 2011 magnitude 9 quake in Japan caused the Fukushima nuclear disaster",
+   "a": "What is the Tōhoku earthquake?",
+   "tier": 2
+  },
+  {
+   "id": "volcanoes-earthquakes-21",
+   "q": "This large cauldron-like hollow forms when the ground collapses into an emptied magma chamber after an eruption",
+   "a": "What is a caldera?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-22",
+   "q": "Named for its low, broad profile, this kind of mountain is built from runny lava; Olympus Mons on Mars is a giant one",
+   "a": "What is a shield volcano?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-23",
+   "q": "Also called a composite volcano, this steep, explosive type is built of alternating layers of hardened lava and tephra",
+   "a": "What is a stratovolcano?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-24",
+   "q": "Also called the focus, this is an earthquake's point of origin below the ground",
+   "a": "What is the hypocenter?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-25",
+   "q": "These seismic body signals travel fastest, so they are the first to reach a seismograph after an earthquake",
+   "a": "What are P waves (primary waves)?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-26",
+   "q": "This fast-moving, ground-hugging current of hot gas and volcanic matter is the deadliest of all volcanic hazards",
+   "a": "What is a pyroclastic flow?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-27",
+   "q": "In 1943 this volcano suddenly rose out of farmer Dionisio Pulido's cornfield in Michoacán, Mexico",
+   "a": "What is Parícutin?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-28",
+   "q": "Iceland sits atop part of this mostly underwater mountain chain, where plates spread apart about 2.5 cm a year",
+   "a": "What is the Mid-Atlantic Ridge?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-29",
+   "q": "Hawaii, Iceland and Yellowstone sit over these unusually hot spots in the mantle, which can build chains of volcanoes as plates move",
+   "a": "What are hotspots?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-30",
+   "q": "At convergent boundaries, one plate dives beneath another and sinks into the mantle in this process",
+   "a": "What is subduction?",
+   "tier": 3
+  },
+  {
+   "id": "volcanoes-earthquakes-31",
+   "q": "This Icelandic volcano's fairly small 2010 eruption caused enormous disruption to air travel across Europe for a week",
+   "a": "What is Eyjafjallajökull?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-32",
+   "q": "This Philippine volcano's 1991 eruption, the second largest of the 20th century, cooled global temperatures by about 0.5 °C",
+   "a": "What is Mount Pinatubo?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-33",
+   "q": "This Chilean city gives its name to the 1960 quake, the strongest ever recorded, at about magnitude 9.5",
+   "a": "What is Valdivia?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-34",
+   "q": "In this effect, earthquake shaking makes waterlogged sandy soil behave like a liquid, so buildings can sink or tip",
+   "a": "What is liquefaction?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-35",
+   "q": "Unlike magnitude measures, this one, developed from a 1902 Italian original, rates shaking by its effects at a location, using Roman numerals",
+   "a": "What is the (Modified) Mercalli intensity scale?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-36",
+   "q": "From a Javanese word, this violent volcanic mudflow of debris and water threatens river valleys below Mount Rainier",
+   "a": "What is a lahar?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-37",
+   "q": "Named after a ship of explorer James Clark Ross, this Antarctic peak is the southernmost active volcano on Earth",
+   "a": "What is Mount Erebus?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-38",
+   "q": "Constantly sputtering with small eruptions, this Italian island volcano is nicknamed the 'Lighthouse of the Mediterranean'",
+   "a": "What is Stromboli?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-39",
+   "q": "Striking on Good Friday in 1964, this magnitude 9.2 quake is the most powerful ever recorded in North America",
+   "a": "What is the 1964 Alaska earthquake?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-40",
+   "q": "Its April 1815 eruption on Sumbawa, the most powerful in recorded history, led to the 'Year Without a Summer' in 1816",
+   "a": "What is Mount Tambora?",
+   "tier": 4
+  },
+  {
+   "id": "volcanoes-earthquakes-41",
+   "q": "In 1936 this Danish seismologist discovered that Earth has a solid inner core inside its molten outer core",
+   "a": "Who is Inge Lehmann?",
+   "tier": 5
+  },
+  {
+   "id": "volcanoes-earthquakes-42",
+   "q": "This kind of volcanic vent gives off hot gases and steam but no lava or other liquids",
+   "a": "What is a fumarole?",
+   "tier": 5
+  },
+  {
+   "id": "volcanoes-earthquakes-43",
+   "q": "Volcanologists use this word for all the fragments a volcano blasts out, from fine ash to large blocks",
+   "a": "What is tephra?",
+   "tier": 5
+  },
+  {
+   "id": "volcanoes-earthquakes-44",
+   "q": "This Tanzanian volcano is the only one on Earth known to erupt natrocarbonatite, an unusually cool and runny lava",
+   "a": "What is Ol Doinyo Lengai?",
+   "tier": 5
+  },
+  {
+   "id": "volcanoes-earthquakes-45",
+   "q": "Named for a Roman writer who described Vesuvius in AD 79, this type of outburst blasts columns of ash and gas into the stratosphere",
+   "a": "What is a Plinian eruption?",
+   "tier": 5
+  },
+  {
+   "id": "volcanoes-earthquakes-46",
+   "q": "A Missouri river town gave its name to the 1811–1812 earthquakes, the most powerful in the U.S. east of the Rockies",
+   "a": "What is New Madrid?",
+   "tier": 5
+  },
+  {
+   "id": "volcanoes-earthquakes-47",
+   "q": "In the Middle Ages, Icelanders called this frequently erupting volcano the 'Gateway to Hell'",
+   "a": "What is Hekla?",
+   "tier": 5
+  },
+  {
+   "id": "volcanoes-earthquakes-48",
+   "q": "Devised in 1982, this scale from 0 to 8 measures the size of explosive eruptions",
+   "a": "What is the Volcanic Explosivity Index (VEI)?",
+   "tier": 5
+  },
+  {
+   "id": "volcanoes-earthquakes-49",
+   "q": "These thin strands of volcanic glass, stretched out from lava fountains, are named for a Hawaiian goddess",
+   "a": "What is Pele's hair?",
+   "tier": 5
+  },
+  {
+   "id": "volcanoes-earthquakes-50",
+   "q": "A volcano earns this label if one of its eruptions reached 8, the top of the explosivity index, ejecting over 1,000 cubic km",
+   "a": "What is a supervolcano?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "volcanoes-earthquakes-m01",
+   "tier": 1,
+   "q": "Name this snow-capped volcano, Japan's highest mountain",
+   "a": "What is Mount Fuji?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/960px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_Ōwakudani_20211202.jpg",
+    "credit": "Suicasmo",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m02",
+   "tier": 1,
+   "q": "Name the molten rock fountaining out of this Hawaiian crater",
+   "a": "What is lava?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Episode_4_of_Kilauea%27s_December_2024_eruption_2025-01-16.jpg/960px-Episode_4_of_Kilauea%27s_December_2024_eruption_2025-01-16.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Episode_4_of_Kilauea's_December_2024_eruption_2025-01-16.jpg",
+    "credit": "USGS/K. Lynn",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m03",
+   "tier": 1,
+   "q": "Name this volcano looming over the city of Naples, which buried Pompeii in AD 79",
+   "a": "What is Mount Vesuvius?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Naples_from_the_Castello_Sant_Elmo_with_Abbazia_San_Martino_the_port_and_the_Vesuv.jpg/960px-Naples_from_the_Castello_Sant_Elmo_with_Abbazia_San_Martino_the_port_and_the_Vesuv.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Naples_from_the_Castello_Sant_Elmo_with_Abbazia_San_Martino_the_port_and_the_Vesuv.jpg",
+    "credit": "This Photo was taken by Wolfgang Moroder.",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m04",
+   "tier": 1,
+   "q": "Name this snow-topped dormant volcano in Tanzania, Africa's highest mountain",
+   "a": "What is Mount Kilimanjaro?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/960px-Kilimanjaro_from_Amboseli.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "credit": "Sergey Pesterev",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m05",
+   "tier": 2,
+   "q": "Name this Washington State volcano, seen in 1982 with the huge crater left by its 1980 eruption",
+   "a": "What is Mount St. Helens?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/MSH82_st_helens_plume_from_harrys_ridge_05-19-82.jpg/960px-MSH82_st_helens_plume_from_harrys_ridge_05-19-82.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MSH82_st_helens_plume_from_harrys_ridge_05-19-82.jpg",
+    "credit": "Lyn Topinka",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m06",
+   "tier": 2,
+   "q": "Name this glassy black volcanic rock, once used for sharp tools",
+   "a": "What is obsidian?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Lipari-Obsidienne_%285%29.jpg/960px-Lipari-Obsidienne_%285%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lipari-Obsidienne_(5).jpg",
+    "credit": "Ji-Elle",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m07",
+   "tier": 2,
+   "q": "Name this light, bubbly volcanic rock that can float on water",
+   "a": "What is pumice?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Dacitic_pumice_%28Holocene%2C_Mt._St_Helens%29.jpg/960px-Dacitic_pumice_%28Holocene%2C_Mt._St_Helens%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dacitic_pumice_(Holocene,_Mt._St_Helens).jpg",
+    "credit": "ScoriaPumice",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m08",
+   "tier": 2,
+   "q": "Name this record of ground shaking, drawn on a drum by a seismograph",
+   "a": "What is a seismogram?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Seismogram_at_Weston_Observatory.JPG/960px-Seismogram_at_Weston_Observatory.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Seismogram_at_Weston_Observatory.JPG",
+    "credit": "Z22",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m09",
+   "tier": 2,
+   "q": "Name the ancient Roman town whose excavated ruins lie in front of this volcano",
+   "a": "What is Pompeii?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg/960px-Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Pompeii_and_Mount_Vesuvius_(view_from_the_southeast).jpg",
+    "credit": "Carsten Steger",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m10",
+   "tier": 3,
+   "q": "Name this snowy volcano rising above Catania, Sicily",
+   "a": "What is Mount Etna?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Mt_Etna_and_Catania1.jpg/960px-Mt_Etna_and_Catania1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mt_Etna_and_Catania1.jpg",
+    "credit": "BenAveling",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m11",
+   "tier": 3,
+   "q": "Name this deep blue body of water in Oregon, filling a collapsed volcano's caldera",
+   "a": "What is Crater Lake?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Crater_Lake_National_Park_%282023%29.jpg/960px-Crater_Lake_National_Park_%282023%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_(2023).jpg",
+    "credit": "John Manard",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m12",
+   "tier": 3,
+   "q": "Name this Northern Ireland coastal site of about 40,000 interlocking basalt columns",
+   "a": "What is the Giant's Causeway?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Giant%27s_Causeway_2006_08.jpg/960px-Giant%27s_Causeway_2006_08.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Giant's_Causeway_2006_08.jpg",
+    "credit": "Man vyi",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m13",
+   "tier": 3,
+   "q": "Name this famous California plate boundary, seen slicing across the Carrizo Plain",
+   "a": "What is the San Andreas Fault?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Aerial-SanAndreas-CarrizoPlain.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial-SanAndreas-CarrizoPlain.jpg",
+    "credit": "John Wiley User:Jw4nvc - Santa Barbara, California",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m14",
+   "tier": 3,
+   "q": "This 1888 lithograph shows the 1883 eruption of which Indonesian volcano?",
+   "a": "What is Krakatoa?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Krakatoa_eruption_lithograph.jpg/960px-Krakatoa_eruption_lithograph.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg",
+    "credit": "Lithograph: Parker & Coward, Britain;",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m15",
+   "tier": 4,
+   "q": "Name this Philippine volcano, renowned for its 'perfect cone'",
+   "a": "What is Mayon (Mount Mayon)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Mount_Mayon_Cagsawa_field_view_close-up_%28Busay%2C_Daraga%2C_Albay%3B_04-21-2023%29.jpg/960px-Mount_Mayon_Cagsawa_field_view_close-up_%28Busay%2C_Daraga%2C_Albay%3B_04-21-2023%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Mayon_Cagsawa_field_view_close-up_(Busay,_Daraga,_Albay;_04-21-2023).jpg",
+    "credit": "Patrickroque01",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m16",
+   "tier": 4,
+   "q": "Name this ground-hugging avalanche of hot ash and gas racing down the volcano's side",
+   "a": "What is a pyroclastic flow?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Mayon_Volcano_eruption_at_Daraga_Church.jpg/960px-Mayon_Volcano_eruption_at_Daraga_Church.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mayon_Volcano_eruption_at_Daraga_Church.jpg",
+    "credit": "Jaycee Esmeria",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m17",
+   "tier": 4,
+   "q": "Name this constantly erupting Italian island volcano, the 'Lighthouse of the Mediterranean'",
+   "a": "What is Stromboli?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Aerial_image_of_Stromboli_%28view_from_the_northeast%29.jpg/960px-Aerial_image_of_Stromboli_%28view_from_the_northeast%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Stromboli_(view_from_the_northeast).jpg",
+    "credit": "Carsten Steger",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m18",
+   "tier": 4,
+   "q": "Name this Congo volcano near Goma whose crater usually holds a lava lake",
+   "a": "What is Mount Nyiragongo?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Lava_Lake_Nyiragongo_2.jpg/960px-Lava_Lake_Nyiragongo_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lava_Lake_Nyiragongo_2.jpg",
+    "credit": "Cai Tjeenk Willink (Caitjeenk)",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m19",
+   "tier": 5,
+   "q": "Name this Mexican cinder cone that rose out of a farmer's cornfield in 1943",
+   "a": "What is Parícutin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Paricutin.jpg/960px-Paricutin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Paricutin.jpg",
+    "credit": "Karla Yannín Alcázar Quintero (photographer)",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m20",
+   "tier": 5,
+   "q": "Name this smooth, ropy kind of lava, from a Hawaiian word",
+   "a": "What is pāhoehoe (pahoehoe)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Ropy_Pahoehoe_Lava_at_Kilauea_Volcano_in_Hawaii_20071209_A.jpg/960px-Ropy_Pahoehoe_Lava_at_Kilauea_Volcano_in_Hawaii_20071209_A.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ropy_Pahoehoe_Lava_at_Kilauea_Volcano_in_Hawaii_20071209_A.jpg",
+    "credit": "Quinn Dombrowski   (quinn.anya)",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m21",
+   "tier": 5,
+   "q": "Name this Antarctic peak, the southernmost active volcano on Earth",
+   "a": "What is Mount Erebus?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Mt_erebus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mt_erebus.jpg",
+    "credit": "Richard Waitt, U.S. Geological Survey",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "volcanoes-earthquakes-m22",
+   "tier": 5,
+   "q": "Name these thin threads of volcanic glass, named for a Hawaiian goddess",
+   "a": "What is Pele's hair?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Pele%27s_hair_of_Hawaii.JPG/960px-Pele%27s_hair_of_Hawaii.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Pele's_hair_of_Hawaii.JPG",
+    "credit": "Cm3826",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

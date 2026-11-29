@@ -1,0 +1,557 @@
+{
+ "category": "US National Parks",
+ "slug": "national-parks",
+ "group": "Geography",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "national-parks-01",
+   "q": "Created by a law President Ulysses S. Grant signed in 1872, this was America's first national park, and probably the world's",
+   "a": "What is Yellowstone?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-02",
+   "q": "This famously predictable Yellowstone geyser erupts on average about every 90 minutes",
+   "a": "What is Old Faithful?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-03",
+   "q": "The granite landmarks Half Dome and El Capitan rise above the valley floor in this California national park",
+   "a": "What is Yosemite?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-04",
+   "q": "Florida panthers, manatees, American alligators and American crocodiles all live in this South Florida national park",
+   "a": "What are the Everglades?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-05",
+   "q": "Straddling the North Carolina–Tennessee border, this park drew over 11 million visitors in 2025, the most of any US national park",
+   "a": "What are the Great Smoky Mountains?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-06",
+   "q": "The hottest, driest and lowest of all US national parks, it contains Badwater Basin, 282 feet below sea level",
+   "a": "What is Death Valley?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-07",
+   "q": "Big herds of this shaggy animal, named the national mammal of the United States, roam Yellowstone's valleys",
+   "a": "What is the American bison (buffalo)?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-08",
+   "q": "Starting in the Rocky Mountains, this waterway flows through the Grand Canyon on its way to Lake Mead",
+   "a": "What is the Colorado River?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-09",
+   "q": "This Big Island preserve includes Kīlauea, among Earth's most active volcanic peaks, and Mauna Loa, the largest shield volcano on Earth",
+   "a": "What is Hawaiʻi Volcanoes National Park?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-10",
+   "q": "Delicate Arch, shown on Utah license plates, is one of over 2,000 natural sandstone spans in this protected land near Moab",
+   "a": "What is Arches National Park?",
+   "tier": 1
+  },
+  {
+   "id": "national-parks-11",
+   "q": "Angels Landing, reached by a trail cut into solid rock in 1926, is a thrilling hike in this Utah national park",
+   "a": "What is Zion?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-12",
+   "q": "This Kentucky national park protects the longest known underground passage system on Earth, with over 420 miles mapped",
+   "a": "What is Mammoth Cave?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-13",
+   "q": "Cadillac Mountain, the tallest peak on the US Atlantic coast, stands in this national park on the coast of Maine",
+   "a": "What is Acadia?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-14",
+   "q": "Just 10 miles south of Yellowstone, this Wyoming national park includes the jagged peaks above the valley of Jackson Hole",
+   "a": "What is Grand Teton?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-15",
+   "q": "Going-to-the-Sun Road crosses the Continental Divide at Logan Pass in this Montana preserve on the Canadian border",
+   "a": "What is Glacier National Park?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-16",
+   "q": "Named for a spiky yucca plant, this Southern California desert national park is slightly bigger than Rhode Island",
+   "a": "What is Joshua Tree?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-17",
+   "q": "The Continental Divide runs right through the middle of this Colorado preserve northwest of Denver, where the Colorado River begins",
+   "a": "What is Rocky Mountain National Park?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-18",
+   "q": "Pacific beaches, alpine peaks and a temperate rainforest are all protected in this preserve on a peninsula in western Washington",
+   "a": "What is Olympic National Park?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-19",
+   "q": "Visitors take an elevator down to the Big Room or watch evening bat flights at this New Mexico national park",
+   "a": "What is Carlsbad Caverns?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-20",
+   "q": "Despite its name, this Utah national park isn't a gorge but a series of natural amphitheaters full of rock spires called hoodoos",
+   "a": "What is Bryce Canyon?",
+   "tier": 2
+  },
+  {
+   "id": "national-parks-21",
+   "q": "Established in 1890, this California preserve holds the General Sherman Tree and Mount Whitney, the highest point in the lower 48 states",
+   "a": "What is Sequoia National Park?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-22",
+   "q": "Eroded buttes, the biggest undisturbed mixed-grass prairie in the US and reintroduced black-footed ferrets are found in this South Dakota preserve",
+   "a": "What is Badlands National Park?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-23",
+   "q": "Skyline Drive runs along the ridge of the Blue Ridge Mountains through this long, narrow Virginia national park",
+   "a": "What is Shenandoah?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-24",
+   "q": "Oregon's only national park holds water 1,949 feet deep, the deepest in the US, inside the collapsed volcano Mount Mazama",
+   "a": "What is Crater Lake?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-25",
+   "q": "Its name is Spanish for \"green table,\" and this Colorado national park protects Cliff Palace and other Ancestral Puebloan cliff dwellings",
+   "a": "What is Mesa Verde?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-26",
+   "q": "Historic Route 66 crosses this Arizona national park, famous for ancient logs that have turned to colorful stone",
+   "a": "What is Petrified Forest?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-27",
+   "q": "Established in 1899 as the fourth US national park, it surrounds a 14,406-foot Washington volcano with more than 25 glaciers",
+   "a": "What is Mount Rainier?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-28",
+   "q": "This West Texas national park on the Mexican border is named for a large curve in the Rio Grande",
+   "a": "What is Big Bend?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-29",
+   "q": "After being wiped out there by 1926, these predators were brought back to Yellowstone's Lamar Valley in 1995",
+   "a": "What are gray wolves?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-30",
+   "q": "This Alaska national park holds Fat Bear Week each fall, when online fans vote for the plumpest salmon-eating brown bear",
+   "a": "What is Katmai?",
+   "tier": 3
+  },
+  {
+   "id": "national-parks-31",
+   "q": "Called the \"Father of the National Parks,\" this Scottish-born naturalist helped protect Yosemite and co-founded the Sierra Club",
+   "a": "Who is John Muir?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-32",
+   "q": "Scientists have studied wolves and moose for decades on this Lake Superior island national park in Michigan, which has no bears",
+   "a": "What is Isle Royale?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-33",
+   "q": "About 68 miles west of Key West, this national park centers on Fort Jefferson, built of more than 16 million bricks",
+   "a": "What is Dry Tortugas?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-34",
+   "q": "Established in 1903, this South Dakota park was the world's first underground national park and holds about 95% of known boxwork formations",
+   "a": "What is Wind Cave?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-35",
+   "q": "The largest national park in the US, this south-central Alaska wilderness has peaks over 18,000 feet tall",
+   "a": "What is Wrangell–St. Elias?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-36",
+   "q": "The northernmost US national park, it protects part of Alaska's Brooks Range",
+   "a": "What is Gates of the Arctic?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-37",
+   "q": "Yellowstone's largest hot pool, and the third largest in the world, is named for its rainbow of colors",
+   "a": "What is the Grand Prismatic Spring?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-38",
+   "q": "Found in Yellowstone's Norris Basin, this is the world's tallest active hot-water spout",
+   "a": "What is Steamboat Geyser?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-39",
+   "q": "This South Carolina national park protects the largest tract of old-growth bottomland hardwood forest left in the US",
+   "a": "What is Congaree?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-40",
+   "q": "Giant hills of windblown grains on the edge of the San Luis Valley, below the Sangre de Cristo Mountains, are protected in this Colorado national park",
+   "a": "What is Great Sand Dunes?",
+   "tier": 4
+  },
+  {
+   "id": "national-parks-41",
+   "q": "A borax millionaire, he became the first director of the National Park Service in 1917",
+   "a": "Who is Stephen Mather?",
+   "tier": 5
+  },
+  {
+   "id": "national-parks-42",
+   "q": "Signed by Woodrow Wilson on August 25, 1916, this law created the National Park Service",
+   "a": "What is the Organic Act?",
+   "tier": 5
+  },
+  {
+   "id": "national-parks-43",
+   "q": "This 1906 law signed by Theodore Roosevelt lets presidents create national monuments by proclamation",
+   "a": "What is the Antiquities Act?",
+   "tier": 5
+  },
+  {
+   "id": "national-parks-44",
+   "q": "This photographer, famous for black-and-white pictures of the American West, co-developed the Zone System of exposure",
+   "a": "Who is Ansel Adams?",
+   "tier": 5
+  },
+  {
+   "id": "national-parks-45",
+   "q": "John Muir fought to save this Yosemite valley, but it was flooded in 1923 by the O'Shaughnessy Dam to supply San Francisco's water",
+   "a": "What is Hetch Hetchy?",
+   "tier": 5
+  },
+  {
+   "id": "national-parks-46",
+   "q": "Starting in 1899, these Black Army regiments patrolled Sequoia and Yosemite, serving as park rangers before the job had a name",
+   "a": "Who are the Buffalo Soldiers?",
+   "tier": 5
+  },
+  {
+   "id": "national-parks-47",
+   "q": "Found in Yellowstone's Mushroom Spring, this heat-loving bacterium supplies the Taq enzyme used in PCR DNA copying",
+   "a": "What is Thermus aquaticus?",
+   "tier": 5
+  },
+  {
+   "id": "national-parks-48",
+   "q": "The only National Park Service site south of the equator protects fruit bats and coral reefs on Tutuila, Ofu and Taʻū",
+   "a": "What is American Samoa?",
+   "tier": 5
+  },
+  {
+   "id": "national-parks-49",
+   "q": "Ohio's only national park lies along a river between Akron and Cleveland and began as a national recreation area",
+   "a": "What is Cuyahoga Valley?",
+   "tier": 5
+  },
+  {
+   "id": "national-parks-50",
+   "q": "Groves of ancient bristlecone pines grow in this east-central Nevada national park near the Utah border",
+   "a": "What is Great Basin?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "national-parks-m01",
+   "tier": 1,
+   "q": "Watch: crowds gather to see this famously predictable geyser erupt",
+   "a": "What is Old Faithful?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/Old_Faithful_eruption_timelapse_%2836948540241%29.webm/Old_Faithful_eruption_timelapse_%2836948540241%29.webm.480p.vp9.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_eruption_timelapse_(36948540241).webm",
+    "credit": "YellowstoneNPS",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "national-parks-m02",
+   "tier": 1,
+   "q": "Name this California national park, home of the granite peak at right",
+   "a": "What is Yosemite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Half_Dome_with_Eastern_Yosemite_Valley.jpg/960px-Half_Dome_with_Eastern_Yosemite_Valley.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley.jpg",
+    "credit": "Thomas Wolf, www.foto-tw.de",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "national-parks-m03",
+   "tier": 1,
+   "q": "Name this shaggy animal, the US national mammal, grazing in Yellowstone",
+   "a": "What is the American bison (buffalo)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/American_bison_in_Yellowstone_National_Park.jpg/960px-American_bison_in_Yellowstone_National_Park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:American_bison_in_Yellowstone_National_Park.jpg",
+    "credit": "Frank Schulenburg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "national-parks-m04",
+   "tier": 1,
+   "q": "The Colorado River carved this famous Arizona gorge. Name it",
+   "a": "What is the Grand Canyon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Dawn_on_the_S_rim_of_the_Grand_Canyon_%288645178272%29.jpg/960px-Dawn_on_the_S_rim_of_the_Grand_Canyon_%288645178272%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dawn_on_the_S_rim_of_the_Grand_Canyon_(8645178272).jpg",
+    "credit": "Murray Foubister",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "national-parks-m05",
+   "tier": 2,
+   "q": "This landmark, seen on Utah license plates, stands in which protected area near Moab?",
+   "a": "What is Arches National Park?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Delicate_Arch_in_Arches_National_Park_3.jpg/960px-Delicate_Arch_in_Arches_National_Park_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Delicate_Arch_in_Arches_National_Park_3.jpg",
+    "credit": "“Jon Zander (Digon3)”",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "national-parks-m06",
+   "tier": 2,
+   "q": "Name this huge, rainbow-colored Yellowstone hot pool, seen from the air",
+   "a": "What is the Grand Prismatic Spring?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Grand_prismatic_spring.jpg/960px-Grand_prismatic_spring.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_prismatic_spring.jpg",
+    "credit": "Jim Peaco, National Park Service",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "national-parks-m07",
+   "tier": 2,
+   "q": "Name this glacier-covered Washington volcano, over 14,000 feet tall,, seen above wildflower meadows",
+   "a": "What is Mount Rainier?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Mount_Rainier_behind_the_flowering_meadows_of_Paradise_Park_%2818_August_2012%29.jpg/960px-Mount_Rainier_behind_the_flowering_meadows_of_Paradise_Park_%2818_August_2012%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_behind_the_flowering_meadows_of_Paradise_Park_(18_August_2012).jpg",
+    "credit": "Bob Collowan",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "national-parks-m08",
+   "tier": 2,
+   "q": "Name this deep blue Oregon body of water, with Wizard Island, inside a collapsed volcano",
+   "a": "What is Crater Lake?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Crater_Lake_October_2019_015.jpg/960px-Crater_Lake_October_2019_015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_October_2019_015.jpg",
+    "credit": "King of Hearts",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "national-parks-m09",
+   "tier": 2,
+   "q": "Name these jagged Wyoming peaks, seen here above the Snake River",
+   "a": "What is the Teton Range (Grand Teton)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Grand_Teton_from_the_Snake_River_Overlook.jpg/960px-Grand_Teton_from_the_Snake_River_Overlook.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Teton_from_the_Snake_River_Overlook.jpg",
+    "credit": "Frank Kovalchek",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "national-parks-m10",
+   "tier": 3,
+   "q": "Name the Utah national park famous for these rock spires called hoodoos",
+   "a": "What is Bryce Canyon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Bryce_Canyon_Hoodoos_Amphitheater.jpg/960px-Bryce_Canyon_Hoodoos_Amphitheater.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bryce_Canyon_Hoodoos_Amphitheater.jpg",
+    "credit": "“Jon Zander (Digon3)”",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "national-parks-m11",
+   "tier": 3,
+   "q": "Name the Colorado national park that protects these Ancestral Puebloan cliff dwellings",
+   "a": "What is Mesa Verde?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Cliff_Palace-Colorado-Mesa_Verde_NP.jpg/960px-Cliff_Palace-Colorado-Mesa_Verde_NP.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg",
+    "credit": "Tobi 87",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "national-parks-m12",
+   "tier": 3,
+   "q": "Watch: this lava flowed from Kīlauea in which preserve on the Big Island?",
+   "a": "What is Hawaiʻi Volcanoes National Park?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f3/Flowing_Lava_at_Kilauea%2C_Hawaii.webm/Flowing_Lava_at_Kilauea%2C_Hawaii.webm.480p.vp9.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Flowing_Lava_at_Kilauea,_Hawaii.webm",
+    "credit": "Christoph Strässler",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "national-parks-m13",
+   "tier": 3,
+   "q": "Hikers climb this 1,488-foot rock fin in which Utah national park?",
+   "a": "What is Zion?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Angels_Landing_-_Zion_Canyon.jpg/960px-Angels_Landing_-_Zion_Canyon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Angels_Landing_-_Zion_Canyon.jpg",
+    "credit": "Óðinn",
+    "license": "CC BY-SA 2.5 ca"
+   }
+  },
+  {
+   "id": "national-parks-m14",
+   "tier": 4,
+   "q": "This giant chamber, called the Big Room, is in which New Mexico national park?",
+   "a": "What is Carlsbad Caverns?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Big_Room%2C_Carlsbad_Cavern_%2851234085016%29.jpg/960px-Big_Room%2C_Carlsbad_Cavern_%2851234085016%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Big_Room,_Carlsbad_Cavern_(51234085016).jpg",
+    "credit": "CarlsbadCavernsNPS",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "national-parks-m15",
+   "tier": 4,
+   "q": "Name the South Dakota preserve known for these sharply eroded buttes",
+   "a": "What is Badlands National Park?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Badlands_National_Park_kz02.jpg/960px-Badlands_National_Park_kz02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Badlands_National_Park_kz02.jpg",
+    "credit": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "national-parks-m16",
+   "tier": 4,
+   "q": "This log turned to stone millions of years ago. Name the Arizona national park where it lies",
+   "a": "What is Petrified Forest?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Logs_in_Petrified_Forest_National_Park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Logs_in_Petrified_Forest_National_Park.jpg",
+    "credit": "The original uploader was Y6y6y6 at English Wikipedia.",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "national-parks-m17",
+   "tier": 4,
+   "q": "Name the Maui national park that holds this huge volcanic summit valley",
+   "a": "What is Haleakalā?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Haleakala_Crater_%28May_2009%29.jpg/960px-Haleakala_Crater_%28May_2009%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Haleakala_Crater_(May_2009).jpg",
+    "credit": "lamoix",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "national-parks-m18",
+   "tier": 5,
+   "q": "These honeycomb-like calcite fins, called boxwork, are the specialty of which South Dakota national park?",
+   "a": "What is Wind Cave?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Cave_Boxwork-Wind_Cave.JPG/960px-Cave_Boxwork-Wind_Cave.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Cave_Boxwork-Wind_Cave.JPG",
+    "credit": "National Park Service of the United States of America",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "national-parks-m19",
+   "tier": 5,
+   "q": "Name the Florida national park, 68 miles west of Key West, built around this brick fort",
+   "a": "What is Dry Tortugas?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Fort-Jefferson_Dry-Tortugas.jpg/960px-Fort-Jefferson_Dry-Tortugas.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort-Jefferson_Dry-Tortugas.jpg",
+    "credit": "U.S. National Park Service",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

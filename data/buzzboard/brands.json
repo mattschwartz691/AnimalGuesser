@@ -1,0 +1,557 @@
+{
+ "category": "Famous Brands & Logos",
+ "slug": "brands",
+ "group": "Everyday Life",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "brands-01",
+   "q": "In 1971 a college student designed this sportswear company's famous swoosh logo and was paid just $35",
+   "a": "What is Nike?",
+   "tier": 1
+  },
+  {
+   "id": "brands-02",
+   "q": "This fast-food chain, known for its Golden Arches, has been selling Happy Meals to kids since 1979",
+   "a": "What is McDonald's?",
+   "tier": 1
+  },
+  {
+   "id": "brands-03",
+   "q": "Pharmacist John Pemberton invented this soft drink in Atlanta in the 1880s, first selling it as a patent medicine",
+   "a": "What is Coca-Cola?",
+   "tier": 1
+  },
+  {
+   "id": "brands-04",
+   "q": "This Danish toy brand's name comes from the phrase \"leg godt,\" which means \"play well\"",
+   "a": "What is LEGO?",
+   "tier": 1
+  },
+  {
+   "id": "brands-05",
+   "q": "Founded at Seattle's Pike Place Market in 1971, this coffee chain took its name from the first mate in Moby-Dick",
+   "a": "What is Starbucks?",
+   "tier": 1
+  },
+  {
+   "id": "brands-06",
+   "q": "This store's logo is a red bullseye, and its dog mascot is named Bullseye too",
+   "a": "What is Target?",
+   "tier": 1
+  },
+  {
+   "id": "brands-07",
+   "q": "Founded in Germany by Adi Dassler, this sportswear brand is famous for its three stripes",
+   "a": "What is Adidas?",
+   "tier": 1
+  },
+  {
+   "id": "brands-08",
+   "q": "Mickey Mouse is the mascot of this entertainment giant, which runs huge theme parks in Florida and California",
+   "a": "What is Disney (The Walt Disney Company)?",
+   "tier": 1
+  },
+  {
+   "id": "brands-09",
+   "q": "Once called Binney & Smith, this art-supply brand is best known for its crayons and also makes Silly Putty",
+   "a": "What is Crayola?",
+   "tier": 1
+  },
+  {
+   "id": "brands-10",
+   "q": "This electric-car maker led by Elon Musk sells the Model S, Model 3, Model X and Model Y",
+   "a": "What is Tesla?",
+   "tier": 1
+  },
+  {
+   "id": "brands-11",
+   "q": "This Italian carmaker based in Maranello uses a black prancing horse on a yellow background as its symbol",
+   "a": "What is Ferrari?",
+   "tier": 2
+  },
+  {
+   "id": "brands-12",
+   "q": "Colonel Harland Sanders started this chicken chain by selling fried chicken at his roadside restaurant in Corbin, Kentucky",
+   "a": "What is KFC?",
+   "tier": 2
+  },
+  {
+   "id": "brands-13",
+   "q": "Caleb Bradham first sold this cola as \"Brad's Drink\" at his North Carolina drugstore in 1893",
+   "a": "What is Pepsi?",
+   "tier": 2
+  },
+  {
+   "id": "brands-14",
+   "q": "This German luxury carmaker's three-pointed star stood for motorizing travel on land, on water and in the air",
+   "a": "What is Mercedes-Benz?",
+   "tier": 2
+  },
+  {
+   "id": "brands-15",
+   "q": "Researchers at the University of Florida created this sports drink in 1965 to help the school's Gators athletes",
+   "a": "What is Gatorade?",
+   "tier": 2
+  },
+  {
+   "id": "brands-16",
+   "q": "Look closely at this delivery company's purple-and-orange logo: the space between the E and the x forms an arrow",
+   "a": "What is FedEx?",
+   "tier": 2
+  },
+  {
+   "id": "brands-17",
+   "q": "Created by the Japanese company Sanrio in 1974, this white cartoon cat with a red bow has no visible mouth",
+   "a": "Who is Hello Kitty?",
+   "tier": 2
+  },
+  {
+   "id": "brands-18",
+   "q": "This Swedish flat-pack furniture store's name comes from its founder's initials plus the names of his family farm and hometown",
+   "a": "What is IKEA?",
+   "tier": 2
+  },
+  {
+   "id": "brands-19",
+   "q": "Dave Thomas named this burger chain, known for square patties and the Frosty, after his daughter",
+   "a": "What is Wendy's?",
+   "tier": 2
+  },
+  {
+   "id": "brands-20",
+   "q": "This fast-food chain added the Whopper to its menu in 1957, and it became its signature sandwich",
+   "a": "What is Burger King?",
+   "tier": 2
+  },
+  {
+   "id": "brands-21",
+   "q": "A tractor maker founded this Italian sports-car company in 1963 to compete with Ferrari, choosing a raging bull as its emblem",
+   "a": "What is Lamborghini?",
+   "tier": 3
+  },
+  {
+   "id": "brands-22",
+   "q": "This ice cream chain's logo hides the number 31 in its letters B and R, a nod to its famous flavor count",
+   "a": "What is Baskin-Robbins?",
+   "tier": 3
+  },
+  {
+   "id": "brands-23",
+   "q": "Two friends named Ben Cohen and Jerry Greenfield started this ice cream brand in Burlington, Vermont, in 1978",
+   "a": "What is Ben & Jerry's?",
+   "tier": 3
+  },
+  {
+   "id": "brands-24",
+   "q": "Canada's best-known coffee-and-doughnut chain was co-founded in Hamilton, Ontario, in 1964 by an NHL hockey player who gave it his name",
+   "a": "What is Tim Hortons?",
+   "tier": 3
+  },
+  {
+   "id": "brands-25",
+   "q": "In 1873, tailor Jacob Davis and his San Francisco cloth supplier patented copper-riveted work pants, launching this jeans brand",
+   "a": "What is Levi's (Levi Strauss & Co.)?",
+   "tier": 3
+  },
+  {
+   "id": "brands-26",
+   "q": "Andy Warhol painted 32 canvases of this company's red-and-white soup cans, first shown in 1962",
+   "a": "What is Campbell's?",
+   "tier": 3
+  },
+  {
+   "id": "brands-27",
+   "q": "This hot sauce has been made since 1868 by the McIlhenny Company on Avery Island, Louisiana",
+   "a": "What is Tabasco?",
+   "tier": 3
+  },
+  {
+   "id": "brands-28",
+   "q": "This Japanese carmaker's name is the Japanese word for the Pleiades star cluster, which is why its logo shows six stars",
+   "a": "What is Subaru?",
+   "tier": 3
+  },
+  {
+   "id": "brands-29",
+   "q": "This carmaker's logo of four linked rings stands for the four companies that joined to form Auto Union in 1932",
+   "a": "What is Audi?",
+   "tier": 3
+  },
+  {
+   "id": "brands-30",
+   "q": "This chicken chain famous for its \"Eat Mor Chikin\" cows keeps all its restaurants closed on Sundays",
+   "a": "What is Chick-fil-A?",
+   "tier": 3
+  },
+  {
+   "id": "brands-31",
+   "q": "This spray's name stands for \"Water Displacement, 40th formula,\" because it took 40 tries to get it right",
+   "a": "What is WD-40?",
+   "tier": 4
+  },
+  {
+   "id": "brands-32",
+   "q": "This ice cream brand was started in the Bronx by Reuben and Rose Mattus, who made up a Danish-sounding name for it",
+   "a": "What is Häagen-Dazs?",
+   "tier": 4
+  },
+  {
+   "id": "brands-33",
+   "q": "This toy company behind Barbie and Hot Wheels got its name by combining the names of founders Harold Matson and Elliot Handler",
+   "a": "What is Mattel?",
+   "tier": 4
+  },
+  {
+   "id": "brands-34",
+   "q": "This Swedish car brand's name is Latin for \"I roll\"",
+   "a": "What is Volvo?",
+   "tier": 4
+  },
+  {
+   "id": "brands-35",
+   "q": "This French clothing brand's crocodile logo honors its co-founder, a tennis star nicknamed \"the Crocodile\"",
+   "a": "What is Lacoste?",
+   "tier": 4
+  },
+  {
+   "id": "brands-36",
+   "q": "This oil company is named for the business of its founders' father, who imported and sold seashells in 1830s London",
+   "a": "What is Shell?",
+   "tier": 4
+  },
+  {
+   "id": "brands-37",
+   "q": "This California toy company sold the Hula Hoop and named its flying disc after the Frisbie Pie Company",
+   "a": "What is Wham-O?",
+   "tier": 4
+  },
+  {
+   "id": "brands-38",
+   "q": "This Japanese company's name is often translated as \"three diamonds\"",
+   "a": "What is Mitsubishi?",
+   "tier": 4
+  },
+  {
+   "id": "brands-39",
+   "q": "Founded in Wichita, Kansas, in 1921, this chain is usually called the world's first fast-food hamburger chain",
+   "a": "What is White Castle?",
+   "tier": 4
+  },
+  {
+   "id": "brands-40",
+   "q": "This roast beef chain's name is the sound of the letters R and B, short for its founders, the Raffel brothers",
+   "a": "What is Arby's?",
+   "tier": 4
+  },
+  {
+   "id": "brands-41",
+   "q": "In 1960s novels about her, this famous doll's full name is given as Barbara Millicent Roberts",
+   "a": "Who is Barbie?",
+   "tier": 5
+  },
+  {
+   "id": "brands-42",
+   "q": "This lemon-lime soda first claimed to contain lithium citrate, a mood drug, and got its short name in 1937",
+   "a": "What is 7 Up?",
+   "tier": 5
+  },
+  {
+   "id": "brands-43",
+   "q": "The maker of Post-it notes and Scotch tape began as the Minnesota Mining and Manufacturing Company",
+   "a": "What is 3M?",
+   "tier": 5
+  },
+  {
+   "id": "brands-44",
+   "q": "This camera company is named after Kannon, the Buddhist bodhisattva of mercy; its first prototype camera was called the Kwanon",
+   "a": "What is Canon?",
+   "tier": 5
+  },
+  {
+   "id": "brands-45",
+   "q": "The Spirit of Ecstasy, a winged woman leaning forward, is the hood ornament on this British luxury car",
+   "a": "What is Rolls-Royce?",
+   "tier": 5
+  },
+  {
+   "id": "brands-46",
+   "q": "This toy giant's name is short for Hassenfeld Brothers, and its mascot Potato Head was the first toy ever advertised on TV",
+   "a": "What is Hasbro?",
+   "tier": 5
+  },
+  {
+   "id": "brands-47",
+   "q": "Long before cars, this French family firm made coffee grinders in the 1840s, and it registered its lion trademark in 1858",
+   "a": "What is Peugeot?",
+   "tier": 5
+  },
+  {
+   "id": "brands-48",
+   "q": "Moving stairs had to be called names like \"Motorstair\" because the Otis company owned this word as a trademark",
+   "a": "What is the escalator?",
+   "tier": 5
+  },
+  {
+   "id": "brands-49",
+   "q": "When this tissue brand launched in 1924, it was sold as a way to wipe off cold cream, not to blow your nose",
+   "a": "What is Kleenex?",
+   "tier": 5
+  },
+  {
+   "id": "brands-50",
+   "q": "This pizza chain's logo originally had three dots, one for each of the stores it owned in 1965",
+   "a": "What is Domino's?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "brands-m01",
+   "tier": 1,
+   "q": "Name the sportswear company whose logo is this swoosh",
+   "a": "What is Nike?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/960px-Logo_NIKE.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg",
+    "credit": "Carolyn Davidson, Nike",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m02",
+   "tier": 1,
+   "q": "Name the tech company whose logo is this bitten fruit",
+   "a": "What is Apple?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/960px-Apple_logo_black.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+    "credit": "Original:  Rob Janoff",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m03",
+   "tier": 1,
+   "q": "Name the fast-food chain whose logo is these golden arches",
+   "a": "What is McDonald's?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/960px-McDonald%27s_Golden_Arches.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:McDonald's_Golden_Arches.svg",
+    "credit": "McDonald's",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m04",
+   "tier": 1,
+   "q": "Name the video site whose app icon is this red play button",
+   "a": "What is YouTube?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/960px-YouTube_full-color_icon_%282017%29.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:YouTube_full-color_icon_(2017).svg",
+    "credit": "Original: YouTube Vector:  Jarould",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m05",
+   "tier": 1,
+   "q": "Name the photo-sharing app with this colorful camera icon",
+   "a": "What is Instagram?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Instagram_Glyph_Gradient_RGB_logo.svg/960px-Instagram_Glyph_Gradient_RGB_logo.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Instagram_Glyph_Gradient_RGB_logo.svg",
+    "credit": "Meta Inc.",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m06",
+   "tier": 2,
+   "q": "Name the store chain whose logo is this red bullseye",
+   "a": "What is Target?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Target_2004_bullseye.svg/960px-Target_2004_bullseye.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Target_2004_bullseye.svg",
+    "credit": "Wyatt123Fan",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m07",
+   "tier": 2,
+   "q": "Name the German luxury carmaker whose emblem is this three-pointed star",
+   "a": "What is Mercedes-Benz?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Mercedes-Benz_Star_2022.svg/960px-Mercedes-Benz_Star_2022.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Star_2022.svg",
+    "credit": "Mercedes-Benz Group",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m08",
+   "tier": 2,
+   "q": "Name the music-streaming app with this green icon of curved sound waves",
+   "a": "What is Spotify?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Spotify_icon.svg/960px-Spotify_icon.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Spotify_icon.svg",
+    "credit": "Font Awesome, Spotify",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m09",
+   "tier": 2,
+   "q": "Name the messaging app with this green speech-bubble phone icon",
+   "a": "What is WhatsApp?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/960px-WhatsApp_Logo_green.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:WhatsApp_Logo_green.svg",
+    "credit": "WhatsApp",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m10",
+   "tier": 2,
+   "q": "Name the phone operating system whose mascot is this green robot",
+   "a": "What is Android?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Android_robot.svg/960px-Android_robot.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Android_robot.svg",
+    "credit": "Google Inc., employer for hire; designed by Irina Blok",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "brands-m11",
+   "tier": 3,
+   "q": "Name the computer operating system with this four-pane blue logo",
+   "a": "What is Windows (Microsoft Windows)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Windows_logo_-_2021.svg/960px-Windows_logo_-_2021.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Windows_logo_-_2021.svg",
+    "credit": "OAOV",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m12",
+   "tier": 3,
+   "q": "Name the web browser with this red, yellow, green and blue icon",
+   "a": "What is Google Chrome?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/960px-Google_Chrome_icon_%28February_2022%29.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Google_Chrome_icon_(February_2022).svg",
+    "credit": "Google",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m13",
+   "tier": 3,
+   "q": "Name the German carmaker whose logo is these four linked rings",
+   "a": "What is Audi?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Audi-Logo_2016.svg/960px-Audi-Logo_2016.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Audi-Logo_2016.svg",
+    "credit": "Strichpunkt / KMS Team",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m14",
+   "tier": 3,
+   "q": "This leaping silhouette on a sneaker shows which basketball legend?",
+   "a": "Who is Michael Jordan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Jumpman_Logo_%2849688861737%29.jpg/960px-Jumpman_Logo_%2849688861737%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jumpman_Logo_(49688861737).jpg",
+    "credit": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "brands-m15",
+   "tier": 4,
+   "q": "Name the Italian sports-car maker that uses this prancing horse badge",
+   "a": "What is Ferrari?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Ferrari_F430_EngineLogo_Scudetto_rosso_noBG.png/960px-Ferrari_F430_EngineLogo_Scudetto_rosso_noBG.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferrari_F430_EngineLogo_Scudetto_rosso_noBG.png",
+    "credit": "Auge=mit",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "brands-m16",
+   "tier": 4,
+   "q": "Name the American car brand whose emblem is this bowtie shape",
+   "a": "What is Chevrolet (Chevy)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Chevrolet_bowtie_2023.svg/960px-Chevrolet_bowtie_2023.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_bowtie_2023.svg",
+    "credit": "Chevrolet",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m17",
+   "tier": 4,
+   "q": "Name the Japanese company whose logo is these three red diamonds",
+   "a": "What is Mitsubishi?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Mitsubishi_logo.svg/960px-Mitsubishi_logo.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Mitsubishi_logo.svg",
+    "credit": "Mitsubishi",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "brands-m18",
+   "tier": 5,
+   "q": "Name the French carmaker whose badge is this standing lion",
+   "a": "What is Peugeot?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Peugeot-Lion-20250628.jpg/960px-Peugeot-Lion-20250628.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Peugeot-Lion-20250628.jpg",
+    "credit": "Olovni",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "brands-m19",
+   "tier": 5,
+   "q": "This 1900 seashell logo belonged to which oil company, whose founders' father once sold seashells?",
+   "a": "What is Shell?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Shell_logo_1900.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Shell_logo_1900.png",
+    "credit": "Marcus Samuel",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

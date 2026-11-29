@@ -1,0 +1,557 @@
+{
+ "category": "Pirates",
+ "slug": "pirates",
+ "group": "History",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "pirates-01",
+   "q": "Born Edward Teach (or Thatch), this pirate was said to tuck lit, smoking fuses under his hat to frighten his victims",
+   "a": "Who is Blackbeard?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-02",
+   "q": "This nickname for the classic pirate flag is best known for a skull and crossbones on a black background",
+   "a": "What is the Jolly Roger?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-03",
+   "q": "In J. M. Barrie's Peter Pan, this villain of the brig Jolly Roger is chased by a crocodile that once ate his hand",
+   "a": "Who is Captain Hook?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-04",
+   "q": "Johnny Depp modeled this swaggering Pirates of the Caribbean captain partly on Rolling Stones guitarist Keith Richards",
+   "a": "Who is Jack Sparrow?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-05",
+   "q": "Thanks largely to Treasure Island, this letter is said to 'mark the spot' on a pirate's treasure map",
+   "a": "What is X?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-06",
+   "q": "Long John Silver's shoulder companion, named Captain Flint, made this talking bird a classic pirate pet",
+   "a": "What is a parrot?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-07",
+   "q": "Monkey D. Luffy and his Straw Hat crew hunt for a legendary treasure in this long-running manga by Eiichiro Oda",
+   "a": "What is One Piece?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-08",
+   "q": "Pirate stories love this punishment, a forced stroll off a board over the ship's side, though few real cases were ever recorded",
+   "a": "What is walking the plank?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-09",
+   "q": "The Pirates of the Caribbean films grew out of a 1967 boat ride at this Anaheim, California, theme park",
+   "a": "What is Disneyland?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-10",
+   "q": "Every September 19, fans of this joke holiday, invented in 1995 by two friends in Oregon, say 'Arrr!' and 'Ahoy, matey!'",
+   "a": "What is Talk Like a Pirate Day?",
+   "tier": 1
+  },
+  {
+   "id": "pirates-11",
+   "q": "In August 1720 this famous female pirate joined Calico Jack Rackham's crew, alongside fellow woman pirate Mary Read",
+   "a": "Who is Anne Bonny?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-12",
+   "q": "According to a 1724 book on pirates, this Englishwoman dressed as a boy, served as a soldier, then sailed with Anne Bonny",
+   "a": "Who is Mary Read?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-13",
+   "q": "Pirate John Rackham is better known by this cloth-inspired nickname; a skull over crossed swords is the flag credited to him",
+   "a": "Who is Calico Jack?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-14",
+   "q": "Blackbeard armed this captured French ship with 40 guns; its wreck was found off Beaufort, North Carolina, in 1996",
+   "a": "What is the Queen Anne's Revenge?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-15",
+   "q": "This word means a private ship or sailor licensed by a government in wartime to attack enemy ships: a pirate with permission",
+   "a": "What is a privateer?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-16",
+   "q": "This word for Caribbean raiders comes from French hunters who smoked meat on a frame called a boucan; Tampa's NFL team uses it",
+   "a": "What is a buccaneer?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-17",
+   "q": "Long John Silver's parrot screeches the name of these Spanish silver coins, famous as pirate loot",
+   "a": "What are pieces of eight?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-18",
+   "q": "In sailors' slang, drowned men and sunken ships go to this imaginary place at the bottom of the sea",
+   "a": "What is Davy Jones' locker?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-19",
+   "q": "This MLB team's nickname came from newspapers calling its signing of second baseman Lou Bierbauer a 'piratical' act",
+   "a": "What are the Pittsburgh Pirates?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-20",
+   "q": "This Scottish-born privateer, hanged in London in 1701, really did bury a small treasure on Gardiners Island near Long Island",
+   "a": "Who is Captain Kidd (William Kidd)?",
+   "tier": 2
+  },
+  {
+   "id": "pirates-21",
+   "q": "After her husband died in 1807, this Chinese woman took over his huge pirate confederation, then retired peacefully and rich",
+   "a": "Who is Zheng Yi Sao (Ching Shih)?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-22",
+   "q": "Known as the Pirate Queen, this 16th-century Irish clan leader sailed to England in 1593 to meet Queen Elizabeth I in person",
+   "a": "Who is Grace O'Malley (Granuaile)?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-23",
+   "q": "This Welsh privateer sacked Panama City in 1671, was later knighted, and became lieutenant governor of Jamaica",
+   "a": "Who is Henry Morgan?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-24",
+   "q": "Measured by ships taken (over 400), this Welshman called 'Black Bart' was the Golden Age's most successful pirate; he preferred tea to rum",
+   "a": "Who is Bartholomew Roberts?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-25",
+   "q": "Columbus named this island off Hispaniola, now part of Haiti, for its turtle-shell shape; it became a 1600s pirate haven",
+   "a": "What is Tortuga?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-26",
+   "q": "Around 1716 to 1718, pirates including Blackbeard ran a lawless 'Republic of Pirates' from this Bahamas harbor town",
+   "a": "What is Nassau?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-27",
+   "q": "This punishment meant leaving a crewman alone on a deserted island, often a mere sandbar, with only a little food and water",
+   "a": "What is marooning?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-28",
+   "q": "This short, broad slashing sword, often with a cupped or basket-shaped guard, was the classic sailor's weapon in the Age of Sail",
+   "a": "What is a cutlass?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-29",
+   "q": "Known as the 'Gentleman Pirate', this rich Barbados landowner bought his own ship, the Revenge, in 1717 with no sailing experience",
+   "a": "Who is Stede Bonnet?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-30",
+   "q": "In The Princess Bride, Westley secretly carries on this feared seafaring name, passed from one man to the next",
+   "a": "Who is the Dread Pirate Roberts?",
+   "tier": 3
+  },
+  {
+   "id": "pirates-31",
+   "q": "Called the 'King of Pirates', this Englishman captured the Mughal treasure ship Ganj-i-Sawai in 1695 and vanished with his loot",
+   "a": "Who is Henry Every (Henry Avery)?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-32",
+   "q": "This pirate captain drowned when his ship Whydah Gally sank off Cape Cod in 1717; the wreck was found in 1984",
+   "a": "Who is Samuel Bellamy (Black Sam Bellamy)?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-33",
+   "q": "This French smuggler and pirate of Barataria Bay, Louisiana, helped Andrew Jackson defend New Orleans in the War of 1812",
+   "a": "Who is Jean Lafitte?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-34",
+   "q": "Nicknamed 'Redbeard' in Italian, this corsair became grand admiral of the Ottoman Navy under Suleiman the Magnificent",
+   "a": "Who is Hayreddin Barbarossa?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-35",
+   "q": "Corsairs sailed from Algiers, Tunis and Tripoli along this North African shore; the young US Navy fought its rulers from 1801",
+   "a": "What is the Barbary Coast?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-36",
+   "q": "Henry Morgan's home base, this Jamaican harbor town once ranked as the Caribbean's richest city until it was largely destroyed by an earthquake on 7 June 1692",
+   "a": "What is Port Royal?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-37",
+   "q": "This government document gave a privateer legal permission to attack and seize enemy ships",
+   "a": "What is a letter of marque?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-38",
+   "q": "Crews signed these written rules on sharing loot and behavior; on Bartholomew Roberts' ship, they ordered lights out at 8 p.m.",
+   "a": "What are the pirate articles (pirate code)?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-39",
+   "q": "This former privateer, who rescued castaway Alexander Selkirk, became governor of the Bahamas in 1718 and drove out the pirates",
+   "a": "Who is Woodes Rogers?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-40",
+   "q": "This Royal Navy lieutenant led the sailors who defeated Blackbeard at Ocracoke Inlet, North Carolina, in November 1718",
+   "a": "Who is Robert Maynard?",
+   "tier": 4
+  },
+  {
+   "id": "pirates-41",
+   "q": "Leader of the Victual Brothers around 1400, this German pirate, whose name meant 'empty the mug in one gulp', became a Robin Hood-like folk hero",
+   "a": "Who is Klaus Störtebeker?",
+   "tier": 5
+  },
+  {
+   "id": "pirates-42",
+   "q": "This Chinese term, meaning 'Japanese pirates', named raiders who plagued the coasts of China and Korea from the 13th to 17th centuries",
+   "a": "What are the wokou?",
+   "tier": 5
+  },
+  {
+   "id": "pirates-43",
+   "q": "For more than 400 years, pirates sentenced by Admiralty courts were hanged at this spot on the River Thames at Wapping",
+   "a": "What is Execution Dock?",
+   "tier": 5
+  },
+  {
+   "id": "pirates-44",
+   "q": "Marooned for more than four years on a South Pacific island, this Scottish sailor probably inspired Robinson Crusoe",
+   "a": "Who is Alexander Selkirk?",
+   "tier": 5
+  },
+  {
+   "id": "pirates-45",
+   "q": "Kidnapped into piracy at 15 and adopted by Zheng Yi, this man led the Red Flag Fleet and later married Zheng Yi Sao",
+   "a": "Who is Cheung Po Tsai (Zhang Bao)?",
+   "tier": 5
+  },
+  {
+   "id": "pirates-46",
+   "q": "In this Gilbert and Sullivan opera, Frederic is bound to a band of soft-hearted outlaws until his 21st birthday, but he was born on February 29",
+   "a": "What is The Pirates of Penzance?",
+   "tier": 5
+  },
+  {
+   "id": "pirates-47",
+   "q": "Blackbeard learned his trade under this Nassau pirate captain, who took the King's Pardon in 1718 and then hunted his old comrades",
+   "a": "Who is Benjamin Hornigold?",
+   "tier": 5
+  },
+  {
+   "id": "pirates-48",
+   "q": "English sailors used this term for Spain's American mainland coast around the Caribbean, from Florida to Venezuela",
+   "a": "What is the Spanish Main?",
+   "tier": 5
+  },
+  {
+   "id": "pirates-49",
+   "q": "Every year since 1904 (with some gaps), Tampa, Florida, has held this event in which a costumed krewe 'invades' the city by ship",
+   "a": "What is Gasparilla (the Gasparilla Pirate Festival)?",
+   "tier": 5
+  },
+  {
+   "id": "pirates-50",
+   "q": "Captain Kidd's greatest prize was this 400-ton vessel, hired by Armenian traders and captured in 1698",
+   "a": "What is the Quedagh Merchant?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "pirates-m01",
+   "tier": 1,
+   "q": "Name this classic pirate flag",
+   "a": "What is the Jolly Roger?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Jolly_Roger_Flag-02.svg/960px-Jolly_Roger_Flag-02.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Jolly_Roger_Flag-02.svg",
+    "credit": "PapaRappa97",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "pirates-m02",
+   "tier": 1,
+   "q": "This 1724 engraving shows which bearded terror of the Carolinas, killed at Ocracoke in 1718?",
+   "a": "Who is Blackbeard?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Blackbeard_the_Pirate_%28cropped%29.jpg/960px-Blackbeard_the_Pirate_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blackbeard_the_Pirate_%28cropped%29.jpg",
+    "credit": "Engraved by Benjamin Cole (1695–1766)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m03",
+   "tier": 1,
+   "q": "Howard Pyle illustrated this legendary pirate punishment. Name it",
+   "a": "What is walking the plank?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Pg_036_-_Walking_the_Plank.jpg/960px-Pg_036_-_Walking_the_Plank.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pg_036_-_Walking_the_Plank.jpg",
+    "credit": "Howard Pyle",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m04",
+   "tier": 2,
+   "q": "This skeleton on a heap of treasure is a scene from which Disney theme park boat ride?",
+   "a": "What is Pirates of the Caribbean?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/A_Pirate%27s_Life_For_Me.jpg/960px-A_Pirate%27s_Life_For_Me.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Pirate%27s_Life_For_Me.jpg",
+    "credit": "Danny Thompson",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pirates-m05",
+   "tier": 2,
+   "q": "This skull-and-crossed-swords flag is credited to which pirate, captain of Anne Bonny and Mary Read?",
+   "a": "Who is Calico Jack (John Rackham)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Calico_Jack_Jolly_Roger.svg/960px-Calico_Jack_Jolly_Roger.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Calico_Jack_Jolly_Roger.svg",
+    "credit": "PapaRappa97",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "pirates-m06",
+   "tier": 2,
+   "q": "Name the two famous female pirates shown in this 1724 engraving",
+   "a": "Who are Anne Bonny and Mary Read?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/General_History_of_the_Pyrates_-_Ann_Bonny_and_Mary_Read_%28coloured%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:General_History_of_the_Pyrates_-_Ann_Bonny_and_Mary_Read_%28coloured%29.jpg",
+    "credit": "Benjamin Cole (engraver)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m07",
+   "tier": 2,
+   "q": "Name this type of large sailing ship, used by Spain's treasure fleets and a favorite pirate target",
+   "a": "What is a galleon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Spanish_Galleon_Firing_its_Cannon.jpg/960px-Spanish_Galleon_Firing_its_Cannon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spanish_Galleon_Firing_its_Cannon.jpg",
+    "credit": "Cornelis Verbeeck",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m08",
+   "tier": 2,
+   "q": "Long John Silver's parrot squawks the nickname of this silver coin. What is it?",
+   "a": "What is a piece of eight (Spanish dollar)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/SPANISH_PILLAR_DOLLAR%2C_PIECE_OF_EIGHT%2C_CHARLES_IV_of_SPAIN_1803_b_-_Flickr_-_woody1778a.jpg/960px-SPANISH_PILLAR_DOLLAR%2C_PIECE_OF_EIGHT%2C_CHARLES_IV_of_SPAIN_1803_b_-_Flickr_-_woody1778a.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SPANISH_PILLAR_DOLLAR%2C_PIECE_OF_EIGHT%2C_CHARLES_IV_of_SPAIN_1803_b_-_Flickr_-_woody1778a.jpg",
+    "credit": "Jerry \"Woody\" from Edmonton, Canada",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "pirates-m09",
+   "tier": 3,
+   "q": "Howard Pyle's painting shows a pirate suffering this punishment: being left alone on a deserted shore",
+   "a": "What is marooning?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Pyle_pirate_marooned.jpg/960px-Pyle_pirate_marooned.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyle_pirate_marooned.jpg",
+    "credit": "Howard Pyle",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m10",
+   "tier": 3,
+   "q": "Howard Pyle painted which Scottish privateer, hanged in 1701, on the deck of his Adventure Galley?",
+   "a": "Who is Captain Kidd (William Kidd)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Pg_084_-_Kidd_on_the_Deck_of_the_Adventure_Galley.jpg/960px-Pg_084_-_Kidd_on_the_Deck_of_the_Adventure_Galley.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pg_084_-_Kidd_on_the_Deck_of_the_Adventure_Galley.jpg",
+    "credit": "Howard Pyle",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m11",
+   "tier": 3,
+   "q": "Listen: this patter song comes from which Gilbert and Sullivan comic opera about soft-hearted outlaws?",
+   "a": "What is The Pirates of Penzance?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Sullivan_-_The_Pirates_of_Penzance_-_I_am_the_very_model_of_a_modern_Major-General_%28Baker%2C_1921%29.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Sullivan_-_The_Pirates_of_Penzance_-_I_am_the_very_model_of_a_modern_Major-General_%28Baker%2C_1921%29.mp3",
+    "credit": "George Baker (singer), 1921 recording",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m12",
+   "tier": 4,
+   "q": "This portrait shows which smuggler-pirate who helped Andrew Jackson defend New Orleans?",
+   "a": "Who is Jean Lafitte?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Anonymous_portrait_of_Jean_Lafitte%2C_early_19th_century%2C_Rosenberg_Library%2C_Galveston%2C_Texas.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Anonymous_portrait_of_Jean_Lafitte%2C_early_19th_century%2C_Rosenberg_Library%2C_Galveston%2C_Texas.JPG",
+    "credit": "Anonymous (Rosenberg Library, Galveston)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m13",
+   "tier": 4,
+   "q": "This 19th-century print shows which Chinese woman who commanded tens of thousands of pirates?",
+   "a": "Who is Zheng Yi Sao (Ching Shih)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/%E9%84%AD%E4%B8%80%E5%AB%82.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E9%84%AD%E4%B8%80%E5%AB%82.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m14",
+   "tier": 4,
+   "q": "An English ship battles corsairs from which North African shore, home to Algiers, Tunis and Tripoli?",
+   "a": "What is the Barbary Coast?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/An_English_Ship_in_Action_with_Barbary_Corsairs%2C_circa_1685.jpg/960px-An_English_Ship_in_Action_with_Barbary_Corsairs%2C_circa_1685.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:An_English_Ship_in_Action_with_Barbary_Corsairs%2C_circa_1685.jpg",
+    "credit": "Willem van de Velde the Younger",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m15",
+   "tier": 4,
+   "q": "In this painting, Blackbeard fights which Royal Navy lieutenant who defeated him in 1718?",
+   "a": "Who is Robert Maynard?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/The_Capture_of_the_Pirate_Blackbeard_1718_by_Jean_Leon_Gerome_Ferris.jpg/960px-The_Capture_of_the_Pirate_Blackbeard_1718_by_Jean_Leon_Gerome_Ferris.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Capture_of_the_Pirate_Blackbeard_1718_by_Jean_Leon_Gerome_Ferris.jpg",
+    "credit": "Jean Leon Gerome Ferris",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m16",
+   "tier": 4,
+   "q": "Cruise ships now dock at this Bahamas capital, base of the 'Republic of Pirates' in the 1710s. Name it",
+   "a": "What is Nassau?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Nassau-Harbour-Cruise-Ships-Aerial-Bahamas.jpg/960px-Nassau-Harbour-Cruise-Ships-Aerial-Bahamas.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nassau-Harbour-Cruise-Ships-Aerial-Bahamas.jpg",
+    "credit": "Jcofilms",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pirates-m17",
+   "tier": 5,
+   "q": "This turtle-shaped island off northern Haiti was a 1600s buccaneer stronghold. Name it",
+   "a": "What is Tortuga?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Tortuga_Island_NASA.jpg/960px-Tortuga_Island_NASA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tortuga_Island_NASA.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m18",
+   "tier": 5,
+   "q": "This engraving shows a 1692 earthquake destroying which Jamaican haven of privateers?",
+   "a": "What is Port Royal?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Port_Royal_earthquake_1692_by_Jan_Luyken_and_Pieter_van_der_Aa.jpg/960px-Port_Royal_earthquake_1692_by_Jan_Luyken_and_Pieter_van_der_Aa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_Royal_earthquake_1692_by_Jan_Luyken_and_Pieter_van_der_Aa.jpg",
+    "credit": "Jan Luyken",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pirates-m19",
+   "tier": 5,
+   "q": "This Hamburg statue honors which German pirate of the Victual Brothers, a Robin Hood-like folk hero?",
+   "a": "Who is Klaus Störtebeker?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Portrait_Klaus_St%C3%B6rtebeker_Statue_%28Hamburg%29.JPG/960px-Portrait_Klaus_St%C3%B6rtebeker_Statue_%28Hamburg%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_Klaus_St%C3%B6rtebeker_Statue_%28Hamburg%29.JPG",
+    "credit": "Soenke Rahn",
+    "license": "CC BY-SA 3.0"
+   }
+  }
+ ]
+}

@@ -19,7 +19,7 @@ the game fetches its data file. The photos themselves stream from the internet.)
 A third game at `web/buzzboard.html`: a quiz board for a living room. The
 switcher at the top right (Animals · Things · Buzzboard) moves between all three.
 
-- **Title screen:** first choose how many categories (4–10, required), then pick 1–10 teams and name them, then pick that many of the 71 categories.
+- **Title screen:** first choose how many categories (4–10, required), then pick 1–10 teams and name them, then pick that many of the 83 categories.
   The order you pick them is the order of the columns.
 - **Board:** 4–10 columns × 200/400/600/800/1000, harder as the points go up. A square
   shows only its value; click it for the clue. **Space** shows the answer
@@ -37,7 +37,7 @@ switcher at the top right (Animals · Things · Buzzboard) moves between all thr
   categories is drawn. Each team bets up to its score (0 if it's at or below zero),
   everyone answers the same hard clue (30 s on the timer), and the host marks each
   team right or wrong to add or take away its bet.
-- **Picture, sound and video clues:** every category has about 20 (1,447 in all:
+- **Picture, sound and video clues:** every category has about 20 (1,687 in all:
   photos, paintings, maps, flags, bird calls, instrument recordings, national
   anthems, historic speeches, NASA and nature videos). Every board puts exactly
   one in each column, at a random point value. They all come from Wikimedia
@@ -83,7 +83,7 @@ The code is in `web/buzzboard-live.js`.
 | Questions | Where they come from |
 |---|---|
 | 11 original categories (Countries & Territories, US History, World History, Literature, Authors, Animals, Myths, Movies, Actors, Birds: 100 each; Word Meanings: 1,200) | Adapted from English Wikipedia leads (CC BY-SA 4.0) and Wikidata (CC0); word meanings from WordNet, tiered by word frequency |
-| 60 teen-friendly categories, 50 each (Video Games, Star Wars, Basketball, Lacrosse, Space, Cats, Invertebrates, Flags, Presidents, Memes, Literary Characters, Candy & Snacks, Art & Artists, …) | Written for Buzzboard; dates and numbers spot-checked against Wikipedia where its API allowed |
+| 72 teen-friendly categories, 50 each (Video Games, Star Wars, Basketball, Lacrosse, Hockey, Space, Cats, Dogs, Invertebrates, Flags, Presidents, Pirates, Shakespeare, Disney, Memes, Literary Characters, Candy & Snacks, Art & Artists, …) | Written for Buzzboard; dates and numbers spot-checked against Wikipedia where its API allowed |
 
 The questions live in `data/buzzboard/` (one JSON file per category plus
 `index.json`). They are built in a separate project and copied here by its

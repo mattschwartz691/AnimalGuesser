@@ -1,0 +1,557 @@
+{
+ "category": "Shakespeare",
+ "slug": "shakespeare",
+ "group": "Arts & Language",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "shakespeare-01",
+   "q": "This Prince of Denmark wonders 'To be, or not to be: that is the question' in Shakespeare's longest play",
+   "a": "Who is Hamlet?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-02",
+   "q": "Shakespeare's acting company built this round, open-air London playhouse in 1599 on the south bank of the Thames",
+   "a": "What is the Globe Theatre?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-03",
+   "q": "Shakespeare was baptised in 1564, and buried in 1616, in this Warwickshire market town",
+   "a": "What is Stratford-upon-Avon?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-04",
+   "q": "'What's in a name? That which we call a rose / By any other name would smell as sweet,' says this young Capulet",
+   "a": "Who is Juliet?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-05",
+   "q": "Fairy king Oberon, fairy queen Titania and the prankster Puck meddle with four young lovers in this comedy set in a wood near Athens",
+   "a": "What is A Midsummer Night's Dream?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-06",
+   "q": "Disney's 1994 animated hit about a cub whose wicked uncle kills the ruler and seizes power drew inspiration from Hamlet",
+   "a": "What is The Lion King?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-07",
+   "q": "This 1999 teen comedy with Julia Stiles and Heath Ledger, filmed in Tacoma, updates The Taming of the Shrew to high school",
+   "a": "What is 10 Things I Hate About You?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-08",
+   "q": "'Et tu, Brute?' says this Roman leader as his friend joins the assassins in a Shakespeare tragedy",
+   "a": "Who is Julius Caesar?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-09",
+   "q": "Shakespeare published 154 of these 14-line poems, including one that begins 'Shall I compare thee to a summer's day?'",
+   "a": "What is a sonnet?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-10",
+   "q": "Iago tricks this Moorish general of Venice into a jealous rage, warning him of jealousy, 'the green-eyed monster'",
+   "a": "Who is Othello?",
+   "tier": 1
+  },
+  {
+   "id": "shakespeare-11",
+   "q": "Holding a skull in a graveyard, Hamlet says, 'Alas, poor' this jester, 'I knew him, Horatio'",
+   "a": "Who is Yorick?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-12",
+   "q": "Shakespeare married this woman, eight years older than him, in 1582; she shares her name with a Princess Diaries actress",
+   "a": "Who is Anne Hathaway?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-13",
+   "q": "The magician Prospero, his daughter Miranda, the spirit Ariel and Caliban live on an enchanted island in this late play",
+   "a": "What is The Tempest?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-14",
+   "q": "This aged British ruler divides his kingdom between flattering daughters Goneril and Regan but banishes honest Cordelia",
+   "a": "Who is King Lear?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-15",
+   "q": "The 2006 Amanda Bynes film She's the Man is based on this comedy in which Viola disguises herself as a young man",
+   "a": "What is Twelfth Night?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-16",
+   "q": "'Lord, what fools these mortals be!' laughs this mischievous fairy, also called Robin Goodfellow",
+   "a": "Who is Puck?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-17",
+   "q": "'A horse! A horse! My kingdom for a horse!' cries this king at Bosworth; his bones were found under a Leicester parking lot in 2012",
+   "a": "Who is Richard III?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-18",
+   "q": "This scheming ensign tricks Othello into believing his wife Desdemona has been unfaithful",
+   "a": "Who is Iago?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-19",
+   "q": "'Double, double toil and trouble; fire burn and cauldron bubble' is chanted by this spooky trio in Macbeth",
+   "a": "Who are the Weird Sisters (the three witches)?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-20",
+   "q": "'Friends, Romans, countrymen, lend me your ears' begins this Roman's famous funeral speech for Caesar",
+   "a": "Who is Mark Antony?",
+   "tier": 2
+  },
+  {
+   "id": "shakespeare-21",
+   "q": "This long-winded royal adviser says 'brevity is the soul of wit' and is killed while hiding behind a tapestry, or arras",
+   "a": "Who is Polonius?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-22",
+   "q": "Printed in 1623 and prepared by actors John Heminges and Henry Condell, this collection of 36 plays saved 18 never printed before",
+   "a": "What is the First Folio?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-23",
+   "q": "Shakespeare's acting company, the Lord Chamberlain's Men, took this new name in 1603 when James I became its patron",
+   "a": "What are the King's Men?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-24",
+   "q": "In A Midsummer Night's Dream, this weaver is given a donkey's head and the bewitched fairy queen falls in love with him",
+   "a": "Who is Nick Bottom?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-25",
+   "q": "Tricked by a forged letter, this pompous steward in Twelfth Night wears yellow stockings, cross-gartered, to woo Olivia",
+   "a": "Who is Malvolio?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-26",
+   "q": "Sharp-tongued Beatrice and Benedick trade insults before falling in love in this comedy set in Messina",
+   "a": "What is Much Ado About Nothing?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-27",
+   "q": "Shakespeare's most famous stage direction, from The Winter's Tale, reads 'Exit, pursued by' this animal",
+   "a": "What is a bear?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-28",
+   "q": "Jaques says 'All the world's a stage, and all the men and women merely players' in this comedy set in the Forest of Arden",
+   "a": "What is As You Like It?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-29",
+   "q": "Many of this planet's moons, including Titania, Oberon, Miranda and Ariel, are named after Shakespeare characters",
+   "a": "What is Uranus?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-30",
+   "q": "Romeo's witty friend, he gives the 'Queen Mab' speech and, when fatally wounded, cries 'A plague o' both your houses!'",
+   "a": "Who is Mercutio?",
+   "tier": 3
+  },
+  {
+   "id": "shakespeare-31",
+   "q": "Baptised exactly two months before Shakespeare in 1564, this playwright of Doctor Faustus and Tamburlaine died in 1593",
+   "a": "Who is Christopher Marlowe?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-32",
+   "q": "In a poem in the First Folio, this rival playwright praised Shakespeare as 'not of an age, but for all time!'",
+   "a": "Who is Ben Jonson?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-33",
+   "q": "Shakespeare's only son, a twin who died at age 11 in 1596, gives his name to Maggie O'Farrell's 2020 novel",
+   "a": "Who is Hamnet?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-34",
+   "q": "This exiled Duke of Milan and sorcerer vows to 'break my staff' and 'drown my book' when his plans are done",
+   "a": "Who is Prospero?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-35",
+   "q": "Aldous Huxley took the title of this 1932 dystopian novel from Miranda's cry of wonder in The Tempest",
+   "a": "What is Brave New World?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-36",
+   "q": "This 1956 science fiction film, featuring Robby the Robot, is often seen as a loose space-age version of The Tempest",
+   "a": "What is Forbidden Planet?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-37",
+   "q": "'We few, we happy few, we band of brothers' comes from this English king's St Crispin's Day speech",
+   "a": "Who is Henry V?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-38",
+   "q": "Hamlet is set at Elsinore, the English name for the town around this real Renaissance fortress in Denmark",
+   "a": "What is Kronborg (Kronborg Castle)?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-39",
+   "q": "Poorer playgoers who paid one penny to stand in the yard right in front of the stage were called this",
+   "a": "What are groundlings?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-40",
+   "q": "Gwyneth Paltrow and Joseph Fiennes star in this 1998 Best Picture winner, co-written by Tom Stoppard",
+   "a": "What is Shakespeare in Love?",
+   "tier": 4
+  },
+  {
+   "id": "shakespeare-41",
+   "q": "Shakespeare's verse usually follows this meter: lines of about ten syllables in five 'da-DUM' beats",
+   "a": "What is iambic pentameter?",
+   "tier": 5
+  },
+  {
+   "id": "shakespeare-42",
+   "q": "This American actor and director founded the reconstructed Shakespeare's Globe, which opened in London in 1997",
+   "a": "Who is Sam Wanamaker?",
+   "tier": 5
+  },
+  {
+   "id": "shakespeare-43",
+   "q": "This Washington, D.C., institution near the Capitol owns 82 of the roughly 235 surviving copies of the First Folio",
+   "a": "What is the Folger Shakespeare Library?",
+   "tier": 5
+  },
+  {
+   "id": "shakespeare-44",
+   "q": "Tom Stoppard's 1966 absurdist play makes main characters of these two minor courtiers from Hamlet",
+   "a": "Who are Rosencrantz and Guildenstern?",
+   "tier": 5
+  },
+  {
+   "id": "shakespeare-45",
+   "q": "George Bernard Shaw coined this word in 1901 for excessive, worshipful admiration of Shakespeare",
+   "a": "What is bardolatry?",
+   "tier": 5
+  },
+  {
+   "id": "shakespeare-46",
+   "q": "Two sets of identical twins separated at birth cause slapstick chaos in this, Shakespeare's shortest play",
+   "a": "What is The Comedy of Errors?",
+   "tier": 5
+  },
+  {
+   "id": "shakespeare-47",
+   "q": "This lost play by Shakespeare and John Fletcher was likely based on an episode in Cervantes' Don Quixote",
+   "a": "What is Cardenio?",
+   "tier": 5
+  },
+  {
+   "id": "shakespeare-48",
+   "q": "Son of the witch Sycorax, this islander in The Tempest says the isle is 'full of noises' and resents serving Prospero",
+   "a": "Who is Caliban?",
+   "tier": 5
+  },
+  {
+   "id": "shakespeare-49",
+   "q": "Shakespeare is buried inside this Stratford place of worship, under a stone that curses anyone who 'moves my bones'",
+   "a": "What is Holy Trinity Church?",
+   "tier": 5
+  },
+  {
+   "id": "shakespeare-50",
+   "q": "This engraver made the famous portrait of Shakespeare on the title page of the 1623 First Folio",
+   "a": "Who is Martin Droeshout?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "shakespeare-m01",
+   "tier": 1,
+   "q": "This 1623 engraving is the best-known image of which playwright, born in Stratford in 1564?",
+   "a": "Who is William Shakespeare?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Shakespeare_Droeshout_1623.jpg/960px-Shakespeare_Droeshout_1623.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shakespeare_Droeshout_1623.jpg",
+    "credit": "Martin Droeshout",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m02",
+   "tier": 1,
+   "q": "Playgoers stand in the yard of this reconstructed open-air London playhouse. Name it",
+   "a": "What is the Globe Theatre (Shakespeare's Globe)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_stage_of_Shakespeare%27s_Globe_Theatre%2C_Southwark_-_geograph.org.uk_-_267646.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_stage_of_Shakespeare's_Globe_Theatre,_Southwark_-_geograph.org.uk_-_267646.jpg",
+    "credit": "Toby (geograph.org.uk)",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "shakespeare-m03",
+   "tier": 1,
+   "q": "Waterhouse painted this Capulet daughter who falls for Romeo. Who is she?",
+   "a": "Who is Juliet?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/John_William_Waterhouse_-_Juliet.jpg/960px-John_William_Waterhouse_-_Juliet.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Juliet.jpg",
+    "credit": "John William Waterhouse",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m04",
+   "tier": 2,
+   "q": "Millais painted this Hamlet character floating in a stream among flowers. Who is she?",
+   "a": "Who is Ophelia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg/960px-John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+    "credit": "John Everett Millais",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m05",
+   "tier": 2,
+   "q": "The fairy queen Titania cuddles which weaver, magically given a donkey's head, in this Landseer painting?",
+   "a": "Who is Nick Bottom?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Edwin_Landseer_-_Scene_from_A_Midsummer_Night%27s_Dream._Titania_and_Bottom_-_Google_Art_Project.jpg/960px-Edwin_Landseer_-_Scene_from_A_Midsummer_Night%27s_Dream._Titania_and_Bottom_-_Google_Art_Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edwin_Landseer_-_Scene_from_A_Midsummer_Night's_Dream._Titania_and_Bottom_-_Google_Art_Project.jpg",
+    "credit": "Edwin Landseer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m06",
+   "tier": 2,
+   "q": "Shakespeare was born in this half-timbered house on Henley Street in which Warwickshire town?",
+   "a": "What is Stratford-upon-Avon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Shakespeare%27s_Birthplace%2C_Henley_Street_-_geograph.org.uk_-_8343295.jpg/960px-Shakespeare%27s_Birthplace%2C_Henley_Street_-_geograph.org.uk_-_8343295.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shakespeare's_Birthplace,_Henley_Street_-_geograph.org.uk_-_8343295.jpg",
+    "credit": "Jeff Gogarty",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "shakespeare-m07",
+   "tier": 3,
+   "q": "In Delacroix's painting, a gravedigger shows Hamlet and Horatio the skull of which jester?",
+   "a": "Who is Yorick?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Eug%C3%A8ne_Delacroix_-_Hamlet_and_Horatio_in_the_Graveyard_-_WGA6199.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Hamlet_and_Horatio_in_the_Graveyard_-_WGA6199.jpg",
+    "credit": "Eugène Delacroix",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m08",
+   "tier": 3,
+   "q": "Waterhouse painted Miranda watching a shipwreck in which late Shakespeare play?",
+   "a": "What is The Tempest?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Waterhouse-Miranda-The-Tempest.jpg/960px-Waterhouse-Miranda-The-Tempest.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Waterhouse-Miranda-The-Tempest.jpg",
+    "credit": "John William Waterhouse",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m09",
+   "tier": 3,
+   "q": "Listen: which of Shakespeare's 154 sonnets is being read here? Give its number",
+   "a": "What is Sonnet 18?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ad/Sonnet18.ogg/Sonnet18.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Sonnet18.ogg",
+    "credit": "Wrad (English Wikipedia)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m10",
+   "tier": 3,
+   "q": "This title page opens which 1623 book, the earliest collected edition of Shakespeare's plays?",
+   "a": "What is the First Folio?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Title_Page_-_Shakespeare_First_Folio_%281623%29%2C_title_page_-_BL.jpg/960px-Title_Page_-_Shakespeare_First_Folio_%281623%29%2C_title_page_-_BL.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Title_Page_-_Shakespeare_First_Folio_(1623),_title_page_-_BL.jpg",
+    "credit": "Martin Droeshout (engraving); Isaac Jaggard and Edward Blount (printers)",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "shakespeare-m11",
+   "tier": 3,
+   "q": "Shakespeare made a villain of this king, whose remains were found under a Leicester car park in 2012",
+   "a": "Who is Richard III?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/King_Richard_III_from_NPG_%28cropped%29.jpg/960px-King_Richard_III_from_NPG_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:King_Richard_III_from_NPG_(cropped).jpg",
+    "credit": "anonymous",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m12",
+   "tier": 3,
+   "q": "Joshua Reynolds painted this mischievous fairy, also called Robin Goodfellow",
+   "a": "Who is Puck?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Puck%2C_1789%2C_by_Joshua_Reynolds.jpg/960px-Puck%2C_1789%2C_by_Joshua_Reynolds.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Puck,_1789,_by_Joshua_Reynolds.jpg",
+    "credit": "Joshua Reynolds",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m13",
+   "tier": 4,
+   "q": "Hamlet's Elsinore is the English name for the town around this Danish castle. Name it",
+   "a": "What is Kronborg?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/KronborgCastleDenmarkOct152022_03.jpg/960px-KronborgCastleDenmarkOct152022_03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KronborgCastleDenmarkOct152022_03.jpg",
+    "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "shakespeare-m14",
+   "tier": 4,
+   "q": "This thatched farmhouse in Shottery was the childhood home of Shakespeare's wife. Who was she?",
+   "a": "Who is Anne Hathaway?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Anne_Hathaway%27s_Cottage_with_Garden.jpg/960px-Anne_Hathaway%27s_Cottage_with_Garden.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anne_Hathaway's_Cottage_with_Garden.jpg",
+    "credit": "SGDWN",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "shakespeare-m15",
+   "tier": 4,
+   "q": "This rival playwright praised Shakespeare as 'not of an age, but for all time.' Name him",
+   "a": "Who is Ben Jonson?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Benjamin_Jonson_by_Abraham_van_Blyenberch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Benjamin_Jonson_by_Abraham_van_Blyenberch.jpg",
+    "credit": "After Abraham van Blyenberch",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m16",
+   "tier": 4,
+   "q": "Chassériau painted Othello in Venice with which young wife, later the victim of Iago's lies?",
+   "a": "Who is Desdemona?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Othello_and_Desdemona_in_Venice_by_Th%C3%A9odore_Chass%C3%A9riau.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Othello_and_Desdemona_in_Venice_by_Th%C3%A9odore_Chass%C3%A9riau.jpg",
+    "credit": "Théodore Chassériau",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m17",
+   "tier": 5,
+   "q": "Shakespeare is buried inside this riverside house of worship in Stratford. Name it",
+   "a": "What is Holy Trinity Church?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Holy_Trinity_Church%2C_Stratford-upon-Avon.jpg/960px-Holy_Trinity_Church%2C_Stratford-upon-Avon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Holy_Trinity_Church,_Stratford-upon-Avon.jpg",
+    "credit": "DeFacto",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "shakespeare-m18",
+   "tier": 5,
+   "q": "Voyager 2 photographed this moon of Uranus, named after Prospero's daughter",
+   "a": "What is Miranda?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Miranda_as_seen_by_Voyager_2_-_GPN-2003-000005.jpg/960px-Miranda_as_seen_by_Voyager_2_-_GPN-2003-000005.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Miranda_as_seen_by_Voyager_2_-_GPN-2003-000005.jpg",
+    "credit": "NASA/JPL",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "shakespeare-m19",
+   "tier": 5,
+   "q": "This New York-born actor, one of the first Black American tragedians, was painted in costume as Othello. Name him",
+   "a": "Who is Ira Aldridge?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Henry_Perronet_Briggs_-_Ira_Aldridge_as_Othello_-_Google_Art_Project.jpg/960px-Henry_Perronet_Briggs_-_Ira_Aldridge_as_Othello_-_Google_Art_Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Henry_Perronet_Briggs_-_Ira_Aldridge_as_Othello_-_Google_Art_Project.jpg",
+    "credit": "Henry Perronet Briggs",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

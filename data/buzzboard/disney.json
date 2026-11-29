@@ -1,0 +1,557 @@
+{
+ "category": "Disney",
+ "slug": "disney",
+ "group": "Entertainment",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "disney-01",
+   "q": "Disney's most famous character, he debuted in 1928 and wears red shorts, yellow shoes and white gloves",
+   "a": "Who is Mickey Mouse?",
+   "tier": 1
+  },
+  {
+   "id": "disney-02",
+   "q": "This hot-tempered Disney character in a sailor shirt and cap first appeared in the 1934 cartoon The Wise Little Hen",
+   "a": "Who is Donald Duck?",
+   "tier": 1
+  },
+  {
+   "id": "disney-03",
+   "q": "Walt's first theme park, it opened in Anaheim, California, in July 1955",
+   "a": "What is Disneyland?",
+   "tier": 1
+  },
+  {
+   "id": "disney-04",
+   "q": "In Frozen, this younger princess of Arendelle sings 'Do You Want to Build a Snowman?' to her sister Elsa",
+   "a": "Who is Anna?",
+   "tier": 1
+  },
+  {
+   "id": "disney-05",
+   "q": "This streaming service from the House of Mouse launched in the United States on November 12, 2019",
+   "a": "What is Disney+ (Disney Plus)?",
+   "tier": 1
+  },
+  {
+   "id": "disney-06",
+   "q": "In The Lion King, this cub, son of Mufasa, grows up to become king of the Pride Lands",
+   "a": "Who is Simba?",
+   "tier": 1
+  },
+  {
+   "id": "disney-07",
+   "q": "Robin Williams voiced this wisecracking, wish-granting blue character who lives in a lamp in the 1992 film Aladdin",
+   "a": "Who is the Genie?",
+   "tier": 1
+  },
+  {
+   "id": "disney-08",
+   "q": "Johnny Depp played this eccentric pirate captain of the Black Pearl in the Pirates of the Caribbean films",
+   "a": "Who is Jack Sparrow?",
+   "tier": 1
+  },
+  {
+   "id": "disney-09",
+   "q": "This tall, clumsy dog pal of Mickey is known for saying 'Gawrsh!' and his 'ah-hyuck' laugh",
+   "a": "Who is Goofy?",
+   "tier": 1
+  },
+  {
+   "id": "disney-10",
+   "q": "Opened in 1971 near Orlando, Florida, this huge resort is home to the Magic Kingdom and Animal Kingdom",
+   "a": "What is Walt Disney World?",
+   "tier": 1
+  },
+  {
+   "id": "disney-11",
+   "q": "Disney bought this computer-animation studio, maker of Toy Story and Finding Nemo, in 2006",
+   "a": "What is Pixar?",
+   "tier": 2
+  },
+  {
+   "id": "disney-12",
+   "q": "Disney bought this comic-book company, home of Iron Man, Thor and the Avengers, in 2009",
+   "a": "What is Marvel (Marvel Entertainment)?",
+   "tier": 2
+  },
+  {
+   "id": "disney-13",
+   "q": "In 2012 Disney paid about $4 billion for this company founded by George Lucas, owner of Star Wars",
+   "a": "What is Lucasfilm?",
+   "tier": 2
+  },
+  {
+   "id": "disney-14",
+   "q": "This tiny fairy who runs on pixie dust is Peter Pan's loyal, sometimes jealous, companion",
+   "a": "Who is Tinker Bell?",
+   "tier": 2
+  },
+  {
+   "id": "disney-15",
+   "q": "Of the dwarfs Doc, Grumpy, Happy, Sleepy, Bashful, Sneezy and this one, he is the one who never speaks",
+   "a": "Who is Dopey?",
+   "tier": 2
+  },
+  {
+   "id": "disney-16",
+   "q": "This 2016 Disney movie features Judy Hopps, the first rabbit on the police force of a city of animals",
+   "a": "What is Zootopia (Zootropolis)?",
+   "tier": 2
+  },
+  {
+   "id": "disney-17",
+   "q": "In this 1940 Disney film, a wooden puppet carved by Geppetto wishes to become a real boy",
+   "a": "What is Pinocchio?",
+   "tier": 2
+  },
+  {
+   "id": "disney-18",
+   "q": "This 1942 Disney film follows a young deer whose forest friends include Thumper the rabbit and Flower the skunk",
+   "a": "What is Bambi?",
+   "tier": 2
+  },
+  {
+   "id": "disney-19",
+   "q": "Julie Andrews won an Oscar for playing this magical flying nanny in a 1964 Disney film",
+   "a": "Who is Mary Poppins?",
+   "tier": 2
+  },
+  {
+   "id": "disney-20",
+   "q": "This villain of One Hundred and One Dalmatians wants a fur coat made from spotted puppies",
+   "a": "Who is Cruella de Vil?",
+   "tier": 2
+  },
+  {
+   "id": "disney-21",
+   "q": "Created in 1927, this cartoon bunny was lost by Walt to Universal; Disney finally got him back in a 2006 trade for sportscaster Al Michaels",
+   "a": "Who is Oswald the Lucky Rabbit?",
+   "tier": 3
+  },
+  {
+   "id": "disney-22",
+   "q": "Walt's older brother and business partner, he co-founded their studio in 1923 and oversaw the building of the Florida resort",
+   "a": "Who is Roy O. Disney?",
+   "tier": 3
+  },
+  {
+   "id": "disney-23",
+   "q": "This Florida park, opened in 1982, is famous for Spaceship Earth, a giant geodesic sphere",
+   "a": "What is EPCOT?",
+   "tier": 3
+  },
+  {
+   "id": "disney-24",
+   "q": "Disney Cruise Line ships stop at this private island in the Bahamas, formerly called Gorda Cay",
+   "a": "What is Castaway Cay?",
+   "tier": 3
+  },
+  {
+   "id": "disney-25",
+   "q": "This 2006 Disney Channel movie about Albuquerque teens Troy and Gabriella starred Zac Efron and Vanessa Hudgens",
+   "a": "What is High School Musical?",
+   "tier": 3
+  },
+  {
+   "id": "disney-26",
+   "q": "Billy Ray's daughter, she played a teen pop star with a secret identity on the Disney Channel show Hannah Montana",
+   "a": "Who is Miley Cyrus?",
+   "tier": 3
+  },
+  {
+   "id": "disney-27",
+   "q": "Opened on April 15, 1983, this was the first Disney park built outside the United States",
+   "a": "What is Tokyo Disneyland?",
+   "tier": 3
+  },
+  {
+   "id": "disney-28",
+   "q": "Opened in 1992 about 20 miles east of France's capital, this resort was first known as Euro Disney",
+   "a": "What is Disneyland Paris?",
+   "tier": 3
+  },
+  {
+   "id": "disney-29",
+   "q": "This Swahili phrase, sung by Timon and Pumbaa in The Lion King, means 'no worries'",
+   "a": "What is Hakuna Matata?",
+   "tier": 3
+  },
+  {
+   "id": "disney-30",
+   "q": "In Sleeping Beauty, this horned 'Mistress of All Evil' curses baby Princess Aurora",
+   "a": "Who is Maleficent?",
+   "tier": 3
+  },
+  {
+   "id": "disney-31",
+   "q": "Disney's 1932 Silly Symphony Flowers and Trees was the first commercially released film made in the full-color three-strip version of this process",
+   "a": "What is Technicolor?",
+   "tier": 4
+  },
+  {
+   "id": "disney-32",
+   "q": "Walt Disney holds the record for most of these won by one person: 22 of them, from 59 nominations",
+   "a": "What are Academy Awards (Oscars)?",
+   "tier": 4
+  },
+  {
+   "id": "disney-33",
+   "q": "Before moving to Hollywood, Walt ran this Kansas City cartoon company, which filed for bankruptcy in July 1923",
+   "a": "What is Laugh-O-Gram Studio (Laugh-O-Gram Films)?",
+   "tier": 4
+  },
+  {
+   "id": "disney-34",
+   "q": "Walt Disney was born on December 5, 1901, in this Midwestern city",
+   "a": "What is Chicago?",
+   "tier": 4
+  },
+  {
+   "id": "disney-35",
+   "q": "Walt himself gave this nickname to his core team of animators, including Frank Thomas and Ollie Johnston",
+   "a": "Who are the Nine Old Men?",
+   "tier": 4
+  },
+  {
+   "id": "disney-36",
+   "q": "Disney's Touchstone Pictures released this 1988 film in which Mickey Mouse and Bugs Bunny share the screen",
+   "a": "What is Who Framed Roger Rabbit?",
+   "tier": 4
+  },
+  {
+   "id": "disney-37",
+   "q": "Opened at Disneyland in June 1959, this Tomorrowland ride was the world's first tubular steel roller coaster",
+   "a": "What is the Matterhorn Bobsleds?",
+   "tier": 4
+  },
+  {
+   "id": "disney-38",
+   "q": "The official Disney fan club is named for the letter D plus the year the company was founded; give the name",
+   "a": "What is D23?",
+   "tier": 4
+  },
+  {
+   "id": "disney-39",
+   "q": "Released in 1950, this pirate adventure based on a Robert Louis Stevenson novel was Disney's first completely live-action film",
+   "a": "What is Treasure Island?",
+   "tier": 4
+  },
+  {
+   "id": "disney-40",
+   "q": "Disney's purchase of this company's entertainment assets, completed in March 2019, brought The Simpsons and Avatar into the fold",
+   "a": "What is 21st Century Fox (20th Century Fox)?",
+   "tier": 4
+  },
+  {
+   "id": "disney-41",
+   "q": "Walt's original choice of name for his famous rodent, until his wife Lillian said it sounded too pompous",
+   "a": "Who is Mortimer Mouse?",
+   "tier": 5
+  },
+  {
+   "id": "disney-42",
+   "q": "This 1944 Disney film stars Donald Duck alongside parrot José Carioca and pistol-toting rooster Panchito Pistoles",
+   "a": "What is The Three Caballeros?",
+   "tier": 5
+  },
+  {
+   "id": "disney-43",
+   "q": "This members-only lounge at Disneyland is named after its address on Royal Street in New Orleans Square",
+   "a": "What is Club 33?",
+   "tier": 5
+  },
+  {
+   "id": "disney-44",
+   "q": "The company's theme park design arm began in 1952 as WED Enterprises, named from the initials of this person's full name",
+   "a": "Who is Walter Elias Disney (Walt Disney)?",
+   "tier": 5
+  },
+  {
+   "id": "disney-45",
+   "q": "Disney and RCA engineers created this sound system for the 1940 film featuring 'The Sorcerer's Apprentice', the first commercial film released in stereo",
+   "a": "What is Fantasound?",
+   "tier": 5
+  },
+  {
+   "id": "disney-46",
+   "q": "To save money, One Hundred and One Dalmatians (1961) used this photocopying process to transfer animators' drawings onto cels",
+   "a": "What is xerography?",
+   "tier": 5
+  },
+  {
+   "id": "disney-47",
+   "q": "Disney's name for its lifelike robotic figures, first featured in the Enchanted Tiki Room in 1963",
+   "a": "What are Audio-Animatronics?",
+   "tier": 5
+  },
+  {
+   "id": "disney-48",
+   "q": "This executive served as Disney's CEO from 1984 to 2005, a run that included The Little Mermaid and the opening of Euro Disney",
+   "a": "Who is Michael Eisner?",
+   "tier": 5
+  },
+  {
+   "id": "disney-49",
+   "q": "Disneyland's chaotic opening day on July 17, 1955, with blistering heat, huge crowds and broken-down rides, later earned this gloomy nickname",
+   "a": "What is Black Sunday?",
+   "tier": 5
+  },
+  {
+   "id": "disney-50",
+   "q": "Giant statues of these characters, each 19 feet tall except a two-thirds-size one, hold up the roof of Disney's Burbank headquarters",
+   "a": "Who are the Seven Dwarfs?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "disney-m01",
+   "tier": 1,
+   "q": "Name this fairy-tale centerpiece of Florida's Magic Kingdom, lit up here for the holidays",
+   "a": "What is Cinderella Castle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Cinderella_Castle_Magic_Kingdom_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cinderella_Castle_Magic_Kingdom_1.jpg",
+    "credit": "Ethically Yours",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "disney-m02",
+   "tier": 1,
+   "q": "This giant geodesic sphere is the icon of which Walt Disney World theme park?",
+   "a": "What is EPCOT?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Spaceship_Earth_2.jpg/960px-Spaceship_Earth_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spaceship_Earth_2.jpg",
+    "credit": "Katie Rommel-Esham (contact via bdesham)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "disney-m03",
+   "tier": 1,
+   "q": "Kids race toward the castle on this park's opening day in July 1955. Name the park.",
+   "a": "What is Disneyland?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Opening_Day_at_Disneyland.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Opening_Day_at_Disneyland.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "disney-m04",
+   "tier": 1,
+   "q": "This cruise ship, with funnels in Mickey's red and black, belongs to which entertainment giant's fleet?",
+   "a": "What is Disney (the Walt Disney Company)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Disney_Wish_at_Castaway_Cay_far.jpg/960px-Disney_Wish_at_Castaway_Cay_far.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Disney_Wish_at_Castaway_Cay_far.jpg",
+    "credit": "Declan M. Martin",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "disney-m05",
+   "tier": 2,
+   "q": "Name this pink-and-blue landmark at the heart of California's original Disney park, named for a 1959 princess film",
+   "a": "What is Sleeping Beauty Castle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Sleeping_Beauty_Castle_2019.jpg/960px-Sleeping_Beauty_Castle_2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sleeping_Beauty_Castle_2019.jpg",
+    "credit": "CrispyCream27",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "disney-m06",
+   "tier": 2,
+   "q": "This huge artificial tree, carved with hundreds of creatures, is the icon of which Walt Disney World park?",
+   "a": "What is Animal Kingdom (Disney's Animal Kingdom)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Tree_of_Life%2C_Disney%27s_Animal_Kingdom.jpg/960px-Tree_of_Life%2C_Disney%27s_Animal_Kingdom.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tree_of_Life,_Disney%27s_Animal_Kingdom.jpg",
+    "credit": "Jedi94",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "disney-m07",
+   "tier": 2,
+   "q": "Name this dark, indoor roller coaster that opened at the Magic Kingdom in 1975",
+   "a": "What is Space Mountain?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Magic_Kingdom_Space_Mountain.jpg/960px-Magic_Kingdom_Space_Mountain.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Magic_Kingdom_Space_Mountain.jpg",
+    "credit": "Benjamin D. Esham (bdesham)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "disney-m08",
+   "tier": 2,
+   "q": "Name this kind of elevated train, which began daily service at Disneyland in 1959",
+   "a": "What is a monorail?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Monorail_Red%2C_Disneyland%2C_11-26-1959.jpg/960px-Monorail_Red%2C_Disneyland%2C_11-26-1959.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Monorail_Red,_Disneyland,_11-26-1959.jpg",
+    "credit": "Orange County Archives",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "disney-m09",
+   "tier": 3,
+   "q": "Name this snowy peak at Disneyland, home of the world's first tubular steel roller coaster (1959)",
+   "a": "What is the Matterhorn (Matterhorn Bobsleds)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Matterhorn_Bobsleds_from_Tomorrowland.JPG/960px-Matterhorn_Bobsleds_from_Tomorrowland.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Matterhorn_Bobsleds_from_Tomorrowland.JPG",
+    "credit": "JeroenZ85",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "disney-m10",
+   "tier": 3,
+   "q": "Name this Disney 'runaway mine train' roller coaster that rattles through red rock spires",
+   "a": "What is Big Thunder Mountain Railroad?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Big_Thunder_Mountain_Railroad.JPG/960px-Big_Thunder_Mountain_Railroad.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Big_Thunder_Mountain_Railroad.JPG",
+    "credit": "SolarSurfer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "disney-m11",
+   "tier": 3,
+   "q": "Name this Disney boat ride of singing dolls, which debuted at the 1964 New York fair",
+   "a": "What is It's a Small World?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Disneyland_Small_World_Facade_From_Left_2013.JPG/960px-Disneyland_Small_World_Facade_From_Left_2013.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Disneyland_Small_World_Facade_From_Left_2013.JPG",
+    "credit": "Patrick Pelletier",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "disney-m12",
+   "tier": 3,
+   "q": "Name this themed land, opened in 2019 at Disneyland and Disney's Hollywood Studios, with a full-size famous starship",
+   "a": "What is Star Wars: Galaxy's Edge?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Millennium_Falcon_Star_Wars_Galaxy%27s_edge.jpg/960px-Millennium_Falcon_Star_Wars_Galaxy%27s_edge.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Millennium_Falcon_Star_Wars_Galaxy%27s_edge.jpg",
+    "credit": "Ekynox mg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "disney-m13",
+   "tier": 3,
+   "q": "Name this Disneyland ride, home to '999 happy haunts', seen dressed up for the holidays",
+   "a": "What is the Haunted Mansion?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Haunted_Mansion%2C_Disneyland%2C_CA.jpg/960px-Haunted_Mansion%2C_Disneyland%2C_CA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Haunted_Mansion,_Disneyland,_CA.jpg",
+    "credit": "Elisa.rolle",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "disney-m14",
+   "tier": 4,
+   "q": "Frank Gehry designed this Los Angeles building, funded by a $50 million gift from Lillian, widow of the man it honors. Name it.",
+   "a": "What is the Walt Disney Concert Hall?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg/960px-Walt_Disney_Concert_Hall%2C_LA%2C_CA%2C_jjron_22.03.2012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Walt_Disney_Concert_Hall,_LA,_CA,_jjron_22.03.2012.jpg",
+    "credit": "jjron",
+    "license": "GFDL 1.2"
+   }
+  },
+  {
+   "id": "disney-m15",
+   "tier": 4,
+   "q": "This castle opened in 2016 at a Disney park in which Chinese city?",
+   "a": "What is Shanghai?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Enchanted_Storybook_Castle_of_Shanghai_Disneyland.jpg/960px-Enchanted_Storybook_Castle_of_Shanghai_Disneyland.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Enchanted_Storybook_Castle_of_Shanghai_Disneyland.jpg",
+    "credit": "Fayhoo",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "disney-m16",
+   "tier": 4,
+   "q": "Watch: in this 1928 cartoon, Mickey builds a plane to imitate which famous aviator?",
+   "a": "Who is Charles Lindbergh?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Plane_Crazy_%281928%29%2C_no_sound.webm/Plane_Crazy_%281928%29%2C_no_sound.webm.480p.vp9.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Plane_Crazy_(1928),_no_sound.webm",
+    "credit": "Walt Disney / Ub Iwerks",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "disney-m17",
+   "tier": 5,
+   "q": "This smoking volcano is the centerpiece of which Disney park, found only in Japan?",
+   "a": "What is Tokyo DisneySea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Mount_Prometheus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Prometheus.jpg",
+    "credit": "Chuck from San Francisco, CA",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "disney-m18",
+   "tier": 5,
+   "q": "Watch: in Walt's 1920s Alice Comedies, a live-action girl teams up with which cartoon feline, seen here?",
+   "a": "Who is Julius (Julius the Cat)?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Alice_Gets_Stung_%281925%29.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Alice_Gets_Stung_(1925).webm",
+    "credit": "Walt Disney",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "disney-m19",
+   "tier": 5,
+   "q": "Listen: this tune, named for a cartoon sweetheart, was the opening theme of Mickey Mouse cartoons from 1929 to 1933",
+   "a": "What is \"Minnie's Yoo Hoo\"?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Minnie%27s_Yoo_Hoo_-_The_Mad_Doctor.ogg/Minnie%27s_Yoo_Hoo_-_The_Mad_Doctor.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Minnie%27s_Yoo_Hoo_-_The_Mad_Doctor.ogg",
+    "credit": "Carl Stalling, composer",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "category": "Dogs",
+ "slug": "dogs",
+ "group": "Science",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "dogs-01",
+   "q": "This friendly British gun dog, developed from St. John's water dogs of Newfoundland, comes in black, yellow and chocolate",
+   "a": "What is the Labrador Retriever?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-02",
+   "q": "Puppies of this spotted breed are born plain white, and it once ran alongside horse-drawn fire carriages as a firehouse dog",
+   "a": "What is the Dalmatian?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-03",
+   "q": "This Mexican toy breed, which shares its name with Mexico's largest state, is the smallest recognized dog breed in the world",
+   "a": "What is the Chihuahua?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-04",
+   "q": "Developed from 1899 by Max von Stephanitz and called the Alsatian in Britain, this herding breed is famous for police and military work",
+   "a": "What is the German Shepherd?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-05",
+   "q": "Charles Schulz's Snoopy is one of these small British scent hounds, originally bred to hunt rabbits and hares",
+   "a": "What is the beagle?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-06",
+   "q": "Scooby-Doo belongs to this giant German breed, and so did Zeus, who at 44 inches at the shoulder was the tallest dog on record",
+   "a": "What is the Great Dane?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-07",
+   "q": "Dogs were domesticated from ancient populations of this wild canine, which is still the dog's nearest living relative",
+   "a": "What is the gray wolf?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-08",
+   "q": "First developed by the Chukchi people of the Russian Far East, this often blue-eyed breed is a classic sled dog",
+   "a": "What is the Siberian Husky?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-09",
+   "q": "Show dogs of this curly-coated water-retrieving breed often sport the 'Continental clip', with pom-pom tufts on the legs and tail",
+   "a": "What is the poodle?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-10",
+   "q": "Norman Bridwell's 1963 picture book introduced this enormous red dog, owned by a girl named Emily Elizabeth",
+   "a": "Who is Clifford (the Big Red Dog)?",
+   "tier": 1
+  },
+  {
+   "id": "dogs-11",
+   "q": "Its German name means 'badger dog', and a colourful cartoon one named Waldi was the first official Olympic mascot, at Munich 1972",
+   "a": "What is the dachshund?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-12",
+   "q": "Queen Elizabeth II owned more than 30 of these short-legged herding dogs from Wales, whose name means 'dwarf dog'",
+   "a": "What is the Pembroke Welsh Corgi (corgi)?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-13",
+   "q": "Monks at a hospice high in the Alps on the Italian-Swiss border bred this giant rescue dog, star of the 1992 comedy Beethoven",
+   "a": "What is the St. Bernard (Saint Bernard)?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-14",
+   "q": "This black-and-white British sheepdog dominates sheepdog trials and is often claimed to be the most intelligent dog breed",
+   "a": "What is the Border Collie?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-15",
+   "q": "This lean sighthound, famous for racing around oval tracks, can hit peak speeds of at least 43 mph (69 km/h)",
+   "a": "What is the greyhound?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-16",
+   "q": "This stray from the streets of Moscow became the first animal to orbit Earth, aboard Sputnik 2 in 1957",
+   "a": "Who is Laika?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-17",
+   "q": "This Siberian Husky led the final leg of the 1925 serum run to Nome and has a statue in New York's Central Park",
+   "a": "Who is Balto?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-18",
+   "q": "This fictional Rough Collie was first played on film in 1943 by a male dog named Pal, and later starred in a TV series that ran 19 years",
+   "a": "Who is Lassie?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-19",
+   "q": "This annual sled dog race across Alaska runs from Anchorage to Nome, and Dallas Seavey set its record time in 2021",
+   "a": "What is the Iditarod?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-20",
+   "q": "Target's mascot dog is a miniature version of this English breed known for its egg-shaped head and triangular eyes",
+   "a": "What is the Bull Terrier?",
+   "tier": 2
+  },
+  {
+   "id": "dogs-21",
+   "q": "This Central African hunting breed is nicknamed the 'barkless dog' because it makes a yodel-like sound instead",
+   "a": "What is the Basenji?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-22",
+   "q": "This fluffy spitz breed from northern China, with a lion-like ruff around its neck, is famous for its blue-black tongue",
+   "a": "What is the Chow Chow?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-23",
+   "q": "Webbed paws and a thick double coat make this big black working breed, first used by fishermen on a North Atlantic island, a water rescue champion",
+   "a": "What is the Newfoundland (Newfoundland dog)?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-24",
+   "q": "This Akita returned to Tokyo's Shibuya Station almost every day for nearly ten years, waiting for his owner, a professor who died in 1925",
+   "a": "Who is Hachikō (Hachiko)?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-25",
+   "q": "Named partly for the Aztec god Xolotl, this Mexican hairless breed is represented by Dante in Pixar's Coco",
+   "a": "What is the Xoloitzcuintle (Xolo)?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-26",
+   "q": "Bo and Sunny, the Obama family's White House pets, belonged to this breed once trained to herd fish into fishermen's nets",
+   "a": "What is the Portuguese Water Dog?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-27",
+   "q": "Ranked with the Great Dane among the tallest breeds, this giant sighthound is the mascot of a famous Guards regiment from Ireland",
+   "a": "What is the Irish Wolfhound?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-28",
+   "q": "Wally Conron created this crossbreed in Australia hoping to produce a guide dog for people allergic to dogs",
+   "a": "What is the Labradoodle?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-29",
+   "q": "First held in 1877 and long hosted at Madison Square Garden, this New York event is America's most famous showcase of purebred dogs",
+   "a": "What is the Westminster Kennel Club Dog Show?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-30",
+   "q": "This Russian Nobel laureate discovered classical conditioning through his famous experiments with dogs",
+   "a": "Who is Ivan Pavlov?",
+   "tier": 3
+  },
+  {
+   "id": "dogs-31",
+   "q": "Leonhard Seppala's lead dog in the 1925 serum run, he covered far more of the route than Balto but was overlooked by newspapers",
+   "a": "Who is Togo?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-32",
+   "q": "Called the most decorated war dog of World War I, this stray served 18 months with the 102nd Infantry and earned a military rank",
+   "a": "Who is Sergeant Stubby?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-33",
+   "q": "Rescued from a WWI battlefield in France, this German Shepherd starred in 27 Hollywood films and helped make Warner Bros. a success",
+   "a": "Who is Rin Tin Tin?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-34",
+   "q": "In the 1939 film The Wizard of Oz, Toto was played by Terry, a female dog of this breed from the Scottish Highlands",
+   "a": "What is the Cairn Terrier?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-35",
+   "q": "This Southern African breed, once used to hold lions at bay, has a stripe of hair along its back growing the opposite way to the rest of its coat",
+   "a": "What is the Rhodesian Ridgeback?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-36",
+   "q": "Held each March near Birmingham, England, since 1891, this four-day event is the largest dog show of its kind in the world",
+   "a": "What is Crufts?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-37",
+   "q": "Nicknamed a 'mop dog', this big white Hungarian livestock guardian wears a long coat of heavy cords",
+   "a": "What is the Komondor?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-38",
+   "q": "This bitter compound found in chocolate is the reason chocolate can poison dogs",
+   "a": "What is theobromine?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-39",
+   "q": "The oldest remains of this lean wild dog lineage found in Australia are about 3,500 years old",
+   "a": "What is the dingo?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-40",
+   "q": "A German tax collector bred this sleek guard dog in Thuringia around 1890, and it carries his surname",
+   "a": "What is the Doberman (Dobermann)?",
+   "tier": 4
+  },
+  {
+   "id": "dogs-41",
+   "q": "This Scandinavian spitz breed, developed to hunt puffins on cliffs, normally has six toes on each foot",
+   "a": "What is the Norwegian Lundehund?",
+   "tier": 5
+  },
+  {
+   "id": "dogs-42",
+   "q": "Once a water retriever in the marshes of Italy's Po Delta, this curly-coated breed is now prized for sniffing out truffles",
+   "a": "What is the Lagotto Romagnolo?",
+   "tier": 5
+  },
+  {
+   "id": "dogs-43",
+   "q": "This word, from the Greek for 'dog', names the study of matters related to canines and domestic dogs",
+   "a": "What is cynology?",
+   "tier": 5
+  },
+  {
+   "id": "dogs-44",
+   "q": "Founded in 1929 in New Jersey, this is the oldest guide dog school in the United States",
+   "a": "What is The Seeing Eye?",
+   "tier": 5
+  },
+  {
+   "id": "dogs-45",
+   "q": "Also called the whistling dog, this endangered pack-hunting canid of Asia is the only member of the genus Cuon",
+   "a": "What is the dhole?",
+   "tier": 5
+  },
+  {
+   "id": "dogs-46",
+   "q": "This barkless canine from the highlands of a big Pacific island is named for its unusual yodel-style howls",
+   "a": "What is the New Guinea singing dog?",
+   "tier": 5
+  },
+  {
+   "id": "dogs-47",
+   "q": "An adult dog's powerful jaws contain about this many teeth, ten more than an adult human's",
+   "a": "What is 42?",
+   "tier": 5
+  },
+  {
+   "id": "dogs-48",
+   "q": "This rescue dog of the Great St Bernard Hospice, who died in 1814, was credited with saving more than 40 lives",
+   "a": "Who is Barry?",
+   "tier": 5
+  },
+  {
+   "id": "dogs-49",
+   "q": "Once used by nomadic tribes of the Fertile Crescent, this sighthound is one possible explanation for the mythical Set animal",
+   "a": "What is the Saluki?",
+   "tier": 5
+  },
+  {
+   "id": "dogs-50",
+   "q": "Its Chinese name means 'sand skin', and this guardian breed from southern China is known in the West for its deep wrinkles",
+   "a": "What is the Shar Pei?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "dogs-m01",
+   "tier": 1,
+   "q": "Name this spotted breed, once a firehouse dog",
+   "a": "What is the Dalmatian?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sun_Dog_Dalmatian.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg",
+    "credit": "Bradlien",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "dogs-m02",
+   "tier": 1,
+   "q": "Name this friendly gun dog breed, which also comes in black and chocolate",
+   "a": "What is the Labrador Retriever?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Labrador_on_Quantock_%282175262184%29.jpg/960px-Labrador_on_Quantock_%282175262184%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg",
+    "credit": "IDS.photos from Tiverton, UK",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "dogs-m03",
+   "tier": 1,
+   "q": "Name this small scent hound breed, the same as Snoopy",
+   "a": "What is the beagle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Beagle_in_Viroinval_%28DSC04556%29.jpg/960px-Beagle_in_Viroinval_%28DSC04556%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beagle_in_Viroinval_(DSC04556).jpg",
+    "credit": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "dogs-m04",
+   "tier": 1,
+   "q": "Name this sled dog breed first developed by the Chukchi people of Siberia's far east",
+   "a": "What is the Siberian Husky?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Husky_L.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg",
+    "credit": "xJaM (talk · contribs)",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dogs-m05",
+   "tier": 1,
+   "q": "Listen: what is this dog doing?",
+   "a": "What is barking?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a2/Barking_of_a_dog.ogg/Barking_of_a_dog.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Barking_of_a_dog.ogg",
+    "credit": "Amada44",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dogs-m06",
+   "tier": 2,
+   "q": "Name this small wrinkly-faced breed with a curled tail, brought to Europe from China",
+   "a": "What is the pug?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Mops_oct09_cropped2.jpg/960px-Mops_oct09_cropped2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg",
+    "credit": "Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Iceland;",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "dogs-m07",
+   "tier": 2,
+   "q": "Name this short-legged herding breed, Queen Elizabeth II's favourite",
+   "a": "What is the Pembroke Welsh Corgi (corgi)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Welsh_Pembroke_Corgi.jpg/960px-Welsh_Pembroke_Corgi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg",
+    "credit": "Dog breed facts",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "dogs-m08",
+   "tier": 2,
+   "q": "Name this giant Alpine rescue breed",
+   "a": "What is the St. Bernard (Saint Bernard)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Hummel_Vedor_vd_Robandahoeve.jpg/960px-Hummel_Vedor_vd_Robandahoeve.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg",
+    "credit": "Blanky",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dogs-m09",
+   "tier": 2,
+   "q": "Name this black-and-white British sheepdog, often called the smartest breed",
+   "a": "What is the Border Collie?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Male_Border_Collie_Standing.jpg/960px-Male_Border_Collie_Standing.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Male_Border_Collie_Standing.jpg",
+    "credit": "Janesalway",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "dogs-m10",
+   "tier": 2,
+   "q": "Listen: name the wild canine, the dog's nearest living relative, making this sound",
+   "a": "What is the gray wolf (wolf)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/87/Wolf_howls.ogg/Wolf_howls.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg",
+    "credit": "U.S. Fish and Wildlife Service",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "dogs-m11",
+   "tier": 3,
+   "q": "Name this Central African breed known as the 'barkless dog'",
+   "a": "What is the Basenji?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Basenji_Profile_%28loosercrop%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Basenji_Profile_(loosercrop).jpg",
+    "credit": "fugzu",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "dogs-m12",
+   "tier": 3,
+   "q": "Name this fluffy breed from northern China with a blue-black tongue",
+   "a": "What is the Chow Chow?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Chow-chow_in_Tallinn.JPG/960px-Chow-chow_in_Tallinn.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chow-chow_in_Tallinn.JPG",
+    "credit": "Томасина",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dogs-m13",
+   "tier": 3,
+   "q": "Name this long-haired sighthound from a mountainous Central Asian country",
+   "a": "What is the Afghan Hound?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Afghan_Hound_in_Tallinn.JPG/960px-Afghan_Hound_in_Tallinn.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Afghan_Hound_in_Tallinn.JPG",
+    "credit": "Томасина",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dogs-m14",
+   "tier": 3,
+   "q": "Name this small Japanese spitz breed, the face of the 'Doge' meme",
+   "a": "What is the Shiba Inu?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Taka_Shiba.jpg/960px-Taka_Shiba.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg",
+    "credit": "Takashiba at English Wikipedia",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "dogs-m15",
+   "tier": 3,
+   "q": "Name this droopy-eared scent hound used by police to track missing people",
+   "a": "What is the bloodhound?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Bloodhound_Erland22.jpg/960px-Bloodhound_Erland22.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bloodhound_Erland22.jpg",
+    "credit": "User:Erland22",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "dogs-m16",
+   "tier": 4,
+   "q": "Name this Hungarian livestock guardian with a corded 'mop' coat",
+   "a": "What is the Komondor?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Komondor_delvin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Komondor_delvin.jpg",
+    "credit": "Nikki68 at Russian Wikipedia",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "dogs-m17",
+   "tier": 4,
+   "q": "Name this Southern African breed, once used to bay lions",
+   "a": "What is the Rhodesian Ridgeback?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Rhodesian_ridgeback.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rhodesian_ridgeback.jpg",
+    "credit": "Bonnie van den Born, http://www.bonfoto.nl",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dogs-m18",
+   "tier": 4,
+   "q": "Name this endangered red wild canid of Asia, called the 'whistling dog'",
+   "a": "What is the dhole?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dhole_%28Asiatic_wild_dog%29_cropped.jpg/960px-Dhole_%28Asiatic_wild_dog%29_cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dhole_(Asiatic_wild_dog)_cropped.jpg",
+    "credit": "Davidvraju",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "dogs-m19",
+   "tier": 4,
+   "q": "Name this sleek, silver-grey German gun dog breed",
+   "a": "What is the Weimaraner?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Weimaraner_Freika-2.jpg/960px-Weimaraner_Freika-2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Weimaraner_Freika-2.jpg",
+    "credit": "Rufus46",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dogs-m20",
+   "tier": 5,
+   "q": "Name this Scandinavian puffin-hunting spitz breed with six toes per foot",
+   "a": "What is the Lundehund (Norwegian Lundehund)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Lundehund-2003.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lundehund-2003.jpg",
+    "credit": "Karen Elise Dahlmo",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dogs-m21",
+   "tier": 5,
+   "q": "Name this curly Italian breed prized for sniffing out truffles",
+   "a": "What is the Lagotto Romagnolo?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Bellalagotto4.jpg/960px-Bellalagotto4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellalagotto4.jpg",
+    "credit": "Entheta",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "dogs-m22",
+   "tier": 5,
+   "q": "Name this barkless wild-type dog of a Pacific island's highlands, famous for its yodel",
+   "a": "What is the New Guinea singing dog?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/New_Guinea_Singing_Dog_on_trail-Cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Guinea_Singing_Dog_on_trail-Cropped.jpg",
+    "credit": "Patti McNeal",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "dogs-m23",
+   "tier": 5,
+   "q": "Name this Italian Alpine herding breed with a long, heavily matted coat",
+   "a": "What is the Bergamasco Shepherd?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Ortensia_di_Valle_Scrivia_%28cropped%29.jpg/960px-Ortensia_di_Valle_Scrivia_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ortensia_di_Valle_Scrivia_(cropped).jpg",
+    "credit": "Luigi Guidobono Cavalchini (Josephine06)",
+    "license": "CC BY 3.0"
+   }
+  }
+ ]
+}

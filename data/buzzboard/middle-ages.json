@@ -1,0 +1,557 @@
+{
+ "category": "The Middle Ages",
+ "slug": "middle-ages",
+ "group": "History",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "middle-ages-01",
+   "q": "Bound by a code called chivalry, these armored warriors on horseback often served a lord in exchange for land",
+   "a": "Who were knights?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-02",
+   "q": "This deep, broad ditch, often filled with water, surrounded many castles to slow down attackers",
+   "a": "What is a moat?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-03",
+   "q": "From the late 700s to the late 1000s, these seafaring raiders and traders from Scandinavia sailed as far as Newfoundland",
+   "a": "Who were the Vikings?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-04",
+   "q": "Legend says this ruler of Britain pulled a sword from a stone and gathered his knights at the Round Table",
+   "a": "Who is King Arthur?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-05",
+   "q": "This legendary outlaw and expert archer led the Merry Men and battled the Sheriff of Nottingham",
+   "a": "Who is Robin Hood?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-06",
+   "q": "In this medieval sport, two armored knights on horseback charged at each other with lances",
+   "a": "What is jousting?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-07",
+   "q": "This movable bridge at a castle gate could be raised from inside to keep enemies from crossing the moat",
+   "a": "What is a drawbridge?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-08",
+   "q": "Often pictured in bright, patchwork clothes and floppy hats, this entertainer told jokes, juggled and sang for a king's court",
+   "a": "Who is a jester?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-09",
+   "q": "Small colored pieces of this were held together with strips of lead to make glowing pictures in cathedral windows",
+   "a": "What is stained glass?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-10",
+   "q": "Built with thick stone walls and towers, this fortified home protected a medieval lord and his household",
+   "a": "What is a castle?",
+   "tier": 1
+  },
+  {
+   "id": "middle-ages-11",
+   "q": "This powerful siege engine, a catapult with a hinged arm and a sling, was often swung by a heavy counterweight",
+   "a": "What is a trebuchet?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-12",
+   "q": "This flexible armor was made of thousands of small metal rings linked together into a mesh",
+   "a": "What is chain mail (mail)?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-13",
+   "q": "Many medieval peasants had this unfree status, owing work to the lord of the manor whose land they farmed",
+   "a": "Who were serfs?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-14",
+   "q": "A knight's young attendant, he carried the knight's shield, saddled his horse and cared for his armor",
+   "a": "Who is a squire?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-15",
+   "q": "This Duke of Normandy became King of England after defeating Harold Godwinson in 1066",
+   "a": "Who is William the Conqueror?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-16",
+   "q": "Son of Eleanor of Aquitaine, this King of England from 1189 to 1199 was a leading commander in the Third Crusade",
+   "a": "Who is Richard the Lionheart (Richard I)?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-17",
+   "q": "Construction of this Gothic cathedral on an island in the Seine began in 1163; a fire in 2019 destroyed much of its roof",
+   "a": "What is Notre-Dame de Paris?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-18",
+   "q": "In Arthurian legend, this is the name of King Arthur's magical sword",
+   "a": "What is Excalibur?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-19",
+   "q": "In Arthurian legend, this wizard and prophet was a royal advisor to King Arthur and his father, Uther Pendragon",
+   "a": "Who is Merlin?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-20",
+   "q": "Founded in 1066 during the Norman Conquest, this fortress on the Thames now houses England's Crown Jewels",
+   "a": "What is the Tower of London?",
+   "tier": 2
+  },
+  {
+   "id": "middle-ages-21",
+   "q": "William the Conqueror ordered this great survey of English land and property, completed around 1086",
+   "a": "What is the Domesday Book?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-22",
+   "q": "This King of Wessex beat the Vikings at Edington in 878 and then agreed to split England with the Viking-ruled Danelaw",
+   "a": "Who is Alfred the Great?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-23",
+   "q": "Exiled from Iceland around 982, this Norse explorer founded the first European settlement in Greenland",
+   "a": "Who is Erik the Red?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-24",
+   "q": "This Scottish knight beat an English army at Stirling Bridge in 1297 and was played by Mel Gibson in Braveheart",
+   "a": "Who is William Wallace?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-25",
+   "q": "King of Scots from 1306, he defeated the army of Edward II at Bannockburn in 1314",
+   "a": "Who is Robert the Bruce?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-26",
+   "q": "About 6 feet long, this powerful bow helped archers from England win at Crécy in 1346 and Agincourt in 1415",
+   "a": "What is the (English) longbow?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-27",
+   "q": "Byzantine sailors sprayed this secret weapon from tubes; it kept burning even on water, and its recipe is now lost",
+   "a": "What is Greek fire?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-28",
+   "q": "Named after a pope, this unaccompanied, one-melody Latin church singing is the central tradition of Western plainchant",
+   "a": "What is Gregorian chant?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-29",
+   "q": "She was Queen of France, then Queen of England, and the mother of two English kings, Richard I and John",
+   "a": "Who is Eleanor of Aquitaine?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-30",
+   "q": "This heavy latticed gate of wood or metal slid down grooves to block a castle's gateway",
+   "a": "What is a portcullis?",
+   "tier": 3
+  },
+  {
+   "id": "middle-ages-31",
+   "q": "Archbishop of Canterbury from 1162, he was killed in 1170 by followers of King Henry II after clashing with him over Church rights",
+   "a": "Who is Thomas Becket?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-32",
+   "q": "Once chief of the Byzantine Varangian Guard, this King of Norway was killed invading England at Stamford Bridge in 1066",
+   "a": "Who is Harald Hardrada?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-33",
+   "q": "This Danish king ruled England, Denmark and Norway; a famous legend has him ordering the tide to stop",
+   "a": "Who is Cnut (Canute)?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-34",
+   "q": "Called the \"Sibyl of the Rhine,\" this German abbess was a writer, mystic and one of the most recorded composers of sacred music",
+   "a": "Who is Hildegard of Bingen?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-35",
+   "q": "Rodrigo Díaz de Vivar, a Castilian knight who ruled Valencia in the 1090s, is better known by this Arabic-derived title",
+   "a": "Who is El Cid?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-36",
+   "q": "This lavishly decorated Gospel manuscript on calf vellum, made around 800 AD, is displayed at Trinity College Dublin",
+   "a": "What is the Book of Kells?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-37",
+   "q": "This archaeological site in Newfoundland is the only undisputed Norse settlement in the Americas outside Greenland",
+   "a": "What is L'Anse aux Meadows?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-38",
+   "q": "A Viking raid on the monastery on this tidal isle off northeast England in 793 is often called the start of the Viking Age",
+   "a": "What is Lindisfarne (Holy Island)?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-39",
+   "q": "This Norman design put a wooden or stone keep on a raised earth mound next to a walled courtyard",
+   "a": "What is a motte-and-bailey castle?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-40",
+   "q": "Magna Carta was sealed in 1215 at this water-meadow beside the Thames, west of London",
+   "a": "What is Runnymede?",
+   "tier": 4
+  },
+  {
+   "id": "middle-ages-41",
+   "q": "This Northumbrian monk, called \"the Venerable,\" wrote the Ecclesiastical History of the English People in Latin",
+   "a": "Who is Bede?",
+   "tier": 5
+  },
+  {
+   "id": "middle-ages-42",
+   "q": "He led the English Peasants' Revolt of 1381 against a poll tax",
+   "a": "Who is Wat Tyler?",
+   "tier": 5
+  },
+  {
+   "id": "middle-ages-43",
+   "q": "Spread mainly by rat fleas, this bacterium caused the Black Death",
+   "a": "What is Yersinia pestis?",
+   "tier": 5
+  },
+  {
+   "id": "middle-ages-44",
+   "q": "This Italian Dominican friar of the 1200s, the father of Thomism, blended Aristotle's ideas with Christian theology",
+   "a": "Who is Thomas Aquinas?",
+   "tier": 5
+  },
+  {
+   "id": "middle-ages-45",
+   "q": "This Persian physician and philosopher wrote The Canon of Medicine, a standard textbook in medieval universities",
+   "a": "Who is Avicenna (Ibn Sina)?",
+   "tier": 5
+  },
+  {
+   "id": "middle-ages-46",
+   "q": "Named from the Latin for \"fifth,\" this target of a shield or board on a pole was used to practice jousting",
+   "a": "What is a quintain?",
+   "tier": 5
+  },
+  {
+   "id": "middle-ages-47",
+   "q": "This clear, uniform handwriting script spread through Charlemagne's empire as monks copied books",
+   "a": "What is Carolingian minuscule?",
+   "tier": 5
+  },
+  {
+   "id": "middle-ages-48",
+   "q": "English and Frankish kings raised this tax to pay off Viking raiders",
+   "a": "What is Danegeld?",
+   "tier": 5
+  },
+  {
+   "id": "middle-ages-49",
+   "q": "This word comes from the French \"couvre-feu,\" \"cover fire,\" from a rule that fires be put out when an evening bell rang",
+   "a": "What is curfew?",
+   "tier": 5
+  },
+  {
+   "id": "middle-ages-50",
+   "q": "An Anglo-Saxon ship burial holding a ceremonial helmet was found in 1938 at this Suffolk site",
+   "a": "What is Sutton Hoo?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "middle-ages-m01",
+   "tier": 1,
+   "q": "Name this water-filled defensive ditch surrounding a 14th-century English castle",
+   "a": "What is a moat?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Bodiam_Castle_and_Moat_-_geograph.org.uk_-_3003449.jpg/960px-Bodiam_Castle_and_Moat_-_geograph.org.uk_-_3003449.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bodiam_Castle_and_Moat_-_geograph.org.uk_-_3003449.jpg",
+    "credit": "Paul Gillett",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "middle-ages-m02",
+   "tier": 1,
+   "q": "Name this medieval sport, shown here at a reenactment, where riders charge with lances",
+   "a": "What is jousting?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Jousting_during_the_Medieval_Week_in_Visby_in_2009.jpg/960px-Jousting_during_the_Medieval_Week_in_Visby_in_2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jousting_during_the_Medieval_Week_in_Visby_in_2009.jpg",
+    "credit": "Aske Holst",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "middle-ages-m03",
+   "tier": 1,
+   "q": "Name this kind of protection worn by late-medieval knights, made of shaped steel pieces",
+   "a": "What is plate armor (a suit of armor)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Late_15th-century_armour.jpg/960px-Late_15th-century_armour.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Late_15th-century_armour.jpg",
+    "credit": "Gidzy",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "middle-ages-m04",
+   "tier": 1,
+   "q": "This glowing rose window at Chartres Cathedral is made of what colorful material?",
+   "a": "What is stained glass?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/South_rose_window_of_Chartres_Cathedral.jpg/960px-South_rose_window_of_Chartres_Cathedral.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:South_rose_window_of_Chartres_Cathedral.jpg",
+    "credit": "Ludwig Schneider",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "middle-ages-m05",
+   "tier": 2,
+   "q": "Name this Gothic cathedral, begun in 1163 on an island in the Seine",
+   "a": "What is Notre-Dame de Paris?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Notre-Dame_de_Paris_2013-07-24.jpg/960px-Notre-Dame_de_Paris_2013-07-24.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_2013-07-24.jpg",
+    "credit": "P e z i",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "middle-ages-m06",
+   "tier": 2,
+   "q": "Name this counterweight siege engine, shown as a replica at an English castle",
+   "a": "What is a trebuchet?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Replica_trebuchet_at_Corfe_Castle_-_geograph.org.uk_-_6687266.jpg/960px-Replica_trebuchet_at_Corfe_Castle_-_geograph.org.uk_-_6687266.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Replica_trebuchet_at_Corfe_Castle_-_geograph.org.uk_-_6687266.jpg",
+    "credit": "Sandy Gerrard",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "middle-ages-m07",
+   "tier": 2,
+   "q": "Name this fortress on the Thames, whose central keep was built by William the Conqueror",
+   "a": "What is the Tower of London?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Tower_of_London_viewed_from_the_River_Thames.jpg/960px-Tower_of_London_viewed_from_the_River_Thames.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tower_of_London_viewed_from_the_River_Thames.jpg",
+    "credit": "Bob Collowan",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "middle-ages-m08",
+   "tier": 2,
+   "q": "Name this 1215 charter that King John agreed to under pressure from his barons",
+   "a": "What is Magna Carta?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/960px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
+    "credit": "King John and the barons (1215); scan via British Library",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "middle-ages-m09",
+   "tier": 2,
+   "q": "This ship, found in a Norwegian burial mound, was built by which seafaring raiders and traders?",
+   "a": "Who were the Vikings?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Osebergskipet_2016.jpg/960px-Osebergskipet_2016.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Osebergskipet_2016.jpg",
+    "credit": "Petter Ulleland",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "middle-ages-m10",
+   "tier": 3,
+   "q": "Halley's comet appears in this scene from what nearly 230-foot-long embroidered cloth about 1066?",
+   "a": "What is the Bayeux Tapestry?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Bayeux_Tapestry_scene32_Halley_comet.jpg/960px-Bayeux_Tapestry_scene32_Halley_comet.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene32_Halley_comet.jpg",
+    "credit": "Myrabella",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "middle-ages-m11",
+   "tier": 3,
+   "q": "Listen: name this style of unaccompanied Latin church singing, named after a pope",
+   "a": "What is Gregorian chant?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/73/Schola_Gregoriana-Kyrie_eleison.ogg/Schola_Gregoriana-Kyrie_eleison.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Schola_Gregoriana-Kyrie_eleison.ogg",
+    "credit": "Schola Gregoriana",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "middle-ages-m12",
+   "tier": 3,
+   "q": "This is a replica of a famous helmet found in a 1939 dig at what Anglo-Saxon ship burial site?",
+   "a": "What is Sutton Hoo?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Replica_of_Sutton_Hoo_helmet_-_geograph.org.uk_-_7020637.jpg/960px-Replica_of_Sutton_Hoo_helmet_-_geograph.org.uk_-_7020637.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Replica_of_Sutton_Hoo_helmet_-_geograph.org.uk_-_7020637.jpg",
+    "credit": "Philip Halling",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "middle-ages-m13",
+   "tier": 4,
+   "q": "This richly decorated Chi Rho page is from which Gospel manuscript kept at Trinity College Dublin?",
+   "a": "What is the Book of Kells?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/KellsFol034rChiRhoMonogram.jpg/960px-KellsFol034rChiRhoMonogram.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:KellsFol034rChiRhoMonogram.jpg",
+    "credit": "Scribes of the Book of Kells (c. 800)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "middle-ages-m14",
+   "tier": 4,
+   "q": "This walrus-ivory piece is one of a famous group of 12th-century chess pieces found on which Scottish island?",
+   "a": "What is Lewis (Isle of Lewis)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Lewis_chessmen_%28crop%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lewis_chessmen_(crop).jpg",
+    "credit": "Jessica Spengler",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "middle-ages-m15",
+   "tier": 4,
+   "q": "The bigger of these Jelling runestones was raised by this Danish king, whose nickname now names a wireless technology",
+   "a": "Who is Harald Bluetooth?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Jelling_rune_stones.1.ajb.jpg/960px-Jelling_rune_stones.1.ajb.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jelling_rune_stones.1.ajb.jpg",
+    "credit": "Ajepbah",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "middle-ages-m16",
+   "tier": 4,
+   "q": "Name this walled medieval citadel in southern France, restored in the 1800s by Viollet-le-Duc",
+   "a": "What is Carcassonne (Cité de Carcassonne)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Carcassonne%2C_cit%C3%A9_walls_towers.JPG/960px-Carcassonne%2C_cit%C3%A9_walls_towers.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Carcassonne,_cit%C3%A9_walls_towers.JPG",
+    "credit": "H2k4",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "middle-ages-m17",
+   "tier": 5,
+   "q": "This page is from which great survey of England ordered by William the Conqueror?",
+   "a": "What is the Domesday Book?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Page_from_the_Domesday_book_manuscripts_%281293793%29.jpg/960px-Page_from_the_Domesday_book_manuscripts_%281293793%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Page_from_the_Domesday_book_manuscripts_(1293793).jpg",
+    "credit": "Percy Benzie Abery",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "middle-ages-m18",
+   "tier": 5,
+   "q": "This January feast scene is from which illuminated book of hours made for a French royal duke around 1412–1416?",
+   "a": "What is the Très Riches Heures (du Duc de Berry)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg/960px-Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_Janvier.jpg",
+    "credit": "Limbourg brothers",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "middle-ages-m19",
+   "tier": 5,
+   "q": "Listen: this song, \"O frondens virga,\" was composed by which German abbess, called the Sibyl of the Rhine?",
+   "a": "Who is Hildegard of Bingen?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/37/O_frondens.ogg/O_frondens.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:O_frondens.ogg",
+    "credit": "Makemi (performer); music by Hildegard of Bingen",
+    "license": "CC BY-SA 3.0"
+   }
+  }
+ ]
+}
