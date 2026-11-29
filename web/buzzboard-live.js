@@ -238,7 +238,7 @@
     if (i < 0) { if (msg.t !== "ping") send(id, { t: "rejoin" }); return; }
     if (msg.t === "pick" && G.view === "board" && i === G.picker) {
       const c = msg.c | 0, r = msg.r | 0;
-      if (c >= 0 && c < 5 && r >= 0 && r < 5 && !G.used[`${c}-${r}`]) openClue(c, r);
+      if (c >= 0 && c < G.board.length && r >= 0 && r < VALUES.length && !G.used[`${c}-${r}`]) openClue(c, r);
     } else if (msg.t === "buzz") buzz(i, msg);
     else if (msg.t === "ddbet" && G.view === "dd" && G.dd && G.dd.team === i) {
       G.dd.bet = Math.max(0, Math.min(ddMax(i), Math.round(+msg.bet || 0)));
@@ -580,6 +580,8 @@
       if (st.picker === P.id) {
         body.append(el("p", "pbig", "Your pick!"));
         const grid = el("div", "pgrid");
+        grid.style.gridTemplateColumns = `repeat(${st.cats.length}, minmax(0, 1fr))`;
+        if (st.cats.length > 6) grid.classList.add("tight");
         st.cats.forEach(c => grid.append(el("div", "phead2", c)));
         VALUES.forEach((v, r) => st.cats.forEach((c, ci) => {
           const b = el("button", "pcell", String(v)); b.type = "button";
@@ -874,6 +876,7 @@
   .pcell { height: 48px; font-weight: 900; font-size: .95rem; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 7px; }
   .pcell:disabled { color: transparent; background: #141921; }
   .pcell.sent { border-color: var(--gold); }
+  .pgrid.tight { gap: 3px; } .pgrid.tight .phead2 { font-size: .5rem; } .pgrid.tight .pcell { font-size: .7rem; padding: 0; }
   .buzz { width: min(78vw, 320px); aspect-ratio: 1; max-width: 100%; border-radius: 50%; border: 0; font-size: clamp(1.6rem, 9vw, 2.6rem); font-weight: 900; background: var(--panel-2); color: var(--dim); touch-action: manipulation; user-select: none; -webkit-user-select: none; overflow-wrap: anywhere; padding: 10px; }
   .buzz.live { background: var(--red); color: #fff; box-shadow: 0 10px 0 #a3241c; }
   .buzz.live:active { transform: translateY(6px); box-shadow: 0 4px 0 #a3241c; }

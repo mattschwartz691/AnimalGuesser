@@ -10,7 +10,7 @@
 </head>
 <body>
 <style>
-/* Layout: title screen (teams + categories) → full-width 5×5 board with the team bar pinned along the bottom;
+/* Layout: title screen (teams + categories) → full-width board (4–10 columns × 5 rows) with the team bar pinned along the bottom;
    a clue takes over the board area so scores stay in reach. Palette and controls follow the family's
    Animal Guesser game so the two feel like siblings. */
 :root {
@@ -38,10 +38,13 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); ou
 .step { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px; padding-top: 14px; border-top: 1px solid var(--line); }
 .step h2 { margin: 0; font-size: 1.25rem; font-weight: 800; }
 .step .sub { margin: -6px 0 0; color: var(--dim); font-size: .9rem; }
-#teampick { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 420px; }
-.numbtn { width: 58px; height: 52px; font-size: 18px; font-weight: 700; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 11px; }
-.numbtn:hover { border-color: var(--accent); }
-.numbtn.on { background: var(--accent); color: #06101f; border-color: var(--accent); }
+#teampick, .countpick { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 420px; }
+.numbtn, .cntbtn { width: 58px; height: 52px; font-size: 18px; font-weight: 700; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 11px; }
+.numbtn:hover, .cntbtn:hover { border-color: var(--accent); }
+.numbtn.on, .cntbtn.on { background: var(--accent); color: #06101f; border-color: var(--accent); }
+#countstep { border-top: 0; padding-top: 4px; }
+.countpick { max-width: 560px; }
+#countstep.needed .cntbtn { border-color: var(--gold); }
 .names { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; width: 100%; max-width: 760px; }
 .names input { flex: 0 1 170px; min-width: 0; padding: 9px 10px; font: 600 .95rem var(--ui); text-align: center; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 9px; }
 .names input:focus { border-color: var(--accent); outline: none; }
@@ -79,10 +82,10 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); ou
 .tb { padding: 7px 14px; font-size: .88rem; font-weight: 600; background: transparent; color: var(--dim); border: 1px solid var(--line); border-radius: 9px; }
 .tb:hover { color: var(--ink); border-color: var(--accent); }
 .stage { flex: 1; padding-inline: 16px; padding-block: 0 14px; display: flex; min-height: 0; }
-.board { flex: 1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: auto repeat(5, minmax(56px, 1fr)); gap: 8px; }
+.board { flex: 1; display: grid; grid-template-columns: repeat(var(--cols, 5), minmax(0, 1fr)); grid-template-rows: auto repeat(5, minmax(56px, 1fr)); gap: 8px; }
 .head { background: var(--accent); color: #06101f; border-radius: 10px; padding: 10px 8px; display: flex; align-items: center; justify-content: center; text-align: center;
-  font-weight: 900; text-transform: uppercase; letter-spacing: .03em; font-size: clamp(.78rem, 1.5vw, 1.15rem); line-height: 1.15; min-height: 64px; text-wrap: balance; }
-.cell { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; color: var(--ink); font-weight: 900; font-size: clamp(1.4rem, 4vw, 3.2rem);
+  font-weight: 900; text-transform: uppercase; letter-spacing: .03em; font-size: clamp(.7rem, calc(7.5vw / var(--cols, 5)), 1.15rem); line-height: 1.15; min-height: 64px; text-wrap: balance; overflow-wrap: anywhere; }
+.cell { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; color: var(--ink); font-weight: 900; font-size: clamp(1rem, calc(20vw / var(--cols, 5)), 3.2rem);
   font-variant-numeric: tabular-nums; display: flex; align-items: center; justify-content: center; transition: border-color .12s, transform .12s; }
 .cell:hover:not(:disabled) { border-color: var(--accent); color: var(--gold); transform: translateY(-2px); }
 .cell:disabled { background: #141921; border-color: #1d242f; color: transparent; cursor: default; }
@@ -192,7 +195,8 @@ kbd { font: 700 .8rem var(--ui); border: 1px solid var(--line); border-bottom-wi
 @media (max-width: 640px) {
   .board { gap: 5px; grid-template-rows: auto repeat(5, minmax(48px, 1fr)); }
   .head { font-size: .62rem; padding: 6px 3px; min-height: 52px; letter-spacing: 0; }
-  .cell { font-size: 1.05rem; border-radius: 7px; }
+  .cell { font-size: min(1.05rem, calc(19vw / var(--cols, 5))); border-radius: 7px; }
+  .head { font-size: min(.62rem, calc(13vw / var(--cols, 5))); }
   .stage { padding-inline: 8px; }
   .team { flex-basis: 140px; min-width: 130px; }
 }
@@ -204,7 +208,13 @@ kbd { font: 700 .8rem var(--ui); border: 1px solid var(--line); border-bottom-wi
   <section class="title" id="title">
     <nav id="games" aria-label="Games"><a href="index.html">Animals</a><a href="things.html">Things</a><a href="buzzboard.html" aria-current="page">Buzzboard</a></nav>
     <h1 class="bigtitle">BUZZ<span>BOARD</span></h1>
-    <p class="tagline">Pick your teams and five categories. Every board gets new questions.</p>
+    <p class="tagline">Pick your teams and categories. Every board gets new questions.</p>
+
+    <div class="step" id="countstep">
+      <h2>How many categories?</h2>
+      <p class="sub">Choose this first: 4 to 10. Each category is one column on the board.</p>
+      <div id="countpick" class="countpick"></div>
+    </div>
 
     <div class="step" id="modestep" hidden>
       <h2>How do you want to play?</h2>
@@ -219,7 +229,7 @@ kbd { font: 700 .8rem var(--ui); border: 1px solid var(--line); border-bottom-wi
     </div>
 
     <div class="step">
-      <h2>Pick 5 categories</h2>
+      <h2 id="pickhead">Pick your categories</h2>
       <p class="sub">The order you pick them is the order of the columns, left to right. Click one again to take it off.</p>
       <div class="cats" id="cats"></div>
       <div class="order" id="order"></div>
@@ -237,7 +247,7 @@ kbd { font: 700 .8rem var(--ui); border: 1px solid var(--line); border-bottom-wi
     </div>
 
     <div class="setupbtns">
-      <button type="button" id="randomcats">Pick 5 for me</button>
+      <button type="button" id="randomcats">Pick for me</button>
       <button type="button" id="clearcats">Clear</button>
       <button type="button" class="go" id="play" disabled>Play</button>
     </div>
@@ -280,6 +290,7 @@ const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { c
 /* ------------------------------------------------------------------ state */
 let G = {
   teamCount: 2,
+  catCount: null,             // columns on the board, 4–10; must be chosen before playing
   names: Array(10).fill("Unnamed"),
   picked: [],                 // category slugs in column order
   teams: [],                  // {name, score}
@@ -297,6 +308,7 @@ let G = {
   dd: null,                   // Double Down being set up: {c, r, team, bet}
 };
 const TIMER_CHOICES = [5, 10, 15, 20, 30, 45, 60];
+const MIN_CATS = 4, MAX_CATS = 10;
 const FINAL_SECS = 30;
 // sound and video clues get 10 extra seconds, so there's time to hear or watch them
 const clueSecs = clue => G.timerSecs + (clue && clue.media && clue.media.type !== "image" ? 10 : 0);
@@ -362,6 +374,19 @@ function renderTitle() {
     inp.addEventListener("blur", () => { if (!inp.value.trim()) { inp.value = "Unnamed"; G.names[i] = "Unnamed"; } });
     names.append(inp);
   }
+  const cp = $("countpick");
+  cp.textContent = "";
+  for (let n = MIN_CATS; n <= MAX_CATS; n++) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "cntbtn" + (G.catCount === n ? " on" : ""); b.textContent = n;
+    b.setAttribute("aria-pressed", G.catCount === n);
+    b.onclick = () => { G.catCount = n; G.picked = G.picked.slice(0, n); renderTitle(); };
+    cp.append(b);
+  }
+  $("countstep").classList.toggle("needed", !G.catCount);
+  $("pickhead").textContent = G.catCount ? `Pick ${G.catCount} categories` : "Pick your categories";
+  $("randomcats").textContent = G.catCount ? `Pick ${G.catCount} for me` : "Pick for me";
+  $("randomcats").disabled = !G.catCount;
   const cats = $("cats");
   cats.textContent = "";
   if (!CATEGORIES.length) cats.innerHTML = `<p class="sub">Loading categories…</p>`;
@@ -377,20 +402,20 @@ function renderTitle() {
     const pos = G.picked.indexOf(c.slug);
     const b = document.createElement("button");
     b.type = "button"; b.className = "catbtn" + (pos >= 0 ? " on" : "");
-    b.disabled = pos < 0 && G.picked.length >= 5;
+    b.disabled = pos < 0 && (!G.catCount || G.picked.length >= G.catCount);
     b.setAttribute("aria-pressed", pos >= 0);
     b.innerHTML = `<span class="badge">${pos >= 0 ? pos + 1 : ""}</span><span></span>`;
     b.lastChild.textContent = c.name;
     b.title = `${c.count.toLocaleString()} questions`;
     b.onclick = () => {
-      if (pos >= 0) G.picked.splice(pos, 1); else if (G.picked.length < 5) G.picked.push(c.slug);
+      if (pos >= 0) G.picked.splice(pos, 1); else if (G.catCount && G.picked.length < G.catCount) G.picked.push(c.slug);
       renderTitle();
     };
     grid.append(b);
   }
   const order = $("order");
   order.textContent = "";
-  if (!G.picked.length) order.innerHTML = `<span class="empty">Columns: none picked yet</span>`;
+  if (!G.picked.length) order.innerHTML = `<span class="empty">${G.catCount ? "Columns: none picked yet" : "Choose how many categories at the top first"}</span>`;
   G.picked.forEach((s, i) => {
     const span = document.createElement("span");
     span.innerHTML = `<b>${i + 1}</b>`;
@@ -423,8 +448,9 @@ function renderTitle() {
     b.onclick = () => { G.mode = m; renderTitle(); };
     mp.append(b);
   });
-  $("play").disabled = G.picked.length !== 5;
-  $("play").textContent = G.picked.length !== 5 ? `Pick ${5 - G.picked.length} more` : G.mode === "live" ? "Open the room" : "Play";
+  const need = G.catCount ? G.catCount - G.picked.length : 0;
+  $("play").disabled = !G.catCount || need !== 0;
+  $("play").textContent = !G.catCount ? "Choose how many categories" : need ? `Pick ${need} more` : G.mode === "live" ? "Open the room" : "Play";
   save();
 }
 
@@ -451,7 +477,7 @@ async function startGame(keepScores) {
     return { slug, name: (CATEGORIES.find(c => c.slug === slug) || {name: slug}).name, clues };
   });
   // two Double Downs, in different columns, never in the 200 row
-  const cols = shuffle([0, 1, 2, 3, 4]).slice(0, 2);
+  const cols = shuffle(G.board.map((_, c) => c)).slice(0, 2);
   G.doubles = cols.map(c => `${c}-${1 + Math.floor(Math.random() * 4)}`);
   renderAll();
   preloadMedia();
@@ -470,13 +496,14 @@ function renderAll() {
   else if (G.view === "done") renderDone();
   else renderBoard();
 }
-function squaresLeft() { return G.board ? 25 - Object.keys(G.used).length : 0; }
+function squaresLeft() { return G.board ? G.board.length * VALUES.length - Object.keys(G.used).length : 0; }
 function renderBoard() {
   G.view = "board";
   const stage = $("stage");
   stage.textContent = "";
   const board = document.createElement("div");
   board.className = "board";
+  board.style.setProperty("--cols", G.board.length);
   G.board.forEach(col => {
     const h = document.createElement("div");
     h.className = "head"; h.textContent = col.name;
@@ -968,7 +995,7 @@ function toTitle() { if (isLive()) window.LIVE.closeRoom(); G.view = "title"; G.
 function save() { store.set("buzzboard-game", G); if (isLive()) window.LIVE.sync(); }
 $("play").onclick = () => (G.mode === "live" && window.LIVE ? window.LIVE.openRoom() : startGame(false));
 $("joinphone").onclick = () => window.LIVE && window.LIVE.phoneEntry("");
-$("randomcats").onclick = () => { G.picked = shuffle(CATEGORIES.map(c => c.slug)).slice(0, 5); renderTitle(); };
+$("randomcats").onclick = () => { if (G.catCount) { G.picked = shuffle(CATEGORIES.map(c => c.slug)).slice(0, G.catCount); renderTitle(); } };
 $("clearcats").onclick = () => { G.picked = []; renderTitle(); };
 $("newboard").onclick = () => startGame(true);
 $("finalbtn").onclick = startFinal;

@@ -19,9 +19,9 @@ the game fetches its data file. The photos themselves stream from the internet.)
 A third game at `web/buzzboard.html`: a quiz board for a living room. The
 switcher at the top right (Animals · Things · Buzzboard) moves between all three.
 
-- **Title screen:** pick 1–10 teams and name them, then pick 5 of 71 categories.
+- **Title screen:** first choose how many categories (4–10, required), then pick 1–10 teams and name them, then pick that many of the 71 categories.
   The order you pick them is the order of the columns.
-- **Board:** 5 columns × 200/400/600/800/1000, harder as the points go up. A square
+- **Board:** 4–10 columns × 200/400/600/800/1000, harder as the points go up. A square
   shows only its value; click it for the clue. **Space** shows the answer
   ("What is…?"), **Esc** goes back to the board.
 - **Scoring:** each team's − and + take away or give the value of the last
@@ -33,7 +33,7 @@ switcher at the top right (Animals · Things · Buzzboard) moves between all thr
 - **Double Down:** two hidden squares per board (different columns, never the 200
   row). The team whose turn it is bets up to its score, or 1,000 if that's more,
   then answers alone; + / − give or take the bet instead of the square's value.
-- **Final round:** after the board (or any time, from the top bar) one of the five
+- **Final round:** after the board (or any time, from the top bar) one of the board's
   categories is drawn. Each team bets up to its score (0 if it's at or below zero),
   everyone answers the same hard clue (30 s on the timer), and the host marks each
   team right or wrong to add or take away its bet.
