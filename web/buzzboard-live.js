@@ -5,7 +5,7 @@
 (function () {
   const BROKERS = ["wss://broker.emqx.io:8084/mqtt", "wss://broker.hivemq.com:8884/mqtt"];
   const TOPIC_ROOT = "buzzboard-q8w3/v1/";
-  const VERSION = "2026-11-26a";
+  const VERSION = "2026-11-28a";
   // ~300 common, family-friendly English words (no names, nothing rude or scary)
   const CODE_WORDS = [
     "ABLE", "ACRE", "AIRY", "ALOE", "APEX", "ARCH", "AXLE", "BAKE", "BALL", "BAND", "BARK", "BARN", "BATH", "BEAD", "BEAK", "BEAM", "BEAN", "BEAR", "BELL", "BELT",
