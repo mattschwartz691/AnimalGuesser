@@ -82,7 +82,7 @@ The code is in `web/buzzboard-live.js`.
 
 | Questions | Where they come from |
 |---|---|
-| 11 original categories (Countries & Territories, US History, World History, Literature, Authors, Animals, Myths, Movies, Actors, Birds: 100 each; Word Meanings: 1,200) | Adapted from English Wikipedia leads (CC BY-SA 4.0) and Wikidata (CC0); word meanings from WordNet, tiered by word frequency |
+| 11 original categories (US History, World History, Literature, Authors, Animals, Myths, Movies, Actors, Birds: 100 each; Countries & Territories: 87, after dropping "highest point of this country" clues; Word Meanings: 1,200) | Adapted from English Wikipedia leads (CC BY-SA 4.0) and Wikidata (CC0); word meanings from WordNet, tiered by word frequency |
 | 72 teen-friendly categories, 50 each (Video Games, Star Wars, Basketball, Lacrosse, Hockey, Space, Cats, Dogs, Invertebrates, Flags, Presidents, Pirates, Shakespeare, Disney, Memes, Literary Characters, Candy & Snacks, Art & Artists, …) | Written for Buzzboard; dates and numbers spot-checked against Wikipedia where its API allowed |
 
 The questions live in `data/buzzboard/` (one JSON file per category plus
