@@ -5,7 +5,7 @@
 (function () {
   const BROKERS = ["wss://broker.emqx.io:8084/mqtt", "wss://broker.hivemq.com:8884/mqtt"];
   const TOPIC_ROOT = "buzzboard-q8w3/v1/";
-  const VERSION = "2026-11-28a";
+  const VERSION = "2026-12-01a";
   // ~300 common, family-friendly English words (no names, nothing rude or scary)
   const CODE_WORDS = [
     "ABLE", "ACRE", "AIRY", "ALOE", "APEX", "ARCH", "AXLE", "BAKE", "BALL", "BAND", "BARK", "BARN", "BATH", "BEAD", "BEAK", "BEAM", "BEAN", "BEAR", "BELL", "BELT",
@@ -458,6 +458,8 @@
         results: q.results.map(r => ({ id: G.teams[r.i] && G.teams[r.i].id, name: name(r.i), right: r.right, amount: r.amount })),
         dd: G.open.dd ? { id: G.teams[G.open.dd.team] && G.teams[G.open.dd.team].id, bet: G.open.dd.bet } : null,
         shown: !!G.open.shown,
+        text: openClueObj().q,                        // the question (never the answer) so players can read it on their phone
+        kind: openClueObj().media ? openClueObj().media.type : "text",
       };
     }
     if (G.view === "dd" && G.dd) s.dd = { id: G.teams[G.dd.team] && G.teams[G.dd.team].id, name: name(G.dd.team), max: ddMax(G.dd.team), cat: G.board[G.dd.c].name };
@@ -471,6 +473,7 @@
         shown: !!F.shown,
         judged: Object.fromEntries(G.teams.map((t, i) => [t.id, F.judged[i]])),
         bets: Object.fromEntries(G.teams.map((t, i) => [t.id, F.bets[i]])),
+        text: F.phase === "bet" ? "" : F.clue.q,       // hidden while betting, like the big screen
       };
     }
     if (G.view === "done") s.done = { final: !!(G.final && G.final.phase === "over") };
@@ -638,7 +641,12 @@
   }
   function renderBuzzer(body, q, st) {
     body.append(el("p", "pcat", `${q.cat} · ${q.dd ? "Double Down " : ""}${q.value.toLocaleString()}`));
-    const big = el("button", "buzz"); big.type = "button";
+    if (q.text) {
+      body.append(el("p", "pq", q.text));
+      const look = { image: "📷 The picture is on the big screen.", audio: "🔊 Listen to the big screen.", video: "🎬 Watch the big screen." }[q.kind];
+      if (look) body.append(el("p", "pnote", look));
+    }
+    const big = el("button", q.text ? "buzz withq" : "buzz"); big.type = "button";
     const sub = el("p", "pmsg");
     const mine = q.results.filter(r => r.id === P.id).pop();
     if (q.dd) {
@@ -713,7 +721,8 @@
         return;
       }
       if (F.shown) { body.append(el("p", "pmsg", "Answers are up on the big screen.")); return; }
-      body.append(el("p", "pmsg", "Read the question on the big screen and type your answer."));
+      if (F.text) body.append(el("p", "pq", F.text), el("p", "pmsg", "Type your answer."));
+      else body.append(el("p", "pmsg", "Read the question on the big screen and type your answer."));
       const form = el("form", "pform");
       const inp = el("input"); inp.maxLength = 80; inp.placeholder = "What is…"; inp.value = P.ansDraft || "";
       inp.setAttribute("aria-label", "Your answer");
@@ -876,6 +885,8 @@
   .pcell.sent { border-color: var(--gold); }
   .pgrid.tight { gap: 3px; } .pgrid.tight .phead2 { font-size: .5rem; } .pgrid.tight .pcell { font-size: .7rem; padding: 0; }
   .buzz { width: min(78vw, 320px); aspect-ratio: 1; max-width: 100%; border-radius: 50%; border: 0; font-size: clamp(1.6rem, 9vw, 2.6rem); font-weight: 900; background: var(--panel-2); color: var(--dim); touch-action: manipulation; user-select: none; -webkit-user-select: none; overflow-wrap: anywhere; padding: 10px; }
+  .buzz.withq { width: min(56vw, 230px); }
+  .pq { margin: 0; font-family: var(--clue); font-size: 1.2rem; line-height: 1.3; text-wrap: pretty; }
   .buzz.live { background: var(--red); color: #fff; box-shadow: 0 10px 0 #a3241c; }
   .buzz.live:active { transform: translateY(6px); box-shadow: 0 4px 0 #a3241c; }
   .buzz.me { background: var(--gold); color: #06101f; }

@@ -62,6 +62,10 @@ then the board, each clue, who buzzed in, and ✓/✗ marks.
   buzzers open, and the master waits 0.3 s after the first buzz arrives and
   takes the fastest reaction, so a slow connection doesn't cost anyone the buzz.
   The winner answers out loud.
+- **Question on every phone:** each player's phone shows the question (never the
+  answer) above the BUZZ button. For picture, sound and video clues it says to look
+  at or listen to the big screen. In the final round the question shows on phones
+  after the bets are in.
 - **Judging:** the host taps **Right** (R) or **Wrong** (W) on the big screen.
   Right adds the points and gives that player the next pick (like the show);
   wrong takes them away, locks that player out and reopens the buzzers for the
