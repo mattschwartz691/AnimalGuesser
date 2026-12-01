@@ -56,10 +56,12 @@ then the board, each clue, who buzzed in, and ✓/✗ marks.
 - **Phones** join with the code (or by scanning the QR). The player whose turn it
   is picks a square on a mini board on their phone; when the clue comes up every
   phone turns into a big **BUZZ** button.
-- **Buzzing:** buzzers stay open for the timer (default 10 s). Each phone times
-  its own reaction from the moment it saw the buzzers open, and the master waits
-  0.3 s after the first buzz arrives and takes the fastest reaction, so a slow
-  connection doesn't cost anyone the buzz. The winner has 5 s to answer out loud.
+- **No timer:** competitive mode has no clock (the Timer option is hidden).
+  Buzzers stay open until someone buzzes in or the host shows the answer.
+- **Buzzing:** each phone times its own reaction from the moment it saw the
+  buzzers open, and the master waits 0.3 s after the first buzz arrives and
+  takes the fastest reaction, so a slow connection doesn't cost anyone the buzz.
+  The winner answers out loud.
 - **Judging:** the host taps **Right** (R) or **Wrong** (W) on the big screen.
   Right adds the points and gives that player the next pick (like the show);
   wrong takes them away, locks that player out and reopens the buzzers for the

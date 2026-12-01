@@ -237,7 +237,7 @@ kbd { font: 700 .8rem var(--ui); border: 1px solid var(--line); border-bottom-wi
 
     <div class="step">
       <h2>Options</h2>
-      <div class="optrow">
+      <div class="optrow" id="timerrow">
         <label class="toggle" for="opt-timer"><input type="checkbox" id="opt-timer"> Timer</label>
         <div class="secs" id="secs" aria-label="Seconds per clue"></div>
       </div>
@@ -437,6 +437,7 @@ function renderTitle() {
   if (!liveOK) G.mode = "local";
   $("modestep").hidden = !liveOK;
   $("teamstep").hidden = G.mode === "live";
+  $("timerrow").hidden = G.mode === "live";   // competitive mode has no clock
   const mp = $("modepick");
   mp.textContent = "";
   [["local", "One screen", "Teams share this screen; you give out the points"], ["live", "Competitive", "Everyone buzzes in on their own phone"]].forEach(([m, label, sub]) => {
@@ -856,7 +857,7 @@ function renderFinal() {
     });
     const go = document.createElement("button");
     go.type = "button"; go.className = "btn go keybtn"; go.textContent = "Show the question";
-    go.onclick = () => { F.phase = "clue"; F.deadline = G.timerOn ? Date.now() + FINAL_SECS * 1000 : 0; if (isLive()) F.answers = G.teams.map(() => null); renderFinal(); };
+    go.onclick = () => { F.phase = "clue"; F.deadline = G.timerOn && !isLive() ? Date.now() + FINAL_SECS * 1000 : 0; if (isLive()) F.answers = G.teams.map(() => null); renderFinal(); };
     box.append(bets, go);
     stage.append(box);
     $("left").textContent = "Final round: type in the bets";

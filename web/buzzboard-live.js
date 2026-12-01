@@ -316,9 +316,9 @@
     G.live.seq = (G.live.seq || 0) + 1;
     G.live.q = {
       seq: G.live.seq, state: dd ? "answering" : "open",
-      deadline: !dd && G.timerOn ? now + clueSecs(openClueObj()) * 1000 : 0,
+      deadline: 0,                     // no clock in competitive mode (the family asked, 2026-12-01)
       remaining: 0, locked: [], answering: dd ? dd.team : null,
-      answerDeadline: dd ? now + Math.max(clueSecs(openClueObj()), ANSWER_SECS) * 1000 : 0,
+      answerDeadline: 0,
       results: [], pending: [],
     };
     startTick();
@@ -353,7 +353,7 @@
     q.pending = [];
     q.remaining = q.deadline ? Math.max(0, q.deadline - Date.now()) : 0;
     q.state = "answering"; q.answering = win.i; q.answerBuzzed = false;
-    q.answerDeadline = Date.now() + ANSWER_SECS * 1000;
+    q.answerDeadline = 0;
     q.react = win.react;
     beepUp();
     renderClue();
@@ -372,11 +372,9 @@
     } else {
       q.locked.push(i);
       const stillIn = G.teams.some((t, k) => !q.locked.includes(k) && online(t.id));
-      const timeLeft = !G.timerOn || q.remaining > 400;
-      if (!G.open.dd && stillIn && timeLeft && !q.revealed) {   // once the answer has been on screen, no more buzzing
+      if (!G.open.dd && stillIn && !q.revealed) {   // once the answer has been on screen, no more buzzing
         G.live.seq += 1; q.seq = G.live.seq;                 // new round of buzzing; old presses don't count
         q.state = "open"; q.pending = [];
-        q.deadline = G.timerOn ? Date.now() + q.remaining : 0;
       } else { q.state = "done"; G.open.shown = true; G.open.stopped = true; }
     }
     renderClue(); renderTeams();
@@ -415,7 +413,7 @@
       drawClock();
       return;
     } else {
-      if (!q.results.length) status.append(el("span", "lsmuted", G.timerOn ? "Time's up. Nobody buzzed in." : "Nobody got it."));
+      if (!q.results.length) status.append(el("span", "lsmuted", "Nobody got it."));
     }
     box.append(status);
     if (q.results.length) {
