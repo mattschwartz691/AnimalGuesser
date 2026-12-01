@@ -26,6 +26,12 @@ switcher at the top right (Animals · Things · Buzzboard) moves between all thr
   ("What is…?"), **Esc** goes back to the board.
 - **Scoring:** each team's − and + take away or give the value of the last
   square opened. The host decides who got it.
+- **Keyboard:** every team/player has a number (1–9, then 0 for the 10th) shown on
+  their score card (and as #N on their phone in competitive mode). Press the number
+  to give them the last square's points, Shift+number to take them away. Arrow keys
+  show a selector on the board (hidden until you press one) and Enter opens that
+  square, so a whole game can be run from the keyboard: arrows, Enter, Space for the
+  answer, a number to score, Esc back to the board.
 - **Timer** (on by default, 10 s; 5–60 s on the title screen): counts down when a clue
   opens and buzzes at zero. Showing the answer stops it.
 - **Take turns picking** (on by default): the team whose turn it is to pick is

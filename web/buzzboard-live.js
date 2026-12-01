@@ -561,7 +561,10 @@
     const st = P.st, me = st && st.players.find(p => p.id === P.id);
     const head = el("div", "phead");
     head.append(el("span", "plogo", "BUZZBOARD"));
-    if (me) head.append(el("span", "pme", `${me.name} · ${me.score.toLocaleString()}`));
+    if (me) {
+      const n = st.players.indexOf(me);   // the same number the host presses on the big screen
+      head.append(el("span", "pme", `${n < 10 ? `#${(n + 1) % 10} ` : ""}${me.name} · ${me.score.toLocaleString()}`));
+    }
     root.append(head);
     const body = el("div", "pbody");
     root.append(body);

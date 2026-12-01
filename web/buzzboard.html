@@ -89,6 +89,8 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); ou
   font-variant-numeric: tabular-nums; display: flex; align-items: center; justify-content: center; transition: border-color .12s, transform .12s; }
 .cell:hover:not(:disabled) { border-color: var(--accent); color: var(--gold); transform: translateY(-2px); }
 .cell:disabled { background: #141921; border-color: #1d242f; color: transparent; cursor: default; }
+.cell.cursor { outline: 4px solid var(--gold); outline-offset: 2px; color: var(--gold); }
+.cell.cursor:disabled { outline-style: dashed; }
 .cell.last:disabled { border-color: var(--accent); border-style: dashed; }
 
 /* ---------- clue ---------- */
@@ -144,6 +146,13 @@ kbd { font: 700 .8rem var(--ui); border: 1px solid var(--line); border-bottom-wi
 .tnum { min-width: 3.2em; text-align: right; font-weight: 900; font-size: clamp(1.4rem, 3vw, 2.2rem); font-variant-numeric: tabular-nums; color: var(--gold); }
 .timer.low .tbar > div { background: var(--red); } .timer.low .tnum { color: var(--red); }
 .timer.over .tnum { color: var(--red); }
+.team { position: relative; }
+.team .tkey { position: absolute; top: 7px; left: 8px; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); color: var(--dim); font-size: .8rem; font-weight: 800; line-height: 20px; text-align: center; }
+.team.bump { animation: bump .45s ease-out; }
+.team.bump.down { animation-name: bumpdown; }
+@keyframes bump { from { box-shadow: 0 0 0 3px var(--green) inset; } }
+@keyframes bumpdown { from { box-shadow: 0 0 0 3px var(--red) inset; } }
+.worth .keyhint { margin-top: 4px; font-size: .62rem; letter-spacing: .03em; text-transform: none; font-weight: 600; text-align: center; }
 .team.picking { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold) inset; }
 .team .pick { font-size: .7rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); min-height: 1em; margin-bottom: -4px; }
 .topbar .picker { color: var(--gold); font-weight: 800; }
@@ -457,6 +466,7 @@ function renderTitle() {
 
 /* ------------------------------------------------------------------ game */
 async function startGame(keepScores) {
+  cursor = null;
   if (!keepScores) G.teams = Array.from({ length: G.teamCount }, (_, i) => ({ name: (G.names[i] || "").trim() || "Unnamed", score: 0 }));
   G.view = "board"; G.used = {}; G.lastValue = 0; G.lastKey = null; G.open = null; G.final = null; G.dd = null;
   if (!keepScores) G.picker = 0;
@@ -519,7 +529,9 @@ function renderBoard() {
     b.onclick = () => openClue(c, r);
     board.append(b);
   }));
+  board.addEventListener("pointerdown", () => { cursor = null; drawCursor(); });   // mouse users don't need the selector
   stage.append(board);
+  drawCursor();
   const left = squaresLeft();
   const hint = $("left");
   hint.textContent = "";
@@ -528,11 +540,32 @@ function renderBoard() {
     who.className = "picker"; who.textContent = `${G.teams[G.picker].name} picks · `;
     hint.append(who);
   }
-  if (left) hint.append(`${left} square${left === 1 ? "" : "s"} left · Space shows the answer · Esc goes back`);
+  if (left) hint.append(`${left} square${left === 1 ? "" : "s"} left · Arrows + Enter pick · Space shows the answer · Esc goes back`);
   $("finalbtn").hidden = false;
   renderTeams();
   if (!left) renderDone();
   save();
+}
+// Keyboard picking: the selector stays hidden until an arrow key is pressed; Enter opens that square.
+let cursor = null;   // {c, r} or null
+function drawCursor() {
+  document.querySelectorAll(".board .cell.cursor").forEach(b => b.classList.remove("cursor"));
+  if (!cursor || G.view !== "board") return;
+  const b = document.querySelectorAll(".board .cell")[cursor.r * G.board.length + cursor.c];
+  if (b) b.classList.add("cursor");
+}
+function moveCursor(dc, dr) {
+  const cols = G.board.length, rows = VALUES.length;
+  if (!cursor) {   // first press: show it on the first open square (or where the last one was played)
+    const [lc, lr] = (G.lastKey || "").split("-").map(Number);
+    cursor = G.lastKey ? { c: lc, r: lr } : { c: 0, r: 0 };
+    if (G.used[`${cursor.c}-${cursor.r}`]) {
+      for (let k = 0; k < cols * rows; k++) { const c = k % cols, r = Math.floor(k / cols); if (!G.used[`${c}-${r}`]) { cursor = { c, r }; break; } }
+    }
+  } else {
+    cursor = { c: Math.max(0, Math.min(cols - 1, cursor.c + dc)), r: Math.max(0, Math.min(rows - 1, cursor.r + dr)) };
+  }
+  drawCursor();
 }
 const isDouble = key => (G.doubles || []).includes(key);
 const ddMax = i => Math.max(G.teams[i].score, 1000);
@@ -949,7 +982,7 @@ function renderDone() {
 function renderWorth() {
   const w = document.querySelector("#teambar .worth b");
   if (w) w.textContent = G.lastValue ? G.lastValue.toLocaleString() : (G.open && G.open.dd ? "0" : "—");
-  const lab = document.querySelector("#teambar .worth span:last-child");
+  const lab = document.querySelector("#teambar .worth .wlab");
   if (lab) lab.textContent = G.open && G.open.dd ? "Double Down bet" : "last square";
 }
 function renderTeams() {
@@ -957,7 +990,13 @@ function renderTeams() {
   bar.textContent = "";
   const worth = document.createElement("div");
   worth.className = "worth";
-  worth.innerHTML = `<span>+ / − gives</span><b></b><span>last square</span>`;
+  worth.innerHTML = `<span>+ / − gives</span><b></b><span class="wlab">last square</span>`;
+  const n = Math.min(G.teams.length, 10);
+  if (n) {
+    const hint = document.createElement("small"); hint.className = "keyhint";
+    hint.textContent = `Keys ${n === 1 ? "1" : `1–${n === 10 ? "0" : n}`} add · Shift takes away`;
+    worth.append(hint);
+  }
   bar.append(worth);
   renderWorth();
   G.teams.forEach((t, i) => {
@@ -967,6 +1006,7 @@ function renderTeams() {
     const tag = document.createElement("div");
     tag.className = "pick"; tag.textContent = picking ? "Picks next" : "";
     if (pickerOn()) card.append(tag);
+    if (i < 10) { const k = document.createElement("span"); k.className = "tkey"; k.textContent = (i + 1) % 10; k.title = `Press ${(i + 1) % 10} to add, Shift+${(i + 1) % 10} to take away`; card.append(k); }
     const name = document.createElement("input");
     name.className = "teamname"; name.value = t.name; name.maxLength = 20; name.id = `teamname-${i}`;
     name.setAttribute("aria-label", `Team ${i + 1} name`);
@@ -982,13 +1022,28 @@ function renderTeams() {
     const paint = () => { num.textContent = t.score.toLocaleString(); num.classList.toggle("neg", t.score < 0); };
     minus.setAttribute("aria-label", `Take the last square's points from team ${i + 1}`);
     plus.setAttribute("aria-label", `Give the last square's points to team ${i + 1}`);
-    minus.onclick = () => { t.score -= G.lastValue; paint(); save(); };
-    plus.onclick = () => { t.score += G.lastValue; paint(); save(); };
+    minus.onclick = () => addScore(i, -1);
+    plus.onclick = () => addScore(i, 1);
     paint();
     row.append(minus, num, plus);
     card.append(name, row);
     bar.append(card);
   });
+}
+
+// + / − buttons and the number keys: give or take the last square's value
+function addScore(i, sign) {
+  const t = G.teams[i];
+  if (!t) return;
+  t.score += sign * G.lastValue;
+  const card = document.querySelectorAll("#teambar .team")[i];
+  if (card) {
+    const num = card.querySelector(".scorenum");
+    num.textContent = t.score.toLocaleString(); num.classList.toggle("neg", t.score < 0);
+    card.classList.remove("bump", "down"); void card.offsetWidth;
+    card.classList.add("bump"); if (sign < 0) card.classList.add("down");
+  }
+  save();
 }
 
 /* ------------------------------------------------------------------ wiring */
@@ -1012,6 +1067,23 @@ $("fullscreen").onclick = () => {
 document.addEventListener("keydown", e => {
   if (e.target.matches?.("input, textarea")) return;
   if (G.view === "final" && (e.code === "Space" || e.key === " ")) { e.preventDefault(); toggleFinalAnswer(); return; }
+  if (G.view === "board" && G.board) {
+    const arrows = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+    if (arrows[e.key]) { e.preventDefault(); moveCursor(...arrows[e.key]); return; }
+    if (cursor && e.key === "Enter") {
+      e.preventDefault();
+      const b = document.querySelectorAll(".board .cell")[cursor.r * G.board.length + cursor.c];
+      if (b && !b.disabled) b.click();
+      return;
+    }
+  }
+  // 1–9 and 0 give player 1–10 the last square's points; Shift takes them away (e.code, since Shift+1 types "!")
+  const dk = /^(?:Digit|Numpad)([0-9])$/.exec(e.code || "");
+  if (dk && !e.ctrlKey && !e.metaKey && !e.altKey && (G.view === "board" || G.view === "clue")) {
+    const i = (+dk[1] + 9) % 10;
+    if (G.teams[i] && G.lastValue) { e.preventDefault(); addScore(i, e.shiftKey ? -1 : 1); }
+    return;
+  }
   if (G.view !== "clue") return;
   if (isLive() && /^[rw]$/i.test(e.key)) { e.preventDefault(); window.LIVE.judge(e.key.toLowerCase() === "r"); return; }
   if (e.code === "Space" || e.key === " ") { e.preventDefault(); toggleAnswer(); }
