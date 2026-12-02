@@ -90,7 +90,7 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); ou
 .cell:hover:not(:disabled) { border-color: var(--accent); color: var(--gold); transform: translateY(-2px); }
 .cell:disabled { background: #141921; border-color: #1d242f; color: transparent; cursor: default; }
 .cell.cursor { outline: 4px solid var(--gold); outline-offset: 2px; color: var(--gold); }
-.cell.cursor:disabled { outline-style: dashed; }
+.cell.cursor:disabled { outline-style: dashed; color: transparent; }   /* played squares stay blank */
 .cell.last:disabled { border-color: var(--accent); border-style: dashed; }
 
 /* ---------- clue ---------- */
@@ -1070,6 +1070,7 @@ document.addEventListener("keydown", e => {
   if (G.view === "board" && G.board) {
     const arrows = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
     if (arrows[e.key]) { e.preventDefault(); moveCursor(...arrows[e.key]); return; }
+    if (cursor && e.key === "Escape") { e.preventDefault(); cursor = null; drawCursor(); return; }
     if (cursor && e.key === "Enter") {
       e.preventDefault();
       const b = document.querySelectorAll(".board .cell")[cursor.r * G.board.length + cursor.c];

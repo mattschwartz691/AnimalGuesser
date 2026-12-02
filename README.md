@@ -29,7 +29,7 @@ switcher at the top right (Animals · Things · Buzzboard) moves between all thr
 - **Keyboard:** every team/player has a number (1–9, then 0 for the 10th) shown on
   their score card (and as #N on their phone in competitive mode). Press the number
   to give them the last square's points, Shift+number to take them away. Arrow keys
-  show a selector on the board (hidden until you press one) and Enter opens that
+  show a selector on the board (hidden until you press one, Esc hides it) and Enter opens that
   square, so a whole game can be run from the keyboard: arrows, Enter, Space for the
   answer, a number to score, Esc back to the board.
 - **Timer** (on by default, 10 s; 5–60 s on the title screen): counts down when a clue
