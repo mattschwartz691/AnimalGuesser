@@ -190,13 +190,6 @@
    "perTier": 10
   },
   {
-   "slug": "hockey",
-   "name": "Hockey",
-   "group": "Sports",
-   "count": 68,
-   "perTier": 10
-  },
-  {
    "slug": "lacrosse",
    "name": "Lacrosse",
    "group": "Sports",
