@@ -62,8 +62,11 @@ then the board, each clue, who buzzed in, and ✓/✗ marks.
 - **Phones** join with the code (or by scanning the QR). The player whose turn it
   is picks a square on a mini board on their phone; when the clue comes up every
   phone turns into a big **BUZZ** button.
-- **No timer:** competitive mode has no clock (the Timer option is hidden).
-  Buzzers stay open until someone buzzes in or the host shows the answer.
+- **Reading time:** when a question comes up, everyone gets 10 seconds to read it
+  (a countdown on the big screen and on every phone) before the buzzers open.
+  Double Downs skip it. A slow picture restarts it once the picture appears.
+- **No timer after that:** buzzers stay open until someone buzzes in or the host
+  shows the answer (the Timer option is hidden in competitive mode).
 - **Buzzing:** each phone times its own reaction from the moment it saw the
   buzzers open, and the master waits 0.3 s after the first buzz arrives and
   takes the fastest reaction, so a slow connection doesn't cost anyone the buzz.

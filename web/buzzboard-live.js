@@ -5,7 +5,7 @@
 (function () {
   const BROKERS = ["wss://broker.emqx.io:8084/mqtt", "wss://broker.hivemq.com:8884/mqtt"];
   const TOPIC_ROOT = "buzzboard-q8w3/v1/";
-  const VERSION = "2026-12-01a";
+  const VERSION = "2026-12-03a";
   // ~300 common, family-friendly English words (no names, nothing rude or scary)
   const CODE_WORDS = [
     "ABLE", "ACRE", "AIRY", "ALOE", "APEX", "ARCH", "AXLE", "BAKE", "BALL", "BAND", "BARK", "BARN", "BATH", "BEAD", "BEAK", "BEAM", "BEAN", "BEAR", "BELL", "BELT",
@@ -26,6 +26,7 @@
     "TOYS", "TRAM", "TRAY", "TREE", "TRIO", "TUBA", "TUBE", "TUNA", "TUNE", "TWIG", "TWIN", "VASE", "VEST", "VINE", "WAND", "WASP", "WAVE", "WHEY", "WICK", "WIND",
     "WING", "WISH", "WOLF", "WOOD", "WOOL", "WORM", "YAKS", "YARD", "YARN", "YAWN", "YELP", "YETI", "YOGA", "YOLK", "YOYO", "ZANY", "ZEST", "ZINC", "ZONE", "ZOOM",
   ];
+  const READ_SECS = 10;         // after a question appears, everyone gets this long to read it before the buzzers open
   const ANSWER_SECS = 5;        // after buzzing in, this long to start answering
   const GATHER_MS = 300;        // after the first buzz arrives, wait this long for faster reactions on slower connections
   const ONLINE_MS = 15000;
@@ -315,7 +316,7 @@
     const now = Date.now(), dd = G.open.dd;
     G.live.seq = (G.live.seq || 0) + 1;
     G.live.q = {
-      seq: G.live.seq, state: dd ? "answering" : "open",
+      seq: G.live.seq, state: dd ? "answering" : "reading", readUntil: dd ? 0 : now + READ_SECS * 1000,
       deadline: 0,                     // no clock in competitive mode (the family asked, 2026-12-01)
       remaining: 0, locked: [], answering: dd ? dd.team : null,
       answerDeadline: 0,
@@ -328,6 +329,7 @@
     tick = setInterval(() => {
       const q = Q();
       if (!q || G.view !== "clue") { clearInterval(tick); return; }
+      if (q.state === "reading" && Date.now() >= q.readUntil) { q.state = "open"; renderClue(); return; }   // renderClue saves, which tells the phones
       if (q.state === "open" && q.deadline && Date.now() >= q.deadline) {
         q.state = "done"; G.open.shown = true; G.open.stopped = true; beep();
         renderClue(); return;
@@ -386,6 +388,13 @@
     if (q.state === "answering") { if (G.open.shown) q.revealed = true; return; }
     q.state = "done"; q.answering = null;
   }
+  // a slow picture (or a swapped-in question) restarts the reading time, so it starts when the question is on screen
+  function restartReading() {
+    const q = Q();
+    if (!q || q.state !== "reading") return;
+    q.readUntil = Date.now() + READ_SECS * 1000;
+    drawClock(); sync();
+  }
   function clueClosed() { if (G.live) G.live.q = null; clearInterval(tick); clearTimeout(gatherTimer); gatherTimer = 0; }
 
   function renderPanel(box) {
@@ -396,7 +405,11 @@
     const status = el("div", "livestatus"); status.id = "livestatus";
     const clock = el("div", "timer"); clock.id = "liveclock";
     clock.innerHTML = `<div class="tbar"><div></div></div><span class="tnum"></span>`;
-    if (q.state === "open") {
+    if (q.state === "reading") {
+      status.append(el("span", "lsmuted", "Read the question · buzzers open in"));
+      box.append(status, clock); drawClock();
+      return;
+    } else if (q.state === "open") {
       status.append(el("span", "lsopen", q.locked.length ? "Buzzers open again" : "Buzzers open"));
       if (q.locked.length) status.append(el("span", "lsmuted", ` · out: ${q.locked.map(k => G.teams[k].name).join(", ")}`));
     } else if (q.state === "answering") {
@@ -426,10 +439,10 @@
   function drawClock() {
     const q = Q(), clock = $("liveclock");
     if (!q || !clock) return;
-    const answering = q.state === "answering";
-    const end = answering ? q.answerDeadline : q.deadline;
+    const answering = q.state === "answering", reading = q.state === "reading";
+    const end = reading ? q.readUntil : answering ? q.answerDeadline : q.deadline;
     if (!end) { clock.hidden = true; return; }
-    const total = answering ? (G.open.dd ? Math.max(clueSecs(openClueObj()), ANSWER_SECS) : ANSWER_SECS) : clueSecs(openClueObj());
+    const total = reading ? READ_SECS : answering ? (G.open.dd ? Math.max(clueSecs(openClueObj()), ANSWER_SECS) : ANSWER_SECS) : clueSecs(openClueObj());
     const left = Math.max(0, (end - Date.now()) / 1000);
     clock.querySelector(".tbar > div").style.transform = `scaleX(${Math.min(1, left / total)})`;
     clock.querySelector(".tnum").textContent = left > 0 ? Math.ceil(left) : "Time!";
@@ -451,6 +464,7 @@
       s.q = {
         seq: q.seq, state: q.state, value: G.open.dd ? G.open.dd.bet : VALUES[G.open.r], cat: G.board[G.open.c].name,
         left: q.state === "open" && q.deadline ? Math.max(0, q.deadline - now) : null,
+        rleft: q.state === "reading" ? Math.max(0, q.readUntil - now) : null,
         answering: q.answering != null && G.teams[q.answering] ? G.teams[q.answering].id : null,
         answeringName: q.answering != null ? name(q.answering) : "",
         aleft: q.state === "answering" && q.answerDeadline ? Math.max(0, q.answerDeadline - now) : null,
@@ -656,6 +670,12 @@
       big.disabled = true;
       big.textContent = q.dd.id === P.id ? "Your Double Down" : "Double Down";
       sub.textContent = q.dd.id === P.id ? (q.state === "answering" ? "Say your answer out loud!" : "") : `${q.answeringName || "They"} answer this one.`;
+    } else if (q.state === "reading") {
+      big.disabled = true; big.classList.add("wait");
+      sub.textContent = "Read the question. Buzzers open in a moment…";
+      const end = st.at + (q.rleft || 0);
+      const draw = () => { const s = Math.ceil(Math.max(0, (end - performance.now()) / 1000)); big.textContent = s > 0 ? String(s) : "Get ready…"; };
+      draw(); clearInterval(phoneTick); phoneTick = setInterval(draw, 200);
     } else if (q.state === "open" && !q.locked.includes(P.id)) {
       const pressed = P.pressed[q.seq];
       big.textContent = pressed ? "Buzzed!" : "BUZZ";
@@ -800,6 +820,8 @@
         const row = el("div", "hjudge");
         row.append(btn("✓ Right", () => hostUp({ t: "hj", right: true }), "pbtn hr"), btn("✗ Wrong", () => hostUp({ t: "hj", right: false }), "pbtn hw"));
         body.append(row);
+      } else if (q.state === "reading") {
+        body.append(el("p", "pmsg", "Reading time · buzzers open soon"));
       } else if (q.state === "open") {
         body.append(el("p", "pmsg", q.locked.length ? `Buzzers open again · out: ${q.locked.map(name).join(", ")}` : "Buzzers open…"));
       }
@@ -890,6 +912,7 @@
   .buzz { width: min(78vw, 320px); aspect-ratio: 1; max-width: 100%; border-radius: 50%; border: 0; font-size: clamp(1.6rem, 9vw, 2.6rem); font-weight: 900; background: var(--panel-2); color: var(--dim); touch-action: manipulation; user-select: none; -webkit-user-select: none; overflow-wrap: anywhere; padding: 10px; }
   .buzz.withq { width: min(56vw, 230px); }
   .pq { margin: 0; font-family: var(--clue); font-size: 1.2rem; line-height: 1.3; text-wrap: pretty; }
+  .buzz.wait { color: var(--gold); font-size: clamp(2.4rem, 14vw, 4rem); }
   .buzz.live { background: var(--red); color: #fff; box-shadow: 0 10px 0 #a3241c; }
   .buzz.live:active { transform: translateY(6px); box-shadow: 0 4px 0 #a3241c; }
   .buzz.me { background: var(--gold); color: #06101f; }
@@ -918,7 +941,7 @@
   window.LIVE = {
     available: () => !!window.mqtt,
     hosting, openRoom, resume, closeRoom, renderLobby, sync,
-    clueOpened, clueClosed, renderPanel, judge, answerShown,
+    clueOpened, clueClosed, renderPanel, judge, answerShown, restartReading,
     phoneEntry, hostEntry,
     isTaken: (code, cb) => (client ? isTaken(code, cb) : cb(false)),   // used by the tests
   };

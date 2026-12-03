@@ -658,6 +658,7 @@ async function replaceMediaClue(c, r, id) {
   markSeen(col.slug, fresh.id);
   G.open.swapped = true;
   if (G.open.deadline && !G.open.stopped) G.open.deadline = Date.now() + clueSecs(fresh) * 1000;
+  if (isLive()) window.LIVE.restartReading();
   renderClue();
 }
 function renderClue() {
@@ -699,6 +700,7 @@ function renderClue() {
         q.classList.remove("waiting");
         // a slow picture shouldn't eat the clock: on one screen the countdown starts when it appears
         if (o === G.open && o.deadline && !o.stopped && !o.shown && Date.now() - opened > 500) { o.deadline = Date.now() + clueSecs(clue) * 1000; runTimer(o, clueSecs(clue)); }
+        if (o === G.open && isLive() && Date.now() - opened > 500) window.LIVE.restartReading();   // competitive: the reading time too
       },
       fail: () => { q.classList.remove("waiting"); if (o === G.open && !o.shown) replaceMediaClue(G.open.c, G.open.r, clue.id); },
     }));
