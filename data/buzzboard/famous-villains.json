@@ -1,0 +1,570 @@
+{
+ "category": "Famous Villains",
+ "slug": "famous-villains",
+ "group": "Entertainment",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "famous-villains-01",
+   "q": "In The Empire Strikes Back, this black-helmeted Sith Lord with raspy breathing tells Luke, \"No, I am your father.\"",
+   "a": "Who is Darth Vader?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-02",
+   "q": "Simba's jealous uncle, this dark-maned lion sings \"Be Prepared\" and plots to rule Pride Rock in The Lion King.",
+   "a": "Who is Scar?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-03",
+   "q": "Before he adopted Margo, Edith and Agnes, this bald supervillain with an army of yellow Minions plotted to steal the Moon.",
+   "a": "Who is Gru?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-04",
+   "q": "In The Wizard of Oz, this green-skinned villain melts away when Dorothy splashes her with a bucket of water.",
+   "a": "Who is the Wicked Witch of the West?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-05",
+   "q": "This fairy-tale villain huffs and puffs to blow down houses of straw and sticks, but not the one made of bricks.",
+   "a": "Who is the Big Bad Wolf?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-06",
+   "q": "On SpongeBob SquarePants, this tiny one-eyed owner of the Chum Bucket keeps trying to steal the Krabby Patty secret formula.",
+   "a": "Who is Plankton?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-07",
+   "q": "In Aladdin, this power-hungry royal vizier has a wisecracking parrot sidekick named Iago.",
+   "a": "Who is Jafar?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-08",
+   "q": "In Beauty and the Beast, this vain, muscle-bound hunter wants to marry Belle and leads a mob against the Beast.",
+   "a": "Who is Gaston?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-09",
+   "q": "Sonic the Hedgehog's egg-shaped, mustached archenemy, this mad scientist turns animals into robots.",
+   "a": "Who is Dr. Eggman (Dr. Robotnik)?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-10",
+   "q": "In Snow White, this vain villain asks her magic mirror who is the fairest one of all, then disguises herself to deliver a poisoned apple.",
+   "a": "Who is the Evil Queen?",
+   "tier": 1
+  },
+  {
+   "id": "famous-villains-11",
+   "q": "In Shrek, this very short ruler of Duloc, voiced by John Lithgow, banishes fairy-tale creatures to an ogre's swamp.",
+   "a": "Who is Lord Farquaad?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-12",
+   "q": "In Tangled, this villain locks Rapunzel in a tower and uses her magic hair to stay young.",
+   "a": "Who is Mother Gothel?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-13",
+   "q": "This prince of the Southern Isles fools Anna into an engagement in Frozen before revealing he only wants Arendelle's throne.",
+   "a": "Who is Hans?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-14",
+   "q": "In Toy Story 3, this pink, strawberry-scented teddy bear rules Sunnyside Daycare like a prison warden.",
+   "a": "Who is Lotso?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-15",
+   "q": "Buzz Lightyear's archenemy, this evil space tyrant parodies Star Wars in Toy Story 2 by telling Buzz, \"I am your father.\"",
+   "a": "Who is Emperor Zurg?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-16",
+   "q": "In The Hunger Games, this ruler of Panem, played by Donald Sutherland, is famous for the white roses he wears.",
+   "a": "Who is President Snow?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-17",
+   "q": "In C. S. Lewis's first Narnia novel, this icy queen makes it always winter and never Christmas, and tempts Edmund with Turkish Delight.",
+   "a": "Who is the White Witch (Jadis)?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-18",
+   "q": "In Roald Dahl's Matilda, this tyrant headmistress of Crunchem Hall hurls a girl by her pigtails like a hammer throw.",
+   "a": "Who is Miss Trunchbull?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-19",
+   "q": "In Alice's Adventures in Wonderland, this hot-tempered ruler is forever shouting \"Off with his head!\"",
+   "a": "Who is the Queen of Hearts?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-20",
+   "q": "This bumbling wizard and his cat Azrael spend their days trying to catch the little blue Smurfs.",
+   "a": "Who is Gargamel?",
+   "tier": 2
+  },
+  {
+   "id": "famous-villains-21",
+   "q": "In The Lord of the Rings, this Dark Lord forged the One Ring and watches Middle-earth as a great flaming Eye.",
+   "a": "Who is Sauron?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-22",
+   "q": "Benedict Cumberbatch gave voice and motion capture to this gold-hoarding dragon of the Lonely Mountain in The Hobbit films.",
+   "a": "Who is Smaug?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-23",
+   "q": "Played on film by Helena Bonham Carter, this wild-haired Death Eater is Sirius Black's cousin and one of Voldemort's most loyal followers.",
+   "a": "Who is Bellatrix Lestrange?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-24",
+   "q": "Born Erik Lehnsherr, this X-Men villain can control metal with his mind and has been played by Ian McKellen and Michael Fassbender.",
+   "a": "Who is Magneto?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-25",
+   "q": "Oroku Saki is the real name of this armored leader of the Foot Clan, arch-foe of the Teenage Mutant Ninja Turtles.",
+   "a": "Who is the Shredder?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-26",
+   "q": "A chimp who once worked as Professor Utonium's lab assistant, this big-brained villain constantly attacks Townsville.",
+   "a": "Who is Mojo Jojo?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-27",
+   "q": "In A Series of Unfortunate Events, this greedy, one-eyebrowed actor schemes to steal the Baudelaire orphans' fortune.",
+   "a": "Who is Count Olaf?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-28",
+   "q": "In The Emperor's New Groove, this bony royal adviser's plan to poison Kuzco backfires when he is turned into a llama instead.",
+   "a": "Who is Yzma?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-29",
+   "q": "Rejected as Mr. Incredible's sidekick \"Incrediboy,\" Buddy Pine grows up to become this gadget-loving villain.",
+   "a": "Who is Syndrome?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-30",
+   "q": "In Rudyard Kipling's The Jungle Book, this Bengal tiger is determined to hunt down the man-cub Mowgli.",
+   "a": "Who is Shere Khan?",
+   "tier": 3
+  },
+  {
+   "id": "famous-villains-31",
+   "q": "Sherlock Holmes called him \"the Napoleon of crime\"; the two struggled at the Reichenbach Falls in \"The Final Problem\" (1893).",
+   "a": "Who is Professor Moriarty?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-32",
+   "q": "Voiced by Steve Buscemi, this purple, color-changing lizard monster is Sulley's sneaky rival on the Monsters, Inc. scare floor.",
+   "a": "Who is Randall Boggs?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-33",
+   "q": "With a blue body and a bare skull for a face, this He-Man villain longs to conquer Castle Grayskull.",
+   "a": "Who is Skeletor?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-34",
+   "q": "In Back to the Future Part II, this Hill Valley bully gets rich after his older self brings him a sports almanac from 2015.",
+   "a": "Who is Biff Tannen?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-35",
+   "q": "Played by Hugo Weaving, this sunglasses-wearing program in The Matrix hunts Neo and can copy himself into others.",
+   "a": "Who is Agent Smith?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-36",
+   "q": "In Disney's The Hunchback of Notre Dame, this harsh Minister of Justice raises Quasimodo in the bell tower and sings \"Hellfire.\"",
+   "a": "Who is Claude Frollo (Judge Frollo)?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-37",
+   "q": "Calling himself the \"Shadow Man,\" this New Orleans witch doctor turns Prince Naveen into a frog in The Princess and the Frog.",
+   "a": "Who is Dr. Facilier?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-38",
+   "q": "This crowned crocodile leads the Kremlings and steals Donkey Kong's banana hoard in Donkey Kong Country.",
+   "a": "Who is King K. Rool?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-39",
+   "q": "Running tests at Aperture Science, this sarcastic artificial intelligence in Portal keeps promising the player cake.",
+   "a": "Who is GLaDOS?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-40",
+   "q": "In Kung Fu Panda, this snow leopard, once Master Shifu's adopted son, breaks out of prison to claim the Dragon Scroll.",
+   "a": "Who is Tai Lung?",
+   "tier": 4
+  },
+  {
+   "id": "famous-villains-41",
+   "q": "Debuting in a 1925 Alice Comedies short, this hulking bully (later drawn as a cat) is the oldest continuing Disney character, older than Mickey himself.",
+   "a": "Who is Pete?",
+   "tier": 5
+  },
+  {
+   "id": "famous-villains-42",
+   "q": "In Russian folktales, this sorcerer's death is hidden in a needle, inside an egg, inside a duck, inside a hare, inside a chest.",
+   "a": "Who is Koschei the Deathless?",
+   "tier": 5
+  },
+  {
+   "id": "famous-villains-43",
+   "q": "In Fantasia's \"Night on Bald Mountain\" segment, this giant winged demon rises from the mountaintop on Walpurgis Night.",
+   "a": "Who is Chernabog?",
+   "tier": 5
+  },
+  {
+   "id": "famous-villains-44",
+   "q": "Final Fantasy VII's silver-haired villain, this former SOLDIER hero wields an extra-long sword called the Masamune.",
+   "a": "Who is Sephiroth?",
+   "tier": 5
+  },
+  {
+   "id": "famous-villains-45",
+   "q": "Voiced by Gary Oldman, this white peacock builds an arsenal of cannons to conquer China in Kung Fu Panda 2.",
+   "a": "Who is Lord Shen?",
+   "tier": 5
+  },
+  {
+   "id": "famous-villains-46",
+   "q": "In Dickens's David Copperfield, this scheming, fawning clerk takes control of Mr. Wickfield's business by fraud.",
+   "a": "Who is Uriah Heep?",
+   "tier": 5
+  },
+  {
+   "id": "famous-villains-47",
+   "q": "In The Three Musketeers, this scheming churchman and chief minister of France sends the spy Milady de Winter against the heroes.",
+   "a": "Who is Cardinal Richelieu?",
+   "tier": 5
+  },
+  {
+   "id": "famous-villains-48",
+   "q": "In Disney's 1950 Cinderella, this is the name of the cold stepmother of Anastasia and Drizella.",
+   "a": "Who is Lady Tremaine?",
+   "tier": 5
+  },
+  {
+   "id": "famous-villains-49",
+   "q": "Voiced by Vincent Price, this villain of The Great Mouse Detective is really a rat but hates anyone saying so.",
+   "a": "Who is Professor Ratigan?",
+   "tier": 5
+  },
+  {
+   "id": "famous-villains-50",
+   "q": "Once Dr. Light's university colleague, this jealous scientist reprograms Light's robots and is Mega Man's recurring foe.",
+   "a": "Who is Dr. Wily?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "famous-villains-m01",
+   "tier": 1,
+   "q": "Name this Star Wars Sith Lord, shown here as a costume on display",
+   "a": "Who is Darth Vader?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/SWC_6_-_Darth_Vader_Costume_%287865106344%29.jpg/960px-SWC_6_-_Darth_Vader_Costume_%287865106344%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SWC_6_-_Darth_Vader_Costume_(7865106344).jpg",
+    "credit": "Sam Howzit",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "famous-villains-m02",
+   "tier": 1,
+   "q": "This cosplayer has captured a plush hedgehog. Name the mustached video-game villain he is dressed as",
+   "a": "Who is Dr. Eggman (Dr. Robotnik)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/WonderCon_2017_-_Eggman.jpg/960px-WonderCon_2017_-_Eggman.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:WonderCon_2017_-_Eggman.jpg",
+    "credit": "William Tung",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "famous-villains-m03",
+   "tier": 1,
+   "q": "Name the Little Mermaid sea witch this cosplayer is dressed as, complete with tentacles and two eels",
+   "a": "Who is Ursula?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Ursula_Cosplay_at_Anime_Central_2014.jpg/960px-Ursula_Cosplay_at_Anime_Central_2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ursula_Cosplay_at_Anime_Central_2014.jpg",
+    "credit": "tr.robinson",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "famous-villains-m04",
+   "tier": 1,
+   "q": "Name this green, furry Dr. Seuss character, played here by a costumed actor",
+   "a": "Who is the Grinch?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/The_Yorkshire_Grinch_played_and_created_by_actor_Ryan_Swain.jpg/960px-The_Yorkshire_Grinch_played_and_created_by_actor_Ryan_Swain.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Yorkshire_Grinch_played_and_created_by_actor_Ryan_Swain.jpg",
+    "credit": "Loki841990",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "famous-villains-m05",
+   "tier": 2,
+   "q": "Name this villain in W. W. Denslow's original 1900 illustration for L. Frank Baum's Oz book",
+   "a": "Who is the Wicked Witch of the West?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Wicked_Witch_of_the_West.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Wicked_Witch_of_the_West.png",
+    "credit": "William Wallace Denslow",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "famous-villains-m06",
+   "tier": 2,
+   "q": "In John Tenniel's illustration, Alice faces which furious ruler of a deck of cards?",
+   "a": "Who is the Queen of Hearts?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Alice_par_John_Tenniel_29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Alice_par_John_Tenniel_29.png",
+    "credit": "John Tenniel",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "famous-villains-m07",
+   "tier": 2,
+   "q": "Name the horned Sleeping Beauty villain this cosplayer is dressed as",
+   "a": "Who is Maleficent?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/2014_Dragon_Con_Cosplay_-_Maleficent_%2814937265379%29.jpg/960px-2014_Dragon_Con_Cosplay_-_Maleficent_%2814937265379%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2014_Dragon_Con_Cosplay_-_Maleficent_(14937265379).jpg",
+    "credit": "Amy from United States",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "famous-villains-m08",
+   "tier": 2,
+   "q": "Name the Beauty and the Beast villain this cosplayer is playing",
+   "a": "Who is Gaston?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/D23_Expo_2013_-_Gaston_%289490889645%29.jpg/960px-D23_Expo_2013_-_Gaston_%289490889645%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:D23_Expo_2013_-_Gaston_(9490889645).jpg",
+    "credit": "Mooshuu from San Diego",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "famous-villains-m09",
+   "tier": 2,
+   "q": "Name the Aladdin villain this cosplayer is dressed as, in a tall turban with a red jewel",
+   "a": "Who is Jafar?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Japan_Expo_2024_-_Cosplay_of_Jafar.jpg/960px-Japan_Expo_2024_-_Cosplay_of_Jafar.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japan_Expo_2024_-_Cosplay_of_Jafar.jpg",
+    "credit": "Miguel Discart / Kiri Karma",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "famous-villains-m10",
+   "tier": 3,
+   "q": "In this 1860s Gustave Doré engraving, which villain is hiding in grandmother's bed?",
+   "a": "Who is the Big Bad Wolf (the wolf)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/GustaveDore_She_was_astonished_to_see_how_her_grandmother_looked.jpg/960px-GustaveDore_She_was_astonished_to_see_how_her_grandmother_looked.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GustaveDore_She_was_astonished_to_see_how_her_grandmother_looked.jpg",
+    "credit": "Gustave Doré",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "famous-villains-m11",
+   "tier": 3,
+   "q": "Name the bladed, helmeted Teenage Mutant Ninja Turtles villain this cosplayer is dressed as",
+   "a": "Who is the Shredder?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Shredder_C2E2_2016_%2825670012540%29.jpg/960px-Shredder_C2E2_2016_%2825670012540%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shredder_C2E2_2016_(25670012540).jpg",
+    "credit": "Chris Favero from USA",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "famous-villains-m12",
+   "tier": 3,
+   "q": "Name the helmeted X-Men villain, master of magnetism, that this cosplayer is playing",
+   "a": "Who is Magneto?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Cosplay_of_Magneto_at_WonderCon_2012.jpg/960px-Cosplay_of_Magneto_at_WonderCon_2012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Magneto_at_WonderCon_2012.jpg",
+    "credit": "Pat Loika",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "famous-villains-m13",
+   "tier": 3,
+   "q": "In this 1911 illustration from Peter and Wendy, Peter fights which pirate villain with an iron claw for a hand?",
+   "a": "Who is Captain Hook?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Peter_and_Wendy%3B_Margaret_Ogilvy_%281912%29_%2814784017205%29.jpg/960px-Peter_and_Wendy%3B_Margaret_Ogilvy_%281912%29_%2814784017205%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Peter_and_Wendy;_Margaret_Ogilvy_(1912)_(14784017205).jpg",
+    "credit": "Francis Donkin Bedford (1864–1954)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "famous-villains-m14",
+   "tier": 3,
+   "q": "This old fairy-tale illustration shows which villain admiring herself in her magic mirror?",
+   "a": "Who is the Evil Queen (Snow White's stepmother)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Snow_White_Mirror_1.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Snow_White_Mirror_1.png",
+    "credit": "unknown",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "famous-villains-m15",
+   "tier": 4,
+   "q": "Name this skull-faced Masters of the Universe villain, shown here as a cosplay",
+   "a": "Who is Skeletor?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Cosplay_of_Skeletor_at_Tampa_Bay_ComicCon_2015.jpg/960px-Cosplay_of_Skeletor_at_Tampa_Bay_ComicCon_2015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_Skeletor_at_Tampa_Bay_ComicCon_2015.jpg",
+    "credit": "Michel Curi",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "famous-villains-m16",
+   "tier": 4,
+   "q": "Sidney Paget's 1893 illustration shows Sherlock Holmes grappling with which archenemy above a waterfall?",
+   "a": "Who is Professor Moriarty?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Sherlock_Holmes_and_Professor_Moriarty_at_the_Reichenbach_Falls_-_Sidney_Paget.jpg/960px-Sherlock_Holmes_and_Professor_Moriarty_at_the_Reichenbach_Falls_-_Sidney_Paget.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sherlock_Holmes_and_Professor_Moriarty_at_the_Reichenbach_Falls_-_Sidney_Paget.jpg",
+    "credit": "Sidney Paget",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "famous-villains-m17",
+   "tier": 4,
+   "q": "Name the tiger in this 1890s illustration for Rudyard Kipling's The Jungle Book",
+   "a": "Who is Shere Khan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Shere_Khan_illustration.jpg/960px-Shere_Khan_illustration.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shere_Khan_illustration.jpg",
+    "credit": "W.H. Drake",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "famous-villains-m18",
+   "tier": 4,
+   "q": "In Gustave Doré's illustration, which bearded fairy-tale villain hands his wife the keys and forbids her one room?",
+   "a": "Who is Bluebeard?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Barbebleue1.jpg/960px-Barbebleue1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Barbebleue1.jpg",
+    "credit": "Gustave Doré",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "famous-villains-m19",
+   "tier": 5,
+   "q": "Ivan Bilibin's 1901 painting shows which immortal sorcerer of Russian folktales riding through the forest?",
+   "a": "Who is Koschei the Deathless?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Ivan_Bilibin_Koshchey.jpg/960px-Ivan_Bilibin_Koshchey.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivan_Bilibin_Koshchey.jpg",
+    "credit": "Ivan Bilibin",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "famous-villains-m20",
+   "tier": 5,
+   "q": "This real French statesman, painted three times on one canvas, became the villain of The Three Musketeers. Who is he?",
+   "a": "Who is Cardinal Richelieu?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Philippe_de_Champaigne_-_Triple_Portrait_of_Richelieu_-_WGA4724.jpg/960px-Philippe_de_Champaigne_-_Triple_Portrait_of_Richelieu_-_WGA4724.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_-_Triple_Portrait_of_Richelieu_-_WGA4724.jpg",
+    "credit": "Philippe de Champaigne and workshop",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

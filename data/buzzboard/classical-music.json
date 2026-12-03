@@ -1,0 +1,596 @@
+{
+ "category": "Classical Music & Composers",
+ "slug": "classical-music",
+ "group": "Arts & Language",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "classical-music-01",
+   "q": "Despite severe hearing loss, this German composer born in Bonn wrote nine symphonies, the last ending with the \"Ode to Joy\"",
+   "a": "Who is Ludwig van Beethoven (Beethoven)?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-02",
+   "q": "Born in Salzburg in 1756, this child prodigy was composing by age 5 and later wrote The Magic Flute",
+   "a": "Who is Wolfgang Amadeus Mozart (Mozart)?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-03",
+   "q": "This Baroque German composer of the Brandenburg Concertos had 20 children, four of whom became composers too",
+   "a": "Who is Johann Sebastian Bach (Bach)?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-04",
+   "q": "Tchaikovsky's 1892 Christmas Eve ballet in which a toy soldier doll battles the Mouse King",
+   "a": "What is The Nutcracker?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-05",
+   "q": "This person stands on a podium in front of an orchestra, keeping the beat and shaping the music with a baton",
+   "a": "Who is the conductor?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-06",
+   "q": "A large, usually four-movement work for full orchestra; Beethoven wrote nine and Haydn wrote over 100",
+   "a": "What is a symphony?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-07",
+   "q": "A stage drama in which the whole story is sung, like Carmen, La bohème or The Magic Flute",
+   "a": "What is an opera?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-08",
+   "q": "Violins, violas, cellos and double basses together make up this largest group of the orchestra",
+   "a": "What are the strings (string section)?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-09",
+   "q": "Nicknamed \"The Red Priest\" for his hair, this Venetian composer wrote the violin concertos The Four Seasons",
+   "a": "Who is Antonio Vivaldi (Vivaldi)?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-10",
+   "q": "A big ensemble of strings, woodwinds, brass and percussion, often with dozens of players, led by a conductor",
+   "a": "What is an orchestra (symphony orchestra)?",
+   "tier": 1
+  },
+  {
+   "id": "classical-music-11",
+   "q": "This Russian composer wrote the ballets Swan Lake and The Sleeping Beauty, plus the cannon-firing 1812 Overture",
+   "a": "Who is Pyotr Ilyich Tchaikovsky (Tchaikovsky)?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-12",
+   "q": "This Polish-born piano composer wrote nocturnes, mazurkas and polonaises, and died in Paris at age 39",
+   "a": "Who is Frédéric Chopin (Chopin)?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-13",
+   "q": "German-born composer who settled in London and finished his oratorio Messiah, with its Hallelujah chorus, in 24 days",
+   "a": "Who is George Frideric Handel (Handel)?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-14",
+   "q": "Beethoven's short A-minor piano piece, a favorite of beginning piano students; nobody knows for sure who the woman in its title was",
+   "a": "What is \"Für Elise\"?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-15",
+   "q": "This Italian musical term means getting gradually louder, written as a long opening wedge sign",
+   "a": "What is crescendo?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-16",
+   "q": "Italian for \"cheerful,\" this tempo marking tells musicians to play fast and bright",
+   "a": "What is allegro?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-17",
+   "q": "Flutes, oboes, clarinets and bassoons make up this orchestra section",
+   "a": "What are the woodwinds?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-18",
+   "q": "Mozart, Haydn and Beethoven all lived and worked in this Austrian capital, a great center of classical music",
+   "a": "What is Vienna?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-19",
+   "q": "Born in Paris to Chinese parents, this American cellist began playing at 4 and has won 20 Grammy Awards",
+   "a": "Who is Yo-Yo Ma?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-20",
+   "q": "This 1940 Disney film set classical pieces to animation, including Mickey Mouse in \"The Sorcerer's Apprentice\"",
+   "a": "What is Fantasia?",
+   "tier": 2
+  },
+  {
+   "id": "classical-music-21",
+   "q": "Sometimes called the first Impressionist composer, this Frenchman wrote the dreamy piano piece \"Clair de lune\"",
+   "a": "Who is Claude Debussy (Debussy)?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-22",
+   "q": "This English composer's suite The Planets opens with \"Mars, the Bringer of War\" and has no movement for Earth",
+   "a": "Who is Gustav Holst (Holst)?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-23",
+   "q": "This Norwegian composer wrote \"In the Hall of the Mountain King\" for Ibsen's play Peer Gynt",
+   "a": "Who is Edvard Grieg (Grieg)?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-24",
+   "q": "This French composer wrote The Carnival of the Animals, including \"The Swan,\" but banned its publication during his lifetime",
+   "a": "Who is Camille Saint-Saëns (Saint-Saëns)?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-25",
+   "q": "In this 1936 Prokofiev \"symphonic tale for children,\" each character, like a bird, duck and cat, gets its own instrument",
+   "a": "What is Peter and the Wolf?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-26",
+   "q": "This German Baroque organist is best remembered today for one piece, a Canon in D that's played at countless weddings",
+   "a": "Who is Johann Pachelbel (Pachelbel)?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-27",
+   "q": "The slow middle part of this English composer's first Pomp and Circumstance march is played at most U.S. graduations",
+   "a": "Who is Edward Elgar (Elgar)?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-28",
+   "q": "This German prodigy wrote his String Octet at 16 and later the \"Wedding March\" for A Midsummer Night's Dream",
+   "a": "Who is Felix Mendelssohn (Mendelssohn)?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-29",
+   "q": "A solo song for one voice in an opera, like \"Nessun dorma\" from Puccini's Turandot",
+   "a": "What is an aria?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-30",
+   "q": "A multi-movement instrumental piece, often for piano; Beethoven's \"Moonlight\" and \"Pathétique\" are famous ones",
+   "a": "What is a sonata?",
+   "tier": 3
+  },
+  {
+   "id": "classical-music-31",
+   "q": "This German composer built his own opera house in Bayreuth to stage his four-opera Ring cycle",
+   "a": "Who is Richard Wagner (Wagner)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-32",
+   "q": "This Russian composer's ballet The Rite of Spring caused a near-riot sensation at its 1913 Paris premiere",
+   "a": "Who is Igor Stravinsky (Stravinsky)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-33",
+   "q": "This French composer's 1928 Boléro repeats one snare-drum rhythm 169 times while the orchestra slowly builds",
+   "a": "Who is Maurice Ravel (Ravel)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-34",
+   "q": "Called the \"Father of the Symphony\" and of the string quartet, he wrote the \"Surprise\" Symphony",
+   "a": "Who is Joseph Haydn (Haydn)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-35",
+   "q": "This German virtuoso pianist had a 61-year concert career, married composer Robert, and championed young Brahms",
+   "a": "Who is Clara Schumann (Clara Wieck)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-36",
+   "q": "This Vienna court composer taught Beethoven, Schubert and Liszt; the film Amadeus wrongly made him a jealous villain",
+   "a": "Who is Antonio Salieri (Salieri)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-37",
+   "q": "John Cage's 1952 piece in three movements in which the performers don't play their instruments at all",
+   "a": "What is 4′33″ (Four Minutes, Thirty-Three Seconds)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-38",
+   "q": "This Italian composer wrote the operas La bohème, Tosca, Madama Butterfly and the unfinished Turandot",
+   "a": "Who is Giacomo Puccini (Puccini)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-39",
+   "q": "Known in his lifetime as \"The Waltz King,\" this Viennese composer wrote \"The Blue Danube\"",
+   "a": "Who is Johann Strauss II (Johann Strauss)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-40",
+   "q": "The \"Ode to Joy\" melody from Beethoven's Ninth Symphony was adopted in 1985 as the anthem of this group of nations",
+   "a": "What is the European Union (EU)?",
+   "tier": 4
+  },
+  {
+   "id": "classical-music-41",
+   "q": "This 12th-century German Benedictine abbess left more surviving chants than any other composer of the Middle Ages",
+   "a": "Who is Hildegard of Bingen?",
+   "tier": 5
+  },
+  {
+   "id": "classical-music-42",
+   "q": "Mozart's works carry \"K.\" numbers, like K. 626 for the Requiem, from this man's chronological catalogue",
+   "a": "Who is Ludwig von Köchel (Köchel)?",
+   "tier": 5
+  },
+  {
+   "id": "classical-music-43",
+   "q": "Nicknamed Nannerl, this older sister of a famous Salzburg composer was also a child prodigy who toured Europe",
+   "a": "Who is Maria Anna Mozart?",
+   "tier": 5
+  },
+  {
+   "id": "classical-music-44",
+   "q": "Wagner's operas are built from these short musical phrases tied to particular characters, places or ideas",
+   "a": "What are leitmotifs?",
+   "tier": 5
+  },
+  {
+   "id": "classical-music-45",
+   "q": "From Latin for \"flight,\" this Bach specialty builds a whole piece by having voices imitate one opening subject",
+   "a": "What is a fugue?",
+   "tier": 5
+  },
+  {
+   "id": "classical-music-46",
+   "q": "This German composer's 1936 cantata Carmina Burana begins and ends with the thundering \"O Fortuna\"",
+   "a": "Who is Carl Orff (Orff)?",
+   "tier": 5
+  },
+  {
+   "id": "classical-music-47",
+   "q": "This French composer, once a café pianist in Montmartre, wrote the three gentle Gymnopédies in 1888",
+   "a": "Who is Erik Satie (Satie)?",
+   "tier": 5
+  },
+  {
+   "id": "classical-music-48",
+   "q": "From the Italian for \"booklet,\" this is the written text of an opera or oratorio",
+   "a": "What is a libretto?",
+   "tier": 5
+  },
+  {
+   "id": "classical-music-49",
+   "q": "The principal first violinist of an orchestra, who sits to the conductor's left and leads the tuning",
+   "a": "Who is the concertmaster?",
+   "tier": 5
+  },
+  {
+   "id": "classical-music-50",
+   "q": "This Czech composer wrote his Symphony \"From the New World\" in 1893 while directing a music school in New York",
+   "a": "Who is Antonín Dvořák (Dvořák)?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "classical-music-m01",
+   "tier": 1,
+   "q": "Listen: this symphony's four-note opening may be the most famous in classical music. Name its composer.",
+   "a": "Who is Ludwig van Beethoven (Beethoven)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5b/Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg/Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_Symphonie_5_c-moll_-_1._Allegro_con_brio.ogg",
+    "credit": "Fulda Symphonic Orchestra, cond. Simon Schindler",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m02",
+   "tier": 1,
+   "q": "Listen: this tinkling dance of the Sugar Plum Fairy comes from what Christmas ballet?",
+   "a": "What is The Nutcracker?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/Tchaikovsky_-_Dance_of_the_Sugar_Plum_Fairy_-_The_Nutcracker.ogg/Tchaikovsky_-_Dance_of_the_Sugar_Plum_Fairy_-_The_Nutcracker.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_-_Dance_of_the_Sugar_Plum_Fairy_-_The_Nutcracker.ogg",
+    "credit": "Free Classical Music on YouTube (uploaded by Ruthven)",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "classical-music-m03",
+   "tier": 1,
+   "q": "Listen: this joyful chorus from Handel's Messiah keeps repeating what one-word shout of praise?",
+   "a": "What is \"Hallelujah\"?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Handel_-_messiah_-_44_hallelujah.ogg/Handel_-_messiah_-_44_hallelujah.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Handel_-_messiah_-_44_hallelujah.ogg",
+    "credit": "MIT Concert Choir",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "classical-music-m04",
+   "tier": 1,
+   "q": "Listen: this lively violin concerto, \"Spring,\" opens what famous Vivaldi set of seasonal concertos?",
+   "a": "What is The Four Seasons?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga/Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+    "credit": "John Harrison (violin), Wichita State University Chamber Players",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "classical-music-m05",
+   "tier": 2,
+   "q": "Listen: name this cheerful 1787 Mozart serenade for strings, whose German title means \"a little night music\"",
+   "a": "What is Eine kleine Nachtmusik?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/24/Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg/Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg",
+    "credit": "Advent Chamber Orchestra",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "classical-music-m06",
+   "tier": 2,
+   "q": "Listen: name this dreamy Debussy piano piece whose French title means \"moonlight\"",
+   "a": "What is \"Clair de lune\"?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/be/Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg/Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg",
+    "credit": "Laurens Goedhart (piano)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m07",
+   "tier": 2,
+   "q": "Listen: this haunting oboe theme comes from what Tchaikovsky ballet about a princess turned into a bird?",
+   "a": "What is Swan Lake?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1f/Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg/Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg",
+    "credit": "HMV recording (CHARM archive)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m08",
+   "tier": 2,
+   "q": "Listen: this Elgar march's slow middle tune is played at nearly every U.S. graduation. Name the march.",
+   "a": "What is \"Pomp and Circumstance\"?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/51/Pomp_and_Circumstance.ogg/Pomp_and_Circumstance.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Pomp_and_Circumstance.ogg",
+    "credit": "TenkoQoogen",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "classical-music-m09",
+   "tier": 2,
+   "q": "This 1748 portrait shows a German Baroque master holding a sheet of music. Name him.",
+   "a": "Who is Johann Sebastian Bach (Bach)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Johann_Sebastian_Bach.jpg/960px-Johann_Sebastian_Bach.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg",
+    "credit": "Elias Gottlob Haussmann",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m10",
+   "tier": 2,
+   "q": "Listen: name this creeping, ever-faster piece that Grieg wrote for Ibsen's play Peer Gynt",
+   "a": "What is \"In the Hall of the Mountain King\"?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bb/Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg/Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+    "credit": "Musopen Symphony Orchestra (Czech National Symphony Orchestra)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m11",
+   "tier": 3,
+   "q": "Listen: name this waltz by \"Waltz King\" Johann Strauss II, titled after a European river",
+   "a": "What is \"The Blue Danube\"?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/91/Strauss%2C_An_der_sch%C3%B6nen_blauen_Donau.ogg/Strauss%2C_An_der_sch%C3%B6nen_blauen_Donau.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Strauss,_An_der_sch%C3%B6nen_blauen_Donau.ogg",
+    "credit": "European Archive",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "classical-music-m12",
+   "tier": 3,
+   "q": "Listen: name this galloping Wagner piece in which warrior maidens charge through the sky",
+   "a": "What is \"Ride of the Valkyries\"?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/29/Richard_Wagner_-_Ride_of_the_Valkyries.ogg/Richard_Wagner_-_Ride_of_the_Valkyries.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Richard_Wagner_-_Ride_of_the_Valkyries.ogg",
+    "credit": "American Symphony Orchestra (Edison Records)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m13",
+   "tier": 3,
+   "q": "Listen: this speedy piano piece is nicknamed the \"Minute Waltz.\" Name its Polish-born composer.",
+   "a": "Who is Frédéric Chopin (Chopin)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Muriel-Nguyen-Xuan-Chopin-valse-opus64-1.ogg/Muriel-Nguyen-Xuan-Chopin-valse-opus64-1.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Muriel-Nguyen-Xuan-Chopin-valse-opus64-1.ogg",
+    "credit": "Muriel Nguyen Xuan (piano)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "classical-music-m14",
+   "tier": 3,
+   "q": "Listen: name this spooky Bach keyboard piece, a Halloween favorite usually heard on pipe organ",
+   "a": "What is the Toccata and Fugue in D minor?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Kevin_MacLeod_-_J_S_Bach_Toccata_and_Fugue_in_D_Minor.ogg/Kevin_MacLeod_-_J_S_Bach_Toccata_and_Fugue_in_D_Minor.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_J_S_Bach_Toccata_and_Fugue_in_D_Minor.ogg",
+    "credit": "Kevin MacLeod",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "classical-music-m15",
+   "tier": 3,
+   "q": "This 1780s family portrait shows sister Nannerl and the famous son at the keyboard, father Leopold with violin. Name the son.",
+   "a": "Who is Wolfgang Amadeus Mozart (Mozart)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Mozart_Family_Croce.jpg/960px-Mozart_Family_Croce.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mozart_Family_Croce.jpg",
+    "credit": "Possibly Johann Nepomuk della Croce",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m16",
+   "tier": 4,
+   "q": "Listen: this cello solo, \"The Swan,\" is from what humorous Saint-Saëns suite?",
+   "a": "What is The Carnival of the Animals?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2a/20091104_Alisa_Weilerstein_and_Jason_Yoder_-_Saint_Sa%C3%ABns%27_The_Swan.ogg/20091104_Alisa_Weilerstein_and_Jason_Yoder_-_Saint_Sa%C3%ABns%27_The_Swan.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:20091104_Alisa_Weilerstein_and_Jason_Yoder_-_Saint_Sa%C3%ABns'_The_Swan.ogg",
+    "credit": "Alisa Weilerstein and Jason Yoder (Whitehouse.gov)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m17",
+   "tier": 4,
+   "q": "Listen: in this 1928 Ravel piece, one snare-drum rhythm repeats over and over as the orchestra builds. Name it.",
+   "a": "What is Boléro?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Bolero-Maurice_Ravel-1930.ogg/Bolero-Maurice_Ravel-1930.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Bolero-Maurice_Ravel-1930.ogg",
+    "credit": "1930 recording (uploaded by Rama)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m18",
+   "tier": 4,
+   "q": "This Russian composer of Swan Lake and The Nutcracker posed for this photo. Name him.",
+   "a": "Who is Pyotr Ilyich Tchaikovsky (Tchaikovsky)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Tchaikovsky_by_Reutlinger_%28cropped%29.jpg/960px-Tchaikovsky_by_Reutlinger_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg",
+    "credit": "Émile Reutlinger",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m19",
+   "tier": 4,
+   "q": "This German piano virtuoso, photographed in 1857, was married to composer Robert and was a close friend of Brahms",
+   "a": "Who is Clara Schumann (Clara Wieck)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Franz_Hanfstaengl_-_Clara_Schumann_%281857%29.jpg/960px-Franz_Hanfstaengl_-_Clara_Schumann_%281857%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Franz_Hanfstaengl_-_Clara_Schumann_(1857).jpg",
+    "credit": "Franz Hanfstaengl",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m20",
+   "tier": 5,
+   "q": "Listen: name this calm 1888 piano piece by Erik Satie, first of a set of three",
+   "a": "What is Gymnopédie No. 1 (the Gymnopédies)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/90/Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg/Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+    "credit": "Robin Alciatore (piano)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m21",
+   "tier": 5,
+   "q": "Painted in 1791 by an English artist, this Austrian is called the \"Father of the Symphony.\" Name him.",
+   "a": "Who is Joseph Haydn (Haydn)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Joseph_Haydn.jpg/960px-Joseph_Haydn.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Joseph_Haydn.jpg",
+    "credit": "Thomas Hardy",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "classical-music-m22",
+   "tier": 5,
+   "q": "This medieval picture shows a German abbess and composer receiving a vision, flames on her head, as her scribe looks on",
+   "a": "Who is Hildegard of Bingen?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Hildegard_von_Bingen.jpg/960px-Hildegard_von_Bingen.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hildegard_von_Bingen.jpg",
+    "credit": "Unknown medieval illuminator",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "category": "Rocks & Minerals",
+ "slug": "rocks-minerals",
+ "group": "Science",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "rocks-minerals-01",
+   "q": "Made of pure carbon, this April birthstone is the hardest natural mineral, rating a perfect 10 on the Mohs scale",
+   "a": "What is diamond?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-02",
+   "q": "Granite and basalt belong to this rock family, formed when molten magma or lava cools and hardens",
+   "a": "What are igneous rocks?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-03",
+   "q": "Sandstone, shale and limestone belong to this rock family, formed as layers of sand, mud and shells are pressed and cemented together",
+   "a": "What are sedimentary rocks?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-04",
+   "q": "Marble, slate and gneiss belong to this rock family, formed when existing rock is transformed by intense heat and pressure",
+   "a": "What are metamorphic rocks?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-05",
+   "q": "Crack open one of these plain, roundish rocks and you may find a hollow center lined with sparkling crystals",
+   "a": "What is a geode?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-06",
+   "q": "Garnet for January and amethyst for February are examples of these gems, each one linked to a month of the year",
+   "a": "What are birthstones?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-07",
+   "q": "Talc ranks 1 and diamond ranks 10 on this scratch-test ranking of mineral hardness, introduced by a German mineralogist in 1812",
+   "a": "What is the Mohs scale?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-08",
+   "q": "These icicle-shaped mineral formations hang from cave ceilings, built up drip by drip, often over thousands of years",
+   "a": "What are stalactites?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-09",
+   "q": "This never-ending loop describes how rocks are melted, weathered, buried and squeezed, turning from one type into another over millions of years",
+   "a": "What is the rock cycle?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-10",
+   "q": "Salt grains, snowflakes and quartz all form these solids, whose atoms are arranged in a neat, repeating pattern",
+   "a": "What are crystals?",
+   "tier": 1
+  },
+  {
+   "id": "rocks-minerals-11",
+   "q": "This green May birthstone, a variety of the mineral beryl, shares its name with the gleaming City in The Wizard of Oz",
+   "a": "What is emerald?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-12",
+   "q": "This red July birthstone is a variety of the mineral corundum; its color comes from traces of chromium",
+   "a": "What is ruby?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-13",
+   "q": "Princess Diana's engagement ring was built around a 12-carat oval blue one of these September birthstones",
+   "a": "What is a sapphire?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-14",
+   "q": "This 45.52-carat deep-blue gem, rumored to carry a curse, has been on display at the Smithsonian's National Museum of Natural History since 1958",
+   "a": "What is the Hope Diamond?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-15",
+   "q": "Michelangelo carved his statue of David from this metamorphic rock, which forms when limestone is heated and squeezed",
+   "a": "What is marble?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-16",
+   "q": "The softest mineral on the Mohs scale, it is ground into a powder long used as baby powder",
+   "a": "What is talc?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-17",
+   "q": "This golden gem is fossilized tree resin, and some pieces hold insects trapped tens of millions of years ago",
+   "a": "What is amber?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-18",
+   "q": "Made of silicon and oxygen, this glassy mineral ranks 7 on the Mohs scale and is the second most common mineral in Earth's crust",
+   "a": "What is quartz?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-19",
+   "q": "Pencil 'lead' is actually this soft, slippery, gray form of carbon, with no lead in it at all",
+   "a": "What is graphite?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-20",
+   "q": "Equal to 200 milligrams, this unit is used to weigh diamonds and other gemstones",
+   "a": "What is a carat?",
+   "tier": 2
+  },
+  {
+   "id": "rocks-minerals-21",
+   "q": "High-quality crystals of this purple variety of quartz, February's birthstone, come from Brazil, Uruguay and Siberia",
+   "a": "What is amethyst?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-22",
+   "q": "Made mostly of the tiny calcite shells of plankton, this soft white limestone forms England's famous cliffs at Dover",
+   "a": "What is chalk?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-23",
+   "q": "Better known as rock salt, this mineral is the natural form of sodium chloride",
+   "a": "What is halite?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-24",
+   "q": "This mineral splits into thin, see-through sheets that were used as heat-proof peepholes in old stoves and lanterns",
+   "a": "What is mica?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-25",
+   "q": "Australia's national gemstone and an October birthstone, it is prized for its flashing rainbow 'play of color'",
+   "a": "What is opal?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-26",
+   "q": "About 40,000 interlocking columns of this dark volcanic rock make up Northern Ireland's Giant's Causeway",
+   "a": "What is basalt?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-27",
+   "q": "Rubies and sapphires are both gem varieties of this aluminum oxide mineral, rated 9 on the Mohs scale",
+   "a": "What is corundum?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-28",
+   "q": "Emerald and blue-green aquamarine are both varieties of this beryllium-containing mineral",
+   "a": "What is beryl?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-29",
+   "q": "Pronounced like the word 'nice,' this metamorphic rock usually shows light and dark minerals arranged in bands",
+   "a": "What is gneiss?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-30",
+   "q": "Minerals slowly replaced the tissue of ancient buried logs to make this fossil, which gives an Arizona national park its name",
+   "a": "What is petrified wood?",
+   "tier": 3
+  },
+  {
+   "id": "rocks-minerals-31",
+   "q": "This mineral group makes up about 41% of Earth's continental crust by weight, more than any other",
+   "a": "What is feldspar?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-32",
+   "q": "In 1852 George Stokes named the glow called fluorescence after this mineral, many samples of which glow under ultraviolet light",
+   "a": "What is fluorite?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-33",
+   "q": "Naturally magnetized chunks of this black iron oxide, called lodestones, were used as early compasses",
+   "a": "What is magnetite?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-34",
+   "q": "A clear form of this calcium carbonate mineral, called Iceland spar, makes anything seen through it appear doubled",
+   "a": "What is calcite?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-35",
+   "q": "At 3,106 carats, this gem found at a South African mine in 1905 is the largest gem-quality rough stone of its kind ever found",
+   "a": "What is the Cullinan Diamond?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-36",
+   "q": "Its name means 'Mountain of Light'; this 105.6-carat diamond is set in the crown of Queen Elizabeth the Queen Mother",
+   "a": "What is the Koh-i-Noor?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-37",
+   "q": "Mexico's Naica 'Cave of the Crystals' holds giant crystals over 11 meters long made of this soft mineral, also used to make drywall",
+   "a": "What is gypsum (selenite)?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-38",
+   "q": "Ground into ultramarine pigment for Renaissance painters, this deep-blue rock was also used in Tutankhamun's funeral mask",
+   "a": "What is lapis lazuli?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-39",
+   "q": "To identify a mineral, geologists rub it across unglazed porcelain to see this property, the color of its powder",
+   "a": "What is streak?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-40",
+   "q": "Named from the Greek word for blood, this iron oxide mineral always leaves a rust-red streak",
+   "a": "What is hematite?",
+   "tier": 4
+  },
+  {
+   "id": "rocks-minerals-41",
+   "q": "The 170-carat 'Black Prince's Ruby' in Britain's Imperial State Crown isn't a ruby at all, but this other red gem",
+   "a": "What is spinel?",
+   "tier": 5
+  },
+  {
+   "id": "rocks-minerals-42",
+   "q": "This silicon carbide mineral was discovered in 1893 in rocks from Arizona's Meteor Crater; lab-made versions are now sold as a diamond alternative",
+   "a": "What is moissanite?",
+   "tier": 5
+  },
+  {
+   "id": "rocks-minerals-43",
+   "q": "Named after a South African diamond-rush town, this igneous rock rises in volcanic 'pipes' and is the main host rock for diamonds",
+   "a": "What is kimberlite?",
+   "tier": 5
+  },
+  {
+   "id": "rocks-minerals-44",
+   "q": "First identified in eastern Canada, this feldspar mineral can flash with a shimmering iridescence called schiller",
+   "a": "What is labradorite?",
+   "tier": 5
+  },
+  {
+   "id": "rocks-minerals-45",
+   "q": "Named for a future Russian tsar, this June birthstone looks green in daylight but turns red under incandescent light",
+   "a": "What is alexandrite?",
+   "tier": 5
+  },
+  {
+   "id": "rocks-minerals-46",
+   "q": "Found in only one small East African mining area, this blue-violet variety of zoisite was named and marketed by Tiffany & Co. in 1968",
+   "a": "What is tanzanite?",
+   "tier": 5
+  },
+  {
+   "id": "rocks-minerals-47",
+   "q": "Manhattan's skyscrapers stand on bedrock that includes this flaky, medium-grained metamorphic rock usually formed from shale",
+   "a": "What is schist?",
+   "tier": 5
+  },
+  {
+   "id": "rocks-minerals-48",
+   "q": "Nicknamed 'puddingstone' in some forms, this sedimentary rock is made of rounded pebbles cemented together",
+   "a": "What is conglomerate?",
+   "tier": 5
+  },
+  {
+   "id": "rocks-minerals-49",
+   "q": "From the Italian word for 'rubble,' this rock is made of sharp, angular fragments cemented together",
+   "a": "What is breccia?",
+   "tier": 5
+  },
+  {
+   "id": "rocks-minerals-50",
+   "q": "Remains of species that lived briefly but spread widely, such as many ammonites and trilobites, help geologists date rock layers and are called these",
+   "a": "What are index fossils?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "rocks-minerals-m01",
+   "tier": 1,
+   "q": "Name this common glassy mineral, made of silicon and oxygen, that grows in six-sided pointed crystals",
+   "a": "What is quartz?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Quartz%2C_Tibet.jpg/960px-Quartz%2C_Tibet.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Quartz,_Tibet.jpg",
+    "credit": "JJ Harrison (https://www.jjharrison.com.au/)",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "rocks-minerals-m02",
+   "tier": 1,
+   "q": "Name this purple variety of quartz, February's birthstone",
+   "a": "What is amethyst?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Amethyst._Magaliesburg%2C_South_Africa.jpg/960px-Amethyst._Magaliesburg%2C_South_Africa.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amethyst._Magaliesburg,_South_Africa.jpg",
+    "credit": "JJ Harrison (https://jjharrison.com.au/)",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m03",
+   "tier": 1,
+   "q": "Name this sparkling gem, shown in the popular round brilliant cut; it's the hardest natural mineral",
+   "a": "What is a diamond?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Round_Brilliant_Cut_Diamond.jpg/960px-Round_Brilliant_Cut_Diamond.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Round_Brilliant_Cut_Diamond.jpg",
+    "credit": "Petragems",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m04",
+   "tier": 1,
+   "q": "Name these icicle-like mineral formations hanging from a cave ceiling",
+   "a": "What are stalactites?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Tham_Lot_%28cave%29%2C_Stalactites%2C_Ceiling%2C_Thailand.jpg/960px-Tham_Lot_%28cave%29%2C_Stalactites%2C_Ceiling%2C_Thailand.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tham_Lot_(cave),_Stalactites,_Ceiling,_Thailand.jpg",
+    "credit": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m05",
+   "tier": 1,
+   "q": "Name this kind of rounded rock, broken open to show a hollow lined with crystals",
+   "a": "What is a geode?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Geode-with-encrustation-of-quartz-crystals-on-a-base-of-limonite-01.jpg/960px-Geode-with-encrustation-of-quartz-crystals-on-a-base-of-limonite-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Geode-with-encrustation-of-quartz-crystals-on-a-base-of-limonite-01.jpg",
+    "credit": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m06",
+   "tier": 2,
+   "q": "Name this green gem crystal, shown in its rock from Colombia's famous Muzo mine",
+   "a": "What is an emerald?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/%28Muzo%29_Emerald_crystal_in_its_matrix.jpg/960px-%28Muzo%29_Emerald_crystal_in_its_matrix.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:(Muzo)_Emerald_crystal_in_its_matrix.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m07",
+   "tier": 2,
+   "q": "Name this red gem variety of corundum, the birthstone for July",
+   "a": "What is ruby?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Corundum-winza-17d.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Corundum-winza-17d.jpg",
+    "credit": "Robert M. Lavinsky",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m08",
+   "tier": 2,
+   "q": "Name this famous 45.52-carat deep-blue gem, ringed by smaller white stones, on display in Washington, D.C.",
+   "a": "What is the Hope Diamond?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Hope_Diamond_Closeup.jpg/960px-Hope_Diamond_Closeup.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hope_Diamond_Closeup.jpg",
+    "credit": "Mbalotia",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m09",
+   "tier": 2,
+   "q": "Name this speckled, coarse-grained igneous rock, a favorite for kitchen countertops",
+   "a": "What is granite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Granite_%28cut_%26_polished_surface%29.jpg/960px-Granite_%28cut_%26_polished_surface%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Granite_(cut_%26_polished_surface).jpg",
+    "credit": "James St. John",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m10",
+   "tier": 2,
+   "q": "Name this golden fossilized tree resin, which can trap ancient insects and bits of plants",
+   "a": "What is amber?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Fossiliferous_amber_%28Dominican_Republic%29_1.jpg/960px-Fossiliferous_amber_%28Dominican_Republic%29_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fossiliferous_amber_(Dominican_Republic)_1.jpg",
+    "credit": "James St. John",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m11",
+   "tier": 3,
+   "q": "Name this bright green copper mineral, famous for its swirling light and dark bands",
+   "a": "What is malachite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Malachite_Kolwezi_Katanga_Congo.jpg/960px-Malachite_Kolwezi_Katanga_Congo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Malachite_Kolwezi_Katanga_Congo.jpg",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m12",
+   "tier": 3,
+   "q": "Name this sky-blue to green mineral that gives its name to a color and is prized in Southwestern Native American jewelry",
+   "a": "What is turquoise?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Turquoise-250226.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Turquoise-250226.jpg",
+    "credit": "Robert M. Lavinsky",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m13",
+   "tier": 3,
+   "q": "Name this kind of fossil: an ancient log turned to stone by minerals, seen here in Arizona",
+   "a": "What is petrified wood?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/PetrifiedWood.jpg/960px-PetrifiedWood.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:PetrifiedWood.jpg",
+    "credit": "Jon Sullivan",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "rocks-minerals-m14",
+   "tier": 3,
+   "q": "Name this mineral that peels into thin, flexible, see-through sheets",
+   "a": "What is mica (muscovite)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Muscovite_mica_showing_flexibility.jpg/960px-Muscovite_mica_showing_flexibility.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Muscovite_mica_showing_flexibility.jpg",
+    "credit": "James St. John",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m15",
+   "tier": 3,
+   "q": "Name this gem known for its flashing rainbow 'play of color'; it is Australia's national gemstone",
+   "a": "What is opal?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Precious_opal_%28Coober_Pedy_Opal_Field%2C_South_Australia%29.jpg/960px-Precious_opal_%28Coober_Pedy_Opal_Field%2C_South_Australia%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Precious_opal_(Coober_Pedy_Opal_Field,_South_Australia).jpg",
+    "credit": "James St. John",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m16",
+   "tier": 4,
+   "q": "Name this rose-red manganese carbonate mineral, shown here as glassy rhombus-shaped crystals",
+   "a": "What is rhodochrosite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Rhodochrosite-MCG_90161-IMG_7492-black.jpg/960px-Rhodochrosite-MCG_90161-IMG_7492-black.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rhodochrosite-MCG_90161-IMG_7492-black.jpg",
+    "credit": "Rama",
+    "license": "CC BY-SA 3.0 fr"
+   }
+  },
+  {
+   "id": "rocks-minerals-m17",
+   "tier": 4,
+   "q": "Name this banded metamorphic rock, whose name is pronounced like the word 'nice'",
+   "a": "What is gneiss?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Gneiss_%28Joshimath_Formation%2C_Proterozoic%3B_outcrop_at_Joshimath%2C_Uttarakhand_State%2C_Indian_Himalayas%29_2_%2826529327580%29.jpg/960px-Gneiss_%28Joshimath_Formation%2C_Proterozoic%3B_outcrop_at_Joshimath%2C_Uttarakhand_State%2C_Indian_Himalayas%29_2_%2826529327580%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gneiss_(Joshimath_Formation,_Proterozoic%3B_outcrop_at_Joshimath,_Uttarakhand_State,_Indian_Himalayas)_2_(26529327580).jpg",
+    "credit": "James St. John",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m18",
+   "tier": 4,
+   "q": "This museum model shows the largest gem-quality rough stone of its kind ever found, dug up in South Africa in 1905. Name it",
+   "a": "What is the Cullinan Diamond?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cullinan_Diamond_%28replica%29_%28Premier_Kimberlite_Pipe%2C_Precambrian%3B_Premier_Mine%2C_South_Africa%29_1_%2817872546950%29.jpg/960px-Cullinan_Diamond_%28replica%29_%28Premier_Kimberlite_Pipe%2C_Precambrian%3B_Premier_Mine%2C_South_Africa%29_1_%2817872546950%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cullinan_Diamond_(replica)_(Premier_Kimberlite_Pipe,_Precambrian%3B_Premier_Mine,_South_Africa)_1_(17872546950).jpg",
+    "credit": "James St. John",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m19",
+   "tier": 4,
+   "q": "Name this petal-shaped cluster of gypsum crystals, which forms in dry, salty basins",
+   "a": "What is a desert rose?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Gypsum_Desert_Rose_%282932214167%29.jpg/960px-Gypsum_Desert_Rose_%282932214167%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gypsum_Desert_Rose_(2932214167).jpg",
+    "credit": "Stephanie Clifford from Arlington, VA, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m20",
+   "tier": 5,
+   "q": "Name this red-orange lead mineral with six-sided crystals, famous from mines in Morocco",
+   "a": "What is vanadinite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Vanadinite-v0950a.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vanadinite-v0950a.jpg",
+    "credit": "Robert M. Lavinsky",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m21",
+   "tier": 5,
+   "q": "Name this lead molybdate mineral that forms thin, square, bright orange plates",
+   "a": "What is wulfenite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Wulfenite-sn2b.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wulfenite-sn2b.jpg",
+    "credit": "Robert M. Lavinsky",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m22",
+   "tier": 5,
+   "q": "Name this metallic gray antimony sulfide mineral that grows in long, sword-like crystals",
+   "a": "What is stibnite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Stibnite-stibnite_china_giant2.jpg/960px-Stibnite-stibnite_china_giant2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stibnite-stibnite_china_giant2.jpg",
+    "credit": "Robert M. Lavinsky",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "rocks-minerals-m23",
+   "tier": 5,
+   "q": "Name this feldspar mineral, polished to show its shimmering blue 'schiller' flash",
+   "a": "What is labradorite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Blue_flash_Labradorite.jpg/960px-Blue_flash_Labradorite.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_flash_Labradorite.jpg",
+    "credit": "Maatpublishing",
+    "license": "CC0"
+   }
+  }
+ ]
+}

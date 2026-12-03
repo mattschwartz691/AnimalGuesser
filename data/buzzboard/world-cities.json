@@ -1,0 +1,583 @@
+{
+ "category": "Famous Cities",
+ "slug": "world-cities",
+ "group": "Geography",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "world-cities-01",
+   "q": "Nicknamed 'the Big Apple,' this U.S. metropolis is made up of five boroughs, including Brooklyn and Manhattan",
+   "a": "What is New York City (New York)?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-02",
+   "q": "Built on more than 100 small islands in a lagoon, this Italian city uses canals instead of streets and gondolas instead of cars",
+   "a": "What is Venice?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-03",
+   "q": "Copacabana and Ipanema beaches and a giant yearly Carnival with samba-school parades belong to this Brazilian city",
+   "a": "What is Rio de Janeiro?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-04",
+   "q": "This Persian Gulf city built palm-tree-shaped artificial islands and an indoor ski slope inside a shopping mall",
+   "a": "What is Dubai?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-05",
+   "q": "Locals call the giant steel arch bridge over this Australian city's harbour 'the Coathanger'",
+   "a": "What is Sydney?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-06",
+   "q": "Its name is Spanish for 'the angels,' and Hollywood is one of its neighborhoods",
+   "a": "What is Los Angeles?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-07",
+   "q": "A replica Eiffel Tower, Venetian canals and a glass pyramid are all part of hotel-casinos in this Nevada desert city",
+   "a": "What is Las Vegas?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-08",
+   "q": "Nicknamed 'the Windy City,' this Lake Michigan city is known for deep-dish pizza and a mirrored sculpture called 'the Bean'",
+   "a": "What is Chicago?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-09",
+   "q": "Walt Disney World and Universal's theme parks draw millions of visitors to the area around this central Florida city",
+   "a": "What is Orlando?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-10",
+   "q": "Historic cable cars climb the steep hills of this California city, which has the twisting Lombard Street",
+   "a": "What is San Francisco?",
+   "tier": 1
+  },
+  {
+   "id": "world-cities-11",
+   "q": "Capital of Catalonia, this Spanish city is home to Park Güell and the busy tree-lined street La Rambla",
+   "a": "What is Barcelona?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-12",
+   "q": "Once called Constantinople, this Turkish city straddles the Bosphorus, so it lies partly in Europe and partly in Asia",
+   "a": "What is Istanbul?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-13",
+   "q": "Called the birthplace of jazz and 'the Big Easy,' this city's French Quarter is famous for powdered-sugar beignets",
+   "a": "What is New Orleans?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-14",
+   "q": "This Florida city's Little Havana neighborhood, with its main street Calle Ocho, is the heart of Cuban-American culture",
+   "a": "What is Miami?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-15",
+   "q": "This Chinese megacity's riverside promenade, the Bund, faces the futuristic skyscrapers of Pudong",
+   "a": "What is Shanghai?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-16",
+   "q": "Bollywood, India's Hindi-language film industry, takes the first part of its name from this city's former name",
+   "a": "What is Mumbai (Bombay)?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-17",
+   "q": "Canada's largest city, it is home to the NBA's Raptors and baseball's Blue Jays",
+   "a": "What is Toronto?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-18",
+   "q": "Italy's fashion capital, this city has the La Scala opera house, and Leonardo's 'The Last Supper' is on a wall of one of its convents",
+   "a": "What is Milan?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-19",
+   "q": "Japan's imperial capital for over 1,000 years, this city has roughly 2,000 temples and shrines and the geisha district of Gion",
+   "a": "What is Kyoto?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-20",
+   "q": "The Renaissance began in this Tuscan city, where Brunelleschi's dome crowns the cathedral and the Ponte Vecchio crosses the Arno",
+   "a": "What is Florence?",
+   "tier": 2
+  },
+  {
+   "id": "world-cities-21",
+   "q": "Colonists dumped tea into this city's harbor in 1773; today its 2.5-mile Freedom Trail links 16 historic sites",
+   "a": "What is Boston?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-22",
+   "q": "Founded by Peter the Great in 1703 on the Neva River, this Russian city was later renamed Petrograd and then Leningrad",
+   "a": "What is St. Petersburg (Saint Petersburg)?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-23",
+   "q": "In this Moroccan 'Red City,' the huge square Jemaa el-Fnaa fills each evening with musicians, storytellers and food stalls",
+   "a": "What is Marrakesh (Marrakech)?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-24",
+   "q": "Flat-topped Table Mountain towers over this South African city, and Robben Island, where Nelson Mandela was imprisoned, lies offshore",
+   "a": "What is Cape Town?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-25",
+   "q": "This Bavarian city hosts Oktoberfest, the world's largest folk festival, which mostly takes place in September",
+   "a": "What is Munich?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-26",
+   "q": "Takoyaki octopus balls and okonomiyaki pancakes are signature street foods of this Japanese city, host of Expo 2025",
+   "a": "What is Osaka?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-27",
+   "q": "The Liberty Bell and Independence Hall are in this 'City of Brotherly Love,' famous for its cheesesteaks",
+   "a": "What is Philadelphia?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-28",
+   "q": "According to a popular legend, pizza Margherita was named for Italy's queen in this city in the shadow of Mount Vesuvius",
+   "a": "What is Naples?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-29",
+   "q": "Nicknamed 'Motor City,' this Michigan city was the center of the U.S. auto industry and the birthplace of Motown Records",
+   "a": "What is Detroit?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-30",
+   "q": "Nicknamed 'Music City,' this Tennessee capital is the home of the Grand Ole Opry and the center of country music",
+   "a": "What is Nashville?",
+   "tier": 3
+  },
+  {
+   "id": "world-cities-31",
+   "q": "Mozart was born in this Austrian city, where much of the movie 'The Sound of Music' was filmed",
+   "a": "What is Salzburg?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-32",
+   "q": "Flamenco, the Giralda bell tower and the setting of Bizet's opera 'Carmen' all belong to this Andalusian city",
+   "a": "What is Seville?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-33",
+   "q": "Nicknamed the 'Pearl of the Adriatic,' this walled Croatian city played King's Landing in 'Game of Thrones' and Canto Bight in 'Star Wars'",
+   "a": "What is Dubrovnik?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-34",
+   "q": "Once the capital of the Inca Empire, this Peruvian city high in the Andes is the usual starting point for trips to Machu Picchu",
+   "a": "What is Cusco (Cuzco)?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-35",
+   "q": "Founded by a famous Macedonian conqueror in 331 BC, this Egyptian port had an ancient wonder of a lighthouse and a great library",
+   "a": "What is Alexandria?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-36",
+   "q": "The blue-tiled madrasas of the Registan square made this Uzbek city a jewel of the old Silk Road",
+   "a": "What is Samarkand?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-37",
+   "q": "Hindu pilgrims bathe from the stone steps, or ghats, along the Ganges in this ancient holy city of India",
+   "a": "What is Varanasi?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-38",
+   "q": "Each July during the San Fermín festival, people run ahead of bulls through the narrow streets of this Spanish city",
+   "a": "What is Pamplona?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-39",
+   "q": "Founded by Greek sailors around 600 BC as Massalia, this port is France's oldest city, and the national anthem is named after it",
+   "a": "What is Marseille?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-40",
+   "q": "Its ramparts are the only fortified walls still standing north of Mexico, and its Winter Carnival mascot is a snowman named Bonhomme",
+   "a": "What is Quebec City?",
+   "tier": 4
+  },
+  {
+   "id": "world-cities-41",
+   "q": "A Persian rhyme calls this Iranian city 'half the world' because of the splendor of its vast Naqsh-e Jahan Square",
+   "a": "What is Isfahan?",
+   "tier": 5
+  },
+  {
+   "id": "world-cities-42",
+   "q": "This Moroccan city's University of al-Qarawiyyin dates to the 9th century, and a red felt hat takes its name from the city",
+   "a": "What is Fez (Fes)?",
+   "tier": 5
+  },
+  {
+   "id": "world-cities-43",
+   "q": "Colorful houses and old funicular elevators cover the hills of this Chilean port, where the National Congress meets",
+   "a": "What is Valparaíso?",
+   "tier": 5
+  },
+  {
+   "id": "world-cities-44",
+   "q": "This Belgian port is the hub of the world's diamond trade, and the painter Peter Paul Rubens lived and worked here",
+   "a": "What is Antwerp?",
+   "tier": 5
+  },
+  {
+   "id": "world-cities-45",
+   "q": "Famous for steel swords since Roman times, this hilltop Spanish city was home to the painter El Greco",
+   "a": "What is Toledo?",
+   "tier": 5
+  },
+  {
+   "id": "world-cities-46",
+   "q": "Its Potemkin Stairs became famous from a 1925 Sergei Eisenstein film; this is a major Ukrainian port on the Black Sea",
+   "a": "What is Odesa (Odessa)?",
+   "tier": 5
+  },
+  {
+   "id": "world-cities-47",
+   "q": "Poland's royal capital for centuries, this city has Wawel Castle, and legend says a dragon once lived in a cave beneath it",
+   "a": "What is Kraków (Krakow)?",
+   "tier": 5
+  },
+  {
+   "id": "world-cities-48",
+   "q": "Bordering Hong Kong, this tech hub grew from a rural area into a megacity after becoming China's first special economic zone",
+   "a": "What is Shenzhen?",
+   "tier": 5
+  },
+  {
+   "id": "world-cities-49",
+   "q": "People lived in ancient cave dwellings called the Sassi in this southern Italian city, a European Capital of Culture in 2019",
+   "a": "What is Matera?",
+   "tier": 5
+  },
+  {
+   "id": "world-cities-50",
+   "q": "Its old city was painted pink to welcome the Prince of Wales in 1876, earning this Rajasthan capital its famous nickname",
+   "a": "What is Jaipur?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "world-cities-m01",
+   "tier": 1,
+   "q": "Name the U.S. metropolis whose downtown skyline is shown here from the harbor",
+   "a": "What is New York City (New York)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Lower_Manhattan%2C_New_York_skyline_from_Liberty_Island_2021.jpg/960px-Lower_Manhattan%2C_New_York_skyline_from_Liberty_Island_2021.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan,_New_York_skyline_from_Liberty_Island_2021.jpg",
+    "credit": "Percival Kestreltail",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-cities-m02",
+   "tier": 1,
+   "q": "Name the Italian city where gondoliers row past this famous stone bridge",
+   "a": "What is Venice?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Rialto_Gondoliers.jpg/960px-Rialto_Gondoliers.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rialto_Gondoliers.jpg",
+    "credit": "Saffron Blaze",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-cities-m03",
+   "tier": 1,
+   "q": "Name this Brazilian city, seen at sunset with a statue atop the peak in the distance",
+   "a": "What is Rio de Janeiro (Rio)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Rio_de_Janeiro_skyline_and_Sugarloaf_Mountain_at_sunset%2C_Brazil_3.jpg/960px-Rio_de_Janeiro_skyline_and_Sugarloaf_Mountain_at_sunset%2C_Brazil_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_skyline_and_Sugarloaf_Mountain_at_sunset,_Brazil_3.jpg",
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "world-cities-m04",
+   "tier": 1,
+   "q": "Name the city whose skyline, sail-roofed concert hall and arch bridge are shown here",
+   "a": "What is Sydney?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sydney_-_Sydney_Harbour_Bridge_%26_Opera_House_%26_Skyline_%284158056861%29.jpg/960px-Sydney_-_Sydney_Harbour_Bridge_%26_Opera_House_%26_Skyline_%284158056861%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sydney_-_Sydney_Harbour_Bridge_&_Opera_House_&_Skyline_(4158056861).jpg",
+    "credit": "eyeintim",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "world-cities-m05",
+   "tier": 1,
+   "q": "Name this Midwestern U.S. city, whose skyline rises beside a Great Lake",
+   "a": "What is Chicago?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Chicago_Skyline_Sunrise_March_15_2026_-_02.jpg/960px-Chicago_Skyline_Sunrise_March_15_2026_-_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chicago_Skyline_Sunrise_March_15_2026_-_02.jpg",
+    "credit": "NorbertNagel",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-cities-m06",
+   "tier": 2,
+   "q": "Seen from a plane: name the Persian Gulf city that built this palm-shaped artificial island",
+   "a": "What is Dubai?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Palm_Jumeirah%2CDubai_%2815048707596%29.jpg/960px-Palm_Jumeirah%2CDubai_%2815048707596%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Palm_Jumeirah,Dubai_(15048707596).jpg",
+    "credit": "Alec Wilson from Khon Kaen, Thailand",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "world-cities-m07",
+   "tier": 2,
+   "q": "Name the California city where these Victorian houses, the 'Painted Ladies,' face its downtown skyline",
+   "a": "What is San Francisco?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Alamo_Square_with_Painted_Ladies%2C_SF%2C_CA%2C_jjron_26.03.2012.jpg/960px-Alamo_Square_with_Painted_Ladies%2C_SF%2C_CA%2C_jjron_26.03.2012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alamo_Square_with_Painted_Ladies,_SF,_CA,_jjron_26.03.2012.jpg",
+    "credit": "jjron",
+    "license": "GFDL 1.2"
+   }
+  },
+  {
+   "id": "world-cities-m08",
+   "tier": 2,
+   "q": "Name the city where these mosques overlook the strait between Europe and Asia",
+   "a": "What is Istanbul?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/960px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+    "credit": "Hunanuk",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "world-cities-m09",
+   "tier": 2,
+   "q": "Name the Chinese city whose Pudong skyline, with a pink-ball TV tower, is shown here",
+   "a": "What is Shanghai?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Shanghai_skyline_waterfront_pudong_5166168_69_70.jpg/960px-Shanghai_skyline_waterfront_pudong_5166168_69_70.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shanghai_skyline_waterfront_pudong_5166168_69_70.jpg",
+    "credit": "Ermell",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "world-cities-m10",
+   "tier": 2,
+   "q": "Name the Canadian city whose lakeside skyline is shown here at dusk",
+   "a": "What is Toronto?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Sunset_Toronto_Skyline_Panorama_Crop_from_Snake_Island.jpg/960px-Sunset_Toronto_Skyline_Panorama_Crop_from_Snake_Island.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunset_Toronto_Skyline_Panorama_Crop_from_Snake_Island.jpg",
+    "credit": "Jchmrt",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-cities-m11",
+   "tier": 3,
+   "q": "Name the old Japanese imperial capital where this five-story pagoda rises above a narrow street",
+   "a": "What is Kyoto?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/GIO_-_Yasaka_Pagoda_seen_from_Higashiyama_near_Gion%2C_Kyoto%2C_Japan%2C_2015.jpg/960px-GIO_-_Yasaka_Pagoda_seen_from_Higashiyama_near_Gion%2C_Kyoto%2C_Japan%2C_2015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:GIO_-_Yasaka_Pagoda_seen_from_Higashiyama_near_Gion,_Kyoto,_Japan,_2015.jpg",
+    "credit": "Josep M. Gracia",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-cities-m12",
+   "tier": 3,
+   "q": "Name the Italian city whose red-tiled roofs and great cathedral dome are shown here",
+   "a": "What is Florence (Firenze)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Panorama_di_Firenze_centro_visto_dal_Piazzale_Michelangelo.jpg/960px-Panorama_di_Firenze_centro_visto_dal_Piazzale_Michelangelo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_di_Firenze_centro_visto_dal_Piazzale_Michelangelo.jpg",
+    "credit": "PROPOLI87",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-cities-m13",
+   "tier": 3,
+   "q": "Name the South African city that sits beneath the flat-topped mountain seen across this bay",
+   "a": "What is Cape Town?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Table_Mountain_from_Blouberg%2C_South_Africa_%284028515275%29.jpg/960px-Table_Mountain_from_Blouberg%2C_South_Africa_%284028515275%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Table_Mountain_from_Blouberg,_South_Africa_(4028515275).jpg",
+    "credit": "South African Tourism from South Africa",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "world-cities-m14",
+   "tier": 3,
+   "q": "Name the city seen from this mosaic-covered terrace designed by Antoni Gaudí",
+   "a": "What is Barcelona?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/View_Park_Guell_Sagrada.jpg/960px-View_Park_Guell_Sagrada.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_Park_Guell_Sagrada.jpg",
+    "credit": "Danbu14",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-cities-m15",
+   "tier": 3,
+   "q": "Name the Moroccan city whose main square fills with food stalls every evening, as shown here",
+   "a": "What is Marrakesh (Marrakech)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/2026_%28365_Challenge%29_-_Day_187_-_Jemaa_el-fnaa_square_with_evening_market%2C_Marrakech%2C_Morocco_2010_-_Flickr_-_ambabheg.jpg/960px-2026_%28365_Challenge%29_-_Day_187_-_Jemaa_el-fnaa_square_with_evening_market%2C_Marrakech%2C_Morocco_2010_-_Flickr_-_ambabheg.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2026_(365_Challenge)_-_Day_187_-_Jemaa_el-fnaa_square_with_evening_market,_Marrakech,_Morocco_2010_-_Flickr_-_ambabheg.jpg",
+    "credit": "Forbes Johnston from Winchester, UK",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "world-cities-m16",
+   "tier": 4,
+   "q": "Name this walled old city on the Adriatic coast, a famous 'Game of Thrones' filming location",
+   "a": "What is Dubrovnik?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Steep_coast_near_the_city_wall_in_the_Old_Town_of_Dubrovnik%2C_Croatia_%2848613191222%29.jpg/960px-Steep_coast_near_the_city_wall_in_the_Old_Town_of_Dubrovnik%2C_Croatia_%2848613191222%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Steep_coast_near_the_city_wall_in_the_Old_Town_of_Dubrovnik,_Croatia_(48613191222).jpg",
+    "credit": "dronepicr",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "world-cities-m17",
+   "tier": 4,
+   "q": "Name this Andean city, the former capital of the Inca Empire, seen here around its main plaza",
+   "a": "What is Cusco (Cuzco)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Central_Cuzco_and_Plaza_de_Armas.jpg/960px-Central_Cuzco_and_Plaza_de_Armas.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_Cuzco_and_Plaza_de_Armas.jpg",
+    "credit": "Marvin The Paranoid",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-cities-m18",
+   "tier": 4,
+   "q": "This honeycomb-windowed 'Palace of Winds' stands in which Indian city?",
+   "a": "What is Jaipur?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/960px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+    "credit": "Chainwit.",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-cities-m19",
+   "tier": 5,
+   "q": "Name the Uzbek city where these three tiled madrasas face each other across a Silk Road square",
+   "a": "What is Samarkand?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Registan_01.jpg/960px-Registan_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Registan_01.jpg",
+    "credit": "Bernard Gagnon",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "world-cities-m20",
+   "tier": 5,
+   "q": "Name the Iranian city whose vast royal square is framed by this tiled archway",
+   "a": "What is Isfahan (Esfahan)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg/960px-Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Naqsh-e_Jahan_Square_from_the_gheisariye_Vault.jpg",
+    "credit": "Amir Pashaei",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-cities-m21",
+   "tier": 5,
+   "q": "Name this southern Italian city, famous for its ancient cave dwellings carved into a ravine",
+   "a": "What is Matera?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/View_of_Sassi_di_Matera%2C_Matera%2C_Italy_%28PPL2-Enhanced%29_julesvernex2.jpg/960px-View_of_Sassi_di_Matera%2C_Matera%2C_Italy_%28PPL2-Enhanced%29_julesvernex2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Sassi_di_Matera,_Matera,_Italy_(PPL2-Enhanced)_julesvernex2.jpg",
+    "credit": "Jules Verne Times Two",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

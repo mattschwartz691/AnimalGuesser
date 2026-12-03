@@ -1,0 +1,557 @@
+{
+ "category": "Extreme Sports",
+ "slug": "extreme-sports",
+ "group": "Sports",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "extreme-sports-01",
+   "q": "Nicknamed \"Birdman,\" this skater founded the Birdhouse company and lent his name to a famous Pro Skater video game series.",
+   "a": "Who is Tony Hawk?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-02",
+   "q": "ESPN's big action-sports event, first held in Rhode Island in 1995, it awards gold medals in skateboarding, BMX and snowboarding.",
+   "a": "What are the X Games?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-03",
+   "q": "Ancient Hawaiians practiced this sport for centuries, riding ocean waves while standing on a board.",
+   "a": "What is surfing?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-04",
+   "q": "Short for \"bicycle motocross,\" this sport features small, tough bikes racing on dirt tracks or doing tricks on ramps.",
+   "a": "What is BMX?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-05",
+   "q": "In this sport you leap from an airplane, free-fall at about 120 mph belly-down, then open your parachute.",
+   "a": "What is skydiving?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-06",
+   "q": "Developed in France by David Belle and friends, this sport is all about running, vaulting and climbing over city obstacles.",
+   "a": "What is parkour?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-07",
+   "q": "This basic skateboard trick, where you pop the tail down and jump so the board rises with your feet, is the foundation of most street tricks.",
+   "a": "What is the ollie?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-08",
+   "q": "This U-shaped ramp is where snowboarders and vert skaters launch above the edge to do spins and grabs.",
+   "a": "What is the half-pipe (halfpipe)?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-09",
+   "q": "In this thrill activity, you leap from a bridge or tower with a stretchy cord tied to your ankles or harness.",
+   "a": "What is bungee jumping?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-10",
+   "q": "Shaun White won three Olympic golds in this winter sport, where you ride down the mountain standing sideways on a single board.",
+   "a": "What is snowboarding?",
+   "tier": 1
+  },
+  {
+   "id": "extreme-sports-11",
+   "q": "In this classic skateboard trick, the rider flicks the board with the front foot's toes so it spins a full turn along its long axis.",
+   "a": "What is the kickflip?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-12",
+   "q": "Born in Japan, this skater won park bronze for Great Britain at age 13 at Tokyo 2020, becoming its youngest-ever Olympic medalist.",
+   "a": "Who is Sky Brown?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-13",
+   "q": "In 2017 this climber scaled El Capitan's Freerider route with no ropes at all, as shown in the Oscar-winning documentary Free Solo.",
+   "a": "Who is Alex Honnold?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-14",
+   "q": "This surfer from Cocoa Beach, Florida, has been crowned world surfing champion a record 11 times.",
+   "a": "Who is Kelly Slater?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-15",
+   "q": "At 17, this American became the youngest woman to win an Olympic snowboarding gold, in halfpipe in 2018, then won again in 2022.",
+   "a": "Who is Chloe Kim?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-16",
+   "q": "After losing her left arm in a 2003 tiger shark attack at age 13, this Hawaiian surfer returned to competition; the film Soul Surfer tells her story.",
+   "a": "Who is Bethany Hamilton?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-17",
+   "q": "This special jumpsuit adds fabric between the legs and under the arms so a skydiver can glide like a flying squirrel.",
+   "a": "What is a wingsuit?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-18",
+   "q": "In this sport, a pilot is strapped in a harness beneath a triangular fabric wing and takes off by running down a hillside.",
+   "a": "What is hang gliding?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-19",
+   "q": "On a BMX bike, this basic move lifts both wheels off flat ground at the same time.",
+   "a": "What is the bunny hop?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-20",
+   "q": "Rivers used for this group paddling sport are rated on a scale from Class I (easy) to Class VI (extreme).",
+   "a": "What is white-water rafting?",
+   "tier": 2
+  },
+  {
+   "id": "extreme-sports-21",
+   "q": "Called the godfather of modern street skating, this skater invented the flatground ollie, the heelflip and the 360 flip.",
+   "a": "Who is Rodney Mullen?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-22",
+   "q": "In 2012's Red Bull Stratos project, this Austrian jumped from a balloon-lifted capsule about 39 km up and broke the sound barrier in free fall.",
+   "a": "Who is Felix Baumgartner?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-23",
+   "q": "This form of climbing tackles short rock \"problems\" without ropes, with thick crash pads on the ground below.",
+   "a": "What is bouldering?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-24",
+   "q": "This roughly 3,000-foot granite wall in Yosemite National Park is the world's most famous big-wall climb.",
+   "a": "What is El Capitan?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-25",
+   "q": "Its name stands for buildings, antennas, spans and earth: the fixed objects its daredevils parachute from.",
+   "a": "What is BASE jumping?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-26",
+   "q": "A five-time Olympic swimming medalist, this Hawaiian helped spread surfing to Australia with a 1914 exhibition at Sydney's Freshwater Beach.",
+   "a": "Who is Duke Kahanamoku?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-27",
+   "q": "In rock climbing, this is the job of managing the rope from below so that a partner's fall can be caught.",
+   "a": "What is belaying (belay)?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-28",
+   "q": "In longboard surfing, this showy move means walking to the front and curling all your toes over the board's nose.",
+   "a": "What is hang ten?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-29",
+   "q": "Surfers call the hollow tunnel inside a curling wave this, also known as the tube or the green room.",
+   "a": "What is the barrel?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-30",
+   "q": "Tony Hawk finally landed this two-and-a-half-spin trick at the 1999 X Games on his twelfth try.",
+   "a": "What is the 900?",
+   "tier": 3
+  },
+  {
+   "id": "extreme-sports-31",
+   "q": "An undersea canyon creates monster waves at this Portuguese town, where Sebastian Steudtner rode a record 26.2-meter (86 ft) wave in 2020.",
+   "a": "What is Nazaré?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-32",
+   "q": "In the 1990s, this big-wave surfer co-invented tow-in surfing, using boats and watercraft to pull riders into giant waves at Maui's Jaws.",
+   "a": "Who is Laird Hamilton?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-33",
+   "q": "Skaters use this word for rolling backward while standing in your normal stance.",
+   "a": "What is fakie?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-34",
+   "q": "Nicknamed \"The Condor,\" this BMX legend landed the first 900 on a bike in 1989, ten years before Tony Hawk did it on a skateboard.",
+   "a": "Who is Mat Hoffman?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-35",
+   "q": "Using a giant mega ramp, this skateboarder famously jumped over the Great Wall of China.",
+   "a": "Who is Danny Way?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-36",
+   "q": "Nicknamed \"Fadinha\" (\"little fairy\"), this Brazilian won Olympic street skateboarding silver at age 13 in Tokyo.",
+   "a": "Who is Rayssa Leal?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-37",
+   "q": "In this BMX trick, the rider kicks the bike's frame so it spins a full circle around the steering tube, then catches it with the feet.",
+   "a": "What is the tailwhip?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-38",
+   "q": "As the first lifeguard at Hawaii's Waimea Bay, this surfer saved more than 500 people; a famous big-wave contest there honors him.",
+   "a": "Who is Eddie Aikau?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-39",
+   "q": "In skateboarding, this is balancing on only two wheels, front or back, while rolling along, like a wheelie on a bike.",
+   "a": "What is a manual?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-40",
+   "q": "This 1970s skate team from Santa Monica and Venice, shown in Lords of Dogtown, rode empty backyard swimming pools during a drought.",
+   "a": "Who are the Z-Boys?",
+   "tier": 4
+  },
+  {
+   "id": "extreme-sports-41",
+   "q": "Mike McGill invented this inverted 540-degree aerial in 1984 on a ramp at a skate camp in Sweden.",
+   "a": "What is the McTwist?",
+   "tier": 5
+  },
+  {
+   "id": "extreme-sports-42",
+   "q": "In 2012, at just 12 years old, this skater became the first person to land a 1080 on a skateboard.",
+   "a": "Who is Tom Schaar?",
+   "tier": 5
+  },
+  {
+   "id": "extreme-sports-43",
+   "q": "In 2015, Tommy Caldwell and Kevin Jorgeson spent 19 days making the first free climb of this El Capitan route.",
+   "a": "What is the Dawn Wall?",
+   "tier": 5
+  },
+  {
+   "id": "extreme-sports-44",
+   "q": "In surf slang, this short word (also \"grommet\" or \"gremmie\") means a young surfer.",
+   "a": "What is a grom?",
+   "tier": 5
+  },
+  {
+   "id": "extreme-sports-45",
+   "q": "In surf slang, this word mocks a wannabe surfer with little skill.",
+   "a": "What is a kook?",
+   "tier": 5
+  },
+  {
+   "id": "extreme-sports-46",
+   "q": "Held near Zion National Park in Virgin, Utah, this invitation-only contest sends freeride mountain bikers down steep desert ridges.",
+   "a": "What is Red Bull Rampage?",
+   "tier": 5
+  },
+  {
+   "id": "extreme-sports-47",
+   "q": "Named after skater Steve Caballero, this trick is a 360-degree aerial done while riding backward.",
+   "a": "What is the Caballerial (the Cab)?",
+   "tier": 5
+  },
+  {
+   "id": "extreme-sports-48",
+   "q": "In 1993, this climber made the first free ascent of The Nose, the most famous route on El Capitan.",
+   "a": "Who is Lynn Hill?",
+   "tier": 5
+  },
+  {
+   "id": "extreme-sports-49",
+   "q": "Nicknamed \"Ollie,\" this Florida skater is credited with inventing the trick named after him around 1976.",
+   "a": "Who is Alan Gelfand?",
+   "tier": 5
+  },
+  {
+   "id": "extreme-sports-50",
+   "q": "Italian for \"iron path,\" this kind of protected mountain route uses fixed cables, rungs and ladders; many were built in the Dolomites in World War I.",
+   "a": "What is a via ferrata?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "extreme-sports-m01",
+   "tier": 1,
+   "q": "Name the city-obstacle sport this athlete is practicing",
+   "a": "What is parkour?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Parkour_leap_of_faith.jpg/960px-Parkour_leap_of_faith.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Parkour_leap_of_faith.jpg",
+    "credit": "THOR",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m02",
+   "tier": 1,
+   "q": "Name the water sport shown here",
+   "a": "What is surfing?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Surfeur_sur_une_vague_de_Saint-Leu%2C_%C3%8Ele_de_La_R%C3%A9union.jpg/960px-Surfeur_sur_une_vague_de_Saint-Leu%2C_%C3%8Ele_de_La_R%C3%A9union.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Surfeur_sur_une_vague_de_Saint-Leu,_%C3%8Ele_de_La_R%C3%A9union.jpg",
+    "credit": "JeremyJeanguenin",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m03",
+   "tier": 1,
+   "q": "Name the sport these people are doing high above the ground",
+   "a": "What is skydiving?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Group_of_Skydivers_in_Freefall_Formation_at_Sunset.jpg/960px-Group_of_Skydivers_in_Freefall_Formation_at_Sunset.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Group_of_Skydivers_in_Freefall_Formation_at_Sunset.jpg",
+    "credit": "Rstpch",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m04",
+   "tier": 1,
+   "q": "These riders on small, tough bikes are waiting at the start gate. Name their sport",
+   "a": "What is BMX (BMX racing)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/BMX_racing_opportunities_in_El_Paso_130710-A-ZA744-454.jpg/960px-BMX_racing_opportunities_in_El_Paso_130710-A-ZA744-454.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BMX_racing_opportunities_in_El_Paso_130710-A-ZA744-454.jpg",
+    "credit": "Spc. Jarred Woods",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "extreme-sports-m05",
+   "tier": 1,
+   "q": "Name the winter sport this athlete is doing in the pipe",
+   "a": "What is snowboarding?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/2020-01-20_Snowboarding_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Women%27s_Halfpipe_%E2%80%93_Warm-up_%28Martin_Rulsch%29_14.jpg/960px-2020-01-20_Snowboarding_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Women%27s_Halfpipe_%E2%80%93_Warm-up_%28Martin_Rulsch%29_14.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2020-01-20_Snowboarding_at_the_2020_Winter_Youth_Olympics_%E2%80%93_Women%27s_Halfpipe_%E2%80%93_Warm-up_(Martin_Rulsch)_14.jpg",
+    "credit": "Martin Rulsch, Wikimedia Commons",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m06",
+   "tier": 2,
+   "q": "Look at the spinning board under this skater's feet. Name the trick",
+   "a": "What is a kickflip?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Skateboarding_kickflip_2.jpg/960px-Skateboarding_kickflip_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Skateboarding_kickflip_2.jpg",
+    "credit": "Almonroth",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m07",
+   "tier": 2,
+   "q": "Name the special flying suit this skydiver is wearing",
+   "a": "What is a wingsuit?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Wingsuit_Flying_over_Langar_Airfield_UK.jpg/960px-Wingsuit_Flying_over_Langar_Airfield_UK.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wingsuit_Flying_over_Langar_Airfield_UK.jpg",
+    "credit": "Wingsuiting",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m08",
+   "tier": 2,
+   "q": "Name the group paddling sport shown here",
+   "a": "What is white-water rafting?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Whitewater_rafting_in_the_Poudre_river_%282543434155%29.jpg/960px-Whitewater_rafting_in_the_Poudre_river_%282543434155%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Whitewater_rafting_in_the_Poudre_river_(2543434155).jpg",
+    "credit": "KimonBerlin",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m09",
+   "tier": 2,
+   "q": "Name this skateboarding legend, nicknamed \"Birdman\"",
+   "a": "Who is Tony Hawk?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Tony_Hawk_2016_%28cropped%29.jpg/960px-Tony_Hawk_2016_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tony_Hawk_2016_(cropped).jpg",
+    "credit": "Stefan Magdalinski from San Francisco, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m10",
+   "tier": 3,
+   "q": "Name this kind of rope-free climbing on short rocks, with a crash pad below",
+   "a": "What is bouldering?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Crash_Pad_Use_-_Bouldering_%2851700429568%29.jpg/960px-Crash_Pad_Use_-_Bouldering_%2851700429568%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crash_Pad_Use_-_Bouldering_(51700429568).jpg",
+    "credit": "Joshua Tree National Park",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "extreme-sports-m11",
+   "tier": 3,
+   "q": "Name this famous granite big wall in Yosemite",
+   "a": "What is El Capitan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/The_Nose_El_Capitan_Yosemite.jpg/960px-The_Nose_El_Capitan_Yosemite.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Nose_El_Capitan_Yosemite.jpg",
+    "credit": "Roy Luck",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m12",
+   "tier": 3,
+   "q": "Name this climber, star of the Oscar-winning documentary Free Solo",
+   "a": "Who is Alex Honnold?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Alex_Honnold_01.jpg/960px-Alex_Honnold_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alex_Honnold_01.jpg",
+    "credit": "Bengt Oberger",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m13",
+   "tier": 3,
+   "q": "This surfer is shooting out of the hollow curl of the wave behind him. What do surfers call that tunnel?",
+   "a": "What is the barrel (the tube)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Escaping_the_jaws_of_a_Banzai_Pipeline_wave_%28cropped%29.jpg/960px-Escaping_the_jaws_of_a_Banzai_Pipeline_wave_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Escaping_the_jaws_of_a_Banzai_Pipeline_wave_(cropped).jpg",
+    "credit": "Fosterand sons",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m14",
+   "tier": 3,
+   "q": "Name this surfer from Cocoa Beach, Florida, an 11-time world champion",
+   "a": "Who is Kelly Slater?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kelly_Slater_%286020584199%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kelly_Slater_(6020584199)_(cropped).jpg",
+    "credit": "Pedro Szekely from Los Angeles, USA",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m15",
+   "tier": 4,
+   "q": "Name the BMX trick in which the frame spins around while the rider holds the bars",
+   "a": "What is a tailwhip?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/BMX_tailwhip_Stevage.jpg/960px-BMX_tailwhip_Stevage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:BMX_tailwhip_Stevage.jpg",
+    "credit": "Stevage",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m16",
+   "tier": 4,
+   "q": "Name the Portuguese town where an undersea canyon makes monster waves like this one",
+   "a": "What is Nazaré?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Mysovskiy_Sergey_surfing_Nazare.jpg/960px-Mysovskiy_Sergey_surfing_Nazare.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mysovskiy_Sergey_surfing_Nazare.jpg",
+    "credit": "Alohamansurfer",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m17",
+   "tier": 4,
+   "q": "This Brazilian skater is grinding a rail at the Tokyo Olympics, where she won silver at 13. Who is she?",
+   "a": "Who is Rayssa Leal?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Rayssa_Leal_durante_a_prova_em_T%C3%B3quio.jpg/960px-Rayssa_Leal_durante_a_prova_em_T%C3%B3quio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rayssa_Leal_durante_a_prova_em_T%C3%B3quio.jpg",
+    "credit": "Breno Barros",
+    "license": "CC BY 3.0 br"
+   }
+  },
+  {
+   "id": "extreme-sports-m18",
+   "tier": 5,
+   "q": "Name this kind of protected mountain route with fixed iron ladders and cables, common in the Dolomites",
+   "a": "What is a via ferrata?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Via_Ferrata_ladder_Brenta.jpg/960px-Via_Ferrata_ladder_Brenta.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Via_Ferrata_ladder_Brenta.jpg",
+    "credit": "Justin Clements from Milano, Italy",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "extreme-sports-m19",
+   "tier": 5,
+   "q": "Name this Hawaiian Olympic swimmer, shown in 1920, who helped spread surfing around the world",
+   "a": "Who is Duke Kahanamoku?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Duke_Kahanamoku_1920.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Duke_Kahanamoku_1920.jpg",
+    "credit": "Uncredited staff photographer, Los Angeles Times.",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

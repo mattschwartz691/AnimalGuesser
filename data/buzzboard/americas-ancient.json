@@ -1,0 +1,570 @@
+{
+ "category": "Aztecs, Maya & Inca",
+ "slug": "americas-ancient",
+ "group": "History",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "americas-ancient-01",
+   "q": "Founded around 1325 on an island in Lake Texcoco, this Aztec capital, the largest city in the pre-Columbian Americas, lies beneath today's Mexico City",
+   "a": "What is Tenochtitlan?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-02",
+   "q": "Mesoamericans used the beans of this tree, the source of chocolate, as money and in sacred ceremonies",
+   "a": "What is cacao (cocoa)?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-03",
+   "q": "First domesticated in southern Mexico about 9,000 years ago from a wild grass called teosinte, this grain was so important it had its own god",
+   "a": "What is maize (corn)?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-04",
+   "q": "This ninth Aztec emperor, under whom the empire reached its greatest size, was ruling when Hernán Cortés and the Spanish arrived in 1519",
+   "a": "Who is Moctezuma II (Montezuma)?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-05",
+   "q": "This Aztec god, whose Nahuatl name means 'Feathered Serpent', was linked to wind, learning and the planet Venus",
+   "a": "Who is Quetzalcoatl?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-06",
+   "q": "The Inca used this domesticated South American camelid as a pack animal; it can carry about a quarter of its own body weight",
+   "a": "What is a llama?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-07",
+   "q": "Sitting about 3,400 meters up in the Peruvian Andes, this city was the Inca capital; many believe it was laid out in the shape of a puma",
+   "a": "What is Cusco (Cuzco)?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-08",
+   "q": "Flourishing from about 1200 to 400 BC on Mexico's Gulf Coast, this early civilization is famous for its colossal carved stone heads",
+   "a": "Who are the Olmecs?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-09",
+   "q": "This Spanish word meaning 'conquerors' names soldier-explorers like Cortés and Pizarro, who toppled the Aztec and Inca empires",
+   "a": "Who are the conquistadors?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-10",
+   "q": "The Inca Empire stretched along this mountain range, the world's longest on a continent at about 5,500 miles down western South America",
+   "a": "What are the Andes?",
+   "tier": 1
+  },
+  {
+   "id": "americas-ancient-11",
+   "q": "Rediscovered in 1790 under Mexico City's main square, this 12-foot-wide, roughly 24-ton carved Mexica disk shows a sun god's face at its center",
+   "a": "What is the Aztec Sun Stone (Aztec calendar stone)?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-12",
+   "q": "Played since at least 1650 BCE, this ritual sport of ancient Mexico and Central America had players strike a heavy solid rubber ball, usually with their hips",
+   "a": "What is the Mesoamerican ballgame (pok-ta-pok)?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-13",
+   "q": "Inca officials kept census and tax records on this device of knotted cotton or camelid-fiber cords, using a base-10 system",
+   "a": "What is a quipu (khipu)?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-14",
+   "q": "Captured by Pizarro at Cajamarca in 1532, this last effective Inca emperor offered to fill a large room once with gold and twice with silver",
+   "a": "Who is Atahualpa?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-15",
+   "q": "This huge Maya city in Guatemala's rainforest was the filming location for the rebel base on the moon Yavin 4 in the first Star Wars movie",
+   "a": "What is Tikal?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-16",
+   "q": "The Pyramids of the Sun and the Moon line the Avenue of the Dead in this ancient city near Mexico City, whose name is glossed 'birthplace of the gods'",
+   "a": "What is Teotihuacan?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-17",
+   "q": "The official language of the Inca Empire, this family of languages still has millions of speakers and gave English the word 'llama'",
+   "a": "What is Quechua?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-18",
+   "q": "At the spring and autumn equinoxes, shadows on this Chichén Itzá pyramid make a feathered serpent seem to crawl down its staircase",
+   "a": "What is El Castillo (the Temple of Kukulcán)?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-19",
+   "q": "Long before it spread to Europe from India, the Maya civilization independently used this number in its place-value counting",
+   "a": "What is zero?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-20",
+   "q": "Brought by Europeans, this disease ravaged Tenochtitlan during the Spanish siege and killed the Inca emperor Huayna Cápac",
+   "a": "What is smallpox?",
+   "tier": 2
+  },
+  {
+   "id": "americas-ancient-21",
+   "q": "Often called 'floating gardens', these artificial islands of mud and reeds built on lake beds could yield up to 7 harvests a year for Aztec farmers",
+   "a": "What are chinampas?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-22",
+   "q": "This ninth Sapa Inca turned the small kingdom of Cusco into an empire; Machu Picchu was most likely built as his royal estate",
+   "a": "Who is Pachacuti?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-23",
+   "q": "December 21, 2012, began a new b'ak'tun in this non-repeating Maya dating system, sparking worldwide doomsday rumors",
+   "a": "What is the Long Count (Mesoamerican Long Count calendar)?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-24",
+   "q": "In 1911 this American academic and explorer brought Machu Picchu to world attention; he later served as Connecticut's governor for just one day",
+   "a": "Who is Hiram Bingham?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-25",
+   "q": "This Nahua woman, who spoke both Nahuatl and Maya, served as interpreter, adviser and go-between for Hernán Cortés",
+   "a": "Who is La Malinche (Malintzin, Marina)?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-26",
+   "q": "Made between 500 BC and AD 500 in a Peruvian desert, these giant ground drawings include a hummingbird, a monkey and a spider",
+   "a": "What are the Nazca Lines?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-27",
+   "q": "Still spoken by about 1.7 million people, this Aztec language gave English the words avocado, chocolate, coyote and tomato",
+   "a": "What is Nahuatl?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-28",
+   "q": "Its name comes from a Yucatec Maya word for this kind of natural sinkhole, which exposes groundwater and was used by the Maya for water and offerings",
+   "a": "What is a cenote?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-29",
+   "q": "Inca legend has the founder Manco Cápac rising from this body of water on the Bolivia-Peru border, often called the highest navigable one in the world",
+   "a": "What is Lake Titicaca?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-30",
+   "q": "The tomb of the Maya king Pakal the Great was found inside the Temple of the Inscriptions at this ruined city in Chiapas, Mexico",
+   "a": "What is Palenque?",
+   "tier": 3
+  },
+  {
+   "id": "americas-ancient-31",
+   "q": "This sacred K'iche' Maya text, whose title means 'Book of the Community', tells the creation myth and the adventures of the Hero Twins",
+   "a": "What is the Popol Vuh?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-32",
+   "q": "Dedicated to both the war god Huitzilopochtli and the rain god Tlaloc, this twin-shrined pyramid stood at the heart of Tenochtitlan",
+   "a": "What is the Templo Mayor (Great Temple)?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-33",
+   "q": "Taking the throne at age 12, this Maya king of Palenque reigned 68 years; the carved lid of his sarcophagus is world-famous",
+   "a": "Who is Pakal the Great (K'inich Janaab' Pakal)?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-34",
+   "q": "These Inca relay runners carried quipus and spoken messages along the royal roads, covering up to about 300 kilometers a day as a team",
+   "a": "Who are the chasquis?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-35",
+   "q": "The Inca called their empire by this Quechua name, meaning 'land of four parts'",
+   "a": "What is Tawantinsuyu?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-36",
+   "q": "The Aztecs saw this earlier culture, centered at Tula from about 950 to 1150, as the height of civilization; its name came to mean 'artisan'",
+   "a": "Who are the Toltecs?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-37",
+   "q": "Whose name means 'Descending Eagle', this cousin of Moctezuma was the last Aztec emperor, ruling during the Spanish siege of 1521",
+   "a": "Who is Cuauhtémoc?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-38",
+   "q": "The patron god of Tenochtitlan, this Aztec sun and war god has a name often translated 'Hummingbird of the South' or 'Left-Handed Hummingbird'",
+   "a": "Who is Huitzilopochtli?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-39",
+   "q": "This Aztec god of rain and fertility, shown with fangs and often carrying a water vessel, was probably adopted from the Maya god Chaac",
+   "a": "Who is Tlaloc?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-40",
+   "q": "Meaning 'the only emperor' in Quechua, this was the title of the monarch of Tawantinsuyu, who was believed to be the son of the sun",
+   "a": "What is the Sapa Inca?",
+   "tier": 4
+  },
+  {
+   "id": "americas-ancient-41",
+   "q": "Hunahpu and Xbalanque, stars of the Popol Vuh, are known by this name; their story is the oldest Maya myth preserved in its entirety",
+   "a": "Who are the Hero Twins?",
+   "tier": 5
+  },
+  {
+   "id": "americas-ancient-42",
+   "q": "In 1978 electric-company workers in Mexico City found a huge stone relief of this goddess, sister of Huitzilopochtli, which led to the Templo Mayor dig",
+   "a": "Who is Coyolxauhqui?",
+   "tier": 5
+  },
+  {
+   "id": "americas-ancient-43",
+   "q": "This cat-loving Soviet linguist played the key role in deciphering the hieroglyphic writing of the Maya",
+   "a": "Who is Yuri Knorozov?",
+   "tier": 5
+  },
+  {
+   "id": "americas-ancient-44",
+   "q": "This 16th-century Spanish bishop of Yucatán burned Maya codices, yet his own writings became essential to understanding Maya culture",
+   "a": "Who is Diego de Landa?",
+   "tier": 5
+  },
+  {
+   "id": "americas-ancient-45",
+   "q": "This Sapa Inca, son of Huayna Cápac, lost a civil war from 1529 to 1532 to his half-brother Atahualpa",
+   "a": "Who is Huáscar?",
+   "tier": 5
+  },
+  {
+   "id": "americas-ancient-46",
+   "q": "In Inca legend, this founder of Cusco was a son of the sun god Inti and was given a golden staff by his father",
+   "a": "Who is Manco Cápac?",
+   "tier": 5
+  },
+  {
+   "id": "americas-ancient-47",
+   "q": "Near Lake Titicaca in western Bolivia, this pre-Inca site's old name was reported to mean 'stone in the center' in Aymara",
+   "a": "What is Tiwanaku?",
+   "tier": 5
+  },
+  {
+   "id": "americas-ancient-48",
+   "q": "This 260-day Maya calendar, still kept by some Guatemalan highland communities, matches the Aztec tonalpohualli",
+   "a": "What is the tzolk'in?",
+   "tier": 5
+  },
+  {
+   "id": "americas-ancient-49",
+   "q": "Cusco's most important Inca temple, whose name means 'golden temple', now lies beneath the Church and Convent of Santo Domingo",
+   "a": "What is the Coricancha (Qorikancha)?",
+   "tier": 5
+  },
+  {
+   "id": "americas-ancient-50",
+   "q": "Murals at Chichén Itzá and Bonampak still glow with this bright turquoise pigment, famous for resisting more than 1,000 years of harsh weather",
+   "a": "What is Maya blue?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "americas-ancient-m01",
+   "tier": 1,
+   "q": "Name this famous 24-ton Mexica carving with a sun god's face at its center, dug up in Mexico City's main square in 1790",
+   "a": "What is the Aztec Sun Stone (Aztec calendar stone)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Aztec_sun_stone_-_National_Museum_of_Antropology_-_Mexico_2024.jpg/960px-Aztec_sun_stone_-_National_Museum_of_Antropology_-_Mexico_2024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aztec_sun_stone_-_National_Museum_of_Antropology_-_Mexico_2024.jpg",
+    "credit": "José Luiz",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m02",
+   "tier": 1,
+   "q": "Carved from a huge basalt boulder, this colossal stone head was made by which early civilization of Mexico's Gulf Coast?",
+   "a": "Who are the Olmecs?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Villahermosa%2C_Parque-Museo_La_Venta%2C_Colossal_Head_%2820686566115%29.jpg/960px-Villahermosa%2C_Parque-Museo_La_Venta%2C_Colossal_Head_%2820686566115%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Villahermosa,_Parque-Museo_La_Venta,_Colossal_Head_(20686566115).jpg",
+    "credit": "Arian Zwegers from Brussels, Belgium",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m03",
+   "tier": 1,
+   "q": "The Maya and Aztecs used the beans inside these pods as money. Name this tree, the source of chocolate",
+   "a": "What is cacao (cocoa)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Cacao_pods.jpg/960px-Cacao_pods.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cacao_pods.jpg",
+    "credit": "FranHogan",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m04",
+   "tier": 1,
+   "q": "Name this domesticated South American animal, used by the Inca as a pack animal",
+   "a": "What is a llama?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Llama_at_Machu_Picchu.jpg/960px-Llama_at_Machu_Picchu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Llama_at_Machu_Picchu.jpg",
+    "credit": "ProjectManhattan",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m05",
+   "tier": 2,
+   "q": "The Pyramid of the Sun, seen here, towers over which ancient city near Mexico City whose name is glossed 'birthplace of the gods'?",
+   "a": "What is Teotihuacan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Pyramid_of_the_Sun%2C_Teotihuacan%2C_from_path_to_parking_lot.jpg/960px-Pyramid_of_the_Sun%2C_Teotihuacan%2C_from_path_to_parking_lot.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_the_Sun,_Teotihuacan,_from_path_to_parking_lot.jpg",
+    "credit": "Daniel Case",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m06",
+   "tier": 2,
+   "q": "This steep temple-pyramid rises from the Guatemalan rainforest at which great Maya city, used as a filming location in Star Wars?",
+   "a": "What is Tikal?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Tikal_Temple_I_01.jpg/960px-Tikal_Temple_I_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tikal_Temple_I_01.jpg",
+    "credit": "Kaldari",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "americas-ancient-m07",
+   "tier": 2,
+   "q": "Inca officials kept numbers and records on this device of colored, knotted cords. Name it",
+   "a": "What is a quipu (khipu)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Inca_Quipu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Inca_Quipu.jpg",
+    "credit": "Claus Ableiter",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m08",
+   "tier": 2,
+   "q": "This giant hummingbird, scratched into a Peruvian desert floor and best seen from the air, belongs to which famous group of geoglyphs?",
+   "a": "What are the Nazca Lines?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Nazca_Lines_Hummingbird_%28cropped%29.jpg/960px-Nazca_Lines_Hummingbird_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nazca_Lines_Hummingbird_(cropped).jpg",
+    "credit": "Unukorno",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m09",
+   "tier": 3,
+   "q": "Built as the tomb of King Pakal, this stepped pyramid stands at which Maya city in Chiapas, Mexico?",
+   "a": "What is Palenque?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Temple_of_the_Inscriptions_-_Palenque_Maya_Site%2C_Feb_2020.jpg/960px-Temple_of_the_Inscriptions_-_Palenque_Maya_Site%2C_Feb_2020.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Inscriptions_-_Palenque_Maya_Site,_Feb_2020.jpg",
+    "credit": "Bernard DUPONT",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m10",
+   "tier": 3,
+   "q": "This page of glyphs, dot-and-bar numbers and gods comes from a folding bark-paper book, one of the oldest surviving books written in the Americas. Name it",
+   "a": "What is the Dresden Codex (a Maya codex)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Dresden_codex%2C_page_2.jpg/960px-Dresden_codex%2C_page_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_codex,_page_2.jpg",
+    "credit": "Unknown Maya scribe",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "americas-ancient-m11",
+   "tier": 3,
+   "q": "These 4-meter stone warriors top a pyramid at Tula, capital of which culture that the Aztecs saw as their great predecessors?",
+   "a": "Who are the Toltecs?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Atlantes_de_Tula_Hidalgo.jpg/960px-Atlantes_de_Tula_Hidalgo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlantes_de_Tula_Hidalgo.jpg",
+    "credit": "Rafael Aparicio",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m12",
+   "tier": 3,
+   "q": "This jade mosaic mask was found in the tomb of which Maya king of Palenque, who took the throne at age 12 and reigned 68 years?",
+   "a": "Who is Pakal the Great (K'inich Janaab' Pakal)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Jade_Mask_of_Pakal_-_National_Museum_of_Antropology_-_Mexico_2024.jpg/960px-Jade_Mask_of_Pakal_-_National_Museum_of_Antropology_-_Mexico_2024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jade_Mask_of_Pakal_-_National_Museum_of_Antropology_-_Mexico_2024.jpg",
+    "credit": "José Luiz",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m13",
+   "tier": 3,
+   "q": "Stone rings high on court walls, like this one at Chichén Itzá, were goals in which ancient sport played with a heavy solid rubber ball?",
+   "a": "What is the Mesoamerican ballgame (pok-ta-pok)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Ball_Court%2C_Chichen_Itza.jpg/960px-Ball_Court%2C_Chichen_Itza.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ball_Court,_Chichen_Itza.jpg",
+    "credit": "Jeff Hart",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m14",
+   "tier": 4,
+   "q": "These excavated ruins next to Mexico City's cathedral are what is left of which twin-shrined main pyramid of Tenochtitlan?",
+   "a": "What is the Templo Mayor (Great Temple)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Stone_of_Coyolxauhqui_-_Templo_Mayor_-_Mexico_2024.jpg/960px-Stone_of_Coyolxauhqui_-_Templo_Mayor_-_Mexico_2024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stone_of_Coyolxauhqui_-_Templo_Mayor_-_Mexico_2024.jpg",
+    "credit": "José Luiz",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m15",
+   "tier": 4,
+   "q": "Name this type of Mesoamerican statue: a reclining figure with its head turned 90 degrees, holding a bowl or disk on its stomach",
+   "a": "What is a chacmool?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Chac_Mool_Chichen_Itza_01.JPG/960px-Chac_Mool_Chichen_Itza_01.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chac_Mool_Chichen_Itza_01.JPG",
+    "credit": "Altairisfar",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "americas-ancient-m16",
+   "tier": 4,
+   "q": "Spanish colonists built a church and convent on top of this curved Inca wall, part of which golden temple in Cusco?",
+   "a": "What is the Coricancha (Qorikancha)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Cusco_Coricancha_Inti-Huasi_main_view.jpg/960px-Cusco_Coricancha_Inti-Huasi_main_view.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cusco_Coricancha_Inti-Huasi_main_view.jpg",
+    "credit": "Håkan Svensson (Xauxa)",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "americas-ancient-m17",
+   "tier": 4,
+   "q": "Local communities in Peru weave this grass-cord span over the Apurímac River anew every June. It is the last surviving example of what?",
+   "a": "What is an Inca rope bridge (Q'eswachaka)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Inka_suspension_bridge_Qeswachaka_DSC_2730.jpg/960px-Inka_suspension_bridge_Qeswachaka_DSC_2730.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Inka_suspension_bridge_Qeswachaka_DSC_2730.jpg",
+    "credit": "Aga Khan (IT)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "americas-ancient-m18",
+   "tier": 5,
+   "q": "This 10-ton Gate of the Sun, carved from a single stone, stands at which pre-Inca site near Lake Titicaca in Bolivia?",
+   "a": "What is Tiwanaku?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Bol-tihuanaco-sonnentor.jpg/960px-Bol-tihuanaco-sonnentor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bol-tihuanaco-sonnentor.jpg",
+    "credit": "Bgabel",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "americas-ancient-m19",
+   "tier": 5,
+   "q": "This round relief, found by electric-company workers in 1978, shows which Aztec goddess, the defeated sister of Huitzilopochtli?",
+   "a": "Who is Coyolxauhqui?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/CoyolxauhquiDisk_cropped.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:CoyolxauhquiDisk_cropped.JPG",
+    "credit": "Thelmadatter",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "americas-ancient-m20",
+   "tier": 5,
+   "q": "This richly carved stela of a ruler stands at which Maya site in western Honduras, near the border with Guatemala?",
+   "a": "What is Copán?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Copan_Stela_H.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Copan_Stela_H.jpg",
+    "credit": "Arjuno3",
+    "license": "CC BY-SA 3.0"
+   }
+  }
+ ]
+}

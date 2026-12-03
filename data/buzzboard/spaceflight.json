@@ -1,0 +1,596 @@
+{
+ "category": "Rockets & Spaceflight",
+ "slug": "spaceflight",
+ "group": "Tech",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "spaceflight-01",
+   "q": "Founded by Elon Musk in 2002, this company lands its used rocket boosters upright so they can fly again",
+   "a": "What is SpaceX?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-02",
+   "q": "Created in 1958, this U.S. government agency ran the Apollo Moon landings and today runs the Artemis program",
+   "a": "What is NASA?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-03",
+   "q": "Right after Neil Armstrong, this Apollo 11 lunar module pilot became the second person to walk on the Moon",
+   "a": "Who is Buzz Aldrin?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-04",
+   "q": "NASA flew this reusable winged spacecraft, which landed on a runway like a glider, 135 times from 1981 to 2011",
+   "a": "What is the Space Shuttle?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-05",
+   "q": "Standing about 110 meters tall, this giant three-stage NASA rocket launched the Apollo astronauts to the Moon",
+   "a": "What is the Saturn V?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-06",
+   "q": "This word for a space traveler comes from Greek words meaning 'star sailor'",
+   "a": "What is an astronaut?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-07",
+   "q": "In November 1957, this Soviet dog aboard Sputnik 2 became the first animal to orbit Earth",
+   "a": "Who is Laika?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-08",
+   "q": "Named for the president who set the goal of landing on the Moon, this is NASA's main launch site in Florida",
+   "a": "What is Kennedy Space Center?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-09",
+   "q": "Also called an EVA, this is when an astronaut in a pressurized suit goes outside the spacecraft",
+   "a": "What is a spacewalk?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-10",
+   "q": "In 1962 he became the first American to orbit Earth, and in 1998 he flew on the shuttle again at age 77",
+   "a": "Who is John Glenn?",
+   "tier": 1
+  },
+  {
+   "id": "spaceflight-11",
+   "q": "In May 1961 he became the first American in space, and ten years later he hit golf balls on the Moon",
+   "a": "Who is Alan Shepard?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-12",
+   "q": "In December 2015 the first stage of this SpaceX rocket made the first landing of an orbital-class booster",
+   "a": "What is the Falcon 9?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-13",
+   "q": "Over 120 meters tall when stacked on its Super Heavy booster, this SpaceX vehicle is the largest rocket ever flown",
+   "a": "What is Starship?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-14",
+   "q": "Named for Apollo's twin sister in Greek myth, this NASA effort aims to return astronauts to the Moon",
+   "a": "What is the Artemis program (Artemis)?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-15",
+   "q": "In 2013 this Canadian astronaut's video of David Bowie's 'Space Oddity', recorded aboard the ISS, went viral",
+   "a": "Who is Chris Hadfield?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-16",
+   "q": "Its name means 'peace' or 'world' in Russian; this Soviet and later Russian space station orbited from 1986 to 2001",
+   "a": "What is Mir?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-17",
+   "q": "Jeff Bezos founded this rocket company, whose New Shepard rocket is named after the first American in space",
+   "a": "What is Blue Origin?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-18",
+   "q": "'The ___ has landed,' radioed Neil Armstrong, naming Apollo 11's lunar module after this bird",
+   "a": "What is the Eagle?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-19",
+   "q": "Its name means 'union' in Russian; this spacecraft has carried crews into orbit since the 1960s",
+   "a": "What is Soyuz?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-20",
+   "q": "Launched on Christmas Day 2021, this huge infrared observatory unfolded a gold-coated mirror far beyond the Moon",
+   "a": "What is the James Webb Space Telescope (JWST)?",
+   "tier": 2
+  },
+  {
+   "id": "spaceflight-21",
+   "q": "In 1992 this physician flew on Endeavour as the first African American woman in space; she later appeared on 'Star Trek'",
+   "a": "Who is Mae Jemison?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-22",
+   "q": "In March 1965 this Soviet cosmonaut floated outside Voskhod 2 and made the first spacewalk",
+   "a": "Who is Alexei Leonov?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-23",
+   "q": "America's first space station, it was launched in 1973 and fell back to Earth in 1979, scattering debris over Western Australia",
+   "a": "What is Skylab?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-24",
+   "q": "In 2020 this SpaceX capsule carried Bob Behnken and Doug Hurley to the ISS, the first crewed orbital flight by a private company",
+   "a": "What is Crew Dragon (Dragon)?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-25",
+   "q": "On this December 1968 mission, the first humans to orbit the Moon took the famous 'Earthrise' photo",
+   "a": "What is Apollo 8?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-26",
+   "q": "This German-born engineer moved to the U.S. after World War II and led the development of the Saturn V",
+   "a": "Who is Wernher von Braun?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-27",
+   "q": "In 1926 in Auburn, Massachusetts, this American physicist launched the world's first liquid-fueled rocket",
+   "a": "Who is Robert Goddard?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-28",
+   "q": "Its name means 'Heavenly Palace'; this is the space station China began assembling in orbit in 2021",
+   "a": "What is Tiangong?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-29",
+   "q": "Commander of Apollo 17 in December 1972, he is the last person to have walked on the Moon",
+   "a": "Who is Gene Cernan (Eugene Cernan)?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-30",
+   "q": "Chosen in 1959, this group of military test pilots, including Alan Shepard and John Glenn, were NASA's first astronauts",
+   "a": "Who are the Mercury Seven?",
+   "tier": 3
+  },
+  {
+   "id": "spaceflight-31",
+   "q": "In October 2003 he rode Shenzhou 5 into orbit, becoming the first astronaut launched by China",
+   "a": "Who is Yang Liwei?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-32",
+   "q": "In August 2023 this Indian mission made India the first country to land a spacecraft near the Moon's south pole",
+   "a": "What is Chandrayaan-3?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-33",
+   "q": "This orbiter flew the first Space Shuttle mission, STS-1, in April 1981",
+   "a": "What is Columbia?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-34",
+   "q": "This Russian doctor holds the record for the longest single spaceflight: about 437 days aboard Mir in 1994 and 1995",
+   "a": "Who is Valeri Polyakov?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-35",
+   "q": "In January 1961 this chimpanzee rode a Mercury capsule and became the first great ape launched into space",
+   "a": "Who is Ham?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-36",
+   "q": "In August 1960 these two Soviet dogs became the first animals to orbit Earth and come back alive",
+   "a": "Who are Belka and Strelka?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-37",
+   "q": "In July 1975 an American crew and a Soviet crew docked in orbit and shook hands during this joint mission",
+   "a": "What is the Apollo-Soyuz Test Project (Apollo-Soyuz)?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-38",
+   "q": "In 2001 this American businessman paid his own way to the ISS, becoming the first space tourist",
+   "a": "Who is Dennis Tito?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-39",
+   "q": "Launched in 1958, this first U.S. satellite discovered belts of radiation surrounding Earth",
+   "a": "What is Explorer 1?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-40",
+   "q": "This Japanese probe collected pieces of asteroid Ryugu and dropped them back to Earth in December 2020",
+   "a": "What is Hayabusa2?",
+   "tier": 4
+  },
+  {
+   "id": "spaceflight-41",
+   "q": "This Russian schoolteacher worked out the rocket equation and wrote that Earth is the cradle of humanity, but one cannot stay in the cradle forever",
+   "a": "Who is Konstantin Tsiolkovsky?",
+   "tier": 5
+  },
+  {
+   "id": "spaceflight-42",
+   "q": "Known publicly only as the 'Chief Designer' until his death in 1966, he led the Soviet program behind Sputnik and Gagarin",
+   "a": "Who is Sergei Korolev?",
+   "tier": 5
+  },
+  {
+   "id": "spaceflight-43",
+   "q": "In June 1944 a test launch of this German missile became the first human-made object to reach outer space",
+   "a": "What is the V-2 rocket (V-2)?",
+   "tier": 5
+  },
+  {
+   "id": "spaceflight-44",
+   "q": "In December 1957 this U.S. rocket rose about a meter and exploded on the pad; newspapers called it 'Flopnik'",
+   "a": "What is Vanguard (Vanguard TV-3)?",
+   "tier": 5
+  },
+  {
+   "id": "spaceflight-45",
+   "q": "Engineers' term for the moment of maximum aerodynamic pressure on a rocket as it climbs through the atmosphere",
+   "a": "What is Max Q?",
+   "tier": 5
+  },
+  {
+   "id": "spaceflight-46",
+   "q": "In 1984 this Soviet cosmonaut became the first woman to perform a spacewalk and the first woman to fly in space twice",
+   "a": "Who is Svetlana Savitskaya?",
+   "tier": 5
+  },
+  {
+   "id": "spaceflight-47",
+   "q": "Launched on a Proton rocket in November 1998, this Russian-built module, whose name means 'sunrise', was the first piece of the ISS",
+   "a": "What is Zarya?",
+   "tier": 5
+  },
+  {
+   "id": "spaceflight-48",
+   "q": "Selected from about 13,000 applicants, this chemist became the first British person in space in 1991, visiting Mir",
+   "a": "Who is Helen Sharman?",
+   "tier": 5
+  },
+  {
+   "id": "spaceflight-49",
+   "q": "In 2024 this Russian cosmonaut became the first person to spend more than 1,000 total days in space",
+   "a": "Who is Oleg Kononenko?",
+   "tier": 5
+  },
+  {
+   "id": "spaceflight-50",
+   "q": "ESA's Ariane rockets and the James Webb telescope lifted off from this spaceport near Kourou, on South America's northeast coast",
+   "a": "What is the Guiana Space Centre?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "spaceflight-m01",
+   "tier": 1,
+   "q": "Name this rocket, shown lifting off with the Apollo 11 crew in July 1969",
+   "a": "What is the Saturn V?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Apollo_11_Launch_-_GPN-2000-000630.jpg/960px-Apollo_11_Launch_-_GPN-2000-000630.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m02",
+   "tier": 1,
+   "q": "Name this kind of winged, reusable NASA spacecraft, shown on its very first launch in 1981",
+   "a": "What is the Space Shuttle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Space_Shuttle_Columbia_launching.jpg/960px-Space_Shuttle_Columbia_launching.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m03",
+   "tier": 1,
+   "q": "Name this activity, done here in 1984 by an astronaut flying free with a jet backpack",
+   "a": "What is a spacewalk (EVA)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/960px-Bruce_McCandless_II_during_EVA_in_1984.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m04",
+   "tier": 1,
+   "q": "Neil Armstrong took this famous 1969 photo. Name the Apollo 11 astronaut in it",
+   "a": "Who is Buzz Aldrin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Aldrin_Apollo_11.jpg/960px-Aldrin_Apollo_11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+    "credit": "Neil A. Armstrong / NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m05",
+   "tier": 1,
+   "q": "Name the company whose rocket booster is coming back down to land upright here",
+   "a": "What is SpaceX?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Falcon_9_Booster_CRS-11_Landing_at_LZ-1.jpg/960px-Falcon_9_Booster_CRS-11_Landing_at_LZ-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_Booster_CRS-11_Landing_at_LZ-1.jpg",
+    "credit": "SpaceX",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "spaceflight-m06",
+   "tier": 2,
+   "q": "Name this giant stainless-steel SpaceX rocket, the largest ever flown",
+   "a": "What is Starship?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/StarshipLaunch.jpg/960px-StarshipLaunch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:StarshipLaunch.jpg",
+    "credit": "Osunpokeh",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "spaceflight-m07",
+   "tier": 2,
+   "q": "Name this capsule, shown arriving at the ISS on its first test flight in 2019",
+   "a": "What is Crew Dragon (Dragon)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Iss058e027464_The_uncrewed_SpaceX_Crew_Dragon_spacecraft_on_approach_to_the_station%27s_Harmony_module.jpg/960px-Iss058e027464_The_uncrewed_SpaceX_Crew_Dragon_spacecraft_on_approach_to_the_station%27s_Harmony_module.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iss058e027464_The_uncrewed_SpaceX_Crew_Dragon_spacecraft_on_approach_to_the_station's_Harmony_module.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m08",
+   "tier": 2,
+   "q": "Name this Russian spacecraft and rocket family, shown lifting off from Kazakhstan in 2012",
+   "a": "What is Soyuz?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Soyuz_TMA-05M_rocket_launches_from_Baikonur_4.jpg/960px-Soyuz_TMA-05M_rocket_launches_from_Baikonur_4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-05M_rocket_launches_from_Baikonur_4.jpg",
+    "credit": "Carla Cioffi",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m09",
+   "tier": 2,
+   "q": "Name this spidery Apollo 11 vehicle, which carried Armstrong and Aldrin down to the Moon",
+   "a": "What is the lunar module (Eagle)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Eagle_In_Lunar_Orbit_-_GPN-2000-001210.jpg/960px-Eagle_In_Lunar_Orbit_-_GPN-2000-001210.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eagle_In_Lunar_Orbit_-_GPN-2000-001210.jpg",
+    "credit": "Michael Collins / NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m10",
+   "tier": 2,
+   "q": "Name the observatory whose gold-coated, 18-segment mirror is shown here before its 2021 launch",
+   "a": "What is the James Webb Space Telescope (JWST)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/James_Webb_Space_Telescope_Revealed_%2826226852114%29.jpg/960px-James_Webb_Space_Telescope_Revealed_%2826226852114%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Revealed_(26226852114).jpg",
+    "credit": "NASA Goddard Space Flight Center",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m11",
+   "tier": 3,
+   "q": "Name this space station, photographed by a departing shuttle crew in 1998",
+   "a": "What is Mir?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Mir_on_12_June_1998edit1.jpg/960px-Mir_on_12_June_1998edit1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mir_on_12_June_1998edit1.jpg",
+    "credit": "NASA / STS-91 crew (retouched by Thegreenj)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m12",
+   "tier": 3,
+   "q": "Name this first American space station, photographed by its last crew in 1974",
+   "a": "What is Skylab?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg/960px-Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Skylab_and_Earth_Limb_-_GPN-2000-001055.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m13",
+   "tier": 3,
+   "q": "Name the electric car parked on the right of this 1971 Apollo 15 photo",
+   "a": "What is the Lunar Roving Vehicle (moon buggy)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg/960px-Apollo_15_flag%2C_rover%2C_LM%2C_Irwin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_flag,_rover,_LM,_Irwin.jpg",
+    "credit": "David R. Scott / NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m14",
+   "tier": 3,
+   "q": "Name this orange-and-white NASA Moon rocket, shown launching the uncrewed Artemis I mission in 2022",
+   "a": "What is the Space Launch System (SLS)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Artemis_I_Launch_%28NHQ202211160017%29.jpg/960px-Artemis_I_Launch_%28NHQ202211160017%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Artemis_I_Launch_(NHQ202211160017).jpg",
+    "credit": "Joel Kowsky",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m15",
+   "tier": 3,
+   "q": "Name the Chinese space station shown in this rendering",
+   "a": "What is Tiangong?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Chinese_Tiangong_Space_Station.jpg/960px-Chinese_Tiangong_Space_Station.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinese_Tiangong_Space_Station.jpg",
+    "credit": "Shujianyang",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "spaceflight-m16",
+   "tier": 4,
+   "q": "Name this enormous Florida structure where NASA stacked its Saturn V and shuttle rockets",
+   "a": "What is the Vehicle Assembly Building (VAB)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/A_view_of_the_Vehicle_Assembly_Building_%28VAB%29_at_NASA%E2%80%99s_Kennedy_Space_Center_in_Florida_on_June_22%2C_2020.jpg/960px-A_view_of_the_Vehicle_Assembly_Building_%28VAB%29_at_NASA%E2%80%99s_Kennedy_Space_Center_in_Florida_on_June_22%2C_2020.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Vehicle_Assembly_Building_(VAB)_at_NASA’s_Kennedy_Space_Center_in_Florida_on_June_22,_2020.jpg",
+    "credit": "Ben Smegelsky",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m17",
+   "tier": 4,
+   "q": "Yuri Gagarin's picture hangs on this ball-shaped capsule. Name the spacecraft he rode in 1961",
+   "a": "What is Vostok 1 (Vostok)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Vostok_1_after_landing.jpg/960px-Vostok_1_after_landing.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vostok_1_after_landing.jpg",
+    "credit": "Errabee",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "spaceflight-m18",
+   "tier": 4,
+   "q": "Name this physicist, posing with the world's first liquid-fueled rocket in 1926",
+   "a": "Who is Robert Goddard?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Dr_Robert_H_Goddard_and_a_liquid_oxygen-gasoline_rocket_in_the_frame_from_which_it_was_fired_on_March_16%2C_1926.jpg/960px-Dr_Robert_H_Goddard_and_a_liquid_oxygen-gasoline_rocket_in_the_frame_from_which_it_was_fired_on_March_16%2C_1926.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dr_Robert_H_Goddard_and_a_liquid_oxygen-gasoline_rocket_in_the_frame_from_which_it_was_fired_on_March_16,_1926.jpg",
+    "credit": "Esther Goddard, from the Clark University archive",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m19",
+   "tier": 4,
+   "q": "Watch: two side boosters land almost at once after this rocket's first flight in 2018. Name the rocket",
+   "a": "What is the Falcon Heavy?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Falcon_Heavy_side_boosters_landing_at_LZ-1_and_LZ-2.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Falcon_Heavy_side_boosters_landing_at_LZ-1_and_LZ-2.webm",
+    "credit": "~Ealasaid~ (original frames)  BugWarp (video)",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "spaceflight-m20",
+   "tier": 5,
+   "q": "Name this Russian-built module, the very first piece of the ISS, launched in 1998",
+   "a": "What is Zarya?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Zarya_from_STS-88.jpg/960px-Zarya_from_STS-88.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Zarya_from_STS-88.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m21",
+   "tier": 5,
+   "q": "Name this kind of giant tracked NASA vehicle that slowly hauls rockets to the launch pad",
+   "a": "What is the crawler-transporter (crawler)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Crawler-Transporter.jpg/960px-Crawler-Transporter.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crawler-Transporter.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "spaceflight-m22",
+   "tier": 5,
+   "q": "Name this World War II German missile, the first human-made object to reach space",
+   "a": "What is the V-2 rocket (V-2)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Launch_of_a_V-2_rocket_%2849775376157%29.jpg/960px-Launch_of_a_V-2_rocket_%2849775376157%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Launch_of_a_V-2_rocket_(49775376157).jpg",
+    "credit": "Cygni_18",
+    "license": "CC BY-SA 2.0"
+   }
+  }
+ ]
+}

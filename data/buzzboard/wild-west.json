@@ -1,0 +1,557 @@
+{
+ "category": "The Wild West",
+ "slug": "wild-west",
+ "group": "History",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "wild-west-01",
+   "q": "Born Henry McCarty and also called William H. Bonney, this young New Mexico outlaw was tracked down by Sheriff Pat Garrett in 1881",
+   "a": "Who is Billy the Kid?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-02",
+   "q": "With his brothers Virgil and Morgan and his friend Doc Holliday, this lawman fought the most famous gunfight in Tombstone, Arizona, in 1881",
+   "a": "Who is Wyatt Earp?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-03",
+   "q": "Sitting Bull nicknamed this five-foot-tall sharpshooter 'Little Sure Shot'; she starred in Buffalo Bill's Wild West show",
+   "a": "Who is Annie Oakley?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-04",
+   "q": "Launched in 1860, this horseback relay mail service carried letters about 1,900 miles from St. Joseph, Missouri, to Sacramento in about 10 days",
+   "a": "What is the Pony Express?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-05",
+   "q": "This Missouri bank and train robber, who rode with his brother Frank, was shot in 1882 by Robert Ford, a new member of his own gang",
+   "a": "Who is Jesse James?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-06",
+   "q": "William F. Cody, a former Pony Express rider and bison hunter, became world-famous as a Wild West showman under this nickname",
+   "a": "Who is Buffalo Bill?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-07",
+   "q": "Once numbering an estimated 60 million, this shaggy national mammal of the U.S. was reduced by hunting and disease to just 541 animals by 1889",
+   "a": "What is the American bison (buffalo)?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-08",
+   "q": "This Arizona silver boomtown got its name when a prospector was warned that the only rock he'd find out there would be his own grave marker",
+   "a": "What is Tombstone?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-09",
+   "q": "Cowboys used this looped rope, also called a lariat or riata, to catch cattle, a tool they adopted from Mexican cowboys",
+   "a": "What is a lasso?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-10",
+   "q": "Made of hides or canvas on wooden poles with smoke flaps at the top, this cone-shaped lodge was home to Plains peoples like the Lakota",
+   "a": "What is a tipi (tepee)?",
+   "tier": 1
+  },
+  {
+   "id": "wild-west-11",
+   "q": "Despite its name, this 30-second shootout of October 26, 1881, in Tombstone actually took place in a narrow lot beside a photography studio",
+   "a": "What is the gunfight at the O.K. Corral?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-12",
+   "q": "This Georgia-born dentist with tuberculosis moved west, became a gambler, and was Wyatt Earp's close friend in Tombstone",
+   "a": "Who is Doc Holliday?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-13",
+   "q": "Shot while playing poker in Deadwood in 1876, this scout and lawman supposedly held black aces and eights, now called the 'dead man's hand'",
+   "a": "Who is Wild Bill Hickok?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-14",
+   "q": "Born Martha Canary, this frontierswoman known for wearing men's clothing arrived in Deadwood in 1876 with Wild Bill Hickok's wagon train",
+   "a": "Who is Calamity Jane?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-15",
+   "q": "Named for the dead trees in its gulch, this South Dakota town boomed after gold was found in the Black Hills in the 1870s",
+   "a": "What is Deadwood?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-16",
+   "q": "Robert LeRoy Parker, who got his nickname from working for a butcher, led the 'Wild Bunch' with his partner the Sundance Kid",
+   "a": "Who is Butch Cassidy?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-17",
+   "q": "Leland Stanford set this ceremonial 17.6-karat object at Promontory Summit, Utah, on May 10, 1869, to complete the transcontinental railroad",
+   "a": "What is the golden spike (last spike)?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-18",
+   "q": "This Oglala Lakota war leader, who never allowed himself to be photographed, helped lead the Native forces that defeated Custer in 1876",
+   "a": "Who is Crazy Horse?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-19",
+   "q": "This German-born San Francisco merchant teamed with tailor Jacob Davis to patent riveted work pants in 1873 and founded the first blue jeans company",
+   "a": "Who is Levi Strauss?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-20",
+   "q": "John B. Stetson's 1865 'Boss of the Plains', with a wide brim and a high crown that could even carry water, set the style for this headwear",
+   "a": "What is the cowboy hat?",
+   "tier": 2
+  },
+  {
+   "id": "wild-west-21",
+   "q": "After the Civil War, cowboys drove Texas cattle north across the Red River and Indian Territory to Kansas rail stops along this route",
+   "a": "What is the Chisholm Trail?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-22",
+   "q": "Joseph Glidden of Illinois patented the modern form of this sharp-pointed fencing in 1874, making it cheap to fence huge ranches",
+   "a": "What is barbed wire?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-23",
+   "q": "Descended from Iberian cattle brought by Spanish conquistadors, this hardy breed has horns that can span more than 8 feet tip to tip",
+   "a": "What is the Texas Longhorn?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-24",
+   "q": "Named for the peak year of the California rush, this nickname went to the fortune-seekers who poured in hoping to strike gold",
+   "a": "Who are the forty-niners?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-25",
+   "q": "Born into slavery in Arkansas, this deputy U.S. marshal spoke several Native languages and made more than 3,000 arrests in Indian Territory",
+   "a": "Who is Bass Reeves?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-26",
+   "q": "Known as the 'queen of the cow towns', this Kansas town where Wyatt Earp and Bat Masterson served as lawmen had a notorious 'Boot Hill' cemetery",
+   "a": "What is Dodge City?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-27",
+   "q": "In 1877 this Nez Perce leader surrendered just 40 miles from Canada, saying, 'From where the sun now stands, I will fight no more forever'",
+   "a": "Who is Chief Joseph?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-28",
+   "q": "Its maker advertised this lever-action repeater's Model 1873 as 'The Gun That Won the West'",
+   "a": "What is the Winchester rifle?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-29",
+   "q": "Founded around 1850 by a Scottish-born barrel maker, this private eye firm hounded Butch Cassidy until he fled to South America",
+   "a": "What is the Pinkerton Agency (Pinkertons)?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-30",
+   "q": "Trapped by early, heavy snow in the Sierra Nevada in the winter of 1846-47, only 48 of this wagon train's 87 pioneers survived",
+   "a": "What is the Donner Party?",
+   "tier": 3
+  },
+  {
+   "id": "wild-west-31",
+   "q": "After serving as a lawman in Dodge City, this friend of Wyatt Earp moved to New York in 1902 and became a famous sportswriter covering boxing",
+   "a": "Who is Bat Masterson?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-32",
+   "q": "Myra Maybelle Shirley, convicted of horse theft in 1883 and linked to the James-Younger Gang, was made famous as the 'Bandit Queen' under this name",
+   "a": "Who is Belle Starr?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-33",
+   "q": "Calling himself 'the Only Law West of the Pecos', this Texas justice of the peace held court in his saloon, the Jersey Lilly",
+   "a": "Who is Judge Roy Bean?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-34",
+   "q": "Texas rancher Charles Goodnight is credited with inventing this rolling kitchen for cattle drives in 1866, starting from an army-surplus wagon",
+   "a": "What is a chuckwagon?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-35",
+   "q": "James W. Marshall found gold in 1848 while building this water-powered sawmill on the American River, setting off the California gold rush",
+   "a": "What is Sutter's Mill?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-36",
+   "q": "This Missouri-born trapper guided John C. Frémont's western expeditions, became a dime-novel hero, and is buried in Taos, New Mexico",
+   "a": "Who is Kit Carson?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-37",
+   "q": "According to legend, the Apache and Cheyenne gave this name to the all-Black U.S. Army regiments first formed in 1866 to serve on the frontier",
+   "a": "Who are the Buffalo Soldiers?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-38",
+   "q": "This sheriff of Lincoln County, New Mexico, is best known for capturing Billy the Kid and later shooting him at Fort Sumner",
+   "a": "Who is Pat Garrett?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-39",
+   "q": "Made public in 1859, this deposit under Mount Davidson near Virginia City, Nevada, was the first major silver discovery in the United States",
+   "a": "What is the Comstock Lode?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-40",
+   "q": "This Chiricahua Apache leader, whose name relates to the oak tree, led an uprising from 1861 until a peace treaty in 1872; an Arizona county bears his name",
+   "a": "Who is Cochise?",
+   "tier": 4
+  },
+  {
+   "id": "wild-west-41",
+   "q": "This unfailingly polite English-born outlaw robbed Wells Fargo stagecoaches at least 28 times and left two poems behind, yet never fired his shotgun",
+   "a": "Who is Black Bart?",
+   "tier": 5
+  },
+  {
+   "id": "wild-west-42",
+   "q": "Starting in 1895, she carried the U.S. mail from Cascade, Montana, becoming the first Black woman employed as a star route mail carrier",
+   "a": "Who is Mary Fields?",
+   "tier": 5
+  },
+  {
+   "id": "wild-west-43",
+   "q": "In 1869 this territory's all-male legislature gave women the vote, and in 1890 it became the first state to let women vote",
+   "a": "What is Wyoming?",
+   "tier": 5
+  },
+  {
+   "id": "wild-west-44",
+   "q": "The son of a Comanche chief and a captured Anglo-American woman, he led the Kwahadi to the Fort Sill reservation and is called the 'Last Chief of the Comanche'",
+   "a": "Who is Quanah Parker?",
+   "tier": 5
+  },
+  {
+   "id": "wild-west-45",
+   "q": "This Oglala Lakota leader won the 1866-1868 war that bears his name and then signed the Treaty of Fort Laramie of 1868",
+   "a": "Who is Red Cloud?",
+   "tier": 5
+  },
+  {
+   "id": "wild-west-46",
+   "q": "In an 1879 court case in Omaha, this Ponca chief won a ruling that Native Americans are 'persons within the meaning of the law'",
+   "a": "Who is Standing Bear?",
+   "tier": 5
+  },
+  {
+   "id": "wild-west-47",
+   "q": "This Black Texas cowboy invented 'bulldogging', the forerunner of rodeo steer wrestling, and in 1972 entered the National Rodeo Hall of Fame",
+   "a": "Who is Bill Pickett?",
+   "tier": 5
+  },
+  {
+   "id": "wild-west-48",
+   "q": "Settlers who illegally slipped into Oklahoma's Unassigned Lands before the official noon start of the 1889 land rush were called this",
+   "a": "Who are the Sooners?",
+   "tier": 5
+  },
+  {
+   "id": "wild-west-49",
+   "q": "This Black cowboy born into slavery in Tennessee claimed he earned the nickname 'Deadwood Dick' by winning roping and riding contests in 1876",
+   "a": "Who is Nat Love?",
+   "tier": 5
+  },
+  {
+   "id": "wild-west-50",
+   "q": "This Chihenne Chiricahua Apache warrior and prophet was called 'my right hand' by her brother, the chief Victorio",
+   "a": "Who is Lozen?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "wild-west-m01",
+   "tier": 1,
+   "q": "Name this sharpshooter, nicknamed 'Little Sure Shot' by Sitting Bull, who starred in Buffalo Bill's Wild West show",
+   "a": "Who is Annie Oakley?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Annie_Oakley_by_White%2C_1903.jpg/960px-Annie_Oakley_by_White%2C_1903.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Annie_Oakley_by_White,_1903.jpg",
+    "credit": "White, NY",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m02",
+   "tier": 1,
+   "q": "This rare tintype from Fort Sumner, New Mexico, shows which young outlaw, born Henry McCarty?",
+   "a": "Who is Billy the Kid?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Billy_the_Kid_tintype%2C_Fort_Sumner%2C_1879-80_%28cropped%29.png/960px-Billy_the_Kid_tintype%2C_Fort_Sumner%2C_1879-80_%28cropped%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Billy_the_Kid_tintype,_Fort_Sumner,_1879-80_(cropped).png",
+    "credit": "Ben Wittick",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m03",
+   "tier": 1,
+   "q": "Name this showman, born William F. Cody, who took his Wild West show on tour across America and Europe",
+   "a": "Who is Buffalo Bill?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Cody-Buffalo-Bill-LOC.jpg/960px-Cody-Buffalo-Bill-LOC.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cody-Buffalo-Bill-LOC.jpg",
+    "credit": "Moffett, Chicago",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m04",
+   "tier": 1,
+   "q": "This engraving shows a rider of which short-lived horseback mail service greeting the workers building the telegraph line that would replace it?",
+   "a": "What is the Pony Express?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/The_Overland_Pony_Express.jpg/960px-The_Overland_Pony_Express.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Overland_Pony_Express.jpg",
+    "credit": "After George M. Ottinger",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m05",
+   "tier": 1,
+   "q": "Name these cone-shaped lodges, covered in hides or canvas, used by Plains peoples such as the Piegan Blackfeet in this 1900 photo",
+   "a": "What are tipis (tepees)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Edward_S._Curtis%2C_Piegan_encampment%2C_1900.jpg/960px-Edward_S._Curtis%2C_Piegan_encampment%2C_1900.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edward_S._Curtis,_Piegan_encampment,_1900.jpg",
+    "credit": "Edward S. Curtis",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m06",
+   "tier": 2,
+   "q": "Name this lawman who, with his brothers and Doc Holliday, fought the gunfight at the O.K. Corral in 1881",
+   "a": "Who is Wyatt Earp?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Wyatt_Earp_portrait.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Wyatt_Earp_portrait.png",
+    "credit": "Unknown photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m07",
+   "tier": 2,
+   "q": "Name this Missouri bank and train robber who rode with his brother Frank and was shot by gang member Robert Ford in 1882",
+   "a": "Who is Jesse James?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Jesse_james_portrait.jpg/960px-Jesse_james_portrait.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jesse_james_portrait.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m08",
+   "tier": 2,
+   "q": "Two locomotives meet nose to nose in this famous May 10, 1869, photo at Promontory Summit, Utah, marking what famous event in railroad history?",
+   "a": "What is the golden spike ceremony (driving the last spike)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg/960px-East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+    "credit": "Andrew J. Russell / Adam Cuerden",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m09",
+   "tier": 2,
+   "q": "Name this cattle breed, descended from Spanish stock, whose horns can span more than 8 feet",
+   "a": "What is the Texas Longhorn?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Texas_Longhorn_Steer_Rocksprings.jpg/960px-Texas_Longhorn_Steer_Rocksprings.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Texas_Longhorn_Steer_Rocksprings.jpg",
+    "credit": "Clinton & Charles Robertson from Del Rio, Texas & San Marcos, TX, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "wild-west-m10",
+   "tier": 3,
+   "q": "Name this frontierswoman, born Martha Canary, who was known for wearing men's clothing and for her friendship with Wild Bill Hickok",
+   "a": "Who is Calamity Jane?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Calamity_Jane_by_CE_Finn%2C_c1880s-crop.jpg/960px-Calamity_Jane_by_CE_Finn%2C_c1880s-crop.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Calamity_Jane_by_CE_Finn,_c1880s-crop.jpg",
+    "credit": "imprint of C.E. Finn, Livingston, Mont.",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m11",
+   "tier": 3,
+   "q": "Name this scout and lawman, photographed in 1873, who was shot while playing poker in Deadwood three years later",
+   "a": "Who is Wild Bill Hickok?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Wild_Bill_Hickok_by_Rockwood%2C_1873.jpg/960px-Wild_Bill_Hickok_by_Rockwood%2C_1873.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wild_Bill_Hickok_by_Rockwood,_1873.jpg",
+    "credit": "George G. Rockwood",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m12",
+   "tier": 3,
+   "q": "On the treeless Great Plains, many settlers built homes like this 1888 Nebraska example from blocks cut out of the prairie. Name this kind of dwelling",
+   "a": "What is a sod house (soddy)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Mitchell_sod_house_by_Solomon_Butcher.jpg/960px-Mitchell_sod_house_by_Solomon_Butcher.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mitchell_sod_house_by_Solomon_Butcher.jpg",
+    "credit": "Solomon D. Butcher",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m13",
+   "tier": 3,
+   "q": "This 1900 Fort Worth group photo shows the gang led by which outlaw, partner of the Sundance Kid?",
+   "a": "Who is Butch Cassidy (the Wild Bunch)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Butch_Cassidy_-_and_the_Wild-Bunch.jpg/960px-Butch_Cassidy_-_and_the_Wild-Bunch.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Butch_Cassidy_-_and_the_Wild-Bunch.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m14",
+   "tier": 4,
+   "q": "Name this lawman, born into slavery, who became one of the first Black deputy U.S. marshals west of the Mississippi",
+   "a": "Who is Bass Reeves?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bass_Reeves.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bass_Reeves.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m15",
+   "tier": 4,
+   "q": "Name this Dodge City lawman, shown in 1879, who later became a New York sportswriter covering boxing",
+   "a": "Who is Bat Masterson?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bat_Masterson_1879.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bat_Masterson_1879.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m16",
+   "tier": 4,
+   "q": "This 1876 photo shows the main street of which Black Hills gold rush town, named for the dead trees in its gulch?",
+   "a": "What is Deadwood?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/%22Deadwood_in_1876.%22_General_view_of_the_Dakota_Territory_gold_rush_town_from_a_hillside_above._By_S._J._Morrow_-_NARA_-_533172.jpg/960px-%22Deadwood_in_1876.%22_General_view_of_the_Dakota_Territory_gold_rush_town_from_a_hillside_above._By_S._J._Morrow_-_NARA_-_533172.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Deadwood_in_1876.%22_General_view_of_the_Dakota_Territory_gold_rush_town_from_a_hillside_above._By_S._J._Morrow_-_NARA_-_533172.jpg",
+    "credit": "Stanley J. Morrow",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m17",
+   "tier": 5,
+   "q": "Name this 'Last Chief of the Comanche', son of a Comanche chief and a captured Anglo-American woman",
+   "a": "Who is Quanah Parker?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Chief_Quanah_Parker_of_the_Kwahadi_Comanche.jpg/960px-Chief_Quanah_Parker_of_the_Kwahadi_Comanche.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chief_Quanah_Parker_of_the_Kwahadi_Comanche.jpg",
+    "credit": "U.S. Army Signal Corps (National Archives)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m18",
+   "tier": 5,
+   "q": "Name this Oglala Lakota leader, photographed around 1881, who won a war against the U.S. Army and signed the 1868 Treaty of Fort Laramie",
+   "a": "Who is Red Cloud?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Chief_Red_Cloud_Oglala_-_photographed_by_William_Cross_1881_or_1882._LCCN2015651533.jpg/960px-Chief_Red_Cloud_Oglala_-_photographed_by_William_Cross_1881_or_1882._LCCN2015651533.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chief_Red_Cloud_Oglala_-_photographed_by_William_Cross_1881_or_1882._LCCN2015651533.jpg",
+    "credit": "William R. Cross",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wild-west-m19",
+   "tier": 5,
+   "q": "Name the artist of this painting, an American painter, illustrator and sculptor famous for scenes of cowboys and cavalry in the Old West",
+   "a": "Who is Frederic Remington?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Frederic_Remington_-_Aiding_a_Comrade_-_Google_Art_Project.jpg/960px-Frederic_Remington_-_Aiding_a_Comrade_-_Google_Art_Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Frederic_Remington_-_Aiding_a_Comrade_-_Google_Art_Project.jpg",
+    "credit": "Frederic Remington",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

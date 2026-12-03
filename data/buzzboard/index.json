@@ -67,8 +67,8 @@
    "slug": "word-meanings",
    "name": "Word Meanings",
    "group": "Your Picks",
-   "count": 1220,
-   "perTier": 240
+   "count": 164,
+   "perTier": 27
   },
   {
    "slug": "birds",
@@ -103,6 +103,13 @@
    "name": "Disney",
    "group": "Entertainment",
    "count": 69,
+   "perTier": 10
+  },
+  {
+   "slug": "famous-villains",
+   "name": "Famous Villains",
+   "group": "Entertainment",
+   "count": 70,
    "perTier": 10
   },
   {
@@ -180,6 +187,13 @@
    "name": "Basketball",
    "group": "Sports",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "extreme-sports",
+   "name": "Extreme Sports",
+   "group": "Sports",
+   "count": 69,
    "perTier": 10
   },
   {
@@ -302,6 +316,20 @@
    "perTier": 10
   },
   {
+   "slug": "reptiles-amphibians",
+   "name": "Reptiles & Amphibians",
+   "group": "Science",
+   "count": 74,
+   "perTier": 10
+  },
+  {
+   "slug": "rocks-minerals",
+   "name": "Rocks & Minerals",
+   "group": "Science",
+   "count": 73,
+   "perTier": 10
+  },
+  {
    "slug": "space",
    "name": "Space",
    "group": "Science",
@@ -362,6 +390,20 @@
    "name": "Robots & AI",
    "group": "Tech",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "spaceflight",
+   "name": "Rockets & Spaceflight",
+   "group": "Tech",
+   "count": 72,
+   "perTier": 10
+  },
+  {
+   "slug": "world-cities",
+   "name": "Famous Cities",
+   "group": "Geography",
+   "count": 71,
    "perTier": 10
   },
   {
@@ -435,6 +477,13 @@
    "perTier": 10
   },
   {
+   "slug": "americas-ancient",
+   "name": "Aztecs, Maya & Inca",
+   "group": "History",
+   "count": 70,
+   "perTier": 10
+  },
+  {
    "slug": "explorers",
    "name": "Explorers",
    "group": "History",
@@ -458,6 +507,13 @@
   {
    "slug": "middle-ages",
    "name": "The Middle Ages",
+   "group": "History",
+   "count": 69,
+   "perTier": 10
+  },
+  {
+   "slug": "wild-west",
+   "name": "The Wild West",
    "group": "History",
    "count": 69,
    "perTier": 10
@@ -512,6 +568,13 @@
    "perTier": 10
   },
   {
+   "slug": "theme-parks",
+   "name": "Theme Parks & Roller Coasters",
+   "group": "Everyday Life",
+   "count": 69,
+   "perTier": 10
+  },
+  {
    "slug": "architecture",
    "name": "Architecture",
    "group": "Arts & Language",
@@ -523,6 +586,13 @@
    "name": "Art & Artists",
    "group": "Arts & Language",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "classical-music",
+   "name": "Classical Music & Composers",
+   "group": "Arts & Language",
+   "count": 72,
    "perTier": 10
   },
   {

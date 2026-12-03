@@ -1,0 +1,557 @@
+{
+ "category": "Theme Parks & Roller Coasters",
+ "slug": "theme-parks",
+ "group": "Everyday Life",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "theme-parks-01",
+   "q": "On a roller coaster, a loop or corkscrew that turns riders completely upside down is called this",
+   "a": "What is an inversion?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-02",
+   "q": "Coaster fans' word for the floating, lifted-out-of-your-seat feeling you get when cresting a hill at speed",
+   "a": "What is airtime?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-03",
+   "q": "This Brooklyn, New York, beach neighborhood is famous for its boardwalk, Nathan's hot dogs and the 1927 Cyclone",
+   "a": "What is Coney Island?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-04",
+   "q": "Small electric vehicles you deliberately ram into each other at a fair or park; in Britain they're called dodgems",
+   "a": "What are bumper cars?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-05",
+   "q": "At a water park, machines push the water in this big swimming area into rolling swells like an ocean beach",
+   "a": "What is a wave pool?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-06",
+   "q": "A slow, winding water park channel where you drift along on an inner tube, pushed by a gentle current",
+   "a": "What is a lazy river?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-07",
+   "q": "The toy-brick company opened the first park of this theme park chain in Billund, Denmark, in 1968",
+   "a": "What is Legoland?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-08",
+   "q": "This 1967 Disneyland boat ride came before the hit film series starring Johnny Depp as Jack Sparrow",
+   "a": "What is Pirates of the Caribbean?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-09",
+   "q": "This film company's theme parks in Orlando and Hollywood are home to the Wizarding World of Harry Potter",
+   "a": "What is Universal (Universal Studios)?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-10",
+   "q": "Classic ride with painted wooden horses that bob up and down as a round platform turns to organ music",
+   "a": "What is a carousel (merry-go-round)?",
+   "tier": 1
+  },
+  {
+   "id": "theme-parks-11",
+   "q": "Nicknamed \"America's Roller Coast,\" this Ohio amusement park sits on a peninsula in Lake Erie",
+   "a": "What is Cedar Point?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-12",
+   "q": "This theme park in Pigeon Forge, Tennessee, opened in 1986 and is co-owned by the country singer of \"Jolene\"",
+   "a": "What is Dollywood?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-13",
+   "q": "This park chain's first park opened near Dallas in 1961, named for the nations whose banners have flown over Texas",
+   "a": "What is Six Flags?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-14",
+   "q": "A Pennsylvania chocolate maker founded this park in 1906 as a leisure spot for his factory's employees",
+   "a": "What is Hersheypark?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-15",
+   "q": "In this splashy ride you sit in a boat shaped like a hollowed-out tree trunk before a big drop into water",
+   "a": "What is a log flume?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-16",
+   "q": "Thrill ride that hauls riders straight up a tall vertical column, then lets them free-fall back toward the ground",
+   "a": "What is a drop tower?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-17",
+   "q": "This 1994 Disney's Hollywood Studios ride drops guests in a spooky hotel elevator based on a classic TV series",
+   "a": "What is the Tower of Terror (Twilight Zone Tower of Terror)?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-18",
+   "q": "Instead of a slow chain lift, this coaster start uses motors or hydraulics to shoot the train to top speed in seconds",
+   "a": "What is a launch?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-19",
+   "q": "Hauling a coaster train high up its first hill stores this, which gravity converts into speed on the drop; its partner is kinetic",
+   "a": "What is potential energy?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-20",
+   "q": "On a classic coaster, this first steep climb is usually pulled by a chain while riders hear a \"click-click-click\"",
+   "a": "What is the lift hill?",
+   "tier": 2
+  },
+  {
+   "id": "theme-parks-21",
+   "q": "Opened in Copenhagen in 1843, this amusement park and pleasure garden inspired Walt Disney's plans for his own park",
+   "a": "What is Tivoli Gardens (Tivoli)?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-22",
+   "q": "This Buena Park, California, park grew out of a family pie shop and fried-chicken restaurant; its founder named the boysenberry",
+   "a": "What is Knott's Berry Farm?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-23",
+   "q": "Abu Dhabi's indoor theme park, home of the 149-mph Formula Rossa coaster, is themed to this Italian sports-car maker",
+   "a": "What is Ferrari (Ferrari World)?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-24",
+   "q": "This civil engineer from Galesburg, Illinois, built a 264-foot wheel for the 1893 Chicago fair to rival the Eiffel Tower",
+   "a": "Who is George Ferris (George Washington Gale Ferris Jr.)?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-25",
+   "q": "Named for gravity, this unit measures the push you feel at the bottom of a coaster dip; negative values give airtime",
+   "a": "What is g-force (g)?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-26",
+   "q": "Indoor attraction type where vehicles carry guests through specially lit scenes with effects; a horror one is a ghost train",
+   "a": "What is a dark ride?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-27",
+   "q": "Cedar Point's Magnum XL-200 became the first coaster of this class when it topped 200 feet in 1989",
+   "a": "What is a hypercoaster?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-28",
+   "q": "Opened in May 2025, Universal's fourth Orlando park has lands themed to Super Nintendo and How to Train Your Dragon",
+   "a": "What is Epic Universe?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-29",
+   "q": "This Walt Disney World water park is themed as a Florida ski resort melting after a freak snowstorm",
+   "a": "What is Blizzard Beach?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-30",
+   "q": "This Midwestern tourist town calls itself the \"Waterpark Capital of the World\" and had the first U.S. indoor water park",
+   "a": "What is Wisconsin Dells?",
+   "tier": 3
+  },
+  {
+   "id": "theme-parks-31",
+   "q": "This fairy-tale-themed Dutch park in Kaatsheuvel opened in 1952 and grew out of a Fairytale Forest",
+   "a": "What is Efteling?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-32",
+   "q": "Opened in 1975 by the Mack ride-making family, this park in Rust, Germany, is divided into areas themed to countries",
+   "a": "What is Europa-Park?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-33",
+   "q": "This amusement park, home of Fury 325, straddles the North-South Carolina state line, painted through its entrance",
+   "a": "What is Carowinds?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-34",
+   "q": "Originally called Santa Claus Land, this Indiana park opened in 1946 in a town actually named Santa Claus",
+   "a": "What is Holiday World?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-35",
+   "q": "In 2013 this Staffordshire, England, theme park opened The Smiler, setting a record with 14 inversions",
+   "a": "What is Alton Towers?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-36",
+   "q": "This coaster inversion, a half-circle climb followed by a half twist, is named after a German World War I flying ace",
+   "a": "What is an Immelmann (Immelmann loop)?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-37",
+   "q": "These safety \"dogs\" catch on a ratcheted rack beside the lift chain, making the tick-tick noise and stopping a backward slide",
+   "a": "What are anti-rollback devices?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-38",
+   "q": "Most coaster loops aren't circles but this teardrop-like curve, which eases the g-forces on riders",
+   "a": "What is a clothoid (clothoid loop)?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-39",
+   "q": "Coasters trace back to 17th-century ice slides near St. Petersburg; the French word for a coaster means this country's mountains",
+   "a": "What is Russia?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-40",
+   "q": "Some cabins on this 150-foot 1920 Coney Island ride slide along curving rails between the hub and the rim",
+   "a": "What is the Wonder Wheel?",
+   "tier": 4
+  },
+  {
+   "id": "theme-parks-41",
+   "q": "Called the \"Father of the Gravity Ride,\" he patented the Switchback Railway that thrilled Coney Island in 1884",
+   "a": "Who is LaMarcus Adna Thompson?",
+   "tier": 5
+  },
+  {
+   "id": "theme-parks-42",
+   "q": "Opened at Six Flags Qiddiya City, Saudi Arabia, on Dec. 31, 2025, this cliffside coaster tops out around 155 mph",
+   "a": "What is Falcons Flight?",
+   "tier": 5
+  },
+  {
+   "id": "theme-parks-43",
+   "q": "Opened in 2000 at Japan's Nagashima Spa Land, this coaster had the world's longest track, 8,133 feet, until 2025",
+   "a": "What is Steel Dragon 2000?",
+   "tier": 5
+  },
+  {
+   "id": "theme-parks-44",
+   "q": "Cedar Point coined this rock-layer term for coasters at least 400 feet tall when Top Thrill Dragster opened in 2003",
+   "a": "What is a strata coaster (strata)?",
+   "tier": 5
+  },
+  {
+   "id": "theme-parks-45",
+   "q": "Dating to 1583, this park in a forest north of Copenhagen is the world's oldest operating amusement park",
+   "a": "What is Bakken (Dyrehavsbakken)?",
+   "tier": 5
+  },
+  {
+   "id": "theme-parks-46",
+   "q": "George C. Tilyou opened this Coney Island amusement spot in 1897; its signature ride had mechanical horses racing on metal tracks",
+   "a": "What is Steeplechase Park?",
+   "tier": 5
+  },
+  {
+   "id": "theme-parks-47",
+   "q": "In 2000 this Cedar Point ride became the first \"giga\" coaster, a term coined for rides over 300 feet tall",
+   "a": "What is Millennium Force?",
+   "tier": 5
+  },
+  {
+   "id": "theme-parks-48",
+   "q": "Opened in 1979 at Kings Island near Cincinnati, this wooden coaster is still the longest wooden one at 7,361 feet",
+   "a": "What is The Beast?",
+   "tier": 5
+  },
+  {
+   "id": "theme-parks-49",
+   "q": "Named for a bottle-opening tool, this inversion debuted on a 1975 Knott's Berry Farm ride, the first modern inverting coaster",
+   "a": "What is a corkscrew?",
+   "tier": 5
+  },
+  {
+   "id": "theme-parks-50",
+   "q": "SeaWorld creator George Millay opened this Florida water park in 1977, rained on during its first day",
+   "a": "What is Wet 'n Wild?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "theme-parks-m01",
+   "tier": 1,
+   "q": "Name this fairground ride of small electric vehicles you're allowed to crash into each other",
+   "a": "What are bumper cars (dodgems)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Bumper_Cars_9944_%2814762891777%29.jpg/960px-Bumper_Cars_9944_%2814762891777%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bumper_Cars_9944_(14762891777).jpg",
+    "credit": "Robert Taylor from Stirling, ON, Canada",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "theme-parks-m02",
+   "tier": 1,
+   "q": "Name this splashy water ride whose boats are often shaped like hollowed-out tree trunks",
+   "a": "What is a log flume?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/DragonFalls_Splash.jpg/960px-DragonFalls_Splash.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:DragonFalls_Splash.jpg",
+    "credit": "Chris Sampson",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "theme-parks-m03",
+   "tier": 1,
+   "q": "Name this classic coaster element that carries riders in a full circle, upside down at the top",
+   "a": "What is a loop (vertical loop)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Shockwave_coaster_sfot.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shockwave_coaster_sfot.jpg",
+    "credit": "BrandonR (English Wikipedia)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "theme-parks-m04",
+   "tier": 1,
+   "q": "Name this water park attraction where machines create rolling, ocean-like swells",
+   "a": "What is a wave pool?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Silverwood_wavepool1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Silverwood_wavepool1.jpg",
+    "credit": "Greg Salter",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "theme-parks-m05",
+   "tier": 1,
+   "q": "Name this spinning ride, based on a scene from Alice in Wonderland, where you twirl in giant china cups",
+   "a": "What are the teacups (Mad Tea Party)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/TeacupsMadTeaParty_wb.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:TeacupsMadTeaParty_wb.jpg",
+    "credit": "Ellen Levy Finch",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "theme-parks-m06",
+   "tier": 1,
+   "q": "Name this ride of painted horses that rise and fall as the platform turns",
+   "a": "What is a carousel (merry-go-round)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Kennywood%27s_merry-go-round_%2828118367%29.jpg/960px-Kennywood%27s_merry-go-round_%2828118367%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kennywood%27s_merry-go-round_(28118367).jpg",
+    "credit": "Benjamin Hollis from Seattle, WA, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "theme-parks-m07",
+   "tier": 2,
+   "q": "Name this type of thrill ride: gondolas are lifted up a tall column, then dropped in free fall",
+   "a": "What is a drop tower?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Giant_Drop_-_Dreamworld.jpg/960px-Giant_Drop_-_Dreamworld.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Giant_Drop_-_Dreamworld.jpg",
+    "credit": "Mark & Danielle (Flickr), cropped by Themeparkgc",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "theme-parks-m08",
+   "tier": 2,
+   "q": "This first giant wheel of its kind was the star of the 1893 World's Columbian Exposition in what city?",
+   "a": "What is Chicago?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Original_Ferris.jpeg/960px-Original_Ferris.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Original_Ferris.jpeg",
+    "credit": "Unknown photographer (1893)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "theme-parks-m09",
+   "tier": 2,
+   "q": "Name this fair and amusement park treat made by pouring batter in swirls into hot oil",
+   "a": "What is funnel cake?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Funnel_Cake_With_no_Toppings.jpeg/960px-Funnel_Cake_With_no_Toppings.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Funnel_Cake_With_no_Toppings.jpeg",
+    "credit": "DavidSandbrand",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "theme-parks-m10",
+   "tier": 2,
+   "q": "This 250-foot tower, a ride moved from the 1939 World's Fair, stands by the boardwalk of what Brooklyn seaside area?",
+   "a": "What is Coney Island?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Parachute_Jump_on_Coney_Island.jpg/960px-Parachute_Jump_on_Coney_Island.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Parachute_Jump_on_Coney_Island.jpg",
+    "credit": "Rhododendrites",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "theme-parks-m11",
+   "tier": 2,
+   "q": "Name the building material of this 1979 Ohio coaster, The Beast, still the longest of its kind in the world",
+   "a": "What is wood?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/PKI-Beast.jpg/960px-PKI-Beast.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:PKI-Beast.jpg",
+    "credit": "Chris Hagerman",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "theme-parks-m12",
+   "tier": 3,
+   "q": "This 456-foot launched coaster in New Jersey was the world's tallest until it closed in 2024. Name it.",
+   "a": "What is Kingda Ka?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Kingda_Ka.jpg/960px-Kingda_Ka.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kingda_Ka.jpg",
+    "credit": "Dusso Janladde",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "theme-parks-m13",
+   "tier": 3,
+   "q": "Name this Disney's Animal Kingdom coaster where a Yeti guards a forbidden Himalayan peak",
+   "a": "What is Expedition Everest?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Expedition_Everest_%2842563554354%29.jpg/960px-Expedition_Everest_%2842563554354%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Expedition_Everest_(42563554354).jpg",
+    "credit": "HarshLight from San Jose, CA, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "theme-parks-m14",
+   "tier": 3,
+   "q": "Name this fairground attraction in which riders in hanging seats fly outward in a spinning circle",
+   "a": "What is a swing ride (chair-o-planes)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Chair-O-Planes%2C_night.jpg/960px-Chair-O-Planes%2C_night.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chair-O-Planes,_night.jpg",
+    "credit": "Solipsist",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "theme-parks-m15",
+   "tier": 4,
+   "q": "Name this coaster element, a straight-up climb over a narrow peak and straight down, named for formal headwear",
+   "a": "What is a top hat?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Top_Thrill_2_train_descending_top_hat.jpg/960px-Top_Thrill_2_train_descending_top_hat.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Top_Thrill_2_train_descending_top_hat.jpg",
+    "credit": "Jeremy Thompson",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "theme-parks-m16",
+   "tier": 4,
+   "q": "This red coaster, the world's fastest at 149 mph from 2010 until 2025, is in what Emirati capital city?",
+   "a": "What is Abu Dhabi?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Formula_Rossa_coaster.jpg/960px-Formula_Rossa_coaster.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Formula_Rossa_coaster.jpg",
+    "credit": "Jazon88",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "theme-parks-m17",
+   "tier": 4,
+   "q": "This 1897 giant wheel at the Prater was the world's tallest operating one from 1920 to 1985. Name its city.",
+   "a": "What is Vienna?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Wien_Riesenrad.jpg/960px-Wien_Riesenrad.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Riesenrad.jpg",
+    "credit": "Thomas Ledl",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "theme-parks-m18",
+   "tier": 5,
+   "q": "This Japanese coaster at Nagashima Spa Land had the world's longest track from 2000 until 2025. Name it.",
+   "a": "What is Steel Dragon 2000?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Steel_dragon_2000.jpg/960px-Steel_dragon_2000.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Steel_dragon_2000.jpg",
+    "credit": "Ivan Lucas",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "theme-parks-m19",
+   "tier": 5,
+   "q": "Name this 1884 Coney Island gravity ride by LaMarcus Thompson, an early ancestor of the roller coaster",
+   "a": "What is the Switchback Railway?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Thompsons_Switchback_Railway_1884.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Thompsons_Switchback_Railway_1884.jpg",
+    "credit": "Unknown artist (1884 engraving)",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

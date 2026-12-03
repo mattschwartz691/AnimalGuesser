@@ -1,0 +1,622 @@
+{
+ "category": "Reptiles & Amphibians",
+ "slug": "reptiles-amphibians",
+ "group": "Science",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "reptiles-amphibians-01",
+   "q": "These venomous snakes of the Americas shake the segmented tip of their tail to make a buzzing warning sound",
+   "a": "What are rattlesnakes?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-02",
+   "q": "Baby frogs and toads hatch as these legless swimmers that breathe with gills and wiggle long tails",
+   "a": "What are tadpoles (pollywogs)?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-03",
+   "q": "Reptiles and amphibians are commonly described with this term because they rely on outside heat, like sunshine, to warm their bodies",
+   "a": "What is cold-blooded (ectothermic)?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-04",
+   "q": "Florida, Louisiana and Mississippi all chose this broad-snouted crocodilian as their official state reptile",
+   "a": "What is the American alligator?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-05",
+   "q": "With a record length of about 5.85 meters, this hooded Asian snake is the world's longest venomous snake",
+   "a": "What is the king cobra?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-06",
+   "q": "Living in the swamps and rivers of northern South America, this non-venomous constrictor is the heaviest snake in the world",
+   "a": "What is the green anaconda?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-07",
+   "q": "Many of these mostly nocturnal lizards have special toe pads that let them climb smooth walls and even walk across ceilings",
+   "a": "What are geckos?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-08",
+   "q": "Snakes do this to their outer layer of skin as they grow, usually leaving it behind in one inside-out piece",
+   "a": "What is shedding (molting)?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-09",
+   "q": "The name of this animal class comes from a Greek word meaning 'both kinds of life,' since many live first in water and then on land",
+   "a": "What are amphibians?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-10",
+   "q": "NBA legend Kobe Bryant took his nickname from this fast, highly venomous African snake, named for the inky color inside its mouth",
+   "a": "What is the black mamba?",
+   "tier": 1
+  },
+  {
+   "id": "reptiles-amphibians-11",
+   "q": "Spanish explorers named an island chain after these huge, long-lived reptiles; Lonesome George was the last of the Pinta Island kind",
+   "a": "What are Galápagos tortoises?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-12",
+   "q": "The largest living reptile, this crocodilian found from India to northern Australia can weigh over 1,000 kilograms",
+   "a": "What is the saltwater crocodile?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-13",
+   "q": "The mainland form of this Southeast Asian constrictor, named for its net-like pattern, is the world's longest snake",
+   "a": "What is the reticulated python?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-14",
+   "q": "Many legends tie these moist-skinned, lizard-shaped amphibians to fire, probably because many hide in logs that end up on fires",
+   "a": "What are salamanders?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-15",
+   "q": "'Eye of ___, and toe of frog' is part of the witches' brew in Macbeth; fill in this small, semi-aquatic salamander",
+   "a": "What is a newt?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-16",
+   "q": "Bright colors warn that these tiny Latin American amphibians are toxic; a few species were used to coat the tips of hunters' blowgun weapons",
+   "a": "What are poison dart frogs?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-17",
+   "q": "This big Latin American snake is unusual because its common name and its two-word scientific name are exactly the same",
+   "a": "What is the boa constrictor?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-18",
+   "q": "Folk wisdom separates these short-legged amphibians from their frog relatives by their dry, bumpy, leathery skin",
+   "a": "What are toads?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-19",
+   "q": "Popular as pets, these spiny Australian lizards can puff out and darken a pouch under the chin",
+   "a": "What is the bearded dragon?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-20",
+   "q": "The scientific study of reptiles and amphibians takes its name from a Greek word meaning 'creeping animal'",
+   "a": "What is herpetology?",
+   "tier": 2
+  },
+  {
+   "id": "reptiles-amphibians-21",
+   "q": "Released into Queensland's sugar fields in 1935 to fight beetles, this toxic amphibian became one of Australia's worst invasive pests",
+   "a": "What is the cane toad?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-22",
+   "q": "Found only on the Galápagos, this lizard is the only one that feeds in the sea, and it 'sneezes' out extra salt through its nostrils",
+   "a": "What is the marine iguana?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-23",
+   "q": "'Red on yellow, kill a fellow' is a rhyme for telling this venomous U.S. serpent apart from harmless look-alikes like kingsnakes",
+   "a": "What is the coral snake?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-24",
+   "q": "Rattlesnakes and copperheads belong to this group of venomous snakes, named for heat-sensing holes between each eye and nostril",
+   "a": "What are pit vipers?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-25",
+   "q": "The tip of this huge reptile's tongue has a worm-shaped lure that it wiggles to draw fish into its open mouth",
+   "a": "What is the alligator snapping turtle?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-26",
+   "q": "In crocodilians and many turtles, this factor during incubation decides whether the hatchlings come out male or female",
+   "a": "What is temperature?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-27",
+   "q": "Named for a bony ridge between its eyes that looks like eyeglasses, this small crocodilian lives from Mexico to Brazil",
+   "a": "What is the spectacled caiman?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-28",
+   "q": "This desert rattlesnake throws its body sideways, leaving J-shaped tracks in the sand; a heat-seeking missile is named after it",
+   "a": "What is the sidewinder?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-29",
+   "q": "When startled, this Central and South American reptile sprints across the surface of water on its hind legs; it shares its name with a mythical serpent",
+   "a": "What is the basilisk (common basilisk)?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-30",
+   "q": "When threatened, this Australian reptile opens its mouth wide and flares a big umbrella-like flap of skin around its neck",
+   "a": "What is the frilled lizard (frill-necked lizard)?",
+   "tier": 3
+  },
+  {
+   "id": "reptiles-amphibians-31",
+   "q": "Living only in Cameroon and Equatorial Guinea, this giant is the largest living member of the order Anura",
+   "a": "What is the Goliath frog?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-32",
+   "q": "Most male frogs and toads inflate this stretchy, balloon-like pouch of skin to make their calls louder",
+   "a": "What is the vocal sac?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-33",
+   "q": "Coined in the 1920s, this term describes the cold-weather dormancy of reptiles like lizards, which differs from mammal hibernation",
+   "a": "What is brumation?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-34",
+   "q": "This is the scientific term for a lizard deliberately shedding its tail, which keeps wriggling to distract a predator",
+   "a": "What is autotomy?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-35",
+   "q": "Judged by lethal-dose tests, this Australian desert serpent is widely regarded as the most venomous snake in the world",
+   "a": "What is the inland taipan?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-36",
+   "q": "This North American amphibian survives winter with 65 to 70 percent of its body water frozen and no heartbeat",
+   "a": "What is the wood frog?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-37",
+   "q": "Hatched around 1832, this Seychelles giant tortoise living on the island of St Helena became famous as the oldest known living land animal",
+   "a": "Who is Jonathan?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-38",
+   "q": "When bluffing fails, this harmless North American serpent with an upturned snout rolls onto its back and plays dead",
+   "a": "What is the hognose snake?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-39",
+   "q": "These Latin American rainforest amphibians have see-through belly skin that shows the heart, liver and gut inside",
+   "a": "What are glass frogs?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-40",
+   "q": "Fully aquatic and living in mountain streams of China, these critically endangered giants up to 1.8 meters long are the world's largest amphibians",
+   "a": "What are Chinese giant salamanders?",
+   "tier": 4
+  },
+  {
+   "id": "reptiles-amphibians-41",
+   "q": "These limbless, mostly burrowing tropical amphibians look like big earthworms; their name comes from Latin for 'blind ones'",
+   "a": "What are caecilians?",
+   "tier": 5
+  },
+  {
+   "id": "reptiles-amphibians-42",
+   "q": "Males of this small amphibian from Chile, first collected on the voyage of HMS Beagle, raise their tadpoles inside their vocal sacs",
+   "a": "What is Darwin's frog?",
+   "tier": 5
+  },
+  {
+   "id": "reptiles-amphibians-43",
+   "q": "Declared extinct in 2015, these two Australian amphibian species were the only known ones to raise their young in the mother's stomach",
+   "a": "What are gastric-brooding frogs?",
+   "tier": 5
+  },
+  {
+   "id": "reptiles-amphibians-44",
+   "q": "Caused by fungi of the genus Batrachochytrium, this infectious disease has driven dramatic amphibian declines and extinctions",
+   "a": "What is chytridiomycosis?",
+   "tier": 5
+  },
+  {
+   "id": "reptiles-amphibians-45",
+   "q": "The bright orange, land-dwelling juvenile stage of the eastern newt goes by this three-letter name",
+   "a": "What is an eft (red eft)?",
+   "tier": 5
+  },
+  {
+   "id": "reptiles-amphibians-46",
+   "q": "Its Latin name means 'scaly'; this largest order of reptiles includes all lizards and snakes",
+   "a": "What is Squamata (squamates)?",
+   "tier": 5
+  },
+  {
+   "id": "reptiles-amphibians-47",
+   "q": "A turtle can never crawl out of its shell, because its top shell is built partly from these bones",
+   "a": "What are the ribs?",
+   "tier": 5
+  },
+  {
+   "id": "reptiles-amphibians-48",
+   "q": "Fossils from Colombia's Cerrejón coal mines revealed this roughly 13-meter snake that lived about 60 million years ago",
+   "a": "What is Titanoboa?",
+   "tier": 5
+  },
+  {
+   "id": "reptiles-amphibians-49",
+   "q": "With fangs up to about 5 centimeters long, the longest of any venomous snake, this heavy African serpent also has the highest venom yield of any snake",
+   "a": "What is the Gaboon viper?",
+   "tier": 5
+  },
+  {
+   "id": "reptiles-amphibians-50",
+   "q": "Snakes flick their forked tongues to deliver scent particles to this scent-detecting structure in the roof of the mouth",
+   "a": "What is the vomeronasal organ (Jacobson's organ)?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "reptiles-amphibians-m01",
+   "tier": 1,
+   "q": "Name this huge, long-lived reptile from the Pacific islands that are named after it",
+   "a": "What is the Galápagos tortoise (giant tortoise)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Gal%C3%A1pagos_tortoise_%28Chelonoidis_nigra%29_Santa_Cruz.jpg/960px-Gal%C3%A1pagos_tortoise_%28Chelonoidis_nigra%29_Santa_Cruz.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_tortoise_(Chelonoidis_nigra)_Santa_Cruz.jpg",
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m02",
+   "tier": 1,
+   "q": "Name this broad-snouted crocodilian lurking in the Everglades, Florida's official state reptile",
+   "a": "What is the American alligator?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/American_alligator_%28Alligator_mississippiensis%29%2C_Everglades_National_Park%2C_Florida%2C_USA_-_20130830-01.jpg/960px-American_alligator_%28Alligator_mississippiensis%29%2C_Everglades_National_Park%2C_Florida%2C_USA_-_20130830-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:American_alligator_(Alligator_mississippiensis),_Everglades_National_Park,_Florida,_USA_-_20130830-01.jpg",
+    "credit": "Jacklee",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m03",
+   "tier": 1,
+   "q": "Name this big plant-eating lizard with a spiny crest and banded tail, common in Central and South America",
+   "a": "What is the green iguana?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Iguana_iguana_Portoviejo_01.jpg/960px-Iguana_iguana_Portoviejo_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iguana_iguana_Portoviejo_01.jpg",
+    "credit": "Cayambe",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m04",
+   "tier": 1,
+   "q": "Name these baby amphibians swimming in a pond",
+   "a": "What are tadpoles (pollywogs)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Tadpoles_in_pond_in_Novoveska_draha.JPG/960px-Tadpoles_in_pond_in_Novoveska_draha.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Tadpoles_in_pond_in_Novoveska_draha.JPG",
+    "credit": "Chmee2",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m05",
+   "tier": 1,
+   "q": "Name this kind of coiled venomous snake; look at the segmented tip of its tail",
+   "a": "What is a rattlesnake?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Western_Diamondback_Rattlesnake_%28Crotalus_atrox%29.jpg/960px-Western_Diamondback_Rattlesnake_%28Crotalus_atrox%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Western_Diamondback_Rattlesnake_(Crotalus_atrox).jpg",
+    "credit": "Peter Paplanus",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m06",
+   "tier": 2,
+   "q": "Name this colorful Central American rainforest amphibian, famous for its bright scarlet eyes",
+   "a": "What is the red-eyed tree frog?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Agalychnis_callidryas.jpg/960px-Agalychnis_callidryas.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Agalychnis_callidryas.jpg",
+    "credit": "Christian R. Linder",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m07",
+   "tier": 2,
+   "q": "Name this kind of brilliantly colored, toxic South American amphibian; this cobalt form comes from Suriname",
+   "a": "What is a poison dart frog?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Dendrobates_azureus_%28Dendrobates_tinctorius%29_Edit.jpg/960px-Dendrobates_azureus_%28Dendrobates_tinctorius%29_Edit.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dendrobates_azureus_(Dendrobates_tinctorius)_Edit.jpg",
+    "credit": "Michael Gäbler",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m08",
+   "tier": 2,
+   "q": "Name this black-and-yellow European amphibian, whose name links it to flames",
+   "a": "What is the fire salamander?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Fire_salamander_%28Salamandra_Salamandra%29.jpg/960px-Fire_salamander_%28Salamandra_Salamandra%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fire_salamander_(Salamandra_Salamandra).jpg",
+    "credit": "Petar Milošević",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m09",
+   "tier": 2,
+   "q": "Name this spiny Australian lizard, one of the most popular pet reptiles",
+   "a": "What is the bearded dragon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Pogona_vitticeps_close-up_2009_G3.jpg/960px-Pogona_vitticeps_close-up_2009_G3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pogona_vitticeps_close-up_2009_G3.jpg",
+    "credit": "George Chernilevsky",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m10",
+   "tier": 2,
+   "q": "Name this Asian snake rearing up in Thailand; it is the world's longest venomous snake",
+   "a": "What is the king cobra?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Ophiophagus-hannah-kaeng-krachan-national-park.jpg/960px-Ophiophagus-hannah-kaeng-krachan-national-park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ophiophagus-hannah-kaeng-krachan-national-park.jpg",
+    "credit": "Rushenb",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m11",
+   "tier": 3,
+   "q": "Name this Galápagos reptile, the only lizard that forages for food in the ocean",
+   "a": "What is the marine iguana?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Marine-Iguana-Espanola.jpg/960px-Marine-Iguana-Espanola.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Marine-Iguana-Espanola.jpg",
+    "credit": "Benjamint444",
+    "license": "GFDL 1.2"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m12",
+   "tier": 3,
+   "q": "Name this Australian reptile, shown with the big flap of skin around its neck folded down",
+   "a": "What is the frilled lizard (frill-necked lizard)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Chlamydosaurus_kingii_01.jpg/960px-Chlamydosaurus_kingii_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chlamydosaurus_kingii_01.jpg",
+    "credit": "H. Zell",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m13",
+   "tier": 3,
+   "q": "Name this young North American freshwater giant with a spiky, ridged shell and a hooked beak",
+   "a": "What is the alligator snapping turtle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Alligator_snapping_turtle_%28Macrochelys_temminckii%29_by_Sam_Stukel%2C_USFWS_%2852459090278%29.jpg/960px-Alligator_snapping_turtle_%28Macrochelys_temminckii%29_by_Sam_Stukel%2C_USFWS_%2852459090278%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alligator_snapping_turtle_(Macrochelys_temminckii)_by_Sam_Stukel,_USFWS_(52459090278).jpg",
+    "credit": "U.S. Fish and Wildlife Service Headquarters",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m14",
+   "tier": 3,
+   "q": "Listen: this long, high trill, often compared to a ringing telephone, is the spring call of what common amphibian of eastern North America?",
+   "a": "What is the American toad?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/American_Toads_%28Anaxyrus_americanus%29_-_Guelph%2C_Ontario_2020-05-20_%2804%29.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:American_Toads_(Anaxyrus_americanus)_-_Guelph,_Ontario_2020-05-20_(04).mp3",
+    "credit": "Ryan Hodnett",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m15",
+   "tier": 3,
+   "q": "Listen: these duck-like quacks come from a spring chorus of what North American amphibian, famous for surviving being frozen?",
+   "a": "What is the wood frog?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Wood_Frogs_%28Lithobates_sylvaticus%29_-_West_Windsor%2C_New_Jersey_2023-03-02.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Wood_Frogs_(Lithobates_sylvaticus)_-_West_Windsor,_New_Jersey_2023-03-02.mp3",
+    "credit": "Ryan Hodnett",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m16",
+   "tier": 4,
+   "q": "Name this heavy African snake, whose leaf-litter camouflage hides the longest fangs of any venomous snake",
+   "a": "What is the Gaboon viper?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Bitis_gabonica_01.jpg/960px-Bitis_gabonica_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bitis_gabonica_01.jpg",
+    "credit": "H. Zell",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m17",
+   "tier": 4,
+   "q": "Name this bright orange, land-dwelling juvenile stage of the eastern newt",
+   "a": "What is a red eft?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Red_Eft_-_Notophthalmus_viridescens%2C_Shenandoah_River_State_Park%2C_Bentonville%2C_Virginia%2C_May_28%2C_2020.jpg/960px-Red_Eft_-_Notophthalmus_viridescens%2C_Shenandoah_River_State_Park%2C_Bentonville%2C_Virginia%2C_May_28%2C_2020.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_Eft_-_Notophthalmus_viridescens,_Shenandoah_River_State_Park,_Bentonville,_Virginia,_May_28,_2020.jpg",
+    "credit": "Judy Gallagher",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m18",
+   "tier": 4,
+   "q": "Name this Amazon freshwater turtle with a flat, triangular head and a long, fringed neck",
+   "a": "What is the mata mata?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Chelidae_Chelus_fimbriata_2.jpg/960px-Chelidae_Chelus_fimbriata_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chelidae_Chelus_fimbriata_2.jpg",
+    "credit": "NasserHalaweh",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m19",
+   "tier": 4,
+   "q": "This harmless North American serpent isn't really dead: it's faking. Name it",
+   "a": "What is the hognose snake?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hognose_snake_playing_dead_%2811713828454%29.jpg/960px-Hognose_snake_playing_dead_%2811713828454%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hognose_snake_playing_dead_(11713828454).jpg",
+    "credit": "U. S. Fish and Wildlife Service - Northeast Region",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m20",
+   "tier": 4,
+   "q": "Name this kind of Latin American rainforest amphibian, seen from below through its see-through belly skin",
+   "a": "What is a glass frog?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ventral_view_of_Hyalinobatrachium_pellucidum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ventral_view_of_Hyalinobatrachium_pellucidum.jpg",
+    "credit": "Guayasamin JM, Cisneros-Heredia DF, Maynard RJ, Lynch RL, Culebras J, Hamilton PS",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m21",
+   "tier": 4,
+   "q": "Listen: this two-note night call, recorded in Puerto Rico, gives a beloved little amphibian its name. Name it",
+   "a": "What is the coquí (common coquí)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bb/Coqu%C3%ADes1.ogg/Coqu%C3%ADes1.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Coqu%C3%ADes1.ogg",
+    "credit": "ValWey",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m22",
+   "tier": 5,
+   "q": "Name this camouflaged lizard from Madagascar, whose flattened tail mimics a withered piece of foliage",
+   "a": "What is a leaf-tailed gecko?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Satanic_leaf-tailed_gecko_%28Uroplatus_phantasticus%29_Ranomafana_1.jpg/960px-Satanic_leaf-tailed_gecko_%28Uroplatus_phantasticus%29_Ranomafana_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Satanic_leaf-tailed_gecko_(Uroplatus_phantasticus)_Ranomafana_1.jpg",
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m23",
+   "tier": 5,
+   "q": "Name this kind of limbless, burrowing amphibian from India, which is neither a snake nor a worm",
+   "a": "What is a caecilian?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Bombay_caecilian.jpg/960px-Bombay_caecilian.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bombay_caecilian.jpg",
+    "credit": "Uajith",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reptiles-amphibians-m24",
+   "tier": 5,
+   "q": "Listen: this is the call of a slim, lime-colored climbing amphibian common across the southeastern United States. Name it",
+   "a": "What is the American green tree frog (green treefrog)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5c/Hyla_cinerea_call_audio.ogg/Hyla_cinerea_call_audio.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Hyla_cinerea_call_audio.ogg",
+    "credit": "Fredlyfish4",
+    "license": "CC BY-SA 3.0"
+   }
+  }
+ ]
+}
