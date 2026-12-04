@@ -1,80 +1,10 @@
 {
  "categories": [
   {
-   "slug": "countries",
-   "name": "Countries & Territories",
-   "group": "Your Picks",
-   "count": 107,
-   "perTier": 8
-  },
-  {
-   "slug": "us-history",
-   "name": "US History",
-   "group": "Your Picks",
-   "count": 120,
-   "perTier": 20
-  },
-  {
-   "slug": "world-history",
-   "name": "World History",
-   "group": "Your Picks",
-   "count": 120,
-   "perTier": 20
-  },
-  {
-   "slug": "literature",
-   "name": "Literature",
-   "group": "Your Picks",
-   "count": 120,
-   "perTier": 20
-  },
-  {
-   "slug": "authors",
-   "name": "Authors",
-   "group": "Your Picks",
-   "count": 120,
-   "perTier": 20
-  },
-  {
-   "slug": "animals",
-   "name": "Animals",
-   "group": "Your Picks",
-   "count": 123,
-   "perTier": 20
-  },
-  {
-   "slug": "myths",
-   "name": "Roman/Greek/Norse/Egyptian Myths",
-   "group": "Your Picks",
-   "count": 120,
-   "perTier": 20
-  },
-  {
-   "slug": "movies",
-   "name": "Movies",
-   "group": "Your Picks",
-   "count": 119,
-   "perTier": 20
-  },
-  {
    "slug": "actors",
    "name": "Actors",
-   "group": "Your Picks",
+   "group": "Entertainment",
    "count": 120,
-   "perTier": 20
-  },
-  {
-   "slug": "word-meanings",
-   "name": "Word Meanings",
-   "group": "Your Picks",
-   "count": 164,
-   "perTier": 27
-  },
-  {
-   "slug": "birds",
-   "name": "Birds",
-   "group": "Your Picks",
-   "count": 121,
    "perTier": 20
   },
   {
@@ -132,6 +62,13 @@
    "group": "Entertainment",
    "count": 68,
    "perTier": 10
+  },
+  {
+   "slug": "movies",
+   "name": "Movies",
+   "group": "Entertainment",
+   "count": 119,
+   "perTier": 20
   },
   {
    "slug": "pop-culture",
@@ -239,38 +176,10 @@
    "perTier": 10
   },
   {
-   "slug": "bugs",
-   "name": "Bugs & Insects",
-   "group": "Science",
-   "count": 71,
-   "perTier": 10
-  },
-  {
-   "slug": "cats",
-   "name": "Cats",
-   "group": "Science",
-   "count": 71,
-   "perTier": 10
-  },
-  {
    "slug": "chemistry",
    "name": "Chemistry",
    "group": "Science",
    "count": 70,
-   "perTier": 10
-  },
-  {
-   "slug": "dinosaurs",
-   "name": "Dinosaurs",
-   "group": "Science",
-   "count": 71,
-   "perTier": 10
-  },
-  {
-   "slug": "dogs",
-   "name": "Dogs",
-   "group": "Science",
-   "count": 73,
    "perTier": 10
   },
   {
@@ -288,20 +197,6 @@
    "perTier": 10
   },
   {
-   "slug": "invertebrates",
-   "name": "Invertebrates",
-   "group": "Science",
-   "count": 70,
-   "perTier": 10
-  },
-  {
-   "slug": "ocean-life",
-   "name": "Ocean Life",
-   "group": "Science",
-   "count": 72,
-   "perTier": 10
-  },
-  {
    "slug": "physics",
    "name": "Physics",
    "group": "Science",
@@ -313,13 +208,6 @@
    "name": "Plants",
    "group": "Science",
    "count": 71,
-   "perTier": 10
-  },
-  {
-   "slug": "reptiles-amphibians",
-   "name": "Reptiles & Amphibians",
-   "group": "Science",
-   "count": 74,
    "perTier": 10
   },
   {
@@ -348,6 +236,69 @@
    "name": "Weather",
    "group": "Science",
    "count": 71,
+   "perTier": 10
+  },
+  {
+   "slug": "animals",
+   "name": "Animals",
+   "group": "Animals",
+   "count": 123,
+   "perTier": 20
+  },
+  {
+   "slug": "birds",
+   "name": "Birds",
+   "group": "Animals",
+   "count": 121,
+   "perTier": 20
+  },
+  {
+   "slug": "bugs",
+   "name": "Bugs & Insects",
+   "group": "Animals",
+   "count": 71,
+   "perTier": 10
+  },
+  {
+   "slug": "cats",
+   "name": "Cats",
+   "group": "Animals",
+   "count": 71,
+   "perTier": 10
+  },
+  {
+   "slug": "dinosaurs",
+   "name": "Dinosaurs",
+   "group": "Animals",
+   "count": 71,
+   "perTier": 10
+  },
+  {
+   "slug": "dogs",
+   "name": "Dogs",
+   "group": "Animals",
+   "count": 73,
+   "perTier": 10
+  },
+  {
+   "slug": "invertebrates",
+   "name": "Invertebrates",
+   "group": "Animals",
+   "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "ocean-life",
+   "name": "Ocean Life",
+   "group": "Animals",
+   "count": 72,
+   "perTier": 10
+  },
+  {
+   "slug": "reptiles-amphibians",
+   "name": "Reptiles & Amphibians",
+   "group": "Animals",
+   "count": 74,
    "perTier": 10
   },
   {
@@ -398,6 +349,13 @@
    "group": "Tech",
    "count": 72,
    "perTier": 10
+  },
+  {
+   "slug": "countries",
+   "name": "Countries & Territories",
+   "group": "Geography",
+   "count": 107,
+   "perTier": 8
   },
   {
    "slug": "world-cities",
@@ -519,6 +477,20 @@
    "perTier": 10
   },
   {
+   "slug": "us-history",
+   "name": "US History",
+   "group": "History",
+   "count": 120,
+   "perTier": 20
+  },
+  {
+   "slug": "world-history",
+   "name": "World History",
+   "group": "History",
+   "count": 120,
+   "perTier": 20
+  },
+  {
    "slug": "wwii",
    "name": "World War II",
    "group": "History",
@@ -589,6 +561,13 @@
    "perTier": 10
   },
   {
+   "slug": "authors",
+   "name": "Authors",
+   "group": "Arts & Language",
+   "count": 120,
+   "perTier": 20
+  },
+  {
    "slug": "classical-music",
    "name": "Classical Music & Composers",
    "group": "Arts & Language",
@@ -617,6 +596,13 @@
    "perTier": 10
   },
   {
+   "slug": "literature",
+   "name": "Literature",
+   "group": "Arts & Language",
+   "count": 120,
+   "perTier": 20
+  },
+  {
    "slug": "instruments",
    "name": "Musical Instruments",
    "group": "Arts & Language",
@@ -631,6 +617,13 @@
    "perTier": 10
   },
   {
+   "slug": "myths",
+   "name": "Roman/Greek/Norse/Egyptian Myths",
+   "group": "Arts & Language",
+   "count": 120,
+   "perTier": 20
+  },
+  {
    "slug": "shakespeare",
    "name": "Shakespeare",
    "group": "Arts & Language",
@@ -643,6 +636,13 @@
    "group": "Arts & Language",
    "count": 70,
    "perTier": 10
+  },
+  {
+   "slug": "word-meanings",
+   "name": "Word Meanings",
+   "group": "Arts & Language",
+   "count": 164,
+   "perTier": 27
   }
  ]
 }
