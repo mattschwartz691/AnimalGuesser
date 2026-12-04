@@ -6,302 +6,302 @@
  "clues": [
   {
    "id": "us-states-01",
-   "q": "This state, made up of volcanic islands in the Pacific, joined the Union in 1959",
-   "a": "What is Hawaii?",
+   "q": "Arizona, New Mexico and Colorado meet this fourth state at the Four Corners Monument, the only spot where four states touch",
+   "a": "What is Utah?",
    "tier": 1
   },
   {
    "id": "us-states-02",
-   "q": "Home to the Everglades and Walt Disney World, this southeastern state is mostly a long peninsula",
-   "a": "What is Florida?",
+   "q": "Not New York City: this city on the Hudson River is the capital of New York State",
+   "a": "What is Albany?",
    "tier": 1
   },
   {
    "id": "us-states-03",
-   "q": "The largest state by area, it was bought from Russia in 1867",
-   "a": "What is Alaska?",
+   "q": "Hawaii's capital and largest city is on the island of Oahu, not on the Big Island",
+   "a": "What is Honolulu?",
    "tier": 1
   },
   {
    "id": "us-states-04",
-   "q": "Nicknamed the Lone Star State, it is home to the Alamo in San Antonio",
-   "a": "What is Texas?",
+   "q": "Hoover Dam blocks this waterway on the border between Nevada and Arizona",
+   "a": "What is the Colorado River (the Colorado)?",
    "tier": 1
   },
   {
    "id": "us-states-05",
-   "q": "Hollywood, Yosemite and the Golden Gate Bridge are all found in this West Coast state",
-   "a": "What is California?",
-   "tier": 1
-  },
-  {
-   "id": "us-states-06",
-   "q": "The Statue of Liberty and Niagara Falls are both found in this state",
-   "a": "What is New York?",
-   "tier": 1
-  },
-  {
-   "id": "us-states-07",
-   "q": "The Grand Canyon is the star attraction of this southwestern state",
-   "a": "What is Arizona?",
-   "tier": 1
-  },
-  {
-   "id": "us-states-08",
-   "q": "This is the only state named after a U.S. president",
-   "a": "What is Washington?",
-   "tier": 1
-  },
-  {
-   "id": "us-states-09",
-   "q": "New Orleans and its famous Mardi Gras celebrations are found in this state",
-   "a": "What is Louisiana?",
-   "tier": 1
-  },
-  {
-   "id": "us-states-10",
-   "q": "This state is made of two peninsulas, and its lower one is shaped like a mitten",
+   "q": "This is the only state that borders four of the five Great Lakes",
    "a": "What is Michigan?",
    "tier": 1
   },
   {
+   "id": "us-states-06",
+   "q": "Minnesota's capital, it forms the 'Twin Cities' with its bigger neighbor Minneapolis",
+   "a": "What is Saint Paul (St. Paul)?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-07",
+   "q": "Florida's capital is neither Miami nor Orlando but this city",
+   "a": "What is Tallahassee?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-08",
+   "q": "California's capital is neither Los Angeles nor San Francisco but this city",
+   "a": "What is Sacramento?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-09",
+   "q": "More than any other bird, this red songbird is the official state bird of seven states, including Ohio, Virginia and Illinois",
+   "a": "What is the northern cardinal (cardinal)?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-10",
+   "q": "People from Indiana, and Indiana University's sports teams, are known by this nickname",
+   "a": "What are Hoosiers (Hoosier)?",
+   "tier": 1
+  },
+  {
    "id": "us-states-11",
-   "q": "The Pilgrims came ashore at Plymouth in 1620 in what is now this New England state",
-   "a": "What is Massachusetts?",
+   "q": "Apart from the Navajo Nation inside it, this is the only one of the 48 contiguous states that skips daylight saving time",
+   "a": "What is Arizona?",
    "tier": 2
   },
   {
    "id": "us-states-12",
-   "q": "Nashville, the home of country music, and Memphis, home of Graceland, are both in this state",
-   "a": "What is Tennessee?",
+   "q": "With about 1.6 million people at the 2020 census, this desert city is the most populous U.S. state capital",
+   "a": "What is Phoenix?",
    "tier": 2
   },
   {
    "id": "us-states-13",
-   "q": "Las Vegas, famous for its glittering Strip, is the largest city in this desert state",
-   "a": "What is Nevada?",
+   "q": "The largest alpine body of fresh water in North America, it straddles the border between California and Nevada",
+   "a": "What is Lake Tahoe?",
    "tier": 2
   },
   {
    "id": "us-states-14",
-   "q": "The Liberty Bell and Independence Hall are in Philadelphia, the largest city of this state",
-   "a": "What is Pennsylvania?",
+   "q": "Washington State's capital is not Seattle but this city at the southern end of Puget Sound",
+   "a": "What is Olympia?",
    "tier": 2
   },
   {
    "id": "us-states-15",
-   "q": "This Peach State's capital, Atlanta, hosted the 1996 Summer Olympics",
-   "a": "What is Georgia?",
+   "q": "Pennsylvania's capital is neither Philadelphia nor Pittsburgh but this city on the Susquehanna River",
+   "a": "What is Harrisburg?",
    "tier": 2
   },
   {
    "id": "us-states-16",
-   "q": "The famous horse race run each May at Churchill Downs in Louisville takes place in this state",
-   "a": "What is Kentucky?",
+   "q": "Alaska's capital is the only U.S. state capital on the North American mainland with no road to the rest of the continent",
+   "a": "What is Juneau?",
    "tier": 2
   },
   {
    "id": "us-states-17",
-   "q": "Salt Lake City, host of the 2002 Winter Olympics, is the capital of this state",
-   "a": "What is Utah?",
+   "q": "This state's unofficial nickname, seen on its license plates, comes from the saying 'you'll have to show me'",
+   "a": "What is Missouri?",
    "tier": 2
   },
   {
    "id": "us-states-18",
-   "q": "This Pacific Northwest state lies directly between California and Washington",
-   "a": "What is Oregon?",
+   "q": "By state law, this New England state must hold the nation's first presidential primary, a tradition since 1920",
+   "a": "What is New Hampshire?",
    "tier": 2
   },
   {
    "id": "us-states-19",
-   "q": "Nicknamed the 'Land of 10,000 Lakes', this state is home to the giant Mall of America",
-   "a": "What is Minnesota?",
+   "q": "Ohio's nickname comes from its official tree; a popular chocolate and peanut-butter candy there has the same name",
+   "a": "What is the Buckeye State (Buckeye)?",
    "tier": 2
   },
   {
    "id": "us-states-20",
-   "q": "Known as America's Dairyland, this state's football fans proudly wear foam cheesehead hats",
-   "a": "What is Wisconsin?",
+   "q": "Instead of counties, Louisiana is divided into these, the only state to use the name",
+   "a": "What are parishes?",
    "tier": 2
   },
   {
    "id": "us-states-21",
-   "q": "This state's flag is the only state flag that isn't a rectangle; it's shaped like a swallowtail pennant",
-   "a": "What is Ohio?",
+   "q": "This is the only state whose name has just one syllable",
+   "a": "What is Maine?",
    "tier": 3
   },
   {
    "id": "us-states-22",
-   "q": "Most of Yellowstone, the first U.S. national park, lies in this state",
+   "q": "The least populous state, it is officially nicknamed 'The Equality State' because women there won the vote in 1869",
    "a": "What is Wyoming?",
    "tier": 3
   },
   {
    "id": "us-states-23",
-   "q": "Mount Rushmore is carved into the Black Hills of this state",
-   "a": "What is South Dakota?",
+   "q": "Pennsylvania's best-known nickname, used since 1802, refers to the wedge-shaped central stone at the top of an arch",
+   "a": "What is the Keystone State (Keystone)?",
    "tier": 3
   },
   {
    "id": "us-states-24",
-   "q": "The U.S. Naval Academy is located in Annapolis, the capital of this state",
-   "a": "What is Maryland?",
+   "q": "Missouri and Tennessee tie for bordering the most other states; this is how many each one touches",
+   "a": "What is eight (8)?",
    "tier": 3
   },
   {
    "id": "us-states-25",
-   "q": "The smallest state by area, its capital is Providence",
-   "a": "What is Rhode Island?",
+   "q": "Nevada's capital, about 30 miles south of Reno, is named after a famous frontier scout and mountain man",
+   "a": "What is Carson City?",
    "tier": 3
   },
   {
    "id": "us-states-26",
-   "q": "This New England state, whose capital is Montpelier, produces more maple syrup than any other state",
-   "a": "What is Vermont?",
+   "q": "This waterway forms most of the border between Washington and Oregon before it reaches the Pacific Ocean",
+   "a": "What is the Columbia River (the Columbia)?",
    "tier": 3
   },
   {
    "id": "us-states-27",
-   "q": "This state is famous for its potatoes, and its capital is Boise",
-   "a": "What is Idaho?",
+   "q": "This state's nickname comes from settlers who sneaked in early, before the official start of the 1889 Land Rush",
+   "a": "What is Oklahoma?",
    "tier": 3
   },
   {
    "id": "us-states-28",
-   "q": "The Wright brothers made the first powered airplane flights in 1903 near Kitty Hawk in this state",
-   "a": "What is North Carolina?",
+   "q": "The most densely populated U.S. state, it is also the only one where the Census Bureau counts every county as urban",
+   "a": "What is New Jersey?",
    "tier": 3
   },
   {
    "id": "us-states-29",
-   "q": "Santa Fe is the capital of this state, where Roswell is famous for a supposed 1947 UFO crash",
-   "a": "What is New Mexico?",
+   "q": "This state's flag shows a white palmetto tree and a white crescent on a blue field",
+   "a": "What is South Carolina?",
    "tier": 3
   },
   {
    "id": "us-states-30",
-   "q": "Mark Twain grew up in Hannibal, a river town in this state that inspired Tom Sawyer's hometown",
-   "a": "What is Missouri?",
+   "q": "Residents of this Michigan region, north of the Straits of Mackinac, are nicknamed 'Yoopers'",
+   "a": "What is the Upper Peninsula (the U.P.)?",
    "tier": 3
   },
   {
    "id": "us-states-31",
-   "q": "Abraham Lincoln's home and tomb are in Springfield, this state's capital",
-   "a": "What is Illinois?",
-   "tier": 4
-  },
-  {
-   "id": "us-states-32",
-   "q": "This state's capital, Denver, is nicknamed the 'Mile High City'",
-   "a": "What is Colorado?",
-   "tier": 4
-  },
-  {
-   "id": "us-states-33",
-   "q": "Eight U.S. presidents, including George Washington, were born in this state, more than any other",
-   "a": "What is Virginia?",
-   "tier": 4
-  },
-  {
-   "id": "us-states-34",
-   "q": "On December 7, 1787, this state became the first to ratify the U.S. Constitution",
+   "q": "With just three, this state has the fewest counties of any U.S. state",
    "a": "What is Delaware?",
    "tier": 4
   },
   {
-   "id": "us-states-35",
-   "q": "This New England state is the only one that borders exactly one other state",
-   "a": "What is Maine?",
-   "tier": 4
-  },
-  {
-   "id": "us-states-36",
-   "q": "In The Wizard of Oz, Dorothy and Toto are swept away by a tornado from this state",
+   "id": "us-states-32",
+   "q": "The geographic center of the 48 contiguous states lies near the small town of Lebanon in this state",
    "a": "What is Kansas?",
    "tier": 4
   },
   {
+   "id": "us-states-33",
+   "q": "This is the only state whose flag has different designs on its two sides, with a gold beaver on the back",
+   "a": "What is Oregon?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-34",
+   "q": "The very first Arbor Day was held in this state on April 10, 1872, when about a million trees were planted",
+   "a": "What is Nebraska?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-35",
+   "q": "This is the only state that borders three Canadian provinces: British Columbia, Alberta and Saskatchewan",
+   "a": "What is Montana?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-36",
+   "q": "This state is named for a river whose Dakota-language name is translated as 'clear blue water' or 'cloudy water'",
+   "a": "What is Minnesota?",
+   "tier": 4
+  },
+  {
    "id": "us-states-37",
-   "q": "Known as the Garden State, it is home to Princeton University and the Atlantic City boardwalk",
-   "a": "What is New Jersey?",
+   "q": "Vermont's capital, with about 8,000 residents in 2020, is the least populous state capital in the U.S.",
+   "a": "What is Montpelier?",
    "tier": 4
   },
   {
    "id": "us-states-38",
-   "q": "This state's capital, which shares its name, sprang up in a single day during the Land Run of 1889",
-   "a": "What is Oklahoma?",
+   "q": "Rising 6,684 feet in North Carolina, this is the highest peak in the U.S. east of the Mississippi River",
+   "a": "What is Mount Mitchell?",
    "tier": 4
   },
   {
    "id": "us-states-39",
-   "q": "Rosa Parks's 1955 arrest sparked a bus boycott in Montgomery, this state's capital",
-   "a": "What is Alabama?",
+   "q": "This is the only state with an official 'State Question': 'Red or green?', which asks what chile you want",
+   "a": "What is New Mexico?",
    "tier": 4
   },
   {
    "id": "us-states-40",
-   "q": "The Magnolia State, it shares its name with the great river that forms most of its western border",
-   "a": "What is Mississippi?",
+   "q": "Founded in 1880 on the Missouri River, this South Dakota capital is the second-least populous U.S. state capital",
+   "a": "What is Pierre?",
    "tier": 4
   },
   {
    "id": "us-states-41",
-   "q": "At Crater of Diamonds State Park in this state, visitors can dig for real diamonds and keep what they find",
-   "a": "What is Arkansas?",
+   "q": "Since 1962 the official state sport of this Mid-Atlantic state has been jousting; its official team sport is lacrosse",
+   "a": "What is Maryland?",
    "tier": 5
   },
   {
    "id": "us-states-42",
-   "q": "Hartford is the capital of this New England state, nicknamed the Constitution State",
-   "a": "What is Connecticut?",
-   "tier": 5
-  },
-  {
-   "id": "us-states-43",
-   "q": "The famous 500-mile auto race held each Memorial Day weekend is named after this state's capital",
-   "a": "What is Indiana?",
-   "tier": 5
-  },
-  {
-   "id": "us-states-44",
-   "q": "Des Moines is the capital of this state, bordered by the Mississippi River on the east and the Missouri on much of the west",
-   "a": "What is Iowa?",
-   "tier": 5
-  },
-  {
-   "id": "us-states-45",
-   "q": "Nicknamed Big Sky Country, this state has Helena as its capital",
-   "a": "What is Montana?",
-   "tier": 5
-  },
-  {
-   "id": "us-states-46",
-   "q": "This is the only state with a unicameral, or one-house, state legislature",
-   "a": "What is Nebraska?",
-   "tier": 5
-  },
-  {
-   "id": "us-states-47",
-   "q": "This state's official motto is 'Live Free or Die'",
-   "a": "What is New Hampshire?",
-   "tier": 5
-  },
-  {
-   "id": "us-states-48",
-   "q": "Bismarck is the capital of this state, which borders the Canadian provinces of Saskatchewan and Manitoba",
+   "q": "This state's official nickname comes from a garden on its border with Manitoba, set up in 1932 as a symbol of peace",
    "a": "What is North Dakota?",
    "tier": 5
   },
   {
+   "id": "us-states-43",
+   "q": "This New England state's name comes from a Mohegan-Pequot word usually translated as 'long tidal river'",
+   "a": "What is Connecticut?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-44",
+   "q": "The driest U.S. state, it had about 80 percent of its land managed by the federal government in 2020",
+   "a": "What is Nevada?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-45",
+   "q": "In 1881 this state's legislature settled a fight over its name by declaring that the final 's' is silent",
+   "a": "What is Arkansas?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-46",
+   "q": "This small glacial body of water in Minnesota's Clearwater County is the primary source of the Mississippi River",
+   "a": "What is Lake Itasca?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-47",
+   "q": "At just 345 feet above sea level, this spot in Florida's Walton County is the lowest state high point in the U.S.",
+   "a": "What is Britton Hill?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-48",
+   "q": "This waterway forms the southern half of the Alabama–Georgia border and part of the Florida–Georgia border",
+   "a": "What is the Chattahoochee River (the Chattahoochee)?",
+   "tier": 5
+  },
+  {
    "id": "us-states-49",
-   "q": "The first shots of the Civil War were fired at Fort Sumter, in Charleston Harbor in this state",
-   "a": "What is South Carolina?",
+   "q": "This 170-mile-long landform holds most of Delaware plus the Eastern Shores of Maryland and Virginia",
+   "a": "What is the Delmarva Peninsula (Delmarva)?",
    "tier": 5
   },
   {
    "id": "us-states-50",
-   "q": "This state broke away from its neighbor during the Civil War and joined the Union in 1863",
-   "a": "What is West Virginia?",
+   "q": "This songbird is the state bird of six states: Kansas, Montana, Nebraska, North Dakota, Oregon and Wyoming",
+   "a": "What is the western meadowlark (meadowlark)?",
    "tier": 5
   }
  ],
