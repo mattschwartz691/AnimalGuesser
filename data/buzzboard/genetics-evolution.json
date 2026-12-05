@@ -1,0 +1,583 @@
+{
+ "category": "Genetics & Evolution",
+ "slug": "genetics-evolution",
+ "group": "Science",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "genetics-evolution-01",
+   "q": "This twisted-ladder shape of the DNA molecule was described by James Watson and Francis Crick in 1953.",
+   "a": "What is the double helix?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-02",
+   "q": "Darwin's name for the process in which living things with helpful inherited traits survive and reproduce more than others.",
+   "a": "What is natural selection (survival of the fittest)?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-03",
+   "q": "Born in Scotland in 1996, this Finn-Dorset animal was the first mammal cloned from an adult body cell.",
+   "a": "What is Dolly the sheep (Dolly)?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-04",
+   "q": "Humans normally have 46 of these DNA packages in each body cell, arranged in 23 pairs.",
+   "a": "What are chromosomes?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-05",
+   "q": "A change in an organism's DNA sequence; it is the ultimate source of all genetic variation.",
+   "a": "What is a mutation?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-06",
+   "q": "Darwin spent almost five years, from 1831 to 1836, sailing around the world aboard this Royal Navy survey ship.",
+   "a": "What is HMS Beagle (the Beagle)?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-07",
+   "q": "Called the basic unit of heredity, it is a stretch of DNA that usually holds the instructions for making a protein.",
+   "a": "What is a gene?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-08",
+   "q": "These siblings develop from a single fertilized egg that splits in two, so they always share the same chromosomal sex.",
+   "a": "What are identical twins (monozygotic twins)?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-09",
+   "q": "Along with its close cousin the bonobo, this great ape is humans' closest living relative.",
+   "a": "What is the chimpanzee?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-10",
+   "q": "Darwin opened his most famous book with pigeons and other domestic animals to illustrate this process, in which humans choose which animals get to breed.",
+   "a": "What is artificial selection (selective breeding)?",
+   "tier": 1
+  },
+  {
+   "id": "genetics-evolution-11",
+   "q": "This grid diagram, devised by a British geneticist in 1905, predicts the possible genotypes of a cross's offspring.",
+   "a": "What is a Punnett square?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-12",
+   "q": "When Mendel crossed purple- and white-flowered peas, every first-generation plant was purple, so he called purple this kind of trait.",
+   "a": "What is dominant?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-13",
+   "q": "Unlike DNA, this usually single-stranded nucleic acid uses the base uracil in place of thymine.",
+   "a": "What is RNA?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-14",
+   "q": "Found in Ethiopia in 1974, this 3.2-million-year-old Australopithecus skeleton got its nickname from a Beatles song.",
+   "a": "What is Lucy?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-15",
+   "q": "Charles Darwin's landmark book about evolution, first published on 24 November 1859.",
+   "a": "What is On the Origin of Species?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-16",
+   "q": "With Maurice Wilkins, these two scientists shared the 1962 Nobel Prize for work on the molecular structure of DNA.",
+   "a": "Who are Watson and Crick (James Watson and Francis Crick)?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-17",
+   "q": "This type of cell division makes sperm and egg cells, each with half the parent cell's number of chromosomes.",
+   "a": "What is meiosis?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-18",
+   "q": "Named for a German valley where an 1856 fossil was found, these extinct humans left a little of their DNA in most people of non-African descent.",
+   "a": "What are Neanderthals?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-19",
+   "q": "The hind-limb bones of whales and snakes and the wings of flightless island birds are examples of these leftover body parts that lost their original job.",
+   "a": "What are vestigial structures (vestigial organs)?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-20",
+   "q": "Willard Libby won a Nobel Prize for this method of finding the age of once-living things; it only reaches back about 50,000 years.",
+   "a": "What is radiocarbon dating (carbon-14 dating)?",
+   "tier": 2
+  },
+  {
+   "id": "genetics-evolution-21",
+   "q": "During England's Industrial Revolution, soot-darkened trees helped the black form of this insect become far more common than the pale form.",
+   "a": "What is the peppered moth?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-22",
+   "q": "This gene-editing tool, adapted from a bacterial immune defense, earned Jennifer Doudna and Emmanuelle Charpentier the 2020 Nobel Prize in Chemistry.",
+   "a": "What is CRISPR (CRISPR-Cas9)?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-23",
+   "q": "In his famous 'Fly Room' at Columbia University, Thomas Hunt Morgan used this insect to show that genes are carried on chromosomes.",
+   "a": "What is the fruit fly (Drosophila melanogaster)?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-24",
+   "q": "This English naturalist came up with natural selection on his own; his 1858 paper spurred Darwin to rush his big book into print.",
+   "a": "Who is Alfred Russel Wallace?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-25",
+   "q": "Clarence Darrow and William Jennings Bryan faced off at this 1925 Tennessee court case over teaching human evolution in public schools.",
+   "a": "What is the Scopes trial (Scopes Monkey Trial)?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-26",
+   "q": "A three-nucleotide 'word' in messenger RNA that tells the ribosome which amino acid to add next.",
+   "a": "What is a codon?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-27",
+   "q": "A bat's wing, a whale's flipper and your arm are all built from the same ancestral set of bones, making them examples of these.",
+   "a": "What are homologous structures?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-28",
+   "q": "Red-green color blindness affects up to 1 in 12 males but only about 1 in 200 females because the genes involved sit on this.",
+   "a": "What is the X chromosome?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-29",
+   "q": "Beginning about 539 million years ago, this burst of evolution saw most major animal groups appear in the fossil record.",
+   "a": "What is the Cambrian explosion?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-30",
+   "q": "This French naturalist, who coined the word 'invertebrate,' is best remembered for the mistaken idea that acquired characteristics are inherited.",
+   "a": "Who is Jean-Baptiste Lamarck?",
+   "tier": 3
+  },
+  {
+   "id": "genetics-evolution-31",
+   "q": "Found in Arctic Canada in 2004, this 375-million-year-old lobe-finned fish with sturdy, limb-like fins links fish and four-legged animals.",
+   "a": "What is Tiktaalik?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-32",
+   "q": "In this 1952 University of Chicago test, electric sparks zapped through methane, ammonia, hydrogen and water produced amino acids.",
+   "a": "What is the Miller–Urey experiment?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-33",
+   "q": "Raymond Gosling took this famous 1952 X-ray diffraction image of DNA while working with Rosalind Franklin.",
+   "a": "What is Photo 51?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-34",
+   "q": "These protective caps of repeated DNA on the ends of chromosomes get a little shorter each time most body cells divide.",
+   "a": "What are telomeres?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-35",
+   "q": "Northern elephant seals, hunted down to about 30 animals in the 1890s, are a classic example of this event that slashes a species' gene pool.",
+   "a": "What is a population bottleneck (genetic bottleneck)?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-36",
+   "q": "Stephen Jay Gould and Niles Eldredge's 1972 theory that species stay stable for long stretches, then change in geologically rapid bursts.",
+   "a": "What is punctuated equilibrium?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-37",
+   "q": "This fossil bed in British Columbia's Yoho National Park preserves soft-bodied Cambrian animals in exceptional detail.",
+   "a": "What is the Burgess Shale?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-38",
+   "q": "This English biologist earned the nickname 'Darwin's Bulldog' and coined the word 'agnosticism.'",
+   "a": "Who is Thomas Henry Huxley?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-39",
+   "q": "This English philosopher, not Darwin, coined the phrase 'survival of the fittest' in 1864.",
+   "a": "Who is Herbert Spencer?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-40",
+   "q": "Carrying just one copy of the gene for this inherited blood disorder gives people some protection against malaria.",
+   "a": "What is sickle cell disease (sickle cell anemia, sickle cell trait)?",
+   "tier": 4
+  },
+  {
+   "id": "genetics-evolution-41",
+   "q": "Using radioactively labeled viruses and a kitchen blender, this 1952 study helped confirm that DNA, not protein, is the genetic material.",
+   "a": "What is the Hershey–Chase experiment?",
+   "tier": 5
+  },
+  {
+   "id": "genetics-evolution-42",
+   "q": "Sometimes ranked as biology's most beautiful study, this 1958 work tagged DNA with heavy nitrogen to show replication is semiconservative.",
+   "a": "What is the Meselson–Stahl experiment?",
+   "tier": 5
+  },
+  {
+   "id": "genetics-evolution-43",
+   "q": "In 1928 this English bacteriologist found that harmless pneumonia bacteria could be 'transformed' by heat-killed virulent ones.",
+   "a": "Who is Frederick Griffith?",
+   "tier": 5
+  },
+  {
+   "id": "genetics-evolution-44",
+   "q": "In a 1967 paper rejected by about fifteen journals, this American biologist argued that mitochondria and chloroplasts were once independent bacteria.",
+   "a": "Who is Lynn Margulis?",
+   "tier": 5
+  },
+  {
+   "id": "genetics-evolution-45",
+   "q": "This family of master control sequences maps out an animal's head-to-tail body plan; when they mutate, fruit flies can grow legs where antennae belong.",
+   "a": "What are Hox genes?",
+   "tier": 5
+  },
+  {
+   "id": "genetics-evolution-46",
+   "q": "Named for the country where its fossils were found, this wolf-like mammal from nearly 50 million years ago is regarded as the most basal whale.",
+   "a": "What is Pakicetus?",
+   "tier": 5
+  },
+  {
+   "id": "genetics-evolution-47",
+   "q": "Barbara McClintock won the 1983 Nobel Prize for discovering these 'jumping genes' in maize.",
+   "a": "What are transposons (transposable elements)?",
+   "tier": 5
+  },
+  {
+   "id": "genetics-evolution-48",
+   "q": "This Swedish geneticist won the 2022 Nobel Prize in Physiology or Medicine for decoding the genomes of extinct humans such as Neanderthals.",
+   "a": "Who is Svante Pääbo?",
+   "tier": 5
+  },
+  {
+   "id": "genetics-evolution-49",
+   "q": "Nickname for the most recent woman from whom all living humans descend through an unbroken line of mothers.",
+   "a": "What is Mitochondrial Eve?",
+   "tier": 5
+  },
+  {
+   "id": "genetics-evolution-50",
+   "q": "Found in South Africa's Rising Star Cave system in 2013, this small-brained human species lived as recently as about 236,000 years ago.",
+   "a": "What is Homo naledi?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "genetics-evolution-m01",
+   "tier": 1,
+   "q": "Name this famous animal, now on display in a Scottish museum: the first mammal ever cloned from an adult body cell",
+   "a": "What is Dolly the sheep (Dolly)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dolly_the_Sheep_National_Museum_of_Scotland.jpg/960px-Dolly_the_Sheep_National_Museum_of_Scotland.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dolly_the_Sheep_National_Museum_of_Scotland.jpg",
+    "credit": "Sgerbic",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m02",
+   "tier": 1,
+   "q": "Name this tiny insect, geneticists' favorite lab animal, which in 1947 became the first animal launched into space",
+   "a": "What is the fruit fly (Drosophila melanogaster)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Drosophila_melanogaster_-_side_%28aka%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Drosophila_melanogaster_-_side_(aka).jpg",
+    "credit": "André Karwath aka Aka",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "genetics-evolution-m03",
+   "tier": 1,
+   "q": "This alligator is white because of an inherited lack of the pigment melanin. Name the condition.",
+   "a": "What is albinism?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Albino_Alligator_2008.jpg/960px-Albino_Alligator_2008.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Albino_Alligator_2008.jpg",
+    "credit": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m04",
+   "tier": 2,
+   "q": "Shown here in its pale and dark forms, this British insect is a textbook example of natural selection. Name it.",
+   "a": "What is the peppered moth?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Lichte_en_zwarte_versie_berkenspanner.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lichte_en_zwarte_versie_berkenspanner.jpg",
+    "credit": "Martinowksy at Dutch Wikipedia",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m05",
+   "tier": 2,
+   "q": "Name the 3.2-million-year-old skeleton cast here, found in Ethiopia in 1974",
+   "a": "What is Lucy (Australopithecus afarensis)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Cast_of_the_skeleton_of_Lucy_at_MHNG-IMG_1481-white.jpg/960px-Cast_of_the_skeleton_of_Lucy_at_MHNG-IMG_1481-white.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cast_of_the_skeleton_of_Lucy_at_MHNG-IMG_1481-white.jpg",
+    "credit": "Rama",
+    "license": "CC BY-SA 3.0 fr"
+   }
+  },
+  {
+   "id": "genetics-evolution-m06",
+   "tier": 2,
+   "q": "Name these extinct marine arthropods, which lived in the oceans for almost 270 million years",
+   "a": "What are trilobites?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Fossil_Trilobite.jpg/960px-Fossil_Trilobite.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fossil_Trilobite.jpg",
+    "credit": "Gary Todd",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m07",
+   "tier": 2,
+   "q": "Name these extinct coiled-shell relatives of octopuses and squid, which died out about 66 million years ago",
+   "a": "What are ammonites (ammonoids)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Ammonite_fossil_3.jpg/960px-Ammonite_fossil_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ammonite_fossil_3.jpg",
+    "credit": "Michael Rowe",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m08",
+   "tier": 2,
+   "q": "Name the ship in this Conrad Martens painting, which carried the young Charles Darwin around the world",
+   "a": "What is HMS Beagle (the Beagle)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HMS_Beagle_by_Conrad_Martens.jpg/960px-HMS_Beagle_by_Conrad_Martens.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg",
+    "credit": "Conrad Martens",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "genetics-evolution-m09",
+   "tier": 2,
+   "q": "In these onion root-tip cells, copied chromosomes are being split into two identical nuclei. Name this process.",
+   "a": "What is mitosis?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Mitosis_in_Onion_Root_-_various_stages_%28Metaphase_and_Telophase%29.jpg/960px-Mitosis_in_Onion_Root_-_various_stages_%28Metaphase_and_Telophase%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mitosis_in_Onion_Root_-_various_stages_(Metaphase_and_Telophase).jpg",
+    "credit": "Natalierussell77",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m10",
+   "tier": 3,
+   "q": "Name this group of Galápagos birds, drawn by John Gould, a classic example of adaptive radiation in beak shape",
+   "a": "What are Darwin's finches?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Darwin%27s_finches_by_Gould.jpg/960px-Darwin%27s_finches_by_Gould.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Darwin's_finches_by_Gould.jpg",
+    "credit": "John Gould",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "genetics-evolution-m11",
+   "tier": 3,
+   "q": "Name this kind of picture, which shows all of a cell's chromosomes lined up in numbered pairs",
+   "a": "What is a karyotype (karyogram)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Human_male_karyotpe_high_resolution.jpg/960px-Human_male_karyotpe_high_resolution.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Human_male_karyotpe_high_resolution.jpg",
+    "credit": "National Human Genome Research Institute",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "genetics-evolution-m12",
+   "tier": 3,
+   "q": "Among these red blood cells, the crescent-shaped one in the middle signals this inherited disorder. Name it.",
+   "a": "What is sickle cell disease (sickle cell anemia)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Red_Blood_Cells_in_Sickle_Cell_Disease.jpg/960px-Red_Blood_Cells_in_Sickle_Cell_Disease.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_Blood_Cells_in_Sickle_Cell_Disease.jpg",
+    "credit": "Gregory Kato",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m13",
+   "tier": 3,
+   "q": "Name the condition shown by this cat, whose two eyes have different-colored irises",
+   "a": "What is heterochromia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/June_odd-eyed-cat_cropped.jpg/960px-June_odd-eyed-cat_cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:June_odd-eyed-cat_cropped.jpg",
+    "credit": "Keith Kissel",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m14",
+   "tier": 3,
+   "q": "Name this tricolor coat pattern, almost always found in female cats because an orange-color gene sits on the X chromosome",
+   "a": "What is calico (tortoiseshell and white)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Calico_cat%2C_-_Assisi%2C_Italy.jpg/960px-Calico_cat%2C_-_Assisi%2C_Italy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Calico_cat,_-_Assisi,_Italy.jpg",
+    "credit": "Terragio67",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m15",
+   "tier": 4,
+   "q": "Name this 375-million-year-old lobe-finned 'fishapod,' shown in a life restoration, found in Arctic Canada in 2004",
+   "a": "What is Tiktaalik?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Tiktaalik_roseae_life_restor.jpg/960px-Tiktaalik_roseae_life_restor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tiktaalik_roseae_life_restor.jpg",
+    "credit": "Zina Deretsky, National Science Foundation",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "genetics-evolution-m16",
+   "tier": 4,
+   "q": "The skull at upper left, shown beside a modern human's, belongs to this extinct human species. Name it.",
+   "a": "What are Neanderthals (Homo neanderthalensis)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Replica_skulls_of_Homo_neanderthalensis_%26_Homo_sapiens%2C_Lee_Kong_Chian_Natural_History_Museum_%28101936%29.jpg/960px-Replica_skulls_of_Homo_neanderthalensis_%26_Homo_sapiens%2C_Lee_Kong_Chian_Natural_History_Museum_%28101936%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Replica_skulls_of_Homo_neanderthalensis_%26_Homo_sapiens,_Lee_Kong_Chian_Natural_History_Museum_(101936).jpg",
+    "credit": "Moheen Reeyad",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m17",
+   "tier": 4,
+   "q": "Name these layered mounds built by microbes such as cyanobacteria, seen here at Shark Bay, Australia",
+   "a": "What are stromatolites?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Stromatolites_at_Hamelin_Pool_in_Shark_Bay_-_Western_Australia_-_27_Aug._2014.jpg/960px-Stromatolites_at_Hamelin_Pool_in_Shark_Bay_-_Western_Australia_-_27_Aug._2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stromatolites_at_Hamelin_Pool_in_Shark_Bay_-_Western_Australia_-_27_Aug._2014.jpg",
+    "credit": "Bryn Pinzgauer",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m18",
+   "tier": 4,
+   "q": "Name this big-eyed Cambrian predator from the Burgess Shale, whose name means 'unlike other shrimp'",
+   "a": "What is Anomalocaris?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20191203_Anomalocaris_canadensis.png/960px-20191203_Anomalocaris_canadensis.png",
+    "page": "https://commons.wikimedia.org/wiki/File:20191203_Anomalocaris_canadensis.png",
+    "credit": "Junnn11",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m19",
+   "tier": 4,
+   "q": "Charles Darwin sketched this in an 1837 notebook. Name this kind of branching diagram showing how species are related.",
+   "a": "What is an evolutionary tree (tree of life, phylogenetic tree)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Darwin_Tree_1837.png/960px-Darwin_Tree_1837.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Darwin_Tree_1837.png",
+    "credit": "Charles Darwin",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "genetics-evolution-m20",
+   "tier": 5,
+   "q": "Name this five-eyed Burgess Shale animal with a clawed, hose-like proboscis",
+   "a": "What is Opabinia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/20191108_Opabinia_regalis.png/960px-20191108_Opabinia_regalis.png",
+    "page": "https://commons.wikimedia.org/wiki/File:20191108_Opabinia_regalis.png",
+    "credit": "Junnn11",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "genetics-evolution-m21",
+   "tier": 5,
+   "q": "Name this spiny Cambrian lobopodian, which scientists first reconstructed upside down and back to front",
+   "a": "What is Hallucigenia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hallucigenia_Reconstruction_Current_2015.png/960px-Hallucigenia_Reconstruction_Current_2015.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Hallucigenia_Reconstruction_Current_2015.png",
+    "credit": "Scorpion451",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

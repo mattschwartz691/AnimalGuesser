@@ -1,0 +1,596 @@
+{
+ "category": "Kitchen & Cooking",
+ "slug": "cooking",
+ "group": "Everyday Life",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "cooking-01",
+   "q": "Italian for 'to the tooth,' this phrase describes pasta cooked until it is tender but still slightly firm when you bite it",
+   "a": "What is al dente?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-02",
+   "q": "Cooks use this hand tool made of thin wire loops to beat air into egg whites or to whip cream",
+   "a": "What is a whisk?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-03",
+   "q": "Cantonese cooks prize 'hei,' the 'breath' that stir-fried food picks up from a blazing-hot one of these deep, round-bottomed pans",
+   "a": "What is a wok?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-04",
+   "q": "Bakers and brewers both rely on Saccharomyces cerevisiae, the best-known species of this single-celled fungus",
+   "a": "What is yeast?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-05",
+   "q": "Cutting into this layered bulb releases a chemical called syn-propanethial-S-oxide, which makes your eyes sting and water",
+   "a": "What is an onion?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-06",
+   "q": "The name of Genoa's green basil sauce comes from a word for 'to pound,' because it was crushed using this bowl-and-club pair of tools",
+   "a": "What is a mortar and pestle?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-07",
+   "q": "Rutgers researchers debunked this cafeteria 'law' in 2016, finding bacteria can contaminate dropped food instantly",
+   "a": "What is the five-second rule?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-08",
+   "q": "Lots of holes in its bowl make this kitchen tool perfect for draining the water off cooked pasta",
+   "a": "What is a colander (strainer)?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-09",
+   "q": "Gently heating milk or juice to kill germs is named for a French scientist whose 1860s research showed heat could keep wine from spoiling",
+   "a": "What is pasteurization?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-10",
+   "q": "This Scottish-born chef, famous for yelling on 'Hell's Kitchen' and 'Kitchen Nightmares,' has seen his restaurants earn 17 Michelin stars in all",
+   "a": "Who is Gordon Ramsay?",
+   "tier": 1
+  },
+  {
+   "id": "cooking-11",
+   "q": "Japanese chemist Kikunae Ikeda named this savory taste in 1908 after studying a broth made from kombu seaweed",
+   "a": "What is umami?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-12",
+   "q": "Kneading bread dough develops this stretchy network of wheat proteins, which traps gas and lets the loaf rise",
+   "a": "What is gluten?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-13",
+   "q": "Melt plain sugar and keep heating it until it turns golden brown, and you've caused this process",
+   "a": "What is caramelization?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-14",
+   "q": "Egg yolks, melted butter and lemon juice whisked together make this rich sauce poured over eggs Benedict",
+   "a": "What is hollandaise?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-15",
+   "q": "Egg whites beaten stiff with sugar make this light, airy topping, often browned on top of a lemon pie",
+   "a": "What is meringue?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-16",
+   "q": "This American chef co-wrote 'Mastering the Art of French Cooking' and starred in the TV show 'The French Chef'",
+   "a": "Who is Julia Child?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-17",
+   "q": "A French tire company started this guidebook in 1900 to get more drivers on the road; today chefs dream of earning its stars",
+   "a": "What is the Michelin Guide?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-18",
+   "q": "Roy Plunkett accidentally discovered this slippery plastic at DuPont in 1938; it later became the coating on nonstick pans",
+   "a": "What is Teflon (PTFE)?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-19",
+   "q": "Much of the green paste served with sushi outside Japan is really horseradish, mustard and green coloring standing in for this pricier grated plant",
+   "a": "What is wasabi?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-20",
+   "q": "Before tomatoes took over, early recipes for this condiment called for mushrooms, oysters or walnuts instead",
+   "a": "What is ketchup?",
+   "tier": 2
+  },
+  {
+   "id": "cooking-21",
+   "q": "Named for a French chemist, this browning process between amino acids and sugars gives toast, seared steak and fries their flavor",
+   "a": "What is the Maillard reaction?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-22",
+   "q": "French for 'under vacuum,' this method seals food in a plastic bag and cooks it in a water bath held at a precise temperature",
+   "a": "What is sous vide?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-23",
+   "q": "Cutting vegetables into long, thin strips like matchsticks is called this",
+   "a": "What is julienne (allumette)?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-24",
+   "q": "Cooks do this to green beans: boil them briefly, then plunge them into ice water to stop the cooking and keep them bright",
+   "a": "What is blanching?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-25",
+   "q": "Seasoned with a little nutmeg, this white sauce of milk thickened with cooked butter and flour is one of the French 'mother sauces'",
+   "a": "What is béchamel?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-26",
+   "q": "Mayonnaise is this kind of mixture, where droplets of one liquid stay spread through another liquid it normally won't mix with",
+   "a": "What is an emulsion?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-27",
+   "q": "Chocolate makers do this, carefully heating and cooling melted chocolate so its cocoa butter forms the right crystals for gloss and snap",
+   "a": "What is tempering?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-28",
+   "q": "This spice is the dried flower buds of a tree native to Indonesia's Maluku Islands; its name comes from the Latin word for 'nail'",
+   "a": "What are cloves?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-29",
+   "q": "This substance found in fruits like apples and citrus peel is what makes homemade jam set into a gel",
+   "a": "What is pectin?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-30",
+   "q": "A chili pepper's rating on Wilbur Scoville's 1912 heat scale mostly reflects how much of this compound it contains",
+   "a": "What is capsaicin?",
+   "tier": 3
+  },
+  {
+   "id": "cooking-31",
+   "q": "Cajun cooks start many dishes with this: equal parts flour and fat cooked together, sometimes until it is dark brown",
+   "a": "What is a roux?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-32",
+   "q": "Spelled like a stringed instrument in Britain, this kitchen slicer cuts vegetables into slices of perfectly even thickness",
+   "a": "What is a mandoline?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-33",
+   "q": "A by-product of winemaking, this acidic white powder helps stabilize beaten egg whites",
+   "a": "What is cream of tartar?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-34",
+   "q": "This French chef, a star in London and Paris in the 1890s, simplified and modernized Carême's ornate style of French cooking",
+   "a": "Who is Auguste Escoffier?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-35",
+   "q": "To get this ribbon cut, stack basil leaves, roll them up tightly like a cigar, and slice across the roll",
+   "a": "What is a chiffonade?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-36",
+   "q": "Nutmeg's twin: this spice is the dried lacy red covering (aril) wrapped around the nutmeg seed",
+   "a": "What is mace?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-37",
+   "q": "Made from red algae, this jelly-like substance is a vegan substitute for gelatin, and its name is Malay",
+   "a": "What is agar (agar-agar)?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-38",
+   "q": "Two parts onion to one part each of carrot and celery, diced and cooked slowly in butter, make this French flavor base",
+   "a": "What is mirepoix?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-39",
+   "q": "Used for gently melting chocolate, this hot-water bath's French name means 'Mary's bath,' after an ancient alchemist",
+   "a": "What is a bain-marie (double boiler)?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-40",
+   "q": "Onions, celery and green bell peppers make up this Cajun and Creole flavor base, named after a religious idea",
+   "a": "What is the holy trinity?",
+   "tier": 4
+  },
+  {
+   "id": "cooking-41",
+   "q": "In a bird's egg, these two spiral bands of tissue hold the yolk suspended in the center of the white",
+   "a": "What are chalazae (chalaza)?",
+   "tier": 5
+  },
+  {
+   "id": "cooking-42",
+   "q": "Named from the Greek word for 'yolk,' this fatty substance was first isolated from egg yolk in 1845 and helps keep mayonnaise from separating",
+   "a": "What is lecithin?",
+   "tier": 5
+  },
+  {
+   "id": "cooking-43",
+   "q": "This French knife cut dices vegetables into tiny cubes about 3 millimeters (1/8 inch) on each side",
+   "a": "What is brunoise?",
+   "tier": 5
+  },
+  {
+   "id": "cooking-44",
+   "q": "A restaurant's very hot overhead broiler is named after this creature, which legend said could live in fire",
+   "a": "What is a salamander?",
+   "tier": 5
+  },
+  {
+   "id": "cooking-45",
+   "q": "Water drops skitter and dance on a very hot pan because of this phenomenon: a layer of steam forms beneath them",
+   "a": "What is the Leidenfrost effect?",
+   "tier": 5
+  },
+  {
+   "id": "cooking-46",
+   "q": "Crushing or chopping garlic lets an enzyme make this sulfur compound, which gives fresh garlic its distinctive smell",
+   "a": "What is allicin?",
+   "tier": 5
+  },
+  {
+   "id": "cooking-47",
+   "q": "This Japanese all-purpose kitchen knife has a name usually translated as 'three virtues' (or 'three uses')",
+   "a": "What is a santoku?",
+   "tier": 5
+  },
+  {
+   "id": "cooking-48",
+   "q": "This compound is mainly responsible for the pungent bite of black pepper",
+   "a": "What is piperine?",
+   "tier": 5
+  },
+  {
+   "id": "cooking-49",
+   "q": "A cut apple or avocado turns brown thanks to this copper-containing enzyme",
+   "a": "What is polyphenol oxidase?",
+   "tier": 5
+  },
+  {
+   "id": "cooking-50",
+   "q": "Famous for towering sugar sculptures of classical buildings, this early-1800s French chef cooked for Talleyrand, Tsar Alexander I and Britain's Prince Regent",
+   "a": "Who is Marie-Antoine Carême?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "cooking-m01",
+   "tier": 1,
+   "q": "Name these kitchen tools, shown in three different styles.",
+   "a": "What are whisks?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Balloon_spiral_ball_whisks.jpg/960px-Balloon_spiral_ball_whisks.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Balloon_spiral_ball_whisks.jpg",
+    "credit": "Marie-Lan Nguyen",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "cooking-m02",
+   "tier": 1,
+   "q": "Name this kitchen tool, full of holes.",
+   "a": "What is a colander (strainer)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Blue_colander.jpg/960px-Blue_colander.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_colander.jpg",
+    "credit": "FAP",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "cooking-m03",
+   "tier": 1,
+   "q": "Name this baking tool.",
+   "a": "What is a rolling pin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Rollingpin.jpg/960px-Rollingpin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rollingpin.jpg",
+    "credit": "Peter Kammer",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "cooking-m04",
+   "tier": 1,
+   "q": "Name this stone tool pair, used for crushing spices and pastes.",
+   "a": "What is a mortar and pestle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Thai_mortar_%28stone%29_and_pestle.jpg/960px-Thai_mortar_%28stone%29_and_pestle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Thai_mortar_(stone)_and_pestle.jpg",
+    "credit": "Takeaway",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "cooking-m05",
+   "tier": 2,
+   "q": "Name this deep, round-bottomed pan, here on a gas burner.",
+   "a": "What is a wok?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Wok.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wok.jpg",
+    "credit": "User Aarchiba on en.wikipedia",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "cooking-m06",
+   "tier": 2,
+   "q": "Name this kind of fluted, ring-shaped baking pan with a tube in the middle.",
+   "a": "What is a Bundt pan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Bundt_cake_pan.jpg/960px-Bundt_cake_pan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundt_cake_pan.jpg",
+    "credit": "Dbenbenn",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "cooking-m07",
+   "tier": 2,
+   "q": "Name this gadget, squeezing a clove through a grid of little holes.",
+   "a": "What is a garlic press?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Garlic_Press_and_Garlic.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Garlic_Press_and_Garlic.jpg",
+    "credit": "Lee Kindness",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "cooking-m08",
+   "tier": 2,
+   "q": "Name this spice, made of curled strips of dried tree bark.",
+   "a": "What is cinnamon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Cinnamon_sticks_%281%29.jpg/960px-Cinnamon_sticks_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cinnamon_sticks_(1).jpg",
+    "credit": "Fumikas Sagisavas",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "cooking-m09",
+   "tier": 2,
+   "q": "Name this spice, a key ingredient of Chinese five-spice powder.",
+   "a": "What is star anise?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Dried_Star_Anise_Fruit_Seeds.jpg/960px-Dried_Star_Anise_Fruit_Seeds.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dried_Star_Anise_Fruit_Seeds.jpg",
+    "credit": "Sanjay Acharya",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cooking-m10",
+   "tier": 3,
+   "q": "Name this custard dessert getting its crackly sugar top from a torch.",
+   "a": "What is crème brûlée?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Caramelizing_Cr%C3%A8me_br%C3%BBl%C3%A9e%2C_2011.jpg/960px-Caramelizing_Cr%C3%A8me_br%C3%BBl%C3%A9e%2C_2011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Caramelizing_Cr%C3%A8me_br%C3%BBl%C3%A9e,_2011.jpg",
+    "credit": "star5112",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "cooking-m11",
+   "tier": 3,
+   "q": "Name this slicer, which has just turned a carrot into even rounds.",
+   "a": "What is a mandoline?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Cooking_Mandolin_with_Carrot.jpg/960px-Cooking_Mandolin_with_Carrot.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cooking_Mandolin_with_Carrot.jpg",
+    "credit": "Alex Sims",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "cooking-m12",
+   "tier": 3,
+   "q": "Name this matchstick-strip knife cut, shown on carrots.",
+   "a": "What is julienne?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Carrots_Julienne.jpg/960px-Carrots_Julienne.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Carrots_Julienne.jpg",
+    "credit": "frank wouters from antwerpen, belgium",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "cooking-m13",
+   "tier": 3,
+   "q": "Name this small, straight-sided baking dish, used for soufflés and individual desserts.",
+   "a": "What is a ramekin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Ramekin.jpg/960px-Ramekin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ramekin.jpg",
+    "credit": "Iainf",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "cooking-m14",
+   "tier": 3,
+   "q": "Name this knobby orange root, shown fresh and ground; it colors curry powder yellow.",
+   "a": "What is turmeric?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Turmeric_Root_and_Turmeric_Powder.jpg/960px-Turmeric_Root_and_Turmeric_Powder.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Turmeric_Root_and_Turmeric_Powder.jpg",
+    "credit": "formulatehealth",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "cooking-m15",
+   "tier": 4,
+   "q": "Name this style of Japanese all-purpose kitchen knife.",
+   "a": "What is a santoku?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Santoku_knife.jpg/960px-Santoku_knife.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Santoku_knife.jpg",
+    "credit": "Plonk420",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "cooking-m16",
+   "tier": 4,
+   "q": "Name this rod, which a cook strokes a knife along to realign its edge.",
+   "a": "What is a honing steel (sharpening steel)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Sharpening_Steel.jpg/960px-Sharpening_Steel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sharpening_Steel.jpg",
+    "credit": "Donovan Govan.",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "cooking-m17",
+   "tier": 4,
+   "q": "Name this mixture of flour and fat cooking in the skillet, used to thicken sauces and gumbo.",
+   "a": "What is a roux?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Roux_is_Done.jpg/960px-The_Roux_is_Done.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Roux_is_Done.jpg",
+    "credit": "JaseMan",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "cooking-m18",
+   "tier": 4,
+   "q": "Name this two-handled, curved blade that chops herbs by rocking back and forth (shown above the regular knife).",
+   "a": "What is a mezzaluna?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Mezzaluna_and_Knife.jpg/960px-Mezzaluna_and_Knife.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mezzaluna_and_Knife.jpg",
+    "credit": "Mark Fischer",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "cooking-m19",
+   "tier": 5,
+   "q": "Name the spice made from the red, lacy covering shown wrapped around this seed.",
+   "a": "What is mace?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Nutmeg_fruit_seed_and_aril.jpg/960px-Nutmeg_fruit_seed_and_aril.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nutmeg_fruit_seed_and_aril.jpg",
+    "credit": "Slashme",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "cooking-m20",
+   "tier": 5,
+   "q": "Name this cone-shaped strainer, used to make sauces and soups extra smooth.",
+   "a": "What is a chinois (china cap)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Chinois.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinois.jpg",
+    "credit": "Laurent van Roy",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "cooking-m21",
+   "tier": 5,
+   "q": "Name this French knife cut, a very fine dice, shown on carrots.",
+   "a": "What is brunoise?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Karotten_brunoise.jpg/960px-Karotten_brunoise.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Karotten_brunoise.jpg",
+    "credit": "Martin.Tontsch",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "cooking-m22",
+   "tier": 5,
+   "q": "Watch: name the phenomenon that makes these water drops glide and skitter around a very hot pan instead of boiling away at once.",
+   "a": "What is the Leidenfrost effect?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b1/Effet_Leidenfrost.webm/Effet_Leidenfrost.webm.720p.vp9.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Effet_Leidenfrost.webm",
+    "credit": "Anonimage",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

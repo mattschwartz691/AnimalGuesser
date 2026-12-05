@@ -1,0 +1,596 @@
+{
+ "category": "Oceans & Seas",
+ "slug": "oceans-seas",
+ "group": "Geography",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "oceans-seas-01",
+   "q": "Ferdinand Magellan named this body of water for its calm waters after his ships escaped the stormy seas off Cape Horn in 1520",
+   "a": "What is the Pacific Ocean?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-02",
+   "q": "The Titanic sank in this body of water in April 1912, hours after striking an iceberg on its first voyage",
+   "a": "What is the Atlantic Ocean?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-03",
+   "q": "The warmest of Earth's five oceans, it is also the only one named after a country",
+   "a": "What is the Indian Ocean?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-04",
+   "q": "The smallest and shallowest of the five oceans, it surrounds the North Pole and is almost completely iced over in winter",
+   "a": "What is the Arctic Ocean?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-05",
+   "q": "Its shores, more than 430 m below sea level, are the lowest land on Earth, and its water is so salty that swimmers float with ease",
+   "a": "What is the Dead Sea?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-06",
+   "q": "Built by billions of tiny coral polyps off Queensland, it is the biggest single structure made by living things",
+   "a": "What is the Great Barrier Reef?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-07",
+   "q": "The deepest gash in Earth's ocean floor, this crescent-shaped chasm about 2,550 km long lies in the western Pacific near Guam",
+   "a": "What is the Mariana Trench?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-08",
+   "q": "The Roman Empire is the only state ever to control all of this sea's coasts; it meets the Atlantic at Gibraltar",
+   "a": "What is the Mediterranean Sea?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-09",
+   "q": "Jamaica lies in this sea, which is bounded on the east by the Lesser Antilles and on the south by Venezuela and Colombia",
+   "a": "What is the Caribbean Sea?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-10",
+   "q": "Just 34 km wide at the Strait of Dover, this busy arm of the Atlantic separates southern England from northern France",
+   "a": "What is the English Channel?",
+   "tier": 1
+  },
+  {
+   "id": "oceans-seas-11",
+   "q": "In June 2021 the National Geographic Society officially recognized this body of water encircling Antarctica as the fifth of Earth's great watery divisions",
+   "a": "What is the Southern Ocean (Antarctic Ocean)?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-12",
+   "q": "Linked to the Mediterranean by the Suez Canal, this long, narrow sea lies between Africa and the Arabian Peninsula",
+   "a": "What is the Red Sea?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-13",
+   "q": "This warm, swift current flows up the US East Coast from Florida, then crosses the ocean and helps keep northwestern Europe mild",
+   "a": "What is the Gulf Stream?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-14",
+   "q": "Named for a Danish-born navigator in Russia's service, this waterway separates Siberia from Alaska",
+   "a": "What is the Bering Strait?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-15",
+   "q": "In 2012 filmmaker James Cameron dove solo to this spot at the south end of the Mariana Trench, the deepest known point of the seabed",
+   "a": "What is the Challenger Deep?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-16",
+   "q": "These strong, narrow flows of water heading straight out from the beach are the leading cause of lifeguard rescues",
+   "a": "What is a rip current?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-17",
+   "q": "Charles Darwin explained this ring-shaped coral island, which encircles a lagoon, as the remains of a sunken volcanic island",
+   "a": "What is an atoll?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-18",
+   "q": "Mostly made of fingernail-sized or smaller bits of plastic, this vast floating trash zone was estimated in 2018 to cover 1.6 million square km",
+   "a": "What is the Great Pacific Garbage Patch?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-19",
+   "q": "Bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan, it is the world's largest inland body of water",
+   "a": "What is the Caspian Sea?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-20",
+   "q": "Legend says ships and planes vanish in this region whose corners are often given as Miami, San Juan and a British island territory",
+   "a": "What is the Bermuda Triangle?",
+   "tier": 2
+  },
+  {
+   "id": "oceans-seas-21",
+   "q": "This bay between New Brunswick and Nova Scotia has the world's highest tidal range, averaging about 16 m",
+   "a": "What is the Bay of Fundy?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-22",
+   "q": "A Greek myth says this sea is named for a king who leapt into it when his son Theseus forgot to raise white sails",
+   "a": "What is the Aegean Sea?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-23",
+   "q": "This narrow strait splits Istanbul between Europe and Asia and links the Black Sea to the Sea of Marmara",
+   "a": "What is the Bosporus (Bosphorus)?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-24",
+   "q": "Named for an English privateer, this stretch of water between Cape Horn and Antarctica is famous for waves topping 40 feet",
+   "a": "What is the Drake Passage?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-25",
+   "q": "The only sea route out of the Persian Gulf, this waterway has Iran on its north shore and Oman's Musandam Peninsula on its south",
+   "a": "What is the Strait of Hormuz?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-26",
+   "q": "About 2,688 km from the three nearest landmasses, this South Pacific spot farthest from land shares its name with a Jules Verne submarine captain",
+   "a": "What is Point Nemo?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-27",
+   "q": "Once the world's fourth-largest lake, this Central Asian 'sea' largely dried up after Soviet irrigation projects diverted its rivers",
+   "a": "What is the Aral Sea?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-28",
+   "q": "These extra-big swings between high and low water happen around new and full moons, despite a name that sounds like a season",
+   "a": "What are spring tides?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-29",
+   "q": "Venice sits at the northern end of this arm of the Mediterranean, which separates the Italian Peninsula from the Balkans",
+   "a": "What is the Adriatic Sea?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-30",
+   "q": "Politically part of Nunavut, this vast Canadian inland sea is named for an explorer whose mutinous crew set him adrift in 1611",
+   "a": "What is Hudson Bay?",
+   "tier": 3
+  },
+  {
+   "id": "oceans-seas-31",
+   "q": "Called the Hellespont in ancient times, this Turkish strait got its first fixed crossing in 2022, a bridge named for the year 1915",
+   "a": "What are the Dardanelles?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-32",
+   "q": "Scientists have rated this Antarctic sea's water the clearest of any sea; Shackleton's ship Endurance was trapped in its ice",
+   "a": "What is the Weddell Sea?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-33",
+   "q": "Nicknamed the 'global conveyor belt', this slow, deep ocean flow is driven by differences in temperature and saltiness",
+   "a": "What is thermohaline circulation?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-34",
+   "q": "Named for a German naturalist, this cold flow runs north along South America's west coast and helps keep the Atacama Desert dry",
+   "a": "What is the Humboldt Current (Peru Current)?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-35",
+   "q": "Measured at a North Sea oil platform on New Year's Day 1995, the 'Draupner' was the first of these sudden monster swells recorded by an instrument",
+   "a": "What is a rogue wave (freak wave)?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-36",
+   "q": "The deepest points of the Atlantic Ocean lie in this underwater chasm just north of a Caribbean US territory",
+   "a": "What is the Puerto Rico Trench?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-37",
+   "q": "Roughly 900 km long, this channel between the Malay Peninsula and Sumatra is the main shipping lane linking the Indian and Pacific oceans",
+   "a": "What is the Strait of Malacca?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-38",
+   "q": "Jacques Cousteau called this circular pit off Belize, 318 m across and 124 m deep, one of the world's top five dive sites",
+   "a": "What is the Great Blue Hole?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-39",
+   "q": "Golden-colored silt from rivers such as the Huang He gives this sea between China and Korea its name",
+   "a": "What is the Yellow Sea?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-40",
+   "q": "Named after the Greek god of the underworld, this deepest layer of the ocean lies mostly in trenches 6 to 11 km down",
+   "a": "What is the hadal zone?",
+   "tier": 4
+  },
+  {
+   "id": "oceans-seas-41",
+   "q": "Its Japanese name means 'black stream'; this warm western Pacific flow runs north past Japan, much like the Atlantic's Gulf Stream",
+   "a": "What is the Kuroshio?",
+   "tier": 5
+  },
+  {
+   "id": "oceans-seas-42",
+   "q": "This salty Southern California lake formed in 1905 when Colorado River floodwater broke through an irrigation canal",
+   "a": "What is the Salton Sea?",
+   "tier": 5
+  },
+  {
+   "id": "oceans-seas-43",
+   "q": "Named for a Dutch navigator of the 1590s, this Arctic sea lies off northern Norway and Russia's Kola Peninsula",
+   "a": "What is the Barents Sea?",
+   "tier": 5
+  },
+  {
+   "id": "oceans-seas-44",
+   "q": "From the Greek for 'all sea', this vast superocean surrounded the supercontinent Pangaea",
+   "a": "What is Panthalassa?",
+   "tier": 5
+  },
+  {
+   "id": "oceans-seas-45",
+   "q": "Linked to the Black Sea by the Kerch Strait, it is the world's shallowest sea, no more than about 14 m deep",
+   "a": "What is the Sea of Azov?",
+   "tier": 5
+  },
+  {
+   "id": "oceans-seas-46",
+   "q": "Legend placed Scylla and Charybdis in this channel, just 3.1 km wide at its narrowest, between Sicily and Calabria",
+   "a": "What is the Strait of Messina?",
+   "tier": 5
+  },
+  {
+   "id": "oceans-seas-47",
+   "q": "In the 1950s this American geologist worked with Bruce Heezen to make the first scientific map of the Atlantic Ocean floor",
+   "a": "Who is Marie Tharp?",
+   "tier": 5
+  },
+  {
+   "id": "oceans-seas-48",
+   "q": "Named for an 18th-century governor of Madras, this shallow channel separates India's Tamil Nadu from Sri Lanka",
+   "a": "What is the Palk Strait?",
+   "tier": 5
+  },
+  {
+   "id": "oceans-seas-49",
+   "q": "Piloted by Jacques Piccard and Don Walsh, this bathyscaphe made the first crewed trip to the bottom of the Challenger Deep in 1960",
+   "a": "What is the Trieste?",
+   "tier": 5
+  },
+  {
+   "id": "oceans-seas-50",
+   "q": "Lying from about 1,000 to 4,000 m deep, this pitch-black open-ocean layer sits between the mesopelagic and the abyssopelagic",
+   "a": "What is the bathypelagic zone (midnight zone)?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "oceans-seas-m01",
+   "tier": 1,
+   "q": "Name this huge coral system, seen here from the air off Queensland, Australia",
+   "a": "What is the Great Barrier Reef?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Aerial_View_of_Great_Barrier_Reef_%28Ank_Kumar%29_04.jpg/960px-Aerial_View_of_Great_Barrier_Reef_%28Ank_Kumar%29_04.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef_(Ank_Kumar)_04.jpg",
+    "credit": "Ank Kumar",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "oceans-seas-m02",
+   "tier": 1,
+   "q": "These swimmers are floating with ease, some reading, in this extremely salty body of water. Name it",
+   "a": "What is the Dead Sea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Dead_Sea_floating_%28Unsplash%29.jpg/960px-Dead_Sea_floating_%28Unsplash%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dead_Sea_floating_(Unsplash).jpg",
+    "credit": "Rob Bye robertbye",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "oceans-seas-m03",
+   "tier": 1,
+   "q": "Name this long, narrow sea seen from space between Africa (left) and the Arabian Peninsula (right)",
+   "a": "What is the Red Sea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Dust_over_the_Red_Sea_%28MODIS_2019-01-19%29.jpg/960px-Dust_over_the_Red_Sea_%28MODIS_2019-01-19%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dust_over_the_Red_Sea_(MODIS_2019-01-19).jpg",
+    "credit": "MODIS Land Rapid Response Team, NASA GSFC",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m04",
+   "tier": 1,
+   "q": "Seen from space, this busy waterway separates southern England (top) from northern France (bottom). Name it",
+   "a": "What is the English Channel?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/English_Channel_Satellite.jpg/960px-English_Channel_Satellite.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:English_Channel_Satellite.jpg",
+    "credit": "Joowwww",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m05",
+   "tier": 2,
+   "q": "Name the world's largest inland body of water, seen here from orbit",
+   "a": "What is the Caspian Sea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Caspian_Sea_from_orbit-NoRedLines.jpg/960px-Caspian_Sea_from_orbit-NoRedLines.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Caspian_Sea_from_orbit-NoRedLines.jpg",
+    "credit": "Caspian_Sea_from_orbit.jpg: Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC\nderivative work: IdLoveOne (talk)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m06",
+   "tier": 2,
+   "q": "Name the sea in the middle of this view, with Turkey to its south and Crimea jutting in from the north",
+   "a": "What is the Black Sea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Black_Sea_from_space.png/960px-Black_Sea_from_space.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Sea_from_space.png",
+    "credit": "Przemek Pietrak",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "oceans-seas-m07",
+   "tier": 2,
+   "q": "Name this narrow waterway between Spain and Morocco where the Atlantic meets the Mediterranean",
+   "a": "What is the Strait of Gibraltar?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/The_Strait_of_Gibraltar%2C_April_2023.jpg/960px-The_Strait_of_Gibraltar%2C_April_2023.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Strait_of_Gibraltar,_April_2023.jpg",
+    "credit": "NASA/NASA Earth Observatory",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m08",
+   "tier": 2,
+   "q": "This visualization shows a warm current (orange) flowing from Florida across the North Atlantic. Name it",
+   "a": "What is the Gulf Stream?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Gulf_Stream_Sea_Surface_Currents_and_Temperatures_NASA_SVS.jpg/960px-Gulf_Stream_Sea_Surface_Currents_and_Temperatures_NASA_SVS.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gulf_Stream_Sea_Surface_Currents_and_Temperatures_NASA_SVS.jpg",
+    "credit": "Greg Shirah (lead animator)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m09",
+   "tier": 3,
+   "q": "In this false-color satellite view, name the thin waterway near the bottom that splits Istanbul and links two seas",
+   "a": "What is the Bosporus (Bosphorus)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2011_satellite_picture_of_Istanbul_and_the_Bosphorus.jpg/960px-2011_satellite_picture_of_Istanbul_and_the_Bosphorus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2011_satellite_picture_of_Istanbul_and_the_Bosphorus.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m10",
+   "tier": 3,
+   "q": "These satellite views from 1989 (left) and 2014 (right) show the dramatic shrinking of this Central Asian lake. Name it",
+   "a": "What is the Aral Sea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/AralSea1989_2014.jpg/960px-AralSea1989_2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AralSea1989_2014.jpg",
+    "credit": "NASA. Collage by Producercunningham.",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m11",
+   "tier": 3,
+   "q": "Name this giant circular marine sinkhole off the coast of Belize",
+   "a": "What is the Great Blue Hole?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Great_Blue_Hole.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+    "credit": "U.S. Geological Survey (USGS)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m12",
+   "tier": 3,
+   "q": "Name this narrow chokepoint between Iran (top) and Oman's Musandam Peninsula, the only sea route out of the Persian Gulf",
+   "a": "What is the Strait of Hormuz?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg/960px-Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_(MODIS_2020-12-04).jpg",
+    "credit": "MODIS Land Rapid Response Team, NASA GSFC",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m13",
+   "tier": 3,
+   "q": "Siberia is on the left and Alaska on the right in this satellite view. Name the waterway between them",
+   "a": "What is the Bering Strait?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Bering_Strait.jpeg/960px-Bering_Strait.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bering_Strait.jpeg",
+    "credit": "NASA/GSFC/JPL/MISR-Team",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m14",
+   "tier": 3,
+   "q": "This famous photo shows a towering, unexpected wall of water about to hit a tanker. Name this kind of sudden monster swell",
+   "a": "What is a rogue wave (freak wave)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Wea00800%2C1.jpg/960px-Wea00800%2C1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wea00800,1.jpg",
+    "credit": "NOAA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m15",
+   "tier": 4,
+   "q": "At low tide visitors walk among these 'flowerpot' rocks; hours later the water is many meters higher. Name this Canadian bay",
+   "a": "What is the Bay of Fundy?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide%2C_Hopewell_Rocks%2C_Hopewell_Cape%2C_New_Brunswick.jpg/960px-Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide%2C_Hopewell_Rocks%2C_Hopewell_Cape%2C_New_Brunswick.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
+    "credit": "Z3lvs",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "oceans-seas-m16",
+   "tier": 4,
+   "q": "River silt swirls through this sea between China (left) and the Korean Peninsula (upper right). Name it",
+   "a": "What is the Yellow Sea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sediment_in_the_Yellow_Sea_%28MODIS_2019-11-07%29.jpg/960px-Sediment_in_the_Yellow_Sea_%28MODIS_2019-11-07%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sediment_in_the_Yellow_Sea_(MODIS_2019-11-07).jpg",
+    "credit": "MODIS Land Rapid Response Team, NASA GSFC",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m17",
+   "tier": 4,
+   "q": "Sicily (left) and the toe of Italy's boot (right) nearly touch across this narrow channel. Name it",
+   "a": "What is the Strait of Messina?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Strait_of_Messina_-_NASA.jpg/960px-Strait_of_Messina_-_NASA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Messina_-_NASA.jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m18",
+   "tier": 4,
+   "q": "Name this bathyscaphe, which carried Jacques Piccard and Don Walsh to the bottom of the Challenger Deep in 1960",
+   "a": "What is the Trieste?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Bathyscaphe_Trieste_beforedive.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_beforedive.jpg",
+    "credit": "Unknown",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m19",
+   "tier": 4,
+   "q": "Name this small sea, entirely inside Turkey, linked to the Black Sea at upper right and the Aegean at lower left",
+   "a": "What is the Sea of Marmara?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sea_of_Marmara%2C_Turkey_%28MODIS_2015-05-27%29.jpg/960px-Sea_of_Marmara%2C_Turkey_%28MODIS_2015-05-27%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea_of_Marmara,_Turkey_(MODIS_2015-05-27).jpg",
+    "credit": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m20",
+   "tier": 5,
+   "q": "Name this salty Southern California lake, formed by accident in 1905 when the Colorado River broke through a canal",
+   "a": "What is the Salton Sea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Salton_Sea_aerial.jpg/960px-Salton_Sea_aerial.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Salton_Sea_aerial.jpg",
+    "credit": "Dicklyon",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "oceans-seas-m21",
+   "tier": 5,
+   "q": "Partly iced over here, this sea north of Crimea is the shallowest in the world. Name it",
+   "a": "What is the Sea of Azov?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sea_of_Azov-NASA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea_of_Azov-NASA.jpg",
+    "credit": "NASA Terra satellite; Jacques Descloitres, MODIS Rapid Response Team, NASA/GSFC",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "oceans-seas-m22",
+   "tier": 5,
+   "q": "Name this American oceanographer, NOAA's first chief scientist and Time magazine's first 'Hero for the Planet'",
+   "a": "Who is Sylvia Earle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/SylviaEarle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:SylviaEarle.jpg",
+    "credit": "Вени Марковски",
+    "license": "CC BY 3.0"
+   }
+  }
+ ]
+}

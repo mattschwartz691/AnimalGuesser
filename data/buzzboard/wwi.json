@@ -1,0 +1,596 @@
+{
+ "category": "World War I",
+ "slug": "wwi",
+ "group": "History",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "wwi-01",
+   "q": "On June 28, 1914, this heir to the Austro-Hungarian throne and his wife were assassinated in Sarajevo, setting off the crisis that led to war.",
+   "a": "Who is Archduke Franz Ferdinand?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-02",
+   "q": "Soldiers used this three-word name for the cratered strip of ground between the enemy trench lines that neither side controlled.",
+   "a": "What is no man's land?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-03",
+   "q": "British factory workers were told these secret armored vehicles were 'water carriers'; they first went into battle on September 15, 1916.",
+   "a": "What are tanks?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-04",
+   "q": "Germany's 'ace of aces,' credited with 80 air victories, he led a fighter wing nicknamed the 'Flying Circus.'",
+   "a": "Who is the Red Baron (Manfred von Richthofen)?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-05",
+   "q": "Inspired by the poem 'In Flanders Fields,' people in Britain and Canada wear this red flower each November to honor war dead.",
+   "a": "What is the poppy (remembrance poppy)?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-06",
+   "q": "Signed in a railroad car in a French forest, this agreement stopped the fighting at 11 a.m. on November 11, 1918.",
+   "a": "What is the Armistice (Armistice of Compiègne)?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-07",
+   "q": "Germany, Austria-Hungary, the Ottoman Empire and Bulgaria made up this wartime alliance.",
+   "a": "What are the Central Powers?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-08",
+   "q": "This English nickname for German submarines is short for 'Unterseeboot,' meaning 'undersea boat.'",
+   "a": "What are U-boats?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-09",
+   "q": "This line of trenches and battlefields stretched across Belgium and France from the North Sea coast to the Swiss border.",
+   "a": "What is the Western Front?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-10",
+   "q": "In December 1914, enemy soldiers in some places left their trenches to swap food, sing carols and even play soccer during this unofficial ceasefire.",
+   "a": "What is the Christmas truce?",
+   "tier": 1
+  },
+  {
+   "id": "wwi-11",
+   "q": "A German U-boat's torpedo sank this British ocean liner off Ireland in May 1915, killing about 128 Americans and angering the United States.",
+   "a": "What is the Lusitania (RMS Lusitania)?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-12",
+   "q": "Germany's last emperor and a grandson of Britain's Queen Victoria, he gave up his throne in November 1918.",
+   "a": "Who is Wilhelm II (Kaiser Wilhelm)?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-13",
+   "q": "Britain's army had its worst single day ever on July 1, 1916, the first day of this offensive named for a river in northern France.",
+   "a": "What is the Battle of the Somme?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-14",
+   "q": "Anzac Day on April 25 marks the 1915 landing of Australian and New Zealand troops on this peninsula in Turkey.",
+   "a": "What is Gallipoli (the Gallipoli campaign)?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-15",
+   "q": "Britain decoded this secret 1917 German message offering Mexico the return of Texas, Arizona and New Mexico if it joined the war.",
+   "a": "What is the Zimmermann Telegram?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-16",
+   "q": "This deadly 1918 outbreak got a misleading name because newspapers in a neutral country, which had no wartime censors, reported on it freely.",
+   "a": "What is the Spanish flu (1918 influenza)?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-17",
+   "q": "This Dutch dancer was executed by France in 1917 as a German spy, though some historians think she was a scapegoat.",
+   "a": "Who is Mata Hari?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-18",
+   "q": "American infantrymen in WWI were known by this nickname; by World War II they were called 'G.I.s' instead.",
+   "a": "What are doughboys?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-19",
+   "q": "This 2019 Sam Mendes war film about two British soldiers carrying an urgent message is edited to look like just two continuous shots.",
+   "a": "What is 1917?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-20",
+   "q": "The war's longest single clash, fought from February to December 1916, raged around this fortress city on the Meuse River in France.",
+   "a": "What is Verdun?",
+   "tier": 2
+  },
+  {
+   "id": "wwi-21",
+   "q": "Legend says this homing pigeon, whose preserved body is now at the Smithsonian, carried the message that saved the 'Lost Battalion' in 1918.",
+   "a": "Who is Cher Ami?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-22",
+   "q": "Prussian and German soldiers wore this leather helmet topped with a metal spike; its name means roughly 'pickaxe bonnet.'",
+   "a": "What is the Pickelhaube?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-23",
+   "q": "In a 1915 article in The Lancet, British doctor Charles Myers wrote about this two-word term for the psychological trauma many soldiers suffered",
+   "a": "What is shell shock?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-24",
+   "q": "This Tennessee blacksmith, who at first asked to avoid combat for religious reasons, won the Medal of Honor for helping capture 132 prisoners in 1918.",
+   "a": "Who is Alvin York (Sergeant York)?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-25",
+   "q": "This African American regiment, officially the 369th Infantry, spent 191 days in front-line trenches, more than any other US unit.",
+   "a": "Who are the Harlem Hellfighters?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-26",
+   "q": "The war's largest clash of fleets, fought in 1916 in the North Sea off Denmark's coast, ended with both Britain and Germany claiming victory.",
+   "a": "What is the Battle of Jutland?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-27",
+   "q": "Erich Maria Remarque's novel about young German soldiers was banned and burned by the Nazis; a 2022 German film version won four Oscars.",
+   "a": "What is All Quiet on the Western Front?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-28",
+   "q": "Britain's Secretary of State for War, he points straight at the viewer above the words 'WANTS YOU' on a famous 1914 recruiting image.",
+   "a": "Who is Lord Kitchener (Herbert Kitchener)?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-29",
+   "q": "Nicknamed 'Black Jack,' this general commanded the American Expeditionary Forces in France.",
+   "a": "Who is John J. Pershing?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-30",
+   "q": "Snoopy imagines he flies this British biplane fighter, whose pilots were credited with downing 1,294 enemy aircraft, more than any other Allied fighter.",
+   "a": "What is the Sopwith Camel?",
+   "tier": 3
+  },
+  {
+   "id": "wwi-31",
+   "q": "This German war strategy, named for a former chief of the General Staff, aimed to defeat France quickly by sweeping through Belgium.",
+   "a": "What is the Schlieffen Plan?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-32",
+   "q": "Fought in September 1914, this clash on a French river stopped the German advance about 40 km from Paris; the French call it a 'miracle.'",
+   "a": "What is the (First) Battle of the Marne?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-33",
+   "q": "The German Empire was proclaimed in this gallery of a French royal palace in 1871, and Germany signed the treaty ending WWI there in 1919.",
+   "a": "What is the Hall of Mirrors?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-34",
+   "q": "In April 1917, all four Canadian divisions fought together for the first time and captured this escarpment in northern France.",
+   "a": "What is Vimy Ridge (the Battle of Vimy Ridge)?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-35",
+   "q": "This British nurse helped about 200 Allied soldiers escape occupied Belgium and said 'Patriotism is not enough' the night before her 1915 execution.",
+   "a": "Who is Edith Cavell?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-36",
+   "q": "This Ottoman commander made his name defending the Dardanelles in 1915 and later became the first president of the Republic of Turkey.",
+   "a": "Who is Mustafa Kemal Atatürk?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-37",
+   "q": "This French marshal became Supreme Allied Commander in March 1918 and coordinated the counterattack that won the war.",
+   "a": "Who is Ferdinand Foch?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-38",
+   "q": "Credited to marine artist Norman Wilkinson, this bold geometric ship paint scheme was meant to confuse enemies about a ship's course, not hide it.",
+   "a": "What is dazzle camouflage (razzle dazzle)?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-39",
+   "q": "British women who filled shells with TNT got this nickname because the chemical turned their skin yellow-orange.",
+   "a": "Who were the Canary Girls?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-40",
+   "q": "Fought in 1914 near Allenstein, this crushing German victory over a Russian army was named after a nearby place where the Teutonic Knights lost in 1410.",
+   "a": "What is the Battle of Tannenberg?",
+   "tier": 4
+  },
+  {
+   "id": "wwi-41",
+   "q": "This British naval codebreaking section, known by its original office's number, decrypted the Zimmermann Telegram.",
+   "a": "What is Room 40?",
+   "tier": 5
+  },
+  {
+   "id": "wwi-42",
+   "q": "Named for a Russian general, this June 1916 attack in Galicia was the Russian Empire's greatest feat of arms in the war.",
+   "a": "What is the Brusilov offensive?",
+   "tier": 5
+  },
+  {
+   "id": "wwi-43",
+   "q": "General Ludendorff called August 8, 1918, the opening day of this Allied attack in Picardy, 'the black day of the German Army.'",
+   "a": "What is the Battle of Amiens?",
+   "tier": 5
+  },
+  {
+   "id": "wwi-44",
+   "q": "The twelfth clash on the Isonzo River front, this 1917 Italian defeat was fought near the town now named Kobarid, in Slovenia.",
+   "a": "What is the Battle of Caporetto?",
+   "tier": 5
+  },
+  {
+   "id": "wwi-45",
+   "q": "First used on Fokker Eindecker fighters in 1915, this device let a plane's machine gun fire through the spinning propeller without hitting the blades.",
+   "a": "What is the synchronization gear (interrupter gear)?",
+   "tier": 5
+  },
+  {
+   "id": "wwi-46",
+   "q": "In 1918 this German gun fired on the French capital from about 130 km away; its shells flew higher than any human-made object until the V-2 rocket.",
+   "a": "What is the Paris Gun?",
+   "tier": 5
+  },
+  {
+   "id": "wwi-47",
+   "q": "Buried in Westminster Abbey on November 11, 1920, this unidentified serviceman from the Western Front was given a state funeral.",
+   "a": "Who is the Unknown Warrior?",
+   "tier": 5
+  },
+  {
+   "id": "wwi-48",
+   "q": "Formed by Serbian army officers in 1911, this secret society, officially named 'Unification or Death,' was linked to the Sarajevo assassination.",
+   "a": "What is the Black Hand?",
+   "tier": 5
+  },
+  {
+   "id": "wwi-49",
+   "q": "This English poet of 'Dulce et Decorum Est' and 'Anthem for Doomed Youth' was killed in action one week before the Armistice.",
+   "a": "Who is Wilfred Owen?",
+   "tier": 5
+  },
+  {
+   "id": "wwi-50",
+   "q": "This Canadian doctor and soldier wrote 'In Flanders Fields' in May 1915, after the burial of a friend near Ypres.",
+   "a": "Who is John McCrae?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "wwi-m01",
+   "tier": 1,
+   "q": "This German pilot, credited with 80 air victories, was the war's 'ace of aces.' Who is he?",
+   "a": "Who is the Red Baron (Manfred von Richthofen)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Manfred_von_Richthofen_%28the_Red_Baron%29_%2812320674275%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Manfred_von_Richthofen_(the_Red_Baron)_(12320674275).jpg",
+    "credit": "Great War Observer",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "wwi-m02",
+   "tier": 1,
+   "q": "British soldiers at the Somme in 1916 shelter beside the first of these new weapons. Name this kind of vehicle.",
+   "a": "What is a tank?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/British_Mark_I_male_tank_Somme_25_September_1916.jpg/960px-British_Mark_I_male_tank_Somme_25_September_1916.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg",
+    "credit": "Ernest Brooks",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m03",
+   "tier": 1,
+   "q": "Name the bearded national symbol pointing at you from this 1917 recruiting poster.",
+   "a": "Who is Uncle Sam?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/J._M._Flagg%2C_I_Want_You_for_U.S._Army_poster_%281917%29.jpg/960px-J._M._Flagg%2C_I_Want_You_for_U.S._Army_poster_%281917%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:J._M._Flagg,_I_Want_You_for_U.S._Army_poster_(1917).jpg",
+    "credit": "James Montgomery Flagg",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m04",
+   "tier": 1,
+   "q": "Name this red wildflower that bloomed on WWI battlefields and became a symbol of remembrance.",
+   "a": "What is the poppy?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Papaver_rhoeas_LC0050.jpg/960px-Papaver_rhoeas_LC0050.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_LC0050.jpg",
+    "credit": "Jörg Hempel",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "wwi-m05",
+   "tier": 2,
+   "q": "British and German soldiers meet between the lines in December 1914. Name this famous event.",
+   "a": "What is the Christmas truce?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Christmas_Truce_1914_IWM_Q_50719.jpg/960px-Christmas_Truce_1914_IWM_Q_50719.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg",
+    "credit": "Harold Burge Robson",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m06",
+   "tier": 2,
+   "q": "His assassination in Sarajevo in June 1914 set off the crisis that started the war. Who is he?",
+   "a": "Who is Archduke Franz Ferdinand?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Ferdinand_Schmutzer_-_Franz_Ferdinand_von_%C3%96sterreich-Este%2C_um_1914.jpg/960px-Ferdinand_Schmutzer_-_Franz_Ferdinand_von_%C3%96sterreich-Este%2C_um_1914.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferdinand_Schmutzer_-_Franz_Ferdinand_von_%C3%96sterreich-Este,_um_1914.jpg",
+    "credit": "Ferdinand Schmutzer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m07",
+   "tier": 2,
+   "q": "This Dutch dancer was executed by France in 1917 as a German spy. Who is she?",
+   "a": "Who is Mata Hari?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Mata-Hari_1910.jpg/960px-Mata-Hari_1910.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mata-Hari_1910.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m08",
+   "tier": 2,
+   "q": "Two of these German warships lie grounded near Falmouth, England, in 1921. What were they called?",
+   "a": "What are U-boats?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/U-Boats_grounded_Falmouth_1921_HD-SN-99-02368.JPEG/960px-U-Boats_grounded_Falmouth_1921_HD-SN-99-02368.JPEG",
+    "page": "https://commons.wikimedia.org/wiki/File:U-Boats_grounded_Falmouth_1921_HD-SN-99-02368.JPEG",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m09",
+   "tier": 2,
+   "q": "This 1914 British magazine cover became a famous recruiting image. Name the war minister pointing at you.",
+   "a": "Who is Lord Kitchener?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kitchener_poster_by_Alfred_Leete.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kitchener_poster_by_Alfred_Leete.jpg",
+    "credit": "Alfred Leete",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m10",
+   "tier": 3,
+   "q": "These soldiers of the 369th Infantry Regiment, wearing French medals, belonged to a unit with what nickname?",
+   "a": "Who are the Harlem Hellfighters?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/369th_15th_New_York.jpg/960px-369th_15th_New_York.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:369th_15th_New_York.jpg",
+    "credit": "By an unknown photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m11",
+   "tier": 3,
+   "q": "Name this spiked helmet worn by Prussian and German soldiers.",
+   "a": "What is the Pickelhaube?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Pickelhaube_at_the_Military_Museums.jpg/960px-Pickelhaube_at_the_Military_Museums.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pickelhaube_at_the_Military_Museums.jpg",
+    "credit": "RandomKatze",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "wwi-m12",
+   "tier": 3,
+   "q": "Legend says this preserved homing pigeon saved the 'Lost Battalion' in 1918. What was its name?",
+   "a": "Who is Cher Ami?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Cher_Ami.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cher_Ami.jpg",
+    "credit": "United States Signal Corps",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m13",
+   "tier": 3,
+   "q": "This general, nicknamed 'Black Jack,' led the American Expeditionary Forces. Who is he?",
+   "a": "Who is John J. Pershing?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/John_J._Pershing_1919.jpg/960px-John_J._Pershing_1919.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:John_J._Pershing_1919.jpg",
+    "credit": "Harris & Ewing",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m14",
+   "tier": 3,
+   "q": "Listen: name this 1917 George M. Cohan song whose chorus promises 'the Yanks are coming.'",
+   "a": "What is 'Over There'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Over_There_%281917%29.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Over_There_(1917).mp3",
+    "credit": "George M. Cohan",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m15",
+   "tier": 4,
+   "q": "The Red Baron won his last victories in this type of German triplane. Name it.",
+   "a": "What is the Fokker Dr.I?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Fokker_Dr.I_replica_G-FOKK_Duxford_Flying_Evening_2024_01.jpg/960px-Fokker_Dr.I_replica_G-FOKK_Duxford_Flying_Evening_2024_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fokker_Dr.I_replica_G-FOKK_Duxford_Flying_Evening_2024_01.jpg",
+    "credit": "Julian Herzog (Website)",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "wwi-m16",
+   "tier": 4,
+   "q": "Name this British biplane fighter, the one Snoopy imagines he flies against the Red Baron.",
+   "a": "What is the Sopwith Camel?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/RAF_Sopwith_Camel.jpg/960px-RAF_Sopwith_Camel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:RAF_Sopwith_Camel.jpg",
+    "credit": "unknown RAF photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m17",
+   "tier": 4,
+   "q": "This Ottoman officer, seen in 1915 on the Gallipoli peninsula, later founded the Republic of Turkey. Who is he?",
+   "a": "Who is Mustafa Kemal Atatürk?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Mustafa_Kemal_during_the_Gallipoli_Campaign.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_during_the_Gallipoli_Campaign.jpg",
+    "credit": "en:User:DADASHIM",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m18",
+   "tier": 4,
+   "q": "This American warship wears a bold paint scheme meant to confuse enemies about its course. Name the style.",
+   "a": "What is dazzle camouflage?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Dazzle_on_U.S.S._Minneapolis_%28C-13%29.jpg/960px-Dazzle_on_U.S.S._Minneapolis_%28C-13%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dazzle_on_U.S.S._Minneapolis_(C-13).jpg",
+    "credit": "James J. Clerkin, Sr.",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "wwi-m19",
+   "tier": 4,
+   "q": "Listen: name this 1912 music-hall song that British soldiers made a WWI marching favorite.",
+   "a": "What is 'It's a Long Way to Tipperary'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e0/Albert_Farrington_-_It%27s_a_Long_Long_Way_to_Tipperary_-_1915.oga/Albert_Farrington_-_It%27s_a_Long_Long_Way_to_Tipperary_-_1915.oga.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Albert_Farrington_-_It's_a_Long_Long_Way_to_Tipperary_-_1915.oga",
+    "credit": "Albert Farrington (performer); song by Jack Judge",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m20",
+   "tier": 5,
+   "q": "This British nurse helped about 200 Allied soldiers escape occupied Belgium and was executed in 1915. Who is she?",
+   "a": "Who is Edith Cavell?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Nurse_Edith_Cavell_1865-1915_Q15064.jpg/960px-Nurse_Edith_Cavell_1865-1915_Q15064.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nurse_Edith_Cavell_1865-1915_Q15064.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "wwi-m21",
+   "tier": 5,
+   "q": "This memorial in Ypres, Belgium, honors Commonwealth soldiers with no known grave. Name it.",
+   "a": "What is the Menin Gate?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Menin_Gate_Ypres_%28263864508%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Menin_Gate_Ypres_(263864508).jpg",
+    "credit": "Alan Paterson from United Kingdom",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "wwi-m22",
+   "tier": 5,
+   "q": "William Orpen painted the 1919 peace treaty being signed in this famous room. Name it.",
+   "a": "What is the Hall of Mirrors?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Orpen%2C_William_%28Sir%29_%28RA%29_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors%2C_Versailles%2C_28th_June_1919_-_Google_Art_Project.jpg/960px-Orpen%2C_William_%28Sir%29_%28RA%29_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors%2C_Versailles%2C_28th_June_1919_-_Google_Art_Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Orpen,_William_(Sir)_(RA)_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors,_Versailles,_28th_June_1919_-_Google_Art_Project.jpg",
+    "credit": "William Orpen",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

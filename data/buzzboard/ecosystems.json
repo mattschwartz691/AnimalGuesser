@@ -1,0 +1,570 @@
+{
+ "category": "Ecosystems & Biomes",
+ "slug": "ecosystems",
+ "group": "Science",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "ecosystems-01",
+   "q": "In this treeless biome, frigid temperatures and short growing seasons limit plants to mosses, lichens, sedges and dwarf shrubs.",
+   "a": "What is tundra?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-02",
+   "q": "Found near the equator, this hot, wet biome is home to an estimated 40 to 75 percent of all species on Earth.",
+   "a": "What is the tropical rainforest (rainforest)?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-03",
+   "q": "In a food chain, plants and algae fill this role because they make their own food from sunlight.",
+   "a": "What are producers (autotrophs)?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-04",
+   "q": "These organisms, such as many fungi and bacteria, break down dead things and release their nutrients back into the environment.",
+   "a": "What are decomposers?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-05",
+   "q": "This biome of grassland dotted with widely spaced trees is home to Africa's lions, zebras and giraffes.",
+   "a": "What is a savanna?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-06",
+   "q": "Ecologists draw this diagram of many interlocking 'who eats whom' chains to show feeding links in a community.",
+   "a": "What is a food web?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-07",
+   "q": "Antarctica is the world's largest cold example of this biome, defined by how little precipitation falls.",
+   "a": "What is a desert (polar desert)?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-08",
+   "q": "A hunter at the very top of its food chain with few or no natural enemies, like an orca or a tiger.",
+   "a": "What is an apex predator?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-09",
+   "q": "Called the 'rainforests of the sea,' these ecosystems cover less than 0.1% of the ocean yet shelter at least 25% of marine species.",
+   "a": "What are coral reefs?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-10",
+   "q": "Bears, pigs and humans are examples of this kind of eater, which dines on both plants and animals.",
+   "a": "What is an omnivore?",
+   "tier": 1
+  },
+  {
+   "id": "ecosystems-11",
+   "q": "Also called boreal forest or snow forest, this biome of pines, spruces and larches is the world's largest land biome.",
+   "a": "What is the taiga?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-12",
+   "q": "Cane toads in Australia and kudzu vines in the American South are examples of these harmful introduced organisms.",
+   "a": "What are invasive species?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-13",
+   "q": "This word for the variety of life, measured at the level of genes, species and whole ecosystems, blends two words into one.",
+   "a": "What is biodiversity?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-14",
+   "q": "This kind of symbiosis, in which both partners come out ahead, describes clownfish sheltering in a sea anemone that the fish helps defend.",
+   "a": "What is mutualism?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-15",
+   "q": "A partly enclosed coastal body of brackish water where a river's fresh water mixes with the sea.",
+   "a": "What is an estuary?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-16",
+   "q": "These salt-tolerant trees and shrubs grow along tropical coastlines, their tangled roots gripping tidal mud.",
+   "a": "What are mangroves?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-17",
+   "q": "Sea otters protect these underwater groves of giant brown algae by eating the sea urchins that would otherwise graze them away.",
+   "a": "What are kelp forests?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-18",
+   "q": "Rachel Carson's 1962 book that exposed the environmental harm of the pesticide DDT.",
+   "a": "What is Silent Spring?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-19",
+   "q": "First held on April 22, 1970, this yearly event now draws participants from more than 190 countries.",
+   "a": "What is Earth Day?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-20",
+   "q": "Sunlight, temperature, water and soil minerals are examples of these non-living parts of an ecosystem.",
+   "a": "What are abiotic factors (abiotic components)?",
+   "tier": 2
+  },
+  {
+   "id": "ecosystems-21",
+   "q": "Named for the central stone that holds an arch together, this term for an organism with an outsized effect on its ecosystem was introduced by Robert Paine in 1969.",
+   "a": "What is a keystone species?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-22",
+   "q": "In this one-sided relationship, one species benefits while the other is neither helped nor harmed, as with remoras riding on sharks.",
+   "a": "What is commensalism?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-23",
+   "q": "The gradual change in which species live in a place over time, such as bare rock slowly becoming a forest.",
+   "a": "What is ecological succession (succession)?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-24",
+   "q": "Hardy lichens are often among these first colonizers of bare rock, helping to break it down into soil.",
+   "a": "What are pioneer species?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-25",
+   "q": "The largest population of a species that an environment can sustain, given its food, water and habitat.",
+   "a": "What is carrying capacity?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-26",
+   "q": "Ecologist Charles Elton defined this in 1927 as the role a species plays in its community — its 'job' in the ecosystem.",
+   "a": "What is a niche (ecological niche)?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-27",
+   "q": "Home to tide pools, this shoreline strip is above water at low tide and underwater at high tide.",
+   "a": "What is the intertidal zone (littoral zone)?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-28",
+   "q": "A species found naturally in only one place, like the kiwi of New Zealand, is described with this word.",
+   "a": "What is endemic?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-29",
+   "q": "Bacteria in the root nodules of beans and peas carry out this process, turning N2 gas from the air into ammonia that plants can use.",
+   "a": "What is nitrogen fixation?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-30",
+   "q": "President Richard Nixon signed this U.S. law in December 1973 to protect imperiled plants and animals and their habitats.",
+   "a": "What is the Endangered Species Act?",
+   "tier": 3
+  },
+  {
+   "id": "ecosystems-31",
+   "q": "The return of gray wolves to Yellowstone in 1995 is often cited, though debated, as an example of this top-down chain reaction through a food web.",
+   "a": "What is a trophic cascade?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-32",
+   "q": "This fire-prone shrubland of California and northern Baja California is shaped by mild, wet winters and hot, dry summers.",
+   "a": "What is chaparral?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-33",
+   "q": "Eight people lived sealed inside this Arizona glass-and-steel complex of miniature biomes from 1991 to 1993.",
+   "a": "What is Biosphere 2?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-34",
+   "q": "Fertilizer runoff can trigger this process, in which excess nutrients fuel algal blooms that drain the oxygen from a lake.",
+   "a": "What is eutrophication?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-35",
+   "q": "Through this process, a toxin like DDT becomes more concentrated at each step up a food chain, which helped thin bald eagles' eggshells.",
+   "a": "What is biomagnification (biological magnification)?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-36",
+   "q": "Because many are so sensitive to air pollution, lichens are often used as these living gauges of environmental health.",
+   "a": "What are indicator species (bioindicators)?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-37",
+   "q": "Norman Myers developed this concept for regions packed with endemic plants that have already lost most of their natural vegetation.",
+   "a": "What is a biodiversity hotspot?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-38",
+   "q": "Costa Rica's Monteverde reserve protects this kind of misty mountain woodland, wrapped in persistent low-level mist at canopy height.",
+   "a": "What is a cloud forest?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-39",
+   "q": "In 2004, this founder of Kenya's tree-planting Green Belt Movement became the first African woman to win the Nobel Peace Prize.",
+   "a": "Who is Wangari Maathai?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-40",
+   "q": "On average, only about this share of the energy at one trophic level ends up stored as biomass in the next level up.",
+   "a": "What is 10 percent (10%)?",
+   "tier": 4
+  },
+  {
+   "id": "ecosystems-41",
+   "q": "This German zoologist, whose illustrated 'Art Forms in Nature' influenced Art Nouveau, coined the word 'ecology.'",
+   "a": "Who is Ernst Haeckel?",
+   "tier": 5
+  },
+  {
+   "id": "ecosystems-42",
+   "q": "In a 1935 paper, this English botanist introduced the concept and term 'ecosystem' into biology.",
+   "a": "Who is Arthur Tansley?",
+   "tier": 5
+  },
+  {
+   "id": "ecosystems-43",
+   "q": "His 1949 book 'A Sand County Almanac' laid out a 'land ethic,' and he is considered a founder of wildlife management.",
+   "a": "Who is Aldo Leopold?",
+   "tier": 5
+  },
+  {
+   "id": "ecosystems-44",
+   "q": "Signed in 1971 in a city in Iran, this treaty protects wetlands of international importance.",
+   "a": "What is the Ramsar Convention?",
+   "tier": 5
+  },
+  {
+   "id": "ecosystems-45",
+   "q": "WWF calls this central Brazilian ecoregion, covering about 21% of the country, the biologically richest savanna in the world.",
+   "a": "What is the Cerrado?",
+   "tier": 5
+  },
+  {
+   "id": "ecosystems-46",
+   "q": "Lodgepole pines and some Banksia shrubs show this trait, holding seeds until an environmental trigger, usually fire, releases them.",
+   "a": "What is serotiny?",
+   "tier": 5
+  },
+  {
+   "id": "ecosystems-47",
+   "q": "Ecologists' word for a transition zone where two plant communities meet and blend, like the edge between grassland and forest.",
+   "a": "What is an ecotone?",
+   "tier": 5
+  },
+  {
+   "id": "ecosystems-48",
+   "q": "Robert MacArthur and E. O. Wilson developed this theory in the 1960s to predict how many species an isolated patch of habitat can hold.",
+   "a": "What is island biogeography (insular biogeography)?",
+   "tier": 5
+  },
+  {
+   "id": "ecosystems-49",
+   "q": "Charismatic animals such as the Bengal tiger and black rhinoceros, chosen as symbols to rally public support for conservation, are called these.",
+   "a": "What are flagship species?",
+   "tier": 5
+  },
+  {
+   "id": "ecosystems-50",
+   "q": "Also known as the Washington Convention, this treaty, in force since 1975, regulates international trade in endangered wildlife.",
+   "a": "What is CITES?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "ecosystems-m01",
+   "tier": 1,
+   "q": "Name this hot, wet, species-packed biome, seen here along a river in Borneo's Danum Valley",
+   "a": "What is a tropical rainforest (rainforest)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Danum_Valley_lowland_rainforest.jpg/960px-Danum_Valley_lowland_rainforest.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Danum_Valley_lowland_rainforest.jpg",
+    "credit": "Iacobndg",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "ecosystems-m02",
+   "tier": 1,
+   "q": "Name this kind of underwater ecosystem, built by colonies of tiny animals, seen here off Indonesia",
+   "a": "What is a coral reef?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/AIS_-_Coral_reef_at_Bidadari_Island_near_Labuan_Bajo%2C_Indonesia%2C_2019.jpg/960px-AIS_-_Coral_reef_at_Bidadari_Island_near_Labuan_Bajo%2C_Indonesia%2C_2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AIS_-_Coral_reef_at_Bidadari_Island_near_Labuan_Bajo,_Indonesia,_2019.jpg",
+    "credit": "Josep M. Gracia",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "ecosystems-m03",
+   "tier": 1,
+   "q": "Name this East African biome of grassland with scattered trees, seen here in the Serengeti",
+   "a": "What is a savanna?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Acacia_Tree_Savanna_Serengeti_Nov26_A7CR_16374.jpg/960px-Acacia_Tree_Savanna_Serengeti_Nov26_A7CR_16374.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Acacia_Tree_Savanna_Serengeti_Nov26_A7CR_16374.jpg",
+    "credit": "Timothy A. Gonsalves",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "ecosystems-m04",
+   "tier": 1,
+   "q": "Name this cold, treeless biome of low shrubs, mosses and lichens, seen here in Greenland",
+   "a": "What is tundra?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Greenland_Tundra_%2826605967630%29.jpg/960px-Greenland_Tundra_%2826605967630%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Greenland_Tundra_(26605967630).jpg",
+    "credit": "David Stanley from Nanaimo, Canada",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "ecosystems-m05",
+   "tier": 2,
+   "q": "Name these salt-tolerant coastal trees, whose tangled roots stand in tidal water",
+   "a": "What are mangroves?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Mangrove_roots_in_the_Laguna_de_La_Restinga.jpg/960px-Mangrove_roots_in_the_Laguna_de_La_Restinga.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mangrove_roots_in_the_Laguna_de_La_Restinga.jpg",
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "ecosystems-m06",
+   "tier": 2,
+   "q": "Name this underwater habitat of giant brown algae, photographed off California's Channel Islands",
+   "a": "What is a kelp forest?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kelp_forest%2C_Channel_Islands_NMS.jpg/960px-Kelp_forest%2C_Channel_Islands_NMS.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kelp_forest,_Channel_Islands_NMS.jpg",
+    "credit": "NOAA Photo Library",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "ecosystems-m07",
+   "tier": 2,
+   "q": "Name this vast northern biome of spruce, larch and birch, also called boreal forest",
+   "a": "What is the taiga?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Boreal_forest_of_Canada_03269.jpg/960px-Boreal_forest_of_Canada_03269.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Boreal_forest_of_Canada_03269.jpg",
+    "credit": "Xaphan9966",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "ecosystems-m08",
+   "tier": 2,
+   "q": "Name this partnership of a fungus with algae or cyanobacteria, often a pioneer on bare rock",
+   "a": "What is a lichen?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Lichen_on_rock.jpg/960px-Lichen_on_rock.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lichen_on_rock.jpg",
+    "credit": "Daniel Schwen",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "ecosystems-m09",
+   "tier": 2,
+   "q": "Name these small seawater-filled hollows on a rocky shore, where sea stars and urchins wait for the ocean to return",
+   "a": "What are tide pools (rock pools)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Tide_pools_at_Half_Moon_Bay.jpg/960px-Tide_pools_at_Half_Moon_Bay.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tide_pools_at_Half_Moon_Bay.jpg",
+    "credit": "Brocken Inaglory",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "ecosystems-m10",
+   "tier": 3,
+   "q": "The bright green swirls in this satellite view of Lake Erie are a huge example of this, often fed by fertilizer runoff. Name it.",
+   "a": "What is an algal bloom?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Lake_Erie_algal_bloom_NOAA_NASA_Suomi-NPP_satellite_16_August_2015.png/960px-Lake_Erie_algal_bloom_NOAA_NASA_Suomi-NPP_satellite_16_August_2015.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Lake_Erie_algal_bloom_NOAA_NASA_Suomi-NPP_satellite_16_August_2015.png",
+    "credit": "NOAA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "ecosystems-m11",
+   "tier": 3,
+   "q": "This satellite view of Rondônia, Brazil, shows the 'fishbone' pattern left by this activity. Name it.",
+   "a": "What is deforestation?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fishbone_Deforestation%2C_Rond%C3%B4nia%2C_Brazil_by_Planet_Labs.jpg/960px-Fishbone_Deforestation%2C_Rond%C3%B4nia%2C_Brazil_by_Planet_Labs.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fishbone_Deforestation,_Rond%C3%B4nia,_Brazil_by_Planet_Labs.jpg",
+    "credit": "Planet Labs, Inc.",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "ecosystems-m12",
+   "tier": 3,
+   "q": "Name this kind of coastal wetland, regularly flooded by the sea and dominated by grasses that tolerate seawater",
+   "a": "What is a salt marsh?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Salt_marsh_Georgia_US.jpg/960px-Salt_marsh_Georgia_US.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Salt_marsh_Georgia_US.jpg",
+    "credit": "Trish Hartmann",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "ecosystems-m13",
+   "tier": 3,
+   "q": "Name this structure of sticks and mud, built by an 'ecosystem engineer' to turn a stream into a pond",
+   "a": "What is a beaver dam?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Beaver_dam_in_Alberta.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Beaver_dam_in_Alberta.jpg",
+    "credit": "Zeitlupe",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "ecosystems-m14",
+   "tier": 4,
+   "q": "Name this Arizona complex, sealed with eight people inside from 1991 to 1993 as a closed ecological system",
+   "a": "What is Biosphere 2?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Biosphere_2_Habitat_%26_Lung_2009-05-10.jpg/960px-Biosphere_2_Habitat_%26_Lung_2009-05-10.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Biosphere_2_Habitat_%26_Lung_2009-05-10.jpg",
+    "credit": "DrStarbuck",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "ecosystems-m15",
+   "tier": 4,
+   "q": "Name this Kenyan activist, founder of the Green Belt Movement, and the first African woman to win the Nobel Peace Prize",
+   "a": "Who is Wangari Maathai?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Wangari_Maathai_in_2001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_2001.jpg",
+    "credit": "Kingkongphoto & www.celebrity-photos.com",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "ecosystems-m16",
+   "tier": 4,
+   "q": "Name this American conservationist, author of 'A Sand County Almanac' and its famous 'land ethic'",
+   "a": "Who is Aldo Leopold?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Aldo_Leopold_Studio_portrait%2C_1944.jpg/960px-Aldo_Leopold_Studio_portrait%2C_1944.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aldo_Leopold_Studio_portrait,_1944.jpg",
+    "credit": "Zhagen2024",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "ecosystems-m17",
+   "tier": 4,
+   "q": "Name this fire-prone shrubland of California, seen here with flowering chamise",
+   "a": "What is chaparral?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/190428_005_De_Luz%2C_Harris_Trail_-_Adenostoma_fasciculatum_Chamise%2C_a_native_shrub_in_the_Rose_familiy%2C_defines_the_chaparral_plant_community.jpg/960px-190428_005_De_Luz%2C_Harris_Trail_-_Adenostoma_fasciculatum_Chamise%2C_a_native_shrub_in_the_Rose_familiy%2C_defines_the_chaparral_plant_community.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:190428_005_De_Luz,_Harris_Trail_-_Adenostoma_fasciculatum_Chamise,_a_native_shrub_in_the_Rose_familiy,_defines_the_chaparral_plant_community.jpg",
+    "credit": "cultivar413",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "ecosystems-m18",
+   "tier": 5,
+   "q": "Name this South African shrubland of proteas, whose Afrikaans name means 'fine bush'",
+   "a": "What is fynbos?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Fynbos_with_Protea_repens_%28Proteaceae%29_%284576161856%29.jpg/960px-Fynbos_with_Protea_repens_%28Proteaceae%29_%284576161856%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fynbos_with_Protea_repens_(Proteaceae)_(4576161856).jpg",
+    "credit": "Alexey Yakovlev",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "ecosystems-m19",
+   "tier": 5,
+   "q": "Name this tropical savanna of central Brazil, which WWF calls the biologically richest savanna in the world",
+   "a": "What is the Cerrado?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Cerrado_landscape.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cerrado_landscape.jpg",
+    "credit": "Gil df",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "ecosystems-m20",
+   "tier": 5,
+   "q": "This German zoologist drew these radiolarians for 'Art Forms in Nature' and coined the word 'ecology.' Name him.",
+   "a": "Who is Ernst Haeckel?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Haeckel_Stephoidea.jpg/960px-Haeckel_Stephoidea.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Haeckel_Stephoidea.jpg",
+    "credit": "Ernst Haeckel",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

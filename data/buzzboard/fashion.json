@@ -1,0 +1,609 @@
+{
+ "category": "Clothing & Fashion",
+ "slug": "fashion",
+ "group": "Everyday Life",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "fashion-01",
+   "q": "First produced in the French city of Nîmes, this sturdy cotton twill usually has blue-dyed warp threads and white weft threads",
+   "a": "What is denim?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-02",
+   "q": "B.F. Goodrich gave this 'hookless fastener' its catchy name in 1923 after using it on rubber galoshes",
+   "a": "What is a zipper (zip)?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-03",
+   "q": "Named for the slapping sound they make, these simple sandals are called 'thongs' in Australia and 'jandals' in New Zealand",
+   "a": "What are flip-flops?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-04",
+   "q": "Champion first made this pullover top with a hood in the 1930s for laborers working in freezing upstate New York",
+   "a": "What is a hoodie (hooded sweatshirt)?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-05",
+   "q": "Louis Réard introduced this two-piece swimsuit in 1946, naming it after a Pacific atoll where nuclear tests had just begun",
+   "a": "What is a bikini?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-06",
+   "q": "Made of tartan wool with heavy pleats at the back, this knee-length wraparound garment is traditional Scottish menswear",
+   "a": "What is a kilt?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-07",
+   "q": "Twist fabric, bind it with rubber bands, add bright colors: this swirly technique became a symbol of 1960s hippie counterculture",
+   "a": "What is tie-dye?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-08",
+   "q": "This soft, round, flat-crowned cap was mass-produced in the Basque Country and became a stereotype of French fashion",
+   "a": "What is a beret?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-09",
+   "q": "Meryl Streep plays Miranda Priestly, a terrifying magazine editor, in this 2006 film co-starring Anne Hathaway",
+   "a": "What is The Devil Wears Prada?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-10",
+   "q": "Japan's national dress, this robe's name means 'thing to wear'; it is wrapped left side over right",
+   "a": "What is a kimono?",
+   "tier": 1
+  },
+  {
+   "id": "fashion-11",
+   "q": "This French designer launched her No. 5 perfume in 1921 and helped make the little black dress a wardrobe staple",
+   "a": "Who is Coco Chanel (Gabrielle Chanel)?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-12",
+   "q": "Invented at DuPont in 1958, this super-stretchy fiber has a North American name that is an anagram of 'expands'",
+   "a": "What is spandex (Lycra, elastane)?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-13",
+   "q": "Found on many high-fashion shoes, this tall, very thin kind of heel takes its name from a slender Italian dagger",
+   "a": "What is the stiletto?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-14",
+   "q": "Traditional Mexican horsemen called charros wear this high-crowned hat with an extra-wide brim",
+   "a": "What is a sombrero?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-15",
+   "q": "This rubber rain footwear, also called gumboots, is named after a duke who had his shoemaker adapt the Hessian boot",
+   "a": "What are Wellingtons (wellies)?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-16",
+   "q": "This French designer's stiletto shoes are instantly recognizable by their shiny red-lacquered soles",
+   "a": "Who is Christian Louboutin?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-17",
+   "q": "Developed for British Army officers before World War I, this double-breasted khaki raincoat is named for where they fought",
+   "a": "What is a trench coat?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-18",
+   "q": "Sailors in the early 1800s wore these pants that flare out at the cuff; they became a 1960s and '70s fashion hit",
+   "a": "What are bell-bottoms (flares)?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-19",
+   "q": "Anna Wintour was editor-in-chief of this American fashion magazine from 1988 to 2025",
+   "a": "What is Vogue?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-20",
+   "q": "This South Asian garment is a single unstitched drape of cloth, usually about 4.5 to 9 yards long",
+   "a": "What is a sari (saree)?",
+   "tier": 2
+  },
+  {
+   "id": "fashion-21",
+   "q": "Literally 'high sewing', this French term for custom-made luxury fashion is protected by law in France",
+   "a": "What is haute couture?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-22",
+   "q": "This teardrop-shaped Persian motif called the boteh takes its English name from a Scottish weaving town",
+   "a": "What is paisley?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-23",
+   "q": "Thick, soft and ribbed, this fabric's raised parallel cords are called 'wales'",
+   "a": "What is corduroy?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-24",
+   "q": "Despite its name, this woven toquilla-straw hat traditionally comes from Ecuador",
+   "a": "What is the Panama hat?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-25",
+   "q": "This knit head covering with an opening for the face is named for an 1854 Crimean War battle where British troops wore them",
+   "a": "What is a balaclava?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-26",
+   "q": "These baggy trousers, worn under a shorter skirt, are named for 1850s women's-rights activist Amelia",
+   "a": "What are bloomers?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-27",
+   "q": "This London designer named the miniskirt after her favorite car, the Mini",
+   "a": "Who is Mary Quant?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-28",
+   "q": "Founded by Gianni in 1978, this Italian fashion house uses the head of Medusa as its logo",
+   "a": "What is Versace?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-29",
+   "q": "Originally meaning someone from Milan, this word now means a person who designs and makes hats",
+   "a": "What is a milliner?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-30",
+   "q": "This creased, pinched felt hat is named after an 1882 play written for actress Sarah Bernhardt",
+   "a": "What is a fedora?",
+   "tier": 3
+  },
+  {
+   "id": "fashion-31",
+   "q": "This Reno tailor came up with copper rivets for work pants and patented them with Levi Strauss in 1873",
+   "a": "Who is Jacob Davis (Jacob W. Davis)?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-32",
+   "q": "Often shortened to 'mac', this raincoat is named for a Scottish chemist whose rubberized cloth it used starting in 1824",
+   "a": "What is a mackintosh (macintosh)?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-33",
+   "q": "This puckered, striped summer cotton's name comes from Persian words meaning 'milk and sugar'",
+   "a": "What is seersucker?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-34",
+   "q": "This Italian-born Paris designer worked with Salvador Dalí and made 'shocking pink' her signature color",
+   "a": "Who is Elsa Schiaparelli?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-35",
+   "q": "Riots in Los Angeles in 1943 were named for this flashy outfit of high-waisted, wide-legged pants and a long jacket",
+   "a": "What are zoot suits?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-36",
+   "q": "This lustrous fiber comes from the Angora goat; angora wool, confusingly, comes from a rabbit",
+   "a": "What is mohair?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-37",
+   "q": "This style of arm covering, sewn in one piece up to the collar, is named for a British lord who lost his arm at Waterloo",
+   "a": "What is the raglan sleeve?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-38",
+   "q": "Harper's Bazaar editor Carmel Snow coined this name for Christian Dior's tiny-waisted, full-skirted 1947 collection",
+   "a": "What is the New Look?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-39",
+   "q": "In ancient times it took tens of thousands of murex sea snails to make this costly dye, named for a Phoenician city",
+   "a": "What is Tyrian purple (royal purple)?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-40",
+   "q": "Also called dogtooth, this pattern of jagged black-and-white checks may have begun in Scottish Lowland tweed",
+   "a": "What is houndstooth?",
+   "tier": 4
+  },
+  {
+   "id": "fashion-41",
+   "q": "Called the father of haute couture, this Englishman in Paris was the first designer to sew branded labels into his clothes",
+   "a": "Who is Charles Frederick Worth?",
+   "tier": 5
+  },
+  {
+   "id": "fashion-42",
+   "q": "Venetian women of the Renaissance balanced on these platform shoes, some over 50 cm tall",
+   "a": "What are chopines?",
+   "tier": 5
+  },
+  {
+   "id": "fashion-43",
+   "q": "Traditionally, a cobbler only repaired shoes, while this old-fashioned word names a shoemaker who made new ones from new leather",
+   "a": "What is a cordwainer?",
+   "tier": 5
+  },
+  {
+   "id": "fashion-44",
+   "q": "Called 'the pioneer of the bias cut dress', this French couturier dressed Garbo and Dietrich in clinging 1930s gowns",
+   "a": "Who is Madeleine Vionnet?",
+   "tier": 5
+  },
+  {
+   "id": "fashion-45",
+   "q": "Teenage chemist William Perkin discovered this purple synthetic dye in 1856 while trying to make quinine",
+   "a": "What is mauveine (mauve, Perkin's mauve)?",
+   "tier": 5
+  },
+  {
+   "id": "fashion-46",
+   "q": "Peru's national animal, this wild relative of the llama gives one of the world's finest and costliest wools",
+   "a": "What is the vicuña (vicuna)?",
+   "tier": 5
+  },
+  {
+   "id": "fashion-47",
+   "q": "UK shoe sizes go up in steps of this old English unit, equal to one-third of an inch",
+   "a": "What is the barleycorn?",
+   "tier": 5
+  },
+  {
+   "id": "fashion-48",
+   "q": "This 'self-finished' edge of woven fabric, running parallel to the warp threads, keeps the cloth from unraveling and fraying",
+   "a": "What is the selvage (selvedge)?",
+   "tier": 5
+  },
+  {
+   "id": "fashion-49",
+   "q": "From the Spanish verdugado, this hoop structure was stiffened with willow or whalebone to hold out Tudor-era skirts",
+   "a": "What is a farthingale?",
+   "tier": 5
+  },
+  {
+   "id": "fashion-50",
+   "q": "Fairy-tale princesses are often drawn in this tall cone-shaped headdress with a veil, worn by noblewomen in 1400s Burgundy",
+   "a": "What is a hennin?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "fashion-m01",
+   "tier": 1,
+   "q": "Name this traditional Japanese robe with wide sleeves, tied with an obi sash.",
+   "a": "What is a kimono?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/A_Japanese_woman_wearing_a_Kimono_and_Japanese_traditional_garden.jpg/960px-A_Japanese_woman_wearing_a_Kimono_and_Japanese_traditional_garden.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Japanese_woman_wearing_a_Kimono_and_Japanese_traditional_garden.jpg",
+    "credit": "H.Hmoderato",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "fashion-m02",
+   "tier": 1,
+   "q": "Name this tall, flat-crowned hat, long a part of men's formal wear.",
+   "a": "What is a top hat?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Top_hat.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Top_hat.jpg",
+    "credit": "David Ring",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "fashion-m03",
+   "tier": 1,
+   "q": "Name this simple outer garment from the Americas: a piece of cloth with a hole for your head.",
+   "a": "What is a poncho?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Poncho.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Poncho.jpg",
+    "credit": "David Ring",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "fashion-m04",
+   "tier": 1,
+   "q": "Name this kind of waterproof footwear, often worn on rainy days.",
+   "a": "What are rubber boots (Wellingtons, gumboots, rain boots)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/My_father%27s_gumboots.jpg/960px-My_father%27s_gumboots.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:My_father's_gumboots.jpg",
+    "credit": "Fidelis Manyange aka manfidza",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "fashion-m05",
+   "tier": 1,
+   "q": "Name this style of tall, very thin high heel, named after a dagger.",
+   "a": "What is a stiletto?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Stiletto_pump.jpg/960px-Stiletto_pump.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stiletto_pump.jpg",
+    "credit": "Danÿa",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "fashion-m06",
+   "tier": 2,
+   "q": "Name this soft felt hat with a pinched front and creased crown.",
+   "a": "What is a fedora?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/A_fedora_hat%2C_made_by_Borsalino.jpg/960px-A_fedora_hat%2C_made_by_Borsalino.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_fedora_hat,_made_by_Borsalino.jpg",
+    "credit": "Kjetil Ree",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "fashion-m07",
+   "tier": 2,
+   "q": "Name this brimless red felt hat with a tassel, once common in the Ottoman Empire.",
+   "a": "What is a fez?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Fez.jpg/960px-Fez.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fez.jpg",
+    "credit": "Édouard Hue (User:EdouardHue)",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "fashion-m08",
+   "tier": 2,
+   "q": "Name these traditional leather shorts with suspenders, worn by men in Bavaria and Austria.",
+   "a": "What are lederhosen?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Lederhosen_in_Texas.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lederhosen_in_Texas.jpg",
+    "credit": "megan ann",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "fashion-m09",
+   "tier": 2,
+   "q": "Name this single round lens, worn in front of just one eye.",
+   "a": "What is a monocle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Monocle_with_gallery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Monocle_with_gallery.jpg",
+    "credit": "Sobebunny",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "fashion-m10",
+   "tier": 2,
+   "q": "Name these fasteners, used instead of buttons on French-cuff shirt sleeves.",
+   "a": "What are cufflinks?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cufflinks-old_hg.jpg/960px-Cufflinks-old_hg.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cufflinks-old_hg.jpg",
+    "credit": "Hgrobe",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "fashion-m11",
+   "tier": 2,
+   "q": "Name the diamond pattern knitted into this sock.",
+   "a": "What is argyle (argyll)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Argyle-sock.jpg/960px-Argyle-sock.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Argyle-sock.jpg",
+    "credit": "Blahedo",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "fashion-m12",
+   "tier": 3,
+   "q": "Name the traditional clothing these two women are wearing; its name literally means 'Korean dress'.",
+   "a": "What is the hanbok?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Female_Hanbok_From_South_Korea.jpg/960px-Female_Hanbok_From_South_Korea.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Female_Hanbok_From_South_Korea.jpg",
+    "credit": "IssamBarhoumi",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "fashion-m13",
+   "tier": 3,
+   "q": "Name this woven straw hat; despite its name, it traditionally comes from Ecuador.",
+   "a": "What is a Panama hat?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Panama_hat.jpg/960px-Panama_hat.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Panama_hat.jpg",
+    "credit": "Hex",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "fashion-m14",
+   "tier": 3,
+   "q": "Name this 18th-century hat, with its brim turned up on three sides.",
+   "a": "What is a tricorne (tricorn, cocked hat)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Tricorne.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tricorne.jpg",
+    "credit": "David Ring",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "fashion-m15",
+   "tier": 3,
+   "q": "Name this pattern of jagged two-tone broken checks.",
+   "a": "What is houndstooth (dogtooth)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Red-white-houndstooth.jpg/960px-Red-white-houndstooth.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Red-white-houndstooth.jpg",
+    "credit": "Andrea Smith from San Clemente, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "fashion-m16",
+   "tier": 3,
+   "q": "Name this knit head covering that leaves only the eyes and mouth exposed.",
+   "a": "What is a balaclava (ski mask)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Balaclava_3_hole_black.jpg/960px-Balaclava_3_hole_black.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Balaclava_3_hole_black.jpg",
+    "credit": "Tobias \"ToMar\" Maier",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "fashion-m17",
+   "tier": 4,
+   "q": "Name this dress with a bodice and apron, traditional for women in German-speaking parts of the Alps.",
+   "a": "What is a dirndl?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Dirndl-2011.JPG/960px-Dirndl-2011.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Dirndl-2011.JPG",
+    "credit": "Nemoralis",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "fashion-m18",
+   "tier": 4,
+   "q": "Name this necktie made of a cord fastened with a decorative slide.",
+   "a": "What is a bolo tie (bola tie)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Turquoise_Bolo_Tie.jpg/960px-Turquoise_Bolo_Tie.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Turquoise_Bolo_Tie.jpg",
+    "credit": "PLBechly",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "fashion-m19",
+   "tier": 4,
+   "q": "Name this wide, wrapped necktie with pointed wings, worn with formal morning dress.",
+   "a": "What is an ascot (ascot tie)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Ascot.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ascot.jpg",
+    "credit": "David Ring",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "fashion-m20",
+   "tier": 4,
+   "q": "Name this lightweight hard hat once worn by explorers and colonial troops in the tropics.",
+   "a": "What is a pith helmet (sun helmet, topee)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Pith_helmet.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pith_helmet.jpg",
+    "credit": "David Ring",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "fashion-m21",
+   "tier": 4,
+   "q": "Name this casual shoe, whose sole is made of braided esparto rope.",
+   "a": "What is an espadrille?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Espandrillo2.jpg/960px-Espandrillo2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Espandrillo2.jpg",
+    "credit": "Niemayer",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "fashion-m22",
+   "tier": 5,
+   "q": "Name the tall, cone-shaped headdress worn by noblewomen in the 1400s, as seen here.",
+   "a": "What is a hennin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/15th_century_-_varieties_of_the_hennin_head_dress.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:15th_century_-_varieties_of_the_hennin_head_dress.jpg",
+    "credit": "Percy Anderson",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "fashion-m23",
+   "tier": 5,
+   "q": "Name this steel-hooped frame, worn under skirts from the mid-1850s to make them spread wide.",
+   "a": "What is a crinoline (hoop skirt)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Cage_crinoline%2C_back_view%2C_1873.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cage_crinoline,_back_view,_1873.jpg",
+    "credit": "Peloponnesian Folklore Foundation",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

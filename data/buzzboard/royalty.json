@@ -1,0 +1,570 @@
+{
+ "category": "Kings & Queens",
+ "slug": "royalty",
+ "group": "History",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "royalty-01",
+   "q": "Her reign of 70 years and 214 days is the longest of any British monarch and the longest of any queen regnant in history.",
+   "a": "Who is Elizabeth II?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-02",
+   "q": "On May 6, 2023, he and his wife Camilla were crowned in Westminster Abbey, more than 70 years after he first became heir.",
+   "a": "Who is Charles III?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-03",
+   "q": "Originally a townhouse built for a duke in 1703, this London building became the British monarch's official home when Queen Victoria took the throne.",
+   "a": "What is Buckingham Palace?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-04",
+   "q": "This Austrian-born queen of France is famous for 'Let them eat cake,' though Rousseau wrote the line when she was nine and had never been to France.",
+   "a": "Who is Marie Antoinette?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-05",
+   "q": "In the musical 'Hamilton,' this British king insists on his authority over the rebelling colonies in the song 'You'll Be Back.'",
+   "a": "Who is George III?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-06",
+   "q": "This royal title, used by the rulers of Russia and Bulgaria, comes from the Latin word 'caesar.'",
+   "a": "What is tsar (czar)?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-07",
+   "q": "Mother of Princes William and Harry, she married the future Charles III at St Paul's Cathedral in 1981.",
+   "a": "Who is Diana, Princess of Wales (Princess Diana)?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-08",
+   "q": "Guarded at the Tower of London, this collection of crowns, scepters and orbs is the only working set of coronation regalia left in Europe.",
+   "a": "What are the Crown Jewels?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-09",
+   "q": "Charles III's eldest son William was given this title, traditionally held by the male heir apparent to the British throne, in 2022.",
+   "a": "What is Prince of Wales?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-10",
+   "q": "Henry VIII's second wife and the mother of Elizabeth I, she was queen of England from 1533 to 1536.",
+   "a": "Who is Anne Boleyn?",
+   "tier": 1
+  },
+  {
+   "id": "royalty-11",
+   "q": "Since 1066, 40 English and British monarchs have been crowned in this London church, first built on a grand scale by Edward the Confessor.",
+   "a": "What is Westminster Abbey?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-12",
+   "q": "She inherited Scotland's throne at six days old, was briefly France's royal consort as well, and was forced to give up her throne in 1567.",
+   "a": "Who is Mary, Queen of Scots?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-13",
+   "q": "This British king gave up his throne in December 1936, less than a year into his reign, and became the Duke of Windsor.",
+   "a": "Who is Edward VIII?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-14",
+   "q": "Nicknamed 'Lackland,' this English monarch agreed to Magna Carta with his rebellious barons in 1215.",
+   "a": "Who is King John (John of England)?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-15",
+   "q": "During WWI in 1917, George V swapped his dynasty's German name, Saxe-Coburg and Gotha, for this English one, taken from a castle.",
+   "a": "What is Windsor (the House of Windsor)?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-16",
+   "q": "This dynasty ruled Russia from 1613 until 1917; its last emperor was Nicholas II.",
+   "a": "Who are the Romanovs (House of Romanov)?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-17",
+   "q": "Five monarchs, from Henry VII to Elizabeth I, made up this English and Welsh dynasty that ruled England from 1485 to 1603.",
+   "a": "Who are the Tudors (House of Tudor)?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-18",
+   "q": "With her husband Ferdinand, this Spanish queen completed the Reconquista and paid for Christopher Columbus's 1492 voyage.",
+   "a": "Who is Isabella I (Isabella the Catholic)?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-19",
+   "q": "This Oscar-winning Hollywood actress gave up acting to become Princess of Monaco when she married Prince Rainier III in 1956.",
+   "a": "Who is Grace Kelly?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-20",
+   "q": "This is the title for a person who rules temporarily in place of a monarch who is a child, ill or absent.",
+   "a": "What is a regent?",
+   "tier": 2
+  },
+  {
+   "id": "royalty-21",
+   "q": "Nicknamed the 'Nine Days Queen,' she was proclaimed queen of England in July 1553 before her cousin Mary was proclaimed in her place.",
+   "a": "Who is Lady Jane Grey?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-22",
+   "q": "Called the 'Swan King,' this Bavarian ruler built Neuschwanstein Castle and was a devoted patron of composer Richard Wagner.",
+   "a": "Who is Ludwig II of Bavaria?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-23",
+   "q": "This conqueror founded a kingdom by uniting the Hawaiian Islands, completing the job peacefully in 1810.",
+   "a": "Who is Kamehameha I (Kamehameha the Great)?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-24",
+   "q": "The only queen regnant and last monarch of Hawaii, she composed the famous farewell song 'Aloha ʻOe.'",
+   "a": "Who is Liliʻuokalani?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-25",
+   "q": "This Mughal emperor built the Taj Mahal in Agra as a tomb for his favorite wife, Mumtaz Mahal.",
+   "a": "Who is Shah Jahan?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-26",
+   "q": "Crowned at age two, China's last emperor spent his later years working as a gardener at the Beijing Botanical Gardens.",
+   "a": "Who is Puyi?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-27",
+   "q": "Named after a castle in present-day Switzerland, this dynasty ruled Austria and Spain and was famous for a jutting family 'jaw.'",
+   "a": "Who are the Habsburgs (House of Habsburg)?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-28",
+   "q": "This title for the heir to the French throne is also the French word for 'dolphin.'",
+   "a": "What is dauphin?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-29",
+   "q": "This king of Spain built the palace of El Escorial, and an island nation in Asia is named after him.",
+   "a": "Who is Philip II?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-30",
+   "q": "This queen of the Iceni tribe led a revolt against Roman rule in Britain around AD 60, burning the town of Londinium.",
+   "a": "Who is Boudica (Boadicea)?",
+   "tier": 3
+  },
+  {
+   "id": "royalty-31",
+   "q": "Japan's imperial throne, and the Japanese monarchy itself, are known by the name of this flower.",
+   "a": "What is the chrysanthemum?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-32",
+   "q": "Emperor of Ethiopia from 1930 to 1974, he is honored as a divine figure in the Rastafari religion.",
+   "a": "Who is Haile Selassie?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-33",
+   "q": "King of his people from 1816 to 1828, this southern African ruler reorganized their army into a formidable fighting force.",
+   "a": "Who is Shaka (Shaka Zulu)?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-34",
+   "q": "Nicknamed 'Old Fritz,' this Prussian king promoted the potato so hard that visitors still leave potatoes on his grave.",
+   "a": "Who is Frederick the Great (Frederick II of Prussia)?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-35",
+   "q": "This 15th-century king of Joseon is famous for the creation of Hangul, the Korean alphabet.",
+   "a": "Who is Sejong the Great?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-36",
+   "q": "Nicknamed the 'Merry Monarch,' this king returned from exile in 1660 when England's monarchy was restored after Cromwell.",
+   "a": "Who is Charles II?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-37",
+   "q": "Held every year on Horse Guards Parade in London, this ceremony marks the British sovereign's official birthday.",
+   "a": "What is Trooping the Colour?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-38",
+   "q": "This 1,441-room Baroque residence in Vienna, whose name means 'beautiful spring,' was the main summer home of Austria's rulers.",
+   "a": "What is Schönbrunn Palace?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-39",
+   "q": "Ordered built by Mehmed the Conqueror in 1459, this Istanbul complex was the main residence of the Ottoman sultans for about 400 years.",
+   "a": "What is Topkapı Palace?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-40",
+   "q": "Used to crown Scottish kings, this sandstone block was taken to England by Edward I in 1296 and returned to Scotland in 1996.",
+   "a": "What is the Stone of Scone (Stone of Destiny)?",
+   "tier": 4
+  },
+  {
+   "id": "royalty-41",
+   "q": "This Anglo-Saxon king's famous nickname is really a pun on 'ræd,' Old English for 'counsel,' not a comment on how prepared he was.",
+   "a": "Who is Æthelred the Unready (Æthelred II)?",
+   "tier": 5
+  },
+  {
+   "id": "royalty-42",
+   "q": "This 17th-century queen of Ndongo and Matamba, in present-day Angola, spent decades resisting the Portuguese Empire.",
+   "a": "Who is Nzinga (Njinga Mbande)?",
+   "tier": 5
+  },
+  {
+   "id": "royalty-43",
+   "q": "This third-century queen of Palmyra seized Egypt and broke away from Rome before Emperor Aurelian defeated her.",
+   "a": "Who is Zenobia?",
+   "tier": 5
+  },
+  {
+   "id": "royalty-44",
+   "q": "This Manchu noblewoman of the Yehe Nara clan was the real power behind China's Qing throne from 1861 until her death in 1908.",
+   "a": "Who is Cixi (Empress Dowager Cixi)?",
+   "tier": 5
+  },
+  {
+   "id": "royalty-45",
+   "q": "The US state of Maryland was named in honor of this French-born queen, the wife of England's Charles I.",
+   "a": "Who is Henrietta Maria?",
+   "tier": 5
+  },
+  {
+   "id": "royalty-46",
+   "q": "Under this succession rule, applied to the British throne for anyone born after October 28, 2011, the eldest child inherits regardless of gender.",
+   "a": "What is absolute primogeniture?",
+   "tier": 5
+  },
+  {
+   "id": "royalty-47",
+   "q": "This Frankish law code, compiled around AD 500 under Clovis, became famous for barring women from inheriting thrones.",
+   "a": "What is Salic law?",
+   "tier": 5
+  },
+  {
+   "id": "royalty-48",
+   "q": "Handel wrote this anthem for George II's 1727 coronation, and it has been sung before the anointing at every British coronation since.",
+   "a": "What is Zadok the Priest?",
+   "tier": 5
+  },
+  {
+   "id": "royalty-49",
+   "q": "This king of Swaziland (now Eswatini) reigned for 82 years, the longest verifiable reign of any monarch in recorded history.",
+   "a": "Who is Sobhuza II?",
+   "tier": 5
+  },
+  {
+   "id": "royalty-50",
+   "q": "Succeeding her father Gustavus Adolphus at age five, this monarch gave up the Swedish throne in 1654 after converting to Catholicism and moved to Rome.",
+   "a": "Who is Christina, Queen of Sweden?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "royalty-m01",
+   "tier": 1,
+   "q": "This London building has been the British monarch's main home since Queen Victoria. Name it.",
+   "a": "What is Buckingham Palace?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Buckingham_Palace%2C_London_-_April_2009.jpg/960px-Buckingham_Palace%2C_London_-_April_2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace,_London_-_April_2009.jpg",
+    "credit": "Diliff",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "royalty-m02",
+   "tier": 1,
+   "q": "This queen, shown in a 1959 portrait, reigned longer than any other British monarch. Who is she?",
+   "a": "Who is Elizabeth II?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped).jpg",
+    "credit": "Donald McKague",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m03",
+   "tier": 1,
+   "q": "This Austrian-born queen of France was painted by Élisabeth Vigée Le Brun in 1778. Who is she?",
+   "a": "Who is Marie Antoinette?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Marie-Antoinette_en_grand_habit_de_cour_-_1778_-_Elisabeth_Louise_Vig%C3%A9e_Le_Brun.jpg/960px-Marie-Antoinette_en_grand_habit_de_cour_-_1778_-_Elisabeth_Louise_Vig%C3%A9e_Le_Brun.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Marie-Antoinette_en_grand_habit_de_cour_-_1778_-_Elisabeth_Louise_Vig%C3%A9e_Le_Brun.jpg",
+    "credit": "Yann Caradec from Paris, France",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "royalty-m04",
+   "tier": 1,
+   "q": "Listen: Americans sing this tune as 'My Country, 'Tis of Thee,' but in Britain it is the national anthem. Name it.",
+   "a": "What is 'God Save the King' ('God Save the Queen')?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/42/God_Save_The_King_%28Band_of_the_Grenadier_Guards%2C_1930s_instrumental%29.oga/God_Save_The_King_%28Band_of_the_Grenadier_Guards%2C_1930s_instrumental%29.oga.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:God_Save_The_King_(Band_of_the_Grenadier_Guards,_1930s_instrumental).oga",
+    "credit": "Band of the Grenadier Guards",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m05",
+   "tier": 2,
+   "q": "Painted in his coronation robes, this king lost the American colonies. Who is he?",
+   "a": "Who is George III?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg/960px-Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg",
+    "credit": "Allan Ramsay",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m06",
+   "tier": 2,
+   "q": "Seen from the air, this royal home west of London is the longest-occupied palace in Europe. Name it.",
+   "a": "What is Windsor Castle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Cmglee_Windsor_Castle_aerial_view.jpg/960px-Cmglee_Windsor_Castle_aerial_view.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cmglee_Windsor_Castle_aerial_view.jpg",
+    "credit": "Cmglee",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "royalty-m07",
+   "tier": 2,
+   "q": "This Oscar-winning actress left Hollywood in 1956 to become Princess of Monaco. Who is she?",
+   "a": "Who is Grace Kelly?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Grace_Kelly_1955.jpg/960px-Grace_Kelly_1955.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grace_Kelly_1955.jpg",
+    "credit": "Sterling Publications",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m08",
+   "tier": 2,
+   "q": "Since 1066, 40 English and British monarchs have been crowned in this London church. Name it.",
+   "a": "What is Westminster Abbey?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Westminster_Abbey_front%2C_2017.jpg/960px-Westminster_Abbey_front%2C_2017.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Westminster_Abbey_front,_2017.jpg",
+    "credit": "Robert-brook",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "royalty-m09",
+   "tier": 3,
+   "q": "She inherited Scotland's throne at six days old and was briefly married to France's king too. Who is she?",
+   "a": "Who is Mary, Queen of Scots?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Follower_of_Fran%C3%A7ois_Clouet_-_Portrait_of_Mary%2C_Queen_of_Scots.jpg/960px-Follower_of_Fran%C3%A7ois_Clouet_-_Portrait_of_Mary%2C_Queen_of_Scots.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Follower_of_Fran%C3%A7ois_Clouet_-_Portrait_of_Mary,_Queen_of_Scots.jpg",
+    "credit": "Follower of François Clouet",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m10",
+   "tier": 3,
+   "q": "Made in 1937, this jeweled headpiece holds the Cullinan II diamond and is worn when the monarch opens Parliament. Name it.",
+   "a": "What is the Imperial State Crown?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Imperial_State_Crown.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Imperial_State_Crown.JPG",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m11",
+   "tier": 3,
+   "q": "Crowned at age two in 1908, this man was the last emperor of China. Who is he?",
+   "a": "Who is Puyi?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Puyi_%281922%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Puyi_(1922).jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m12",
+   "tier": 3,
+   "q": "This Mughal emperor, shown with three of his sons, later built the Taj Mahal. Who is he?",
+   "a": "Who is Shah Jahan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Emperor_Shah_Jahan%2C_1628_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Emperor_Shah_Jahan,_1628_(cropped).jpg",
+    "credit": "Mughal",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m13",
+   "tier": 4,
+   "q": "This emperor ruled Ethiopia from 1930 to 1974 and is revered in the Rastafari religion. Who is he?",
+   "a": "Who is Haile Selassie?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Haile_Selassie_in_full_dress_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Haile_Selassie_in_full_dress_(cropped).jpg",
+    "credit": "Unknown author (official Ethiopian government portrait)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m14",
+   "tier": 4,
+   "q": "This Honolulu building, home of Hawaii's last monarchs, is the only royal residence of its kind on US soil. Name it.",
+   "a": "What is ʻIolani Palace?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Iolani_Palace_-_Honolulu_01.jpg/960px-Iolani_Palace_-_Honolulu_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iolani_Palace_-_Honolulu_01.jpg",
+    "credit": "Farragutful",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "royalty-m15",
+   "tier": 4,
+   "q": "Name this 1656 Velázquez painting in the Prado, centered on the five-year-old Infanta Margaret Theresa.",
+   "a": "What is Las Meninas?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Las_Meninas_01.jpg/960px-Las_Meninas_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Las_Meninas_01.jpg",
+    "credit": "Diego Velázquez",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m16",
+   "tier": 4,
+   "q": "Nicknamed the 'Merry Monarch,' this king took England's throne when the monarchy was restored in 1660. Who is he?",
+   "a": "Who is Charles II?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Lely_Charles_II_of_England.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lely_Charles_II_of_England.jpg",
+    "credit": "Peter Lely",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m17",
+   "tier": 4,
+   "q": "This statue in Seoul's Gwanghwamun Square honors the king who created the Korean alphabet. Who is he?",
+   "a": "Who is Sejong the Great?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Statue_of_King_Sejong.jpg/960px-Statue_of_King_Sejong.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_King_Sejong.jpg",
+    "credit": "Republic of Korea (official Flickr)",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "royalty-m18",
+   "tier": 5,
+   "q": "More than 50 kings were crowned with this crown, named for Saint Stephen. Which kingdom used it?",
+   "a": "What is Hungary?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/A_Szent_Korona_el%C3%B6lr%C5%91l_2.jpg/960px-A_Szent_Korona_el%C3%B6lr%C5%91l_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Szent_Korona_el%C3%B6lr%C5%91l_2.jpg",
+    "credit": "Tolfavi (Hungarian Wikipedia)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "royalty-m19",
+   "tier": 5,
+   "q": "Painted by Anton Graff, this Prussian king was nicknamed 'Old Fritz.' Who is he?",
+   "a": "Who is Frederick the Great?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Portrait_of_Frederick_II_%28the_Great%29%2C_King_of_Prussia%2C_by_Anton_Graff_at_Sanssouci.jpg/960px-Portrait_of_Frederick_II_%28the_Great%29%2C_King_of_Prussia%2C_by_Anton_Graff_at_Sanssouci.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Frederick_II_(the_Great),_King_of_Prussia,_by_Anton_Graff_at_Sanssouci.jpg",
+    "credit": "Yair Haklai",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "royalty-m20",
+   "tier": 5,
+   "q": "Listen: Handel wrote this anthem for George II's 1727 coronation, and it has been sung at every British coronation since. Name it.",
+   "a": "What is Zadok the Priest?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b8/Handel_-_Zadok_the_Priest%2C_HWV_258_%28St_Matthew%27s_Concert_Choir%29.oga/Handel_-_Zadok_the_Priest%2C_HWV_258_%28St_Matthew%27s_Concert_Choir%29.oga.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Handel_-_Zadok_the_Priest,_HWV_258_(St_Matthew's_Concert_Choir).oga",
+    "credit": "St Matthew's Concert Choir (performance); music by George Frideric Handel",
+    "license": "CC BY 3.0"
+   }
+  }
+ ]
+}

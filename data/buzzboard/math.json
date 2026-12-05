@@ -1,0 +1,583 @@
+{
+ "category": "Math & Numbers",
+ "slug": "math",
+ "group": "Science",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "math-01",
+   "q": "Fans celebrate this number every March 14, which also happens to be Albert Einstein's birthday",
+   "a": "What is pi?",
+   "tier": 1
+  },
+  {
+   "id": "math-02",
+   "q": "A tech giant's name is an intentional misspelling of this word for 10 to the 100th power, a 1 followed by 100 zeros",
+   "a": "What is a googol?",
+   "tier": 1
+  },
+  {
+   "id": "math-03",
+   "q": "2 is the only even one of these: whole numbers greater than 1 that can be divided evenly only by 1 and themselves",
+   "a": "What is a prime number (prime)?",
+   "tier": 1
+  },
+  {
+   "id": "math-04",
+   "q": "Mathematicians write this endless idea with a symbol that looks like an 8 lying on its side",
+   "a": "What is infinity?",
+   "tier": 1
+  },
+  {
+   "id": "math-05",
+   "q": "Long before electronic calculators, people did fast arithmetic by sliding beads along the rods of this counting frame",
+   "a": "What is an abacus?",
+   "tier": 1
+  },
+  {
+   "id": "math-06",
+   "q": "This number-placement puzzle fills a 9-by-9 grid so that each row, column and 3-by-3 box holds 1 through 9 exactly once",
+   "a": "What is Sudoku?",
+   "tier": 1
+  },
+  {
+   "id": "math-07",
+   "q": "Overlapping circles that show what groups have in common are named after this logician, who introduced them in an 1880 paper",
+   "a": "Who is John Venn?",
+   "tier": 1
+  },
+  {
+   "id": "math-08",
+   "q": "Skaters and snowboarders name a full spin after this number, the degrees in a complete circle",
+   "a": "What is 360?",
+   "tier": 1
+  },
+  {
+   "id": "math-09",
+   "q": "In this famous number pattern, 0, 1, 1, 2, 3, 5, 8, 13…, each term is the sum of the two before it",
+   "a": "What is the Fibonacci sequence?",
+   "tier": 1
+  },
+  {
+   "id": "math-10",
+   "q": "The classic black-and-white soccer ball is stitched from 12 pentagons and 20 of these shapes",
+   "a": "What are hexagons?",
+   "tier": 1
+  },
+  {
+   "id": "math-11",
+   "q": "By modern definition, this positive whole number is neither prime nor composite",
+   "a": "What is 1 (one)?",
+   "tier": 2
+  },
+  {
+   "id": "math-12",
+   "q": "This number is considered lucky in Chinese culture because its name sounds like the word for getting rich",
+   "a": "What is 8 (eight)?",
+   "tier": 2
+  },
+  {
+   "id": "math-13",
+   "q": "Lincoln's Gettysburg Address opens with four of these 20-year units 'and seven years ago'",
+   "a": "What is a score?",
+   "tier": 2
+  },
+  {
+   "id": "math-14",
+   "q": "Give a paper band a half-twist and tape the ends together and you get this loop with only one side and one edge",
+   "a": "What is a Möbius strip?",
+   "tier": 2
+  },
+  {
+   "id": "math-15",
+   "q": "Often written with the Greek letter phi, this 'divine proportion' is about 1.618",
+   "a": "What is the golden ratio?",
+   "tier": 2
+  },
+  {
+   "id": "math-16",
+   "q": "Ignoring air resistance, a thrown basketball travels along this U-shaped curve",
+   "a": "What is a parabola?",
+   "tier": 2
+  },
+  {
+   "id": "math-17",
+   "q": "Benoit Mandelbrot coined this word in 1975 for shapes whose small pieces look similar to the whole at every scale of magnification",
+   "a": "What is a fractal?",
+   "tier": 2
+  },
+  {
+   "id": "math-18",
+   "q": "In math, the exclamation point in '5!' means this operation, giving 5 x 4 x 3 x 2 x 1 = 120",
+   "a": "What is factorial?",
+   "tier": 2
+  },
+  {
+   "id": "math-19",
+   "q": "The 20-sided die used in role-playing games has this regular shape, made of 20 equilateral triangles",
+   "a": "What is an icosahedron?",
+   "tier": 2
+  },
+  {
+   "id": "math-20",
+   "q": "Each number in this triangular array, named for a French thinker, is the sum of the two numbers just above it",
+   "a": "What is Pascal's triangle?",
+   "tier": 2
+  },
+  {
+   "id": "math-21",
+   "q": "Around 1637 a Frenchman wrote that a book's margin was too narrow to hold his proof of this; Andrew Wiles finally proved it in 1994",
+   "a": "What is Fermat's Last Theorem?",
+   "tier": 3
+  },
+  {
+   "id": "math-22",
+   "q": "The right-triangle rule a² + b² = c² is named after this Greek thinker, who is said to have forbidden his followers to eat fava beans",
+   "a": "Who is Pythagoras?",
+   "tier": 3
+  },
+  {
+   "id": "math-23",
+   "q": "A popular story says this German genius, as an elementary student, quickly summed 1 to 100 by spotting 50 pairs that each make 101",
+   "a": "Who is Carl Friedrich Gauss?",
+   "tier": 3
+  },
+  {
+   "id": "math-24",
+   "q": "The x-y coordinate system is called 'Cartesian' after this French philosopher who wrote 'I think, therefore I am'",
+   "a": "Who is René Descartes?",
+   "tier": 3
+  },
+  {
+   "id": "math-25",
+   "q": "Russell Crowe played this game-theory mathematician and Nobel winner in 'A Beautiful Mind'",
+   "a": "Who is John Nash?",
+   "tier": 3
+  },
+  {
+   "id": "math-26",
+   "q": "In this puzzle named for a game-show host, switching to the other unopened door doubles your chance of winning the car",
+   "a": "What is the Monty Hall problem?",
+   "tier": 3
+  },
+  {
+   "id": "math-27",
+   "q": "6 and 28 are the two smallest of these, which equal the sum of their other divisors (1 + 2 + 3 = 6)",
+   "a": "What are perfect numbers?",
+   "tier": 3
+  },
+  {
+   "id": "math-28",
+   "q": "This constant, about 2.718, is the base of natural logarithms and pops up in compound interest",
+   "a": "What is e (Euler's number)?",
+   "tier": 3
+  },
+  {
+   "id": "math-29",
+   "q": "Also called a hypercube, this is the four-dimensional version of a cube",
+   "a": "What is a tesseract?",
+   "tier": 3
+  },
+  {
+   "id": "math-30",
+   "q": "Twelve dozen, or 144, is called this",
+   "a": "What is a gross?",
+   "tier": 3
+  },
+  {
+   "id": "math-31",
+   "q": "Arguably the most prolific mathematician ever, this Swiss genius said of losing his sight, 'Now I will have fewer distractions'",
+   "a": "Who is Leonhard Euler?",
+   "tier": 4
+  },
+  {
+   "id": "math-32",
+   "q": "This Alexandrian philosopher, astronomer and mathematician, who died in 415, is the first female polymath whose life is reasonably well recorded",
+   "a": "Who is Hypatia?",
+   "tier": 4
+  },
+  {
+   "id": "math-33",
+   "q": "The word 'algebra' comes from the title of this 9th-century scholar's book, and the word 'algorithm' comes from the Latin form of his name",
+   "a": "Who is al-Khwarizmi?",
+   "tier": 4
+  },
+  {
+   "id": "math-34",
+   "q": "In 2014 this Stanford professor from Iran became the first woman to win the Fields Medal",
+   "a": "Who is Maryam Mirzakhani?",
+   "tier": 4
+  },
+  {
+   "id": "math-35",
+   "q": "A chain or rope hanging under its own weight between two points forms this curve; St. Louis's Gateway Arch is a weighted, upside-down version",
+   "a": "What is a catenary?",
+   "tier": 4
+  },
+  {
+   "id": "math-36",
+   "q": "The largest known prime, and many of the runners-up, are this type of prime number: one less than a power of two",
+   "a": "What are Mersenne primes?",
+   "tier": 4
+  },
+  {
+   "id": "math-37",
+   "q": "Welsh mathematician Robert Recorde invented this symbol in 1557, choosing two parallel lines because 'no two things can be more equal'",
+   "a": "What is the equals sign (=)?",
+   "tier": 4
+  },
+  {
+   "id": "math-38",
+   "q": "These three letters, short for the Latin 'quod erat demonstrandum,' traditionally mark the end of a proof",
+   "a": "What is Q.E.D.?",
+   "tier": 4
+  },
+  {
+   "id": "math-39",
+   "q": "Proved in 1976 with heavy help from a computer, this result sets the most colors a flat map ever needs so that no two neighboring regions match",
+   "a": "What is the four color theorem?",
+   "tier": 4
+  },
+  {
+   "id": "math-40",
+   "q": "This Greek philosopher's most famous paradox argues that swift Achilles can never catch a tortoise that has a head start",
+   "a": "Who is Zeno (Zeno of Elea)?",
+   "tier": 4
+  },
+  {
+   "id": "math-41",
+   "q": "Halve it if even, triple it and add one if odd: this unproven guess says any positive whole number will eventually reach 1",
+   "a": "What is the Collatz conjecture?",
+   "tier": 5
+  },
+  {
+   "id": "math-42",
+   "q": "This 'law' says that in many real-world data sets the leading digit is 1 about 30% of the time",
+   "a": "What is Benford's law?",
+   "tier": 5
+  },
+  {
+   "id": "math-43",
+   "q": "In a 1924 lecture, a German mathematician imagined this fully booked building with infinitely many rooms that can still fit more guests",
+   "a": "What is Hilbert's Hotel (Hilbert's paradox of the Grand Hotel)?",
+   "tier": 5
+  },
+  {
+   "id": "math-44",
+   "q": "Take a 4-digit number whose digits aren't all the same, subtract its digits in rising order from its digits in falling order, repeat: you'll hit this",
+   "a": "What is 6174?",
+   "tier": 5
+  },
+  {
+   "id": "math-45",
+   "q": "G. H. Hardy called his taxi's number 'dull,' but Ramanujan noted it was the smallest number that is a sum of two cubes in two different ways",
+   "a": "What is 1729?",
+   "tier": 5
+  },
+  {
+   "id": "math-46",
+   "q": "In 1897 this state's House of Representatives passed, without a single 'no' vote, a bill implying wrong values for pi",
+   "a": "What is Indiana?",
+   "tier": 5
+  },
+  {
+   "id": "math-47",
+   "q": "This Russian mathematician proved the Poincaré conjecture, then turned down both the Fields Medal and a $1 million prize",
+   "a": "Who is Grigori Perelman?",
+   "tier": 5
+  },
+  {
+   "id": "math-48",
+   "q": "This French mathematician wrote to Gauss under the male pen name 'Monsieur Le Blanc,' fearing the ridicule then aimed at female scientists",
+   "a": "Who is Sophie Germain?",
+   "tier": 5
+  },
+  {
+   "id": "math-49",
+   "q": "His 628 CE treatise is the first book to give rules for doing arithmetic with zero and negative numbers",
+   "a": "Who is Brahmagupta?",
+   "tier": 5
+  },
+  {
+   "id": "math-50",
+   "q": "First described in 1882, this closed surface has no inside or outside and cannot be built in 3-D space without passing through itself",
+   "a": "What is a Klein bottle?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "math-m01",
+   "tier": 1,
+   "q": "Name this bead-sliding calculating tool (this one is the Japanese kind).",
+   "a": "What is an abacus (soroban)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Soroban_%28Abacus%29.JPG/960px-Soroban_%28Abacus%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Soroban_(Abacus).JPG",
+    "credit": "Fisle",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "math-m02",
+   "tier": 1,
+   "q": "Name this one-sided paper loop, made by giving a paper ribbon a half-twist before taping the ends.",
+   "a": "What is a Möbius strip (Möbius band)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/M%C3%B6bius_Band_of_paper.jpg/960px-M%C3%B6bius_Band_of_paper.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%B6bius_Band_of_paper.jpg",
+    "credit": "Abigail Harris",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "math-m03",
+   "tier": 2,
+   "q": "Gamers call these d20s. Name the 20-faced shape of these dice.",
+   "a": "What is an icosahedron?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/W%C3%BCrfel%2C_Ikosaeder_%28W20%29_--_2021_--_5591.jpg/960px-W%C3%BCrfel%2C_Ikosaeder_%28W20%29_--_2021_--_5591.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:W%C3%BCrfel,_Ikosaeder_(W20)_--_2021_--_5591.jpg",
+    "credit": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "math-m04",
+   "tier": 2,
+   "q": "Name this famous number pattern, where each number is the sum of the two above it.",
+   "a": "What is Pascal's triangle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Pascal%27s_Triangle_rows_0-16.svg/960px-Pascal%27s_Triangle_rows_0-16.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Pascal's_Triangle_rows_0-16.svg",
+    "credit": "Nonenmac at English Wikipedia",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "math-m05",
+   "tier": 2,
+   "q": "Name the 12-faced shape of this mysterious ancient Roman copper-alloy object.",
+   "a": "What is a dodecahedron?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Roman_dodecahedron.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_dodecahedron.jpg",
+    "credit": "User:Itub",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "math-m06",
+   "tier": 3,
+   "q": "Name this famous fractal, first drawn in 1978 and named after the mathematician who made high-quality images of it in 1980.",
+   "a": "What is the Mandelbrot set?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Mandelbrot_Set_B%26W_1920x1080.png/960px-Mandelbrot_Set_B%26W_1920x1080.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Mandelbrot_Set_B%26W_1920x1080.png",
+    "credit": "Helibene",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "math-m07",
+   "tier": 3,
+   "q": "Name this fractal, named for a Polish mathematician, made by repeatedly cutting the middle out of every three-sided piece.",
+   "a": "What is the Sierpiński triangle (Sierpinski triangle)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Sierpinski_triangle_9th_iteration.svg/960px-Sierpinski_triangle_9th_iteration.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Sierpinski_triangle_9th_iteration.svg",
+    "credit": "MaitreyaVaruna using software made by IkarosKappler",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "math-m08",
+   "tier": 3,
+   "q": "Name this optical illusion, a three-sided figure that can't exist as a real solid.",
+   "a": "What is the Penrose triangle (impossible tribar)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Penrose_triangle.svg/960px-Penrose_triangle.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Penrose_triangle.svg",
+    "credit": "User:Bromskloss",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "math-m09",
+   "tier": 3,
+   "q": "Name this 17th-century French philosopher-mathematician; x-y coordinates are named for him.",
+   "a": "Who is René Descartes?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Frans_Hals%2C_Portrait_of_Ren%C3%A9_Descartes.jpg/960px-Frans_Hals%2C_Portrait_of_Ren%C3%A9_Descartes.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Frans_Hals,_Portrait_of_Ren%C3%A9_Descartes.jpg",
+    "credit": "Frans Hals",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "math-m10",
+   "tier": 3,
+   "q": "Before pocket calculators, engineers multiplied and divided with this sliding device. Name it.",
+   "a": "What is a slide rule?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Rechenschieber_BW_2026-02-15_17-55-08.jpg/960px-Rechenschieber_BW_2026-02-15_17-55-08.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rechenschieber_BW_2026-02-15_17-55-08.jpg",
+    "credit": "Berthold Werner",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "math-m11",
+   "tier": 4,
+   "q": "Name this fractal curve, built by adding smaller and smaller triangles to the sides of a triangle.",
+   "a": "What is the Koch snowflake?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Koch_Snowflake_7th_iteration.png/960px-Koch_Snowflake_7th_iteration.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Koch_Snowflake_7th_iteration.png",
+    "credit": "Walwal20",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "math-m12",
+   "tier": 4,
+   "q": "Name this 18th-century Swiss mathematician, arguably the most prolific in history.",
+   "a": "Who is Leonhard Euler?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Leonhard_Euler_-_Jakob_Emanuel_Handmann_%28Kunstmuseum_Basel%29.jpg/960px-Leonhard_Euler_-_Jakob_Emanuel_Handmann_%28Kunstmuseum_Basel%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Leonhard_Euler_-_Jakob_Emanuel_Handmann_(Kunstmuseum_Basel).jpg",
+    "credit": "Jakob Emanuel Handmann",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "math-m13",
+   "tier": 4,
+   "q": "Name this German mathematician, painted in 1840, often ranked among the greatest of all time.",
+   "a": "Who is Carl Friedrich Gauss?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Carl_Friedrich_Gauss_1840_by_Jensen.jpg/960px-Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg",
+    "credit": "Christian Albrecht Jensen",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "math-m14",
+   "tier": 4,
+   "q": "Name this glass model of a surface with no inside or outside.",
+   "a": "What is a Klein bottle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Klein_bottle_glass2.jpg/960px-Klein_bottle_glass2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Klein_bottle_glass2.jpg",
+    "credit": "PaulT (Gunther Tschuch)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "math-m15",
+   "tier": 4,
+   "q": "Name this ancient Egyptian math document, copied by a scribe named Ahmes and now in the British Museum.",
+   "a": "What is the Rhind Mathematical Papyrus (Rhind papyrus)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Rhind_Mathematical_Papyrus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rhind_Mathematical_Papyrus.jpg",
+    "credit": "Unknown ancient Egyptian scribe",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "math-m16",
+   "tier": 4,
+   "q": "The Inca stored numbers in knots tied on cords like these. Name this record-keeping device.",
+   "a": "What is a quipu (khipu)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Inca_Quipu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Inca_Quipu.jpg",
+    "credit": "Claus Ableiter",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "math-m17",
+   "tier": 5,
+   "q": "Balls bouncing down through rows of pegs pile up in a bell curve in this classroom device. Name it.",
+   "a": "What is a Galton board (bean machine)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Galton_board.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Galton_board.png",
+    "credit": "Svjo",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "math-m18",
+   "tier": 5,
+   "q": "Found in the Congo, this Stone Age tool with rows of carved notches may be a very early math device. Name it.",
+   "a": "What is the Ishango bone?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Ishango_bone.jpg/960px-Ishango_bone.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ishango_bone.jpg",
+    "credit": "JhowieNitnek",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "math-m19",
+   "tier": 5,
+   "q": "Name this curved shape of constant width, which can roll smoothly between two parallel lines like a circle.",
+   "a": "What is a Reuleaux triangle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/ReuleauxTriangle_only.svg/960px-ReuleauxTriangle_only.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:ReuleauxTriangle_only.svg",
+    "credit": "Andrew Pertsev",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "math-m20",
+   "tier": 5,
+   "q": "Write whole numbers going around and around a square, mark only the primes, and you get this 1963 pattern. Name it.",
+   "a": "What is the Ulam spiral (prime spiral)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ulam_spiral_howto_primes_only.svg/960px-Ulam_spiral_howto_primes_only.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Ulam_spiral_howto_primes_only.svg",
+    "credit": "Onmywaybackhome",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "math-m21",
+   "tier": 5,
+   "q": "Name this pattern of two rhombus tiles that covers a plane but never repeats, studied by a famous physicist in the 1970s.",
+   "a": "What is a Penrose tiling?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Penrose_Tiling_%28Rhombi%29.svg/960px-Penrose_Tiling_%28Rhombi%29.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Penrose_Tiling_(Rhombi).svg",
+    "credit": "Inductiveload",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

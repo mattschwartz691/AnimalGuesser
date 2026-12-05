@@ -183,6 +183,13 @@
    "perTier": 10
   },
   {
+   "slug": "ecosystems",
+   "name": "Ecosystems & Biomes",
+   "group": "Science",
+   "count": 70,
+   "perTier": 10
+  },
+  {
    "slug": "scientists",
    "name": "Famous Scientists",
    "group": "Science",
@@ -190,8 +197,22 @@
    "perTier": 10
   },
   {
+   "slug": "genetics-evolution",
+   "name": "Genetics & Evolution",
+   "group": "Science",
+   "count": 71,
+   "perTier": 10
+  },
+  {
    "slug": "human-body",
    "name": "Human Body",
+   "group": "Science",
+   "count": 71,
+   "perTier": 10
+  },
+  {
+   "slug": "math",
+   "name": "Math & Numbers",
    "group": "Science",
    "count": 71,
    "perTier": 10
@@ -386,10 +407,24 @@
    "perTier": 10
   },
   {
+   "slug": "maps",
+   "name": "Maps, Borders & Time Zones",
+   "group": "Geography",
+   "count": 71,
+   "perTier": 10
+  },
+  {
    "slug": "physical-geography",
    "name": "Mountains, Rivers & Deserts",
    "group": "Geography",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "oceans-seas",
+   "name": "Oceans & Seas",
+   "group": "Geography",
+   "count": 72,
    "perTier": 10
   },
   {
@@ -449,6 +484,13 @@
    "perTier": 10
   },
   {
+   "slug": "royalty",
+   "name": "Kings & Queens",
+   "group": "History",
+   "count": 70,
+   "perTier": 10
+  },
+  {
    "slug": "pirates",
    "name": "Pirates",
    "group": "History",
@@ -491,6 +533,13 @@
    "perTier": 20
   },
   {
+   "slug": "wwi",
+   "name": "World War I",
+   "group": "History",
+   "count": 72,
+   "perTier": 10
+  },
+  {
    "slug": "wwii",
    "name": "World War II",
    "group": "History",
@@ -509,6 +558,13 @@
    "name": "Candy & Snacks",
    "group": "Everyday Life",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "fashion",
+   "name": "Clothing & Fashion",
+   "group": "Everyday Life",
+   "count": 73,
    "perTier": 10
   },
   {
@@ -533,6 +589,13 @@
    "perTier": 10
   },
   {
+   "slug": "cooking",
+   "name": "Kitchen & Cooking",
+   "group": "Everyday Life",
+   "count": 72,
+   "perTier": 10
+  },
+  {
    "slug": "money",
    "name": "Money & Currency",
    "group": "Everyday Life",
@@ -544,6 +607,13 @@
    "name": "Theme Parks & Roller Coasters",
    "group": "Everyday Life",
    "count": 69,
+   "perTier": 10
+  },
+  {
+   "slug": "toys",
+   "name": "Toys",
+   "group": "Everyday Life",
+   "count": 71,
    "perTier": 10
   },
   {

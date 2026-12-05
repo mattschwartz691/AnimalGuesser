@@ -1,0 +1,583 @@
+{
+ "category": "Maps, Borders & Time Zones",
+ "slug": "maps",
+ "group": "Geography",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "maps-01",
+   "q": "The South American country of Ecuador takes its name from this imaginary line, which runs through it at 0 degrees",
+   "a": "What is the equator?",
+   "tier": 1
+  },
+  {
+   "id": "maps-02",
+   "q": "Together with its opposite at 180 degrees, this 0-degree line of longitude through Greenwich splits Earth into Eastern and Western Hemispheres",
+   "a": "What is the prime meridian?",
+   "tier": 1
+  },
+  {
+   "id": "maps-03",
+   "q": "This star-shaped diagram on maps and charts shows north, east, south, west and the points in between",
+   "a": "What is a compass rose?",
+   "tier": 1
+  },
+  {
+   "id": "maps-04",
+   "q": "Roughly following 180 degrees of longitude through the Pacific, it marks where the calendar flips from one day to the next",
+   "a": "What is the International Date Line?",
+   "tier": 1
+  },
+  {
+   "id": "maps-05",
+   "q": "'Spring forward, fall back' is a memory trick for the clock changes of this practice",
+   "a": "What is daylight saving time?",
+   "tier": 1
+  },
+  {
+   "id": "maps-06",
+   "q": "Gerardus Mercator honored a Titan of Greek myth by giving his 1595 work this name, which now means a book of maps",
+   "a": "What is an atlas?",
+   "tier": 1
+  },
+  {
+   "id": "maps-07",
+   "q": "With 54 fully recognized sovereign states, this continent has the most countries",
+   "a": "What is Africa?",
+   "tier": 1
+  },
+  {
+   "id": "maps-08",
+   "q": "At this monument, Arizona, Utah, Colorado and New Mexico meet at a single point, the only such spot in the US",
+   "a": "What is the Four Corners?",
+   "tier": 1
+  },
+  {
+   "id": "maps-09",
+   "q": "This word means the study and practice of making and using maps",
+   "a": "What is cartography?",
+   "tier": 1
+  },
+  {
+   "id": "maps-10",
+   "q": "Switzerland, Bolivia and Mongolia are among the 44 countries described by this word, meaning they have no coastline",
+   "a": "What is landlocked?",
+   "tier": 1
+  },
+  {
+   "id": "maps-11",
+   "q": "First presented in 1569, this navigation-friendly way of drawing the world makes Greenland and Antarctica look far bigger than they really are",
+   "a": "What is the Mercator projection?",
+   "tier": 2
+  },
+  {
+   "id": "maps-12",
+   "q": "North of this line of latitude, at about 66.5 degrees N, the Sun doesn't set on the June solstice",
+   "a": "What is the Arctic Circle?",
+   "tier": 2
+  },
+  {
+   "id": "maps-13",
+   "q": "The northernmost latitude where the Sun can be directly overhead, it is also the southern limit of NATO's mutual-defense pledge",
+   "a": "What is the Tropic of Cancer?",
+   "tier": 2
+  },
+  {
+   "id": "maps-14",
+   "q": "Surveyed by two English astronomers in the 1760s, this boundary along Pennsylvania's southern edge came to symbolize the North-South divide",
+   "a": "What is the Mason-Dixon line?",
+   "tier": 2
+  },
+  {
+   "id": "maps-15",
+   "q": "About 2,030 km of the Canada-US border, from the Strait of Georgia to the Lake of the Woods, follows this line of latitude",
+   "a": "What is the 49th parallel?",
+   "tier": 2
+  },
+  {
+   "id": "maps-16",
+   "q": "About 250 km long and 4 km wide, this strip of land between North and South Korea was created by the 1953 armistice",
+   "a": "What is the DMZ (Demilitarized Zone)?",
+   "tier": 2
+  },
+  {
+   "id": "maps-17",
+   "q": "On a topographic map, these curves join points of equal elevation; when they crowd close together, the slope is steep",
+   "a": "What are contour lines?",
+   "tier": 2
+  },
+  {
+   "id": "maps-18",
+   "q": "From the Greek word for 'neck', it is a narrow strip of land connecting two larger landmasses, like Panama",
+   "a": "What is an isthmus?",
+   "tier": 2
+  },
+  {
+   "id": "maps-19",
+   "q": "Released in 2013 by a Swedish developer, this online game drops you into a random Google Street View spot to figure out where you are",
+   "a": "What is GeoGuessr?",
+   "tier": 2
+  },
+  {
+   "id": "maps-20",
+   "q": "Called the Río Bravo in Mexico, this river forms the border between Texas and four Mexican states",
+   "a": "What is the Rio Grande?",
+   "tier": 2
+  },
+  {
+   "id": "maps-21",
+   "q": "A 1714 British act offered up to 20,000 pounds for a reliable way to find this at sea; clockmaker John Harrison eventually collected over 23,000",
+   "a": "What is longitude?",
+   "tier": 3
+  },
+  {
+   "id": "maps-22",
+   "q": "Originally one minute of latitude, this unit of distance is now defined as exactly 1,852 meters; one per hour is a knot",
+   "a": "What is a nautical mile?",
+   "tier": 3
+  },
+  {
+   "id": "maps-23",
+   "q": "The effective successor to GMT in everyday use, this world clock standard got its official three-letter abbreviation in 1967",
+   "a": "What is UTC (Coordinated Universal Time)?",
+   "tier": 3
+  },
+  {
+   "id": "maps-24",
+   "q": "Russia's westernmost region, this territory on the Baltic is cut off from the rest of the country, wedged between Poland and Lithuania",
+   "a": "What is Kaliningrad (Kaliningrad Oblast)?",
+   "tier": 3
+  },
+  {
+   "id": "maps-25",
+   "q": "The largest of the world's three countries completely surrounded by just one other country, this mountain kingdom has the highest peak in southern Africa",
+   "a": "What is Lesotho?",
+   "tier": 3
+  },
+  {
+   "id": "maps-26",
+   "q": "The world's smallest country to border two countries, this Alpine principality is one of only two doubly landlocked nations",
+   "a": "What is Liechtenstein?",
+   "tier": 3
+  },
+  {
+   "id": "maps-27",
+   "q": "This South American country lost its Pacific coastline to Chile in the War of the Pacific (1879-1884)",
+   "a": "What is Bolivia?",
+   "tier": 3
+  },
+  {
+   "id": "maps-28",
+   "q": "Running along the Rockies and Andes, this line separates rivers draining to the Pacific from those draining to the Atlantic and Arctic",
+   "a": "What is the Continental Divide (Great Divide)?",
+   "tier": 3
+  },
+  {
+   "id": "maps-29",
+   "q": "Latin for 'unknown land', this phrase was used by mapmakers for regions that had not been mapped",
+   "a": "What is terra incognita?",
+   "tier": 3
+  },
+  {
+   "id": "maps-30",
+   "q": "Mapping software jokingly gives this name to the spot at 0 degrees latitude, 0 degrees longitude off West Africa, where bad data piles up",
+   "a": "What is Null Island?",
+   "tier": 3
+  },
+  {
+   "id": "maps-31",
+   "q": "First described by a Scottish clergyman in 1855 and popularized in the 1970s, this rectangular equal-area world map set off a fight over the politics of maps",
+   "a": "What is the Gall-Peters projection?",
+   "tier": 4
+  },
+  {
+   "id": "maps-32",
+   "q": "Only one copy survives of this 1507 world map, the first to use the name 'America'; it is now at the Library of Congress",
+   "a": "What is the Waldseemüller map?",
+   "tier": 4
+  },
+  {
+   "id": "maps-33",
+   "q": "At the end of 2011, this Pacific nation skipped Friday, December 30 entirely by jumping across the International Date Line",
+   "a": "What is Samoa?",
+   "tier": 4
+  },
+  {
+   "id": "maps-34",
+   "q": "Just 3.8 km apart in the Bering Strait, these two rocky specks, one Russian and one American, are nicknamed 'Tomorrow Island' and 'Yesterday Island'",
+   "a": "What are the Diomede Islands?",
+   "tier": 4
+  },
+  {
+   "id": "maps-35",
+   "q": "Canada and Denmark ended their tongue-in-cheek 'Whisky War' over this tiny, barren Arctic rock in 2022 by splitting it roughly in half",
+   "a": "What is Hans Island?",
+   "tier": 4
+  },
+  {
+   "id": "maps-36",
+   "q": "About 94% underwater, this sunken mass of continental crust is nearly the size of Australia; New Zealand is its biggest part above sea level",
+   "a": "What is Zealandia?",
+   "tier": 4
+  },
+  {
+   "id": "maps-37",
+   "q": "Named from Greek words for 'area' and 'multitude', this kind of map shades regions like states or counties by a statistic such as income",
+   "a": "What is a choropleth map?",
+   "tier": 4
+  },
+  {
+   "id": "maps-38",
+   "q": "This London company's geocode system gives every roughly 3-meter square on Earth a unique address made of three dictionary terms",
+   "a": "What is what3words?",
+   "tier": 4
+  },
+  {
+   "id": "maps-39",
+   "q": "Better known for the Almagest, this 2nd-century Greco-Roman scholar wrote a 'Geography' giving latitude and longitude for every place in it",
+   "a": "Who is Ptolemy (Claudius Ptolemy)?",
+   "tier": 4
+  },
+  {
+   "id": "maps-40",
+   "q": "Azerbaijan's Nakhchivan is an example of this: a piece of a country cut off from the main part by foreign territory",
+   "a": "What is an exclave?",
+   "tier": 4
+  },
+  {
+   "id": "maps-41",
+   "q": "Since 1998 the National Geographic Society has used this way of flattening the globe, whose German name refers to reducing three kinds of distortion, for its world maps",
+   "a": "What is the Winkel tripel projection?",
+   "tier": 5
+  },
+  {
+   "id": "maps-42",
+   "q": "Because of a mismatch between boundaries drawn in 1899 and 1902, this 2,060-square-km patch between Egypt and Sudan is claimed by neither",
+   "a": "What is Bir Tawil?",
+   "tier": 5
+  },
+  {
+   "id": "maps-43",
+   "q": "Many small pieces of this Belgian municipality are surrounded by the Netherlands, and the border even runs through some houses",
+   "a": "What is Baarle-Hertog?",
+   "tier": 5
+  },
+  {
+   "id": "maps-44",
+   "q": "This Washington State community south of Vancouver can be reached by land from the rest of the US only by driving 25 miles through Canada",
+   "a": "What is Point Roberts?",
+   "tier": 5
+  },
+  {
+   "id": "maps-45",
+   "q": "Drawn in 1893 by a British diplomat and Afghanistan's emir, this 2,640-km boundary is now the Afghanistan-Pakistan border",
+   "a": "What is the Durand Line?",
+   "tier": 5
+  },
+  {
+   "id": "maps-46",
+   "q": "Hikers with a compass must adjust for this angle between where the needle points and true north, which varies from place to place",
+   "a": "What is magnetic declination (magnetic variation)?",
+   "tier": 5
+  },
+  {
+   "id": "maps-47",
+   "q": "Site of the 1659 Treaty of the Pyrenees, this uninhabited spot in the Bidasoa River switches between French and Spanish rule every six months",
+   "a": "What is Pheasant Island?",
+   "tier": 5
+  },
+  {
+   "id": "maps-48",
+   "q": "This Scottish-born Canadian railway engineer, who also designed Canada's first postage stamp, promoted worldwide standard time zones",
+   "a": "Who is Sandford Fleming?",
+   "tier": 5
+  },
+  {
+   "id": "maps-49",
+   "q": "Buckminster Fuller's world map projection unfolds Earth onto the flat net of a 20-sided icosahedron; it shares a name he gave to several of his other inventions",
+   "a": "What is the Dymaxion map?",
+   "tier": 5
+  },
+  {
+   "id": "maps-50",
+   "q": "This Antwerp mapmaker published the 'Theatrum Orbis Terrarum' in 1570, generally called the first modern atlas",
+   "a": "Who is Abraham Ortelius?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "maps-m01",
+   "tier": 1,
+   "q": "Name this star-shaped map diagram showing north, east, south, west and the points in between",
+   "a": "What is a compass rose?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Compass-rose-32-pt.svg/960px-Compass-rose-32-pt.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Compass-rose-32-pt.svg",
+    "credit": "JamesLucas",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "maps-m02",
+   "tier": 1,
+   "q": "At the center of this plaza, Arizona, Utah, Colorado and New Mexico meet at a single point. Name the spot",
+   "a": "What is the Four Corners (Four Corners Monument)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Quadripoint_marker_of_the_Four_Corners_Monument_seen_from_the_Arizona_quadrant%2C_panorama%2C_Navajo_Nation.jpg/960px-Quadripoint_marker_of_the_Four_Corners_Monument_seen_from_the_Arizona_quadrant%2C_panorama%2C_Navajo_Nation.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Quadripoint_marker_of_the_Four_Corners_Monument_seen_from_the_Arizona_quadrant,_panorama,_Navajo_Nation.jpg",
+    "credit": "Christian David",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "maps-m03",
+   "tier": 1,
+   "q": "The yellow stripe at this monument near Quito marks which imaginary line at 0 degrees latitude?",
+   "a": "What is the equator?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Mitad_del_Mundo_01.jpg/960px-Mitad_del_Mundo_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mitad_del_Mundo_01.jpg",
+    "credit": "Kaldari",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "maps-m04",
+   "tier": 1,
+   "q": "Each color on this world map marks places that keep their clocks on the same standard hour. Name these regions",
+   "a": "What are time zones?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Time_zones_of_the_world.svg/960px-Time_zones_of_the_world.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Time_zones_of_the_world.svg",
+    "credit": "Danyshramjil",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "maps-m05",
+   "tier": 2,
+   "q": "Greenland and Antarctica look hugely oversized on this navigation-friendly world map from 1569. Name this way of drawing the globe",
+   "a": "What is the Mercator projection?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Mercator_projection_SW.jpg/960px-Mercator_projection_SW.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercator_projection_SW.jpg",
+    "credit": "Strebe",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "maps-m06",
+   "tier": 2,
+   "q": "Name the thin, curvy brown marks on this topographic map, each joining points of equal elevation",
+   "a": "What are contour lines?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Topographic_map_example.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Topographic_map_example.png",
+    "credit": "USGS",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "maps-m07",
+   "tier": 2,
+   "q": "Name this navigation instrument, used to measure the angle between the Sun or a star and the horizon",
+   "a": "What is a sextant?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Marine_sextant.svg/960px-Marine_sextant.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Marine_sextant.svg",
+    "credit": "Joaquim Alves Gaspar",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "maps-m08",
+   "tier": 2,
+   "q": "This satellite photo shows a narrow strip of land linking two continents, with the Caribbean above and the Pacific below. Name this kind of landform",
+   "a": "What is an isthmus (Isthmus of Panama)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Satellite_image_of_Panama_in_March_2003.jpg/960px-Satellite_image_of_Panama_in_March_2003.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_Panama_in_March_2003.jpg",
+    "credit": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "maps-m09",
+   "tier": 3,
+   "q": "Name the dark-green Russian region on this map, wedged between Poland and Lithuania and cut off from the rest of Russia",
+   "a": "What is Kaliningrad (Kaliningrad Oblast)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Kaliningrad_Oblast_within_Europe.svg/960px-Kaliningrad_Oblast_within_Europe.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaliningrad_Oblast_within_Europe.svg",
+    "credit": "Blank map of Europe.svg: maix¿? et al / *derivative work: Alphathon /'æɫfə.θɒn/ (Alphathon)",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "maps-m10",
+   "tier": 3,
+   "q": "Name the small mountain kingdom shown in dark green, completely surrounded by South Africa",
+   "a": "What is Lesotho?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Locator_map_of_Lesotho_in_Africa.svg/960px-Locator_map_of_Lesotho_in_Africa.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Locator_map_of_Lesotho_in_Africa.svg",
+    "credit": "Shosholoza",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "maps-m11",
+   "tier": 3,
+   "q": "Africa looks stretched tall on this rectangular world map, which shows every country at its true relative area. Name this way of drawing the globe",
+   "a": "What is the Gall-Peters projection?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Gall%E2%80%93Peters_projection_SW.jpg/960px-Gall%E2%80%93Peters_projection_SW.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gall%E2%80%93Peters_projection_SW.jpg",
+    "credit": "Strebe",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "maps-m12",
+   "tier": 4,
+   "q": "Name this 1507 world wall map, the first to put the name 'America' on the New World",
+   "a": "What is the Waldseemüller map?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Waldseemuller_map_2.jpg/960px-Waldseemuller_map_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Waldseemuller_map_2.jpg",
+    "credit": "Martin Waldseemüller",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "maps-m13",
+   "tier": 4,
+   "q": "One of these two rocky specks is Russian and one is American, and the International Date Line runs between them. Name them",
+   "a": "What are the Diomede Islands?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Diomede_Islands_Bering_Sea_Jul_2006.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Diomede_Islands_Bering_Sea_Jul_2006.jpg",
+    "credit": "Dave Cohoe",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "maps-m14",
+   "tier": 4,
+   "q": "A Danish naval officer poses on this tiny Arctic rock, once the center of a friendly 'Whisky War' with Canada. Name it",
+   "a": "What is Hans Island?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Hans_Island%2C_2003-08-01%2C_UTC_2301%2C_HDMS_Triton%2C_Commanding_Officer%2C_Cdr._s.g._Per_Starklint.jpg/960px-Hans_Island%2C_2003-08-01%2C_UTC_2301%2C_HDMS_Triton%2C_Commanding_Officer%2C_Cdr._s.g._Per_Starklint.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hans_Island,_2003-08-01,_UTC_2301,_HDMS_Triton,_Commanding_Officer,_Cdr._s.g._Per_Starklint.jpg",
+    "credit": "Per Starklint",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "maps-m15",
+   "tier": 4,
+   "q": "Name the English clockmaker who built this sea watch, known as H4, to solve the problem of finding longitude at sea",
+   "a": "Who is John Harrison?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Harrison_H4_chronometer.jpg/960px-Harrison_H4_chronometer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harrison_H4_chronometer.jpg",
+    "credit": "Colonel Warden at en.wikipedia",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "maps-m16",
+   "tier": 4,
+   "q": "The crosses on this street mark a border between Belgium (B) and the Netherlands (NL) running right up to a front door. Name this Belgian town",
+   "a": "What is Baarle-Hertog (Baarle)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/House_Shared_By_Two_Countries.jpg/960px-House_Shared_By_Two_Countries.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:House_Shared_By_Two_Countries.jpg",
+    "credit": "Jack Soley",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "maps-m17",
+   "tier": 5,
+   "q": "Buckminster Fuller designed this world map, which unfolds Earth onto the flat triangles of an icosahedron. Name it",
+   "a": "What is the Dymaxion map?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Dymaxion_projection.png/960px-Dymaxion_projection.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Dymaxion_projection.png",
+    "credit": "Justin Kunimune",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "maps-m18",
+   "tier": 5,
+   "q": "National Geographic has used this way of drawing the world map since 1998. Name it",
+   "a": "What is the Winkel tripel projection?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Winkel_triple_projection_SW.jpg/960px-Winkel_triple_projection_SW.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Winkel_triple_projection_SW.jpg",
+    "credit": "Strebe",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "maps-m19",
+   "tier": 5,
+   "q": "This world map comes from the 'Theatrum Orbis Terrarum' of 1570, the first modern atlas. Name its Antwerp creator",
+   "a": "Who is Abraham Ortelius?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Theatrum_Orbis_Terrarum%2C_by_Abraham_Ortelius%2C_World%2C_1572.jpg/960px-Theatrum_Orbis_Terrarum%2C_by_Abraham_Ortelius%2C_World%2C_1572.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg",
+    "credit": "Abraham Ortelius",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "maps-m20",
+   "tier": 5,
+   "q": "Name this Scottish-born Canadian engineer, who promoted worldwide standard time zones",
+   "a": "Who is Sandford Fleming?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sir_Sandford_Fleming.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Sandford_Fleming.jpg",
+    "credit": "John Wycliffe Lowes Forster (1850-1938)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "maps-m21",
+   "tier": 5,
+   "q": "This small wooded spot in the Bidasoa River switches between French and Spanish rule every six months. Name it",
+   "a": "What is Pheasant Island?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Irun_-_Isla_de_los_Faisanes_sobre_el_r%C3%ADo_Bisasoa_01.jpg/960px-Irun_-_Isla_de_los_Faisanes_sobre_el_r%C3%ADo_Bisasoa_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Irun_-_Isla_de_los_Faisanes_sobre_el_r%C3%ADo_Bisasoa_01.jpg",
+    "credit": "Zarateman",
+    "license": "CC0"
+   }
+  }
+ ]
+}
