@@ -327,7 +327,7 @@ let seen = store.get("buzzboard-seen", {});   // slug → [clue ids] already sho
 
 async function loadCategory(slug) {
   if (DATA[slug]) return DATA[slug];
-  const res = await fetch(`${DATA_DIR}${slug}.json`);
+  const res = await fetch(`${DATA_DIR}${slug}.json`, {cache: "no-cache"});
   if (!res.ok) throw new Error(`Couldn't load ${slug} (${res.status})`);
   const json = await res.json();
   const tiers = [[], [], [], [], []], media = [[], [], [], [], []];
@@ -1095,7 +1095,7 @@ document.addEventListener("keydown", e => {
 
 async function loadIndex() {
   try {
-    const res = await fetch(`${DATA_DIR}index.json`);
+    const res = await fetch(`${DATA_DIR}index.json`, {cache: "no-cache"});
     CATEGORIES = (await res.json()).categories;
   } catch (e) {
     $("cats").innerHTML = `<p class="sub">The category list didn't load. Check your connection and reload the page.</p>`;
