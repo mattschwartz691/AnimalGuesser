@@ -1,0 +1,596 @@
+{
+ "category": "Sewing & Knitting",
+ "slug": "sewing-knitting",
+ "group": "Everyday Life",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "sewing-knitting-01",
+   "q": "In 2022, Monopoly fans voted this little sewing token back into the game, sending the T. rex token into retirement",
+   "a": "What is the thimble?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-02",
+   "q": "This yarn craft takes its name from the French word for 'hook', and unlike knitting it finishes each stitch before starting the next",
+   "a": "What is crochet?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-03",
+   "q": "On a hand-sewing needle, this is the name for the small hole at the blunt end that holds the thread",
+   "a": "What is the eye?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-04",
+   "q": "In The Nightmare Before Christmas, this rag doll, whose limbs are stuffed with fall leaves, sews herself back together whenever she falls apart",
+   "a": "Who is Sally?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-05",
+   "q": "In the 2009 stop-motion film Coraline, the Other Mother wants to sew these over the girl's eyes so she'll stay in the Other World forever",
+   "a": "What are buttons?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-06",
+   "q": "Often filled with cotton, wool, horsehair or sawdust, this soft holder keeps your pins and needles handy while you sew",
+   "a": "What is a pincushion?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-07",
+   "q": "This small tool has a forked tip with a tiny blade at the base of the fork, perfect for undoing stitches you got wrong",
+   "a": "What is a seam ripper?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-08",
+   "q": "Instead of straight blades, these scissors have saw-toothed ones that cut a zigzag edge",
+   "a": "What are pinking shears?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-09",
+   "q": "Two rings, one fitting snugly inside the other, hold fabric taut like a drum skin while you stitch a design",
+   "a": "What is an embroidery hoop (hoop)?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-10",
+   "q": "Each stitch in this popular counted-thread embroidery is shaped like the letter X, and together they build a pixel-like picture",
+   "a": "What is cross-stitch?",
+   "tier": 1
+  },
+  {
+   "id": "sewing-knitting-11",
+   "q": "This British Olympic diving champion was often shown knitting in the stands at the 2020 and 2024 Games while other athletes competed",
+   "a": "Who is Tom Daley?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-12",
+   "q": "Knitting has two basic stitches: the knit stitch, which looks like a little V, and this one, which looks like a wavy horizontal bump",
+   "a": "What is purl?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-13",
+   "q": "This adjustable loop is the usual starting point for both knitting and crochet, the very first loop put on the needle or hook",
+   "a": "What is a slip knot (slipknot)?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-14",
+   "q": "This crochet motif is worked in rounds from the center outward; sew a bunch together and you have a classic 1970s-style blanket",
+   "a": "What is a granny square?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-15",
+   "q": "Also called guerrilla knitting, this kind of street art wraps trees, lampposts and statues in colorful knitted or crocheted covers",
+   "a": "What is yarn bombing (yarnbombing)?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-16",
+   "q": "On a lockstitch sewing machine, the lower thread is wound onto this small spool that sits in a case below the fabric",
+   "a": "What is the bobbin?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-17",
+   "q": "The Brave Little Tailor brags that he killed 'seven at one blow', but his seven victims were really these pests that landed on his jam",
+   "a": "What are flies?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-18",
+   "q": "Hosted by Heidi Klum from 2004 to 2017, this reality competition has designers race the clock to sew outfits while mentor Tim Gunn urges 'Make it work'",
+   "a": "What is Project Runway?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-19",
+   "q": "Family stories first told by her grandson in the 1870s credit this Philadelphia upholsterer with sewing the first Stars and Stripes",
+   "a": "Who is Betsy Ross?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-20",
+   "q": "This three-dimensional model of a human torso lets a dressmaker check the fit and drape of a garment while making it",
+   "a": "What is a dress form (dressmaker's dummy, mannequin)?",
+   "tier": 2
+  },
+  {
+   "id": "sewing-knitting-21",
+   "q": "Named after one of the Shetland Islands, this two-colors-per-row knitting style became fashionable when the Prince of Wales wore it in public in 1921",
+   "a": "What is Fair Isle?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-22",
+   "q": "Traditionally off-white and covered in cable patterns, this fisherman's pullover is named for islands off the west coast of Ireland",
+   "a": "What is the Aran sweater (Aran jumper)?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-23",
+   "q": "This former actor didn't invent the sewing machine, but his practical home models, sold on installment payments, built a giant global company",
+   "a": "Who is Isaac Singer?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-24",
+   "q": "Sewing cut-out fabric shapes onto a larger background to make a picture is called this, from French and Latin verbs meaning 'to apply' or 'attach'",
+   "a": "What is appliqué (applique)?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-25",
+   "q": "A quilt has three layers: the decorative top, the backing, and this fluffy insulating material in the middle",
+   "a": "What is batting (wadding)?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-26",
+   "q": "This Japanese word names small stuffed creatures, like cute animals and food, that are crocheted or knitted from yarn",
+   "a": "What is amigurumi?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-27",
+   "q": "Alternating vertical stripes of knit and purl stitches make this stretchy pattern, used on cuffs and the hems of sweaters",
+   "a": "What is ribbing (rib stitch)?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-28",
+   "q": "First introduced by the company OLFA in 1979, this rolling-blade cutting tool was quickly adopted by quilters",
+   "a": "What is a rotary cutter?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-29",
+   "q": "A 2013 spin-off of a famous baking contest, this BBC show has home stitchers compete, judged by tailor Patrick Grant",
+   "a": "What is The Great British Sewing Bee?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-30",
+   "q": "This stitched fold tapers to a point, removing a wedge of fabric so a flat garment curves to fit the body, especially at the bust",
+   "a": "What is a dart?",
+   "tier": 3
+  },
+  {
+   "id": "sewing-knitting-31",
+   "q": "On September 10, 1846, this Massachusetts mechanic got the first U.S. patent for a lockstitch sewing machine, then defended it in court until 1854",
+   "a": "Who is Elias Howe?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-32",
+   "q": "The little strawberry dangling from a classic tomato-shaped pin holder is filled with this abrasive powder, which cleans and sharpens pins",
+   "a": "What is emery?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-33",
+   "q": "Meaning 'little stabs', this Japanese running-stitch technique, classically white thread on indigo cloth, was used to reinforce and mend clothes",
+   "a": "What is sashiko?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-34",
+   "q": "In Dickens's A Tale of Two Cities, this revolutionary secretly encodes the names of the Revolution's enemies in her knitting",
+   "a": "Who is Madame Defarge (Thérèse Defarge)?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-35",
+   "q": "Named for their gripping teeth, these small metal bars move up through a sewing machine's needle plate to pull the fabric along",
+   "a": "What are feed dogs?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-36",
+   "q": "Knitters make a test swatch, often 4 inches square, to check this measurement: the number of stitches and rows per inch",
+   "a": "What is gauge (tension)?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-37",
+   "q": "This New York inventor sold his 1849 safety pin patent for just $400, to pay off a $15 debt to a draftsman",
+   "a": "Who is Walter Hunt?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-38",
+   "q": "Bold quilts from this isolated African-American hamlet on the Alabama River were shown at the Whitney Museum and honored on U.S. stamps in 2006",
+   "a": "What is Gee's Bend?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-39",
+   "q": "The earliest known knitted items are 11th-century cotton socks found in the remains of Fustat, an old city that is now part of this capital",
+   "a": "What is Cairo?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-40",
+   "q": "On flat needles, knitting one row and purling the next makes this smooth fabric of stacked V's, which tends to curl at the edges",
+   "a": "What is stockinette (stocking stitch)?",
+   "tier": 4
+  },
+  {
+   "id": "sewing-knitting-41",
+   "q": "In 1831, some 150 to 200 angry tailors stormed this Frenchman's Paris workshop of about 80 sewing machines and destroyed dozens of them",
+   "a": "Who is Barthélemy Thimonnier?",
+   "tier": 5
+  },
+  {
+   "id": "sewing-knitting-42",
+   "q": "Used to close the toe of a hand-knit sock with an invisible join, this grafting technique is named after a famous British field marshal",
+   "a": "What is the Kitchener stitch?",
+   "tier": 5
+  },
+  {
+   "id": "sewing-knitting-43",
+   "q": "With his wife Ellen, this American began selling tissue-paper sewing patterns in a range of standard sizes in 1863",
+   "a": "Who is Ebenezer Butterick?",
+   "tier": 5
+  },
+  {
+   "id": "sewing-knitting-44",
+   "q": "Named for 'flame stitch' chairs in a Florence palace, this needlepoint style uses upright flat stitches laid in mathematical patterns",
+   "a": "What is Bargello (Florentine work)?",
+   "tier": 5
+  },
+  {
+   "id": "sewing-knitting-45",
+   "q": "Guna women of Panama make these colorful blouse panels by sewing layers of cloth together and cutting designs away in reverse appliqué",
+   "a": "What are molas?",
+   "tier": 5
+  },
+  {
+   "id": "sewing-knitting-46",
+   "q": "Latin for 'English work', this luxurious medieval needlework in gold and silver thread decorated church vestments; a 1295 Vatican inventory lists over 100 pieces",
+   "a": "What is Opus Anglicanum?",
+   "tier": 5
+  },
+  {
+   "id": "sewing-knitting-47",
+   "q": "Knit from fine goat down, this Russian lace wrap named for its home region is nicknamed for the piece of jewelry it can slip through",
+   "a": "What is the Orenburg shawl?",
+   "tier": 5
+  },
+  {
+   "id": "sewing-knitting-48",
+   "q": "In 1924, archaeologists found a quilted floor covering in this Asian country, dated to between 100 BC and 200 AD",
+   "a": "What is Mongolia?",
+   "tier": 5
+  },
+  {
+   "id": "sewing-knitting-49",
+   "q": "In 1988, this San Francisco-born designer of colorful knitwear and patchwork became the first living textile artist with a solo show at London's V&A",
+   "a": "Who is Kaffe Fassett?",
+   "tier": 5
+  },
+  {
+   "id": "sewing-knitting-50",
+   "q": "Nicknamed 'Spanish work' from a belief that Catherine of Aragon brought it to England, this Tudor embroidery is usually dark silk thread on white linen",
+   "a": "What is blackwork?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "sewing-knitting-m01",
+   "tier": 1,
+   "q": "Listen: name the household appliance making this whirring, rattling sound as it stitches",
+   "a": "What is a sewing machine?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9f/WWS_SewingMachine.ogg/WWS_SewingMachine.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:WWS_SewingMachine.ogg",
+    "credit": "Work With Sounds / Werstas",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m02",
+   "tier": 1,
+   "q": "Watch: name the craft these hands are doing with two long needles and a strand of wool",
+   "a": "What is knitting?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Knitting_%28close-up%29.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Knitting_(close-up).webm",
+    "credit": "Clément Bucco-Lechat",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m03",
+   "tier": 1,
+   "q": "Name these tools, used to pull loops of yarn through one another one stitch at a time",
+   "a": "What are crochet hooks?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Nice_many_colors_crochet_hooks.jpg/960px-Nice_many_colors_crochet_hooks.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice_many_colors_crochet_hooks.jpg",
+    "credit": "999real",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m04",
+   "tier": 1,
+   "q": "Name this soft, flexible tool a tailor wraps around your waist or chest when fitting clothes",
+   "a": "What is a tape measure (measuring tape)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Sewing_tape_measure.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sewing_tape_measure.jpg",
+    "credit": "Jim Thomas",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m05",
+   "tier": 2,
+   "q": "Name this marking tool that dressmakers use to draw temporary lines on fabric",
+   "a": "What is tailor's chalk?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Tailor%27s_chalks.jpg/960px-Tailor%27s_chalks.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tailor's_chalks.jpg",
+    "credit": "zenkota",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m06",
+   "tier": 2,
+   "q": "Name this little gadget: poke its thin wire diamond through the tiny hole of a sewing tool, then pull the thread back through",
+   "a": "What is a needle threader?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Needle_threader-9621.jpg/960px-Needle_threader-9621.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Needle_threader-9621.jpg",
+    "credit": "Raimond Spekking",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m07",
+   "tier": 2,
+   "q": "Name these tools: two pointed tips joined by a flexible cord, used to knit tubes like hats in the round",
+   "a": "What are circular needles (circular knitting needles)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Circular_knitting_needles.JPG/960px-Circular_knitting_needles.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Circular_knitting_needles.JPG",
+    "credit": "Pschemp",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m08",
+   "tier": 2,
+   "q": "Name this embroidery technique, made of loops linked one into the next",
+   "a": "What is chain stitch?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Chain_Stitch_Embroidery_Sample.jpg/960px-Chain_Stitch_Embroidery_Sample.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chain_Stitch_Embroidery_Sample.jpg",
+    "credit": "ChainStitch Embroidery",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m09",
+   "tier": 3,
+   "q": "Name this wooden tool, slipped under the heel or toe of a sock to give a firm surface while you mend a hole",
+   "a": "What is a darning mushroom?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Stopfpilz.jpg/960px-Stopfpilz.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stopfpilz.jpg",
+    "credit": "WilkyMay",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m10",
+   "tier": 3,
+   "q": "Name these short sticks, pointed at both ends and usually sold in sets of four or five for knitting socks in the round",
+   "a": "What are double-pointed needles (DPNs)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Double_pointed_knitting_needles.JPG/960px-Double_pointed_knitting_needles.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Double_pointed_knitting_needles.JPG",
+    "credit": "Pschemp",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m11",
+   "tier": 3,
+   "q": "Name this Victorian patchwork style of irregular scraps, its seams covered in fancy embroidery",
+   "a": "What is a crazy quilt (crazy quilting)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Crazy_Quilt-saam_2017.24.35.jpg/960px-Crazy_Quilt-saam_2017.24.35.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crazy_Quilt-saam_2017.24.35.jpg",
+    "credit": "Unknown American maker (Smithsonian American Art Museum)",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m12",
+   "tier": 3,
+   "q": "Name the U.S. state whose quilting tradition features big, symmetrical appliqué designs cut from folded fabric, like this one",
+   "a": "What is Hawaii?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Hawaiian_Applique_Quilt_2.jpg/960px-Hawaiian_Applique_Quilt_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hawaiian_Applique_Quilt_2.jpg",
+    "credit": "Jeff Muceus from Portland, Oregon, USA",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m13",
+   "tier": 3,
+   "q": "Name this embroidery stitch, which makes the little raised dots shown in a row here",
+   "a": "What is the French knot?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/French_knot_%28embroidery%29.jpg/960px-French_knot_%28embroidery%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:French_knot_(embroidery).jpg",
+    "credit": "Most Craft",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m14",
+   "tier": 4,
+   "q": "Name this classic quilt block pattern, whose narrow strips surround a center square that traditionally stands for the hearth",
+   "a": "What is the Log Cabin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Quilt%2C_Log_Cabin_pattern%2C_Light_and_Dark_variation_MET_DT10671.jpg/960px-Quilt%2C_Log_Cabin_pattern%2C_Light_and_Dark_variation_MET_DT10671.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Quilt,_Log_Cabin_pattern,_Light_and_Dark_variation_MET_DT10671.jpg",
+    "credit": "Unknown American maker (Metropolitan Museum of Art)",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m15",
+   "tier": 4,
+   "q": "Name this kind of edge finish, sewn by a machine that North Americans call a serger",
+   "a": "What is an overlock stitch (overlock)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Overlock_4-thread.jpg/960px-Overlock_4-thread.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Overlock_4-thread.jpg",
+    "credit": "Seniorcrochet",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "sewing-knitting-m16",
+   "tier": 4,
+   "q": "Name this lace-making craft, worked with a small boat-shaped shuttle like the red one shown",
+   "a": "What is tatting?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Nuperelle-skyttel_med_nupereller.JPG/960px-Nuperelle-skyttel_med_nupereller.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Nuperelle-skyttel_med_nupereller.JPG",
+    "credit": "Chickxsy",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m17",
+   "tier": 4,
+   "q": "This painting of a young woman making lace, the smallest of the artist's works, hangs in the Louvre. Name its Dutch painter",
+   "a": "Who is Johannes Vermeer?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Johannes_Vermeer_-_The_Lacemaker_-_WGA24689.jpg/960px-Johannes_Vermeer_-_The_Lacemaker_-_WGA24689.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Lacemaker_-_WGA24689.jpg",
+    "credit": "Johannes Vermeer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "sewing-knitting-m18",
+   "tier": 4,
+   "q": "Name this kind of openwork textile, made by braiding and twisting threads wound on dozens of small wooden spools around pins",
+   "a": "What is bobbin lace (pillow lace)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Bobbin_lace_making_of_Slovakia.jpg/960px-Bobbin_lace_making_of_Slovakia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bobbin_lace_making_of_Slovakia.jpg",
+    "credit": "Krzysiu",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m19",
+   "tier": 5,
+   "q": "Name this wooden tool with a funny rhyming name, used to wind yarn into skeins",
+   "a": "What is a niddy-noddy?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/NiddyNoddy.JPG/960px-NiddyNoddy.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:NiddyNoddy.JPG",
+    "credit": "Loggie-log",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "sewing-knitting-m20",
+   "tier": 5,
+   "q": "Name this style of heavy knitted jacket, often decorated with Indigenous motifs like this thunderbird, first made by a Coast Salish people of Vancouver Island",
+   "a": "What is a Cowichan sweater?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cowichan_Sweater.jpg/960px-Cowichan_Sweater.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cowichan_Sweater.jpg",
+    "credit": "ExTrance",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m21",
+   "tier": 5,
+   "q": "Name this embroidery tradition of Bengal, in which running stitches join layers of old saris into light blankets",
+   "a": "What is kantha?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Kantha_embroidery.jpg/960px-Kantha_embroidery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kantha_embroidery.jpg",
+    "credit": "Dhunkifashion",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "sewing-knitting-m22",
+   "tier": 5,
+   "q": "Name this style of knitted pullover, with a wide patterned yoke circling the neck, a national icon of a North Atlantic island country",
+   "a": "What is the lopapeysa (Icelandic sweater)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Islandpullover_004.jpg/960px-Islandpullover_004.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Islandpullover_004.jpg",
+    "credit": "Freimut Bahlo",
+    "license": "CC BY-SA 3.0"
+   }
+  }
+ ]
+}

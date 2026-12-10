@@ -303,6 +303,306 @@
    "q": "Namibia's capital, this city sits on a central plateau between the Namib and Kalahari deserts",
    "a": "What is Windhoek?",
    "tier": 5
+  },
+  {
+   "id": "world-capitals-51",
+   "q": "Afghanistan's capital, it lies high in a narrow valley of the Hindu Kush, on a river of the same name",
+   "a": "What is Kabul?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-52",
+   "q": "Anne Frank's family hid in a secret annex in this canal city, the Netherlands' official capital (the government sits in The Hague)",
+   "a": "What is Amsterdam?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-53",
+   "q": "Often called the de facto capital of the European Union, this city is Belgium's capital",
+   "a": "What is Brussels?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-54",
+   "q": "Tivoli Gardens, opened in 1843 and the world's second-oldest operating amusement park, is in this Danish capital",
+   "a": "What is Copenhagen?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-55",
+   "q": "Ukraine's capital, it straddles both banks of the Dnieper River",
+   "a": "What is Kyiv (Kiev)?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-56",
+   "q": "This Philippine capital on the island of Luzon is one of the most densely populated cities in the world",
+   "a": "What is Manila?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-57",
+   "q": "Iraq's capital on the Tigris, it was founded in 762 by the caliph al-Mansur and was famed for its House of Wisdom",
+   "a": "What is Baghdad?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-58",
+   "q": "Iran's capital, it sits at the foot of the Alborz mountains; its Azadi Tower was built in 1971",
+   "a": "What is Tehran?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-59",
+   "q": "Saudi Arabia's capital, its name means 'gardens', a nod to the oasis towns that once stood on its site",
+   "a": "What is Riyadh?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-60",
+   "q": "North Korea's capital, where the 330-meter, pyramid-shaped Ryugyong Hotel still stands unfinished",
+   "a": "What is Pyongyang?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-61",
+   "q": "Simón Bolívar, the liberator of much of South America, was born in 1783 in this city, now a national capital",
+   "a": "What is Caracas?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-62",
+   "q": "Founded by the Spanish in 1496, this Dominican Republic capital is the oldest continuously inhabited European settlement in the Americas",
+   "a": "What is Santo Domingo?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-63",
+   "q": "Syria's capital, it is one of the oldest continuously inhabited cities in the world and home to the Umayyad Mosque",
+   "a": "What is Damascus?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-64",
+   "q": "Switzerland has no official capital, but this 'federal city', whose name legend ties to a bear, serves as one",
+   "a": "What is Bern (Berne)?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-65",
+   "q": "Bangladesh's capital, its colorful rickshaw art is recognized by UNESCO as intangible cultural heritage",
+   "a": "What is Dhaka?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-66",
+   "q": "Jamaica's capital, it is the largest English-speaking city in the Western Hemisphere south of the United States",
+   "a": "What is Kingston?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-67",
+   "q": "Romania's capital, it is home to the Palace of the Parliament, called the heaviest building in the world",
+   "a": "What is Bucharest?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-68",
+   "q": "Qatar's capital, it hosted the 2006 Asian Games and has a Museum of Islamic Art on its seaside Corniche",
+   "a": "What is Doha?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-69",
+   "q": "It's not Dubai: this city on a T-shaped island in the Persian Gulf is the capital of the United Arab Emirates",
+   "a": "What is Abu Dhabi?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-70",
+   "q": "Before Lebanon's civil war broke out in 1975, this Lebanese capital was nicknamed 'the Paris of the Middle East'",
+   "a": "What is Beirut?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-71",
+   "q": "Its name means 'White City'; this Serbian capital stands where the Sava River meets the Danube",
+   "a": "What is Belgrade?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-72",
+   "q": "Capital of the British Gold Coast colony from 1877, it stayed the capital when Ghana became independent in 1957",
+   "a": "What is Accra?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-73",
+   "q": "Senegal's capital, it is the westernmost city on the African mainland and was long the finish line of a famous off-road rally",
+   "a": "What is Dakar?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-74",
+   "q": "Casablanca is far bigger, but this Atlantic coast city, home of the Hassan Tower, is Morocco's capital",
+   "a": "What is Rabat?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-75",
+   "q": "Jordan's capital, it was called Philadelphia in Greek and Roman times",
+   "a": "What is Amman?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-76",
+   "q": "Croatia's capital, it is home to the quirky Museum of Broken Relationships",
+   "a": "What is Zagreb?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-77",
+   "q": "Known as Serdica in Roman times, this Bulgarian capital lies at the foot of Mount Vitosha",
+   "a": "What is Sofia?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-78",
+   "q": "Known for centuries as Reval, this Estonian capital has one of the best-preserved medieval old towns in Europe",
+   "a": "What is Tallinn?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-79",
+   "q": "Cambodia's capital, it sits where the Tonlé Sap River meets the Mekong",
+   "a": "What is Phnom Penh?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-80",
+   "q": "Uganda's capital, its name comes from a local phrase meaning 'hill of the impala'",
+   "a": "What is Kampala?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-81",
+   "q": "This planned city replaced Lagos as Nigeria's capital in December 1991",
+   "a": "What is Abuja?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-82",
+   "q": "Latvia's capital, it has one of the world's largest collections of Art Nouveau buildings, at least 800 of them",
+   "a": "What is Riga?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-83",
+   "q": "Lithuania's capital, its Old Town is considered one of the largest and best-preserved in Europe",
+   "a": "What is Vilnius?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-84",
+   "q": "Slovakia's capital, it is the only national capital that has land borders with two other countries",
+   "a": "What is Bratislava?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-85",
+   "q": "The most populous city in Central Asia, this Uzbek capital was rebuilt as a model Soviet city after a 1966 earthquake",
+   "a": "What is Tashkent?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-86",
+   "q": "Lying on the Caspian Sea 28 meters below sea level, this is the lowest-lying national capital in the world",
+   "a": "What is Baku?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-87",
+   "q": "Founded as the fortress of Erebuni in 782 BC, this city has been Armenia's capital since 1918",
+   "a": "What is Yerevan?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-88",
+   "q": "Rwanda's capital, it has been ranked the 'cleanest city in Africa'",
+   "a": "What is Kigali?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-89",
+   "q": "Founded in 1537 on the Paraguay River, this capital is nicknamed 'the Mother of Cities'",
+   "a": "What is Asunción (Asuncion)?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-90",
+   "q": "The ruins of ancient Carthage lie in a coastal suburb of this North African capital",
+   "a": "What is Tunis?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-91",
+   "q": "In 2005 Myanmar moved its government from Yangon to this brand-new administrative capital built on a greenfield site",
+   "a": "What is Naypyidaw (Nay Pyi Taw)?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-92",
+   "q": "Tanzania's official capital since 1996, though Dar es Salaam remains the country's commercial capital",
+   "a": "What is Dodoma?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-93",
+   "q": "Kazakhstan's capital, it was renamed Nur-Sultan in 2019 but switched back to its old name in 2022",
+   "a": "What is Astana?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-94",
+   "q": "Turkmenistan's capital, it holds a Guinness record for the world's highest concentration of white marble buildings",
+   "a": "What is Ashgabat?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-95",
+   "q": "Madagascar's capital in the Central Highlands, its name means 'City of the Thousand', honoring a king's soldiers",
+   "a": "What is Antananarivo (Tana)?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-96",
+   "q": "Capital of the Polynesian kingdom of Tonga, it lies on the north coast of the island of Tongatapu",
+   "a": "What is Nuku'alofa?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-97",
+   "q": "Capital of the Maldives, it packs over 200,000 people into about 2 square kilometers, one of the world's densest cities",
+   "a": "What is Malé (Male)?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-98",
+   "q": "Kyrgyzstan's capital, it was named Frunze in Soviet times, from 1926 to 1991",
+   "a": "What is Bishkek?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-99",
+   "q": "Montenegro's capital, it was named Titograd from 1946 to 1992 in honor of Yugoslavia's leader",
+   "a": "What is Podgorica?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-100",
+   "q": "Honduras moved its capital from Comayagua to this city in 1880",
+   "a": "What is Tegucigalpa?",
+   "tier": 5
   }
  ],
  "media": [
@@ -564,6 +864,266 @@
     "page": "https://commons.wikimedia.org/wiki/File:Swayambhunath_2018.jpg",
     "credit": "Nabin K. Sapkota",
     "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m21",
+   "tier": 1,
+   "q": "Name the capital city where this ancient amphitheater stands",
+   "a": "What is Rome?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Colosseum-Rome-May-2009.jpg/960px-Colosseum-Rome-May-2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseum-Rome-May-2009.jpg",
+    "credit": "Acediscovery",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m22",
+   "tier": 1,
+   "q": "Name the capital city whose skyline includes this orange-lit lattice tower",
+   "a": "What is Tokyo?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Tokyo_Tower%2C_Minato_City.jpg/960px-Tokyo_Tower%2C_Minato_City.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg",
+    "credit": "David Kernan",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m23",
+   "tier": 1,
+   "q": "Name this city-state capital, home to this hotel whose three towers are joined at the top",
+   "a": "What is Singapore?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg/960px-Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cricket_match_and_Marina_Bay_Sands_Hotel_in_Singapore.jpg",
+    "credit": "Basile Morin",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m24",
+   "tier": 1,
+   "q": "Name the capital where this palace of fine arts, with its colorful domes, stands",
+   "a": "What is Mexico City?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Mexico_City_Palacio_de_bellas_artes.jpg/960px-Mexico_City_Palacio_de_bellas_artes.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mexico_City_Palacio_de_bellas_artes.jpg",
+    "credit": "Jeses",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "world-capitals-m25",
+   "tier": 2,
+   "q": "Name the capital city famous for these gabled canal houses and houseboats",
+   "a": "What is Amsterdam?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Amsterdam_Canal_Houses_%28Unsplash%29.jpg/960px-Amsterdam_Canal_Houses_%28Unsplash%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_Canal_Houses_(Unsplash).jpg",
+    "credit": "Kaci Baum kacibaum",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "world-capitals-m26",
+   "tier": 2,
+   "q": "Name the capital city where this statue-lined medieval stone bridge crosses the river",
+   "a": "What is Prague?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/North_view_of_Charles_Bridge_from_M%C3%A1nes%C5%AFv_most%2C_Prague_20160808_1.jpg/960px-North_view_of_Charles_Bridge_from_M%C3%A1nes%C5%AFv_most%2C_Prague_20160808_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:North_view_of_Charles_Bridge_from_M%C3%A1nes%C5%AFv_most,_Prague_20160808_1.jpg",
+    "credit": "DXR",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m27",
+   "tier": 2,
+   "q": "Name the capital city where this colorful harborside canal, lined with old wooden ships, lies",
+   "a": "What is Copenhagen?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/2018_-_Nyhavn_on_sunset.jpg/960px-2018_-_Nyhavn_on_sunset.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2018_-_Nyhavn_on_sunset.jpg",
+    "credit": "Moahim",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m28",
+   "tier": 2,
+   "q": "Name the capital city where this royal palace throne hall stands",
+   "a": "What is Seoul?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg/960px-Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg",
+    "credit": "Basile Morin",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m29",
+   "tier": 3,
+   "q": "Name the capital city where this riverside Buddhist 'Temple of Dawn' stands",
+   "a": "What is Bangkok?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Wat_Arun_from_Chao_Phraya_River.jpg/960px-Wat_Arun_from_Chao_Phraya_River.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wat_Arun_from_Chao_Phraya_River.jpg",
+    "credit": "Diliff",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "world-capitals-m30",
+   "tier": 3,
+   "q": "Name the Caribbean capital city where this domed capitol building stands",
+   "a": "What is Havana?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/El_Capitolio_Havana_Cuba.jpg/960px-El_Capitolio_Havana_Cuba.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Capitolio_Havana_Cuba.jpg",
+    "credit": "Nigel Pacquette",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-capitals-m31",
+   "tier": 3,
+   "q": "Name the capital city where this white, green-domed cathedral towers over a square",
+   "a": "What is Helsinki?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Helsinki_Senate_Square_and_Helsinki_Cathedral_in_May_2026.jpg/960px-Helsinki_Senate_Square_and_Helsinki_Cathedral_in_May_2026.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsinki_Senate_Square_and_Helsinki_Cathedral_in_May_2026.jpg",
+    "credit": "JIP",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m32",
+   "tier": 3,
+   "q": "Name this small European capital, whose old fortress walls rise above the Alzette valley",
+   "a": "What is Luxembourg (Luxembourg City)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Luxembourg_City_-_Grund_from_Corniche.jpg/960px-Luxembourg_City_-_Grund_from_Corniche.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_-_Grund_from_Corniche.jpg",
+    "credit": "Cayambe",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m33",
+   "tier": 4,
+   "q": "Name the Persian Gulf capital where these slender towers with blue-tiled spheres stand",
+   "a": "What is Kuwait City?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Kuwait_Towers2025.jpg/960px-Kuwait_Towers2025.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuwait_Towers2025.jpg",
+    "credit": "Gladiator2030",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m34",
+   "tier": 4,
+   "q": "Name the capital city where this tent-shaped national mosque with four minarets stands",
+   "a": "What is Islamabad?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Faisal_Mosque_in_Islamabad.jpg/960px-Faisal_Mosque_in_Islamabad.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Faisal_Mosque_in_Islamabad.jpg",
+    "credit": "Guilhem Vellut",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "world-capitals-m35",
+   "tier": 4,
+   "q": "Name the Caspian Sea capital city where these flame-shaped skyscrapers glow at night",
+   "a": "What is Baku?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Flame_towers_from_Baku_boulevard.JPG/960px-Flame_towers_from_Baku_boulevard.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Flame_towers_from_Baku_boulevard.JPG",
+    "credit": "Xoncha",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m36",
+   "tier": 4,
+   "q": "Name the North African capital city where this monument shaped like three palm leaves stands",
+   "a": "What is Algiers?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Maqam_Echahid.jpg/960px-Maqam_Echahid.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Maqam_Echahid.jpg",
+    "credit": "Zlotchy",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m37",
+   "tier": 5,
+   "q": "Name the Arabian capital city where this grand mosque, the largest in its country, stands",
+   "a": "What is Muscat?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Sultan_Qaboos_Grand_Mosque_%281%29.jpg/960px-Sultan_Qaboos_Grand_Mosque_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sultan_Qaboos_Grand_Mosque_(1).jpg",
+    "credit": "Mostafameraji",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m38",
+   "tier": 5,
+   "q": "Name the capital city where this giant gem-shaped national library stands",
+   "a": "What is Minsk?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/2024.04.11_National_Library_of_Belarus_Building_Minsk.jpg/960px-2024.04.11_National_Library_of_Belarus_Building_Minsk.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2024.04.11_National_Library_of_Belarus_Building_Minsk.jpg",
+    "credit": "Agbarto",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m39",
+   "tier": 5,
+   "q": "Name the Alpine capital city overlooked by this castle, home of the reigning prince",
+   "a": "What is Vaduz?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Vaduz_Castle_1.jpg/960px-Vaduz_Castle_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vaduz_Castle_1.jpg",
+    "credit": "AnonymousGuyFawkes",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m40",
+   "tier": 5,
+   "q": "Name the Balkan capital city where this wooden Ottoman-style fountain stands in the old bazaar",
+   "a": "What is Sarajevo?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Sebilj_fountain%2C_Sarajevo.jpg/960px-Sebilj_fountain%2C_Sarajevo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sebilj_fountain,_Sarajevo.jpg",
+    "credit": "Pudelek (Marcin Szala)",
+    "license": "CC BY-SA 3.0"
    }
   }
  ]

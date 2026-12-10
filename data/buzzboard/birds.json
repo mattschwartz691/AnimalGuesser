@@ -602,6 +602,606 @@
    "q": "These coastal waders of the family Haematopodidae, found worldwide except polar regions, all belong to the single genus Haematopus",
    "a": "What are oystercatchers?",
    "tier": 5
+  },
+  {
+   "id": "birds-101",
+   "q": "An older English name for these grey-and-white, web-footed coastal scavengers was 'mew'; most people call them by a nickname beginning with 'sea'",
+   "a": "What are gulls (seagulls)?",
+   "tier": 1
+  },
+  {
+   "id": "birds-102",
+   "q": "Coal miners once carried these little yellow songbirds, domesticated from wild finches of the Macaronesian islands, underground to warn of carbon monoxide",
+   "a": "What is the canary (domestic canary)?",
+   "tier": 1
+  },
+  {
+   "id": "birds-103",
+   "q": "The ring-necked form of this long-tailed game bird, whose species name refers to ancient Colchis on the Black Sea, is South Dakota's state bird",
+   "a": "What is the common pheasant?",
+   "tier": 1
+  },
+  {
+   "id": "birds-104",
+   "q": "These small African parrots of the genus Agapornis are named for the way bonded pairs sit snuggled together for long periods",
+   "a": "What are lovebirds?",
+   "tier": 1
+  },
+  {
+   "id": "birds-105",
+   "q": "Found only in Cuba and nicknamed 'zunzuncito,' this nectar-sipping species is the smallest living bird on Earth",
+   "a": "What is the bee hummingbird?",
+   "tier": 1
+  },
+  {
+   "id": "birds-106",
+   "q": "Its orange-and-black male matched a 17th-century lord's coat of arms; it is Maryland's state bird and the namesake of an American League baseball team",
+   "a": "What is the Baltimore oriole?",
+   "tier": 1
+  },
+  {
+   "id": "birds-107",
+   "q": "The male of this finch of the US and Canada turns bright yellow in summer; it is the state bird of Iowa, New Jersey and Washington",
+   "a": "What is the American goldfinch?",
+   "tier": 1
+  },
+  {
+   "id": "birds-108",
+   "q": "Second in size only to the emperor, this flightless seabird of sub-Antarctic islands has been recorded diving more than 300 m deep for lanternfish",
+   "a": "What is the king penguin?",
+   "tier": 1
+  },
+  {
+   "id": "birds-109",
+   "q": "Fishermen in China and Japan have long trained these dark, hook-billed diving birds to catch fish for them",
+   "a": "What are cormorants?",
+   "tier": 1
+  },
+  {
+   "id": "birds-110",
+   "q": "This Arctic-breeding North American waterfowl is named for its usual white plumage, though a dark form is known as the 'blue' type",
+   "a": "What is the snow goose?",
+   "tier": 1
+  },
+  {
+   "id": "birds-111",
+   "q": "With orange eyes, big ear tufts and a wingspan up to about 6 ft 2 in, this night hunter of Europe and Asia, Bubo bubo, is one of the largest of its kind",
+   "a": "What is the Eurasian eagle-owl?",
+   "tier": 2
+  },
+  {
+   "id": "birds-112",
+   "q": "The smallest and most common falcon in the Americas, it was misleadingly known as the 'sparrow hawk' until 1983",
+   "a": "What is the American kestrel?",
+   "tier": 2
+  },
+  {
+   "id": "birds-113",
+   "q": "Females of this large northern sea duck line their nests with soft down plucked from their breasts, long harvested for luxury pillows and quilts",
+   "a": "What is the common eider (eider)?",
+   "tier": 2
+  },
+  {
+   "id": "birds-114",
+   "q": "Known as the ñandú in Spanish, this big flightless bird of South America is a smaller cousin of the ostrich and emu",
+   "a": "What is the rhea?",
+   "tier": 2
+  },
+  {
+   "id": "birds-115",
+   "q": "Brown in summer and white in winter, this twig-eating grouse of the northern tundra became Alaska's state bird in 1955",
+   "a": "What is the willow ptarmigan?",
+   "tier": 2
+  },
+  {
+   "id": "birds-116",
+   "q": "Australia's largest bird of prey, it is named for the distinctive pointed shape of its tail",
+   "a": "What is the wedge-tailed eagle?",
+   "tier": 2
+  },
+  {
+   "id": "birds-117",
+   "q": "This small Southeast Asian bird builds its nest entirely from its own hardened saliva, the key ingredient in a famous Chinese soup",
+   "a": "What is the edible-nest swiftlet?",
+   "tier": 2
+  },
+  {
+   "id": "birds-118",
+   "q": "Nicknamed the 'Lord God Bird,' this huge black-and-white woodland bird of the southern US has had no universally accepted US sighting since 1944",
+   "a": "What is the ivory-billed woodpecker?",
+   "tier": 2
+  },
+  {
+   "id": "birds-119",
+   "q": "Hawaii's state bird since 1957, this endemic waterfowl gets its native name from its soft call",
+   "a": "What is the nene (Hawaiian goose)?",
+   "tier": 2
+  },
+  {
+   "id": "birds-120",
+   "q": "Called 'pharaoh's chicken,' this small white Old World scavenger cracks ostrich eggs by throwing stones at them with its bill",
+   "a": "What is the Egyptian vulture?",
+   "tier": 2
+  },
+  {
+   "id": "birds-121",
+   "q": "Unlike most raptors, this dark brown bird of prey with chestnut shoulders, found from the US Southwest to Chile, hunts in cooperative packs",
+   "a": "What is Harris's hawk?",
+   "tier": 3
+  },
+  {
+   "id": "birds-122",
+   "q": "One subspecies of this long-billed wader flies nonstop from Alaska to New Zealand, the longest known nonstop flight of any bird",
+   "a": "What is the bar-tailed godwit?",
+   "tier": 3
+  },
+  {
+   "id": "birds-123",
+   "q": "In 1920s Britain, this small azure-and-yellow songbird famously learned to peck through the foil caps on doorstep milk bottles to drink the cream",
+   "a": "What is the blue tit (Eurasian blue tit)?",
+   "tier": 3
+  },
+  {
+   "id": "birds-124",
+   "q": "Related to today's seriemas, these giant flightless predators, some up to 3 m tall, roamed the Americas for over 40 million years",
+   "a": "What are terror birds (phorusrhacids)?",
+   "tier": 3
+  },
+  {
+   "id": "birds-125",
+   "q": "This white heron crossed the Atlantic on its own, reaching South America by 1877, and often follows livestock to catch insects they stir up",
+   "a": "What is the cattle egret?",
+   "tier": 3
+  },
+  {
+   "id": "birds-126",
+   "q": "A popular talking bird of South and Southeast Asia, this black starling's species name religiosa may come from teaching it to repeat prayers",
+   "a": "What is the common hill myna (myna)?",
+   "tier": 3
+  },
+  {
+   "id": "birds-127",
+   "q": "This shimmering island bird of Southeast Asia is considered the closest living relative of the extinct dodo",
+   "a": "What is the Nicobar pigeon?",
+   "tier": 3
+  },
+  {
+   "id": "birds-128",
+   "q": "Considered the highest-flying bird, one of these African vultures was sucked into an aircraft engine over Abidjan in 1973 at 11,300 m",
+   "a": "What is Rüppell's vulture?",
+   "tier": 3
+  },
+  {
+   "id": "birds-129",
+   "q": "Arizona's state bird, it is the largest of its family in the US and has a raspy song likened to a car engine that won't start",
+   "a": "What is the cactus wren?",
+   "tier": 3
+  },
+  {
+   "id": "birds-130",
+   "q": "A Linux distribution is named for this species, the fastest underwater swimmer of its flightless family at up to 36 km/h",
+   "a": "What is the gentoo penguin?",
+   "tier": 3
+  },
+  {
+   "id": "birds-131",
+   "q": "The largest seabird of the North Atlantic, it plunges into the sea at up to 60 mph; its biggest colony is on Scotland's Bass Rock",
+   "a": "What is the northern gannet?",
+   "tier": 4
+  },
+  {
+   "id": "birds-132",
+   "q": "This large auk builds no nest, laying its single pear-shaped egg on a bare cliff ledge; Britons call it a guillemot",
+   "a": "What is the common murre?",
+   "tier": 4
+  },
+  {
+   "id": "birds-133",
+   "q": "This small North American wading bird is one of the few tool-using birds, dropping bread crusts or insects on the water as bait to lure fish",
+   "a": "What is the green heron?",
+   "tier": 4
+  },
+  {
+   "id": "birds-134",
+   "q": "Named for hanging around cattle, this North American blackbird lays its eggs in other birds' nests; over 220 host species are known",
+   "a": "What is the brown-headed cowbird?",
+   "tier": 4
+  },
+  {
+   "id": "birds-135",
+   "q": "This brown, spotted European songbird uses a favorite stone as an 'anvil' to smash open snail shells",
+   "a": "What is the song thrush?",
+   "tier": 4
+  },
+  {
+   "id": "birds-136",
+   "q": "This orange-cheeked little Australian seed-eater is a leading lab animal for studying how birds learn their songs",
+   "a": "What is the zebra finch?",
+   "tier": 4
+  },
+  {
+   "id": "birds-137",
+   "q": "North America's largest swallow, in the eastern US it nests almost entirely in houses and hollow gourds that people put up for it",
+   "a": "What is the purple martin?",
+   "tier": 4
+  },
+  {
+   "id": "birds-138",
+   "q": "North America's largest grouse, its males strut at leks in sagebrush country, inflating two yellowish air sacs on their chests",
+   "a": "What is the greater sage-grouse?",
+   "tier": 4
+  },
+  {
+   "id": "birds-139",
+   "q": "Before eating, this rainbow-colored bird of southern Europe and Africa beats bees against a perch to remove the sting",
+   "a": "What is the European bee-eater (bee-eater)?",
+   "tier": 4
+  },
+  {
+   "id": "birds-140",
+   "q": "This woodpecker with over 100 folk names is Alabama's state bird, giving it the nickname 'the Yellowhammer State'",
+   "a": "What is the northern flicker?",
+   "tier": 4
+  },
+  {
+   "id": "birds-141",
+   "q": "This extinct South American teratorn, with a wingspan of about 5 to 6 m and weight up to 70 kg, is the heaviest flying bird known",
+   "a": "What is Argentavis?",
+   "tier": 5
+  },
+  {
+   "id": "birds-142",
+   "q": "A bird of this burrow-nesting seabird species, ringed in Northern Ireland in 1953, was in 2003 the oldest known living wild bird, at least 55 years old",
+   "a": "What is the Manx shearwater?",
+   "tier": 5
+  },
+  {
+   "id": "birds-143",
+   "q": "North America's only aquatic songbird, this plain grey bird of western mountain streams walks underwater to feed and constantly bobs its body",
+   "a": "What is the American dipper (water ouzel)?",
+   "tier": 5
+  },
+  {
+   "id": "birds-144",
+   "q": "First noted in 1805 by an explorer of the Corps of Discovery, who took it for a woodpecker, this mountain corvid buries pine seeds and finds them by memory",
+   "a": "What is Clark's nutcracker?",
+   "tier": 5
+  },
+  {
+   "id": "birds-145",
+   "q": "Medieval Europeans believed this black-and-white Arctic waterfowl hatched from crustaceans clinging to driftwood, which gave it its name",
+   "a": "What is the barnacle goose?",
+   "tier": 5
+  },
+  {
+   "id": "birds-146",
+   "q": "In these three shorebird species, females are brighter than males and leave all incubation to them; they spin on the water to stir up whirlpools of food",
+   "a": "What are phalaropes?",
+   "tier": 5
+  },
+  {
+   "id": "birds-147",
+   "q": "This nearly flightless, pale grey, red-legged forest bird of New Caledonia has 'nasal corns' over its nostrils, found in no other bird",
+   "a": "What is the kagu?",
+   "tier": 5
+  },
+  {
+   "id": "birds-148",
+   "q": "Measuring just 13 to 15.5 cm, the smallest living flightless bird lives only on one remote, aptly named speck of land in the Tristan da Cunha group",
+   "a": "What is the Inaccessible Island rail?",
+   "tier": 5
+  },
+  {
+   "id": "birds-149",
+   "q": "This western North American nightjar is the only bird known to go into torpor for weeks or months, close to true hibernation",
+   "a": "What is the common poorwill?",
+   "tier": 5
+  },
+  {
+   "id": "birds-150",
+   "q": "This reddish-brown and black songbird of New Guinea is one of the few poisonous birds, with batrachotoxins in its skin and feathers",
+   "a": "What is the hooded pitohui?",
+   "tier": 5
+  },
+  {
+   "id": "birds-151",
+   "q": "A group of these black birds of the genus Corvus is famously called a 'murder'",
+   "a": "What are crows?",
+   "tier": 1
+  },
+  {
+   "id": "birds-152",
+   "q": "Blu and Jewel in the 2011 animated movie 'Rio' belong to this little blue Brazilian parrot species, declared extinct in the wild in 2019",
+   "a": "What is Spix's macaw?",
+   "tier": 1
+  },
+  {
+   "id": "birds-153",
+   "q": "With bright orange cheek patches and a pointed crest, this popular Australian pet bird is the smallest member of the cockatoo family",
+   "a": "What is the cockatiel?",
+   "tier": 1
+  },
+  {
+   "id": "birds-154",
+   "q": "Alex, the bird Irene Pepperberg studied for decades, learned over 100 words and belonged to this famously smart, red-tailed talking species from Africa",
+   "a": "What is the grey parrot (African grey parrot)?",
+   "tier": 1
+  },
+  {
+   "id": "birds-155",
+   "q": "On the first day of Christmas, my true love gave me this bird in a pear tree; its common European species is Perdix perdix",
+   "a": "What is the partridge (grey partridge)?",
+   "tier": 1
+  },
+  {
+   "id": "birds-156",
+   "q": "Thanks to cool ocean currents, this endangered flightless seabird of Ecuador's famous island chain is the only one of its family found north of the equator",
+   "a": "What is the Galápagos penguin?",
+   "tier": 1
+  },
+  {
+   "id": "birds-157",
+   "q": "The male of this North American marsh bird is all black except for red shoulder patches edged in yellow; it may be the continent's most abundant land bird",
+   "a": "What is the red-winged blackbird?",
+   "tier": 1
+  },
+  {
+   "id": "birds-158",
+   "q": "Called kororā in Māori, this slate-blue seabird of Australia and New Zealand, only about 30 cm tall, is the smallest species of its flippered family",
+   "a": "What is the little penguin (fairy penguin)?",
+   "tier": 1
+  },
+  {
+   "id": "birds-159",
+   "q": "This speckled African ground bird with a bony knob on its bare head is kept on farms worldwide and can gobble up huge numbers of ticks",
+   "a": "What is the helmeted guineafowl (guinea fowl)?",
+   "tier": 1
+  },
+  {
+   "id": "birds-160",
+   "q": "A flying one of these tall white herons with a yellow bill and black legs and feet is the symbol of the National Audubon Society",
+   "a": "What is the great egret?",
+   "tier": 1
+  },
+  {
+   "id": "birds-161",
+   "q": "Non-breeding birds of this species may stay in continuous flight for up to ten months; its Latin name Apus comes from the Greek for 'without feet'",
+   "a": "What is the common swift?",
+   "tier": 2
+  },
+  {
+   "id": "birds-162",
+   "q": "This colorful North American waterfowl nests in tree holes; the day after hatching, its ducklings jump to the ground, sometimes from 50 feet up",
+   "a": "What is the wood duck?",
+   "tier": 2
+  },
+  {
+   "id": "birds-163",
+   "q": "Members of the mostly African family Ploceidae, these finch-like birds are named for their intricately knotted nests of grass",
+   "a": "What are weavers (weaverbirds)?",
+   "tier": 2
+  },
+  {
+   "id": "birds-164",
+   "q": "Named for the patch of bare red skin on its head, this rare white East Asian bird, also called the Japanese or Manchurian one, symbolizes luck and long life",
+   "a": "What is the red-crowned crane?",
+   "tier": 2
+  },
+  {
+   "id": "birds-165",
+   "q": "Nicknamed the 'monkey-eater,' this shaggy-crested, critically endangered raptor is its country's national bird and appears on the 1,000-peso note",
+   "a": "What is the Philippine eagle?",
+   "tier": 2
+  },
+  {
+   "id": "birds-166",
+   "q": "The largest member of the falcon family, this Arctic hunter comes in color morphs from all-white to almost black",
+   "a": "What is the gyrfalcon?",
+   "tier": 2
+  },
+  {
+   "id": "birds-167",
+   "q": "The only native parrot of the eastern US, this green-and-yellow bird is extinct; the last one, Incas, died at the Cincinnati Zoo in 1918",
+   "a": "What is the Carolina parakeet?",
+   "tier": 2
+  },
+  {
+   "id": "birds-168",
+   "q": "This clever corvid of a South Pacific French territory shapes twigs and leaves into hooked tools to pull grubs out of crevices",
+   "a": "What is the New Caledonian crow?",
+   "tier": 2
+  },
+  {
+   "id": "birds-169",
+   "q": "Nicknamed 'butcherbirds,' these hook-billed songbirds of family Laniidae impale their prey on thorns or barbed wire",
+   "a": "What are shrikes?",
+   "tier": 2
+  },
+  {
+   "id": "birds-170",
+   "q": "This mud-nesting bird is famous for its yearly return to the mission at San Juan Capistrano, California",
+   "a": "What is the cliff swallow (American cliff swallow)?",
+   "tier": 2
+  },
+  {
+   "id": "birds-171",
+   "q": "Probably the pouākai of Māori legend, this extinct New Zealand raptor weighed up to 18 kg and hunted giant moa until about 1445",
+   "a": "What is Haast's eagle?",
+   "tier": 3
+  },
+  {
+   "id": "birds-172",
+   "q": "Named for the wife of French explorer Jules Dumont d'Urville, this krill-eater shares with the emperor the title of most southerly of its flightless family",
+   "a": "What is the Adélie penguin?",
+   "tier": 3
+  },
+  {
+   "id": "birds-173",
+   "q": "With about 35 million birds, it is the most common of its tiny family in eastern North America; the male has a glittering red throat",
+   "a": "What is the ruby-throated hummingbird?",
+   "tier": 3
+  },
+  {
+   "id": "birds-174",
+   "q": "The male of this streaky brown farmland bird sings while hovering 50 to 100 m up; Shelley hailed it as a 'blithe Spirit'",
+   "a": "What is the skylark (Eurasian skylark)?",
+   "tier": 3
+  },
+  {
+   "id": "birds-175",
+   "q": "This small white American heron with a black bill and bright yellow feet was nearly wiped out by hunters seeking its plumes for women's hats",
+   "a": "What is the snowy egret?",
+   "tier": 3
+  },
+  {
+   "id": "birds-176",
+   "q": "This European crow with a bare, whitish face nests in noisy treetop colonies that gave the language a word for a breeding colony",
+   "a": "What is the rook?",
+   "tier": 3
+  },
+  {
+   "id": "birds-177",
+   "q": "Found only in the Galápagos, it is the only member of its fish-diving family that has lost the ability to fly",
+   "a": "What is the flightless cormorant (Galápagos cormorant)?",
+   "tier": 3
+  },
+  {
+   "id": "birds-178",
+   "q": "With about 18 million birds, this yellow-crested species is the most numerous of its flightless Southern Ocean family",
+   "a": "What is the macaroni penguin?",
+   "tier": 3
+  },
+  {
+   "id": "birds-179",
+   "q": "Georgia's state bird, it has over 1,000 song types, the largest song repertoire known among birds",
+   "a": "What is the brown thrasher?",
+   "tier": 3
+  },
+  {
+   "id": "birds-180",
+   "q": "This black-and-white songbird of Australia, unrelated to Europe's crow-family bird of the same name, is notorious for swooping at people near its nest in spring",
+   "a": "What is the Australian magpie?",
+   "tier": 3
+  },
+  {
+   "id": "birds-181",
+   "q": "This black-and-white North Atlantic seabird with a thick, blunt bill is the closest living relative of the extinct great auk",
+   "a": "What is the razorbill?",
+   "tier": 4
+  },
+  {
+   "id": "birds-182",
+   "q": "This tern-like American bird flies low with its much longer lower mandible slicing through the water to snap up fish",
+   "a": "What is the black skimmer?",
+   "tier": 4
+  },
+  {
+   "id": "birds-183",
+   "q": "Breeding males of this eastern North American forest bird are deep red with black wings and tail; it was moved into the cardinal family in 2009",
+   "a": "What is the scarlet tanager?",
+   "tier": 4
+  },
+  {
+   "id": "birds-184",
+   "q": "A slate-grey North American mockingbird relative, it is named for its mewing, cat-like call",
+   "a": "What is the gray catbird?",
+   "tier": 4
+  },
+  {
+   "id": "birds-185",
+   "q": "Grey-naped and pale-eyed, this small, sociable European member of the crow family often nests in chimneys, sometimes blocking them",
+   "a": "What is the jackdaw (western jackdaw)?",
+   "tier": 4
+  },
+  {
+   "id": "birds-186",
+   "q": "Its bill tips cross to pry seeds from conifer cones; males are red or orange, and unlike the two-barred species its wings lack white bars",
+   "a": "What is the red crossbill (common crossbill)?",
+   "tier": 4
+  },
+  {
+   "id": "birds-187",
+   "q": "Pennsylvania's state bird, this forest game bird makes a 'drumming' sound by rapidly beating its wings",
+   "a": "What is the ruffed grouse?",
+   "tier": 4
+  },
+  {
+   "id": "birds-188",
+   "q": "The breeding male of this tiny Australian songbird is bright azure with a black mask, and males court females by showing them yellow petals",
+   "a": "What is the superb fairywren (blue wren)?",
+   "tier": 4
+  },
+  {
+   "id": "birds-189",
+   "q": "Unusual among parrots, this green South American species builds big communal nests in trees and on utility poles; feral colonies live in Brooklyn and Chicago",
+   "a": "What is the monk parakeet (Quaker parrot)?",
+   "tier": 4
+  },
+  {
+   "id": "birds-190",
+   "q": "This pinkish-brown corvid with a bright blue wing patch buries over a thousand acorns a year, helping spread Europe's oak forests",
+   "a": "What is the Eurasian jay?",
+   "tier": 4
+  },
+  {
+   "id": "birds-191",
+   "q": "This dark-backed tropical seabird of the gull family can stay out at sea for 3 to 10 years, coming to land only to breed",
+   "a": "What is the sooty tern?",
+   "tier": 5
+  },
+  {
+   "id": "birds-192",
+   "q": "Sailors called these white seabirds 'bosun birds' for their whistling calls; the three species of genus Phaethon trail long tail streamers",
+   "a": "What are tropicbirds?",
+   "tier": 5
+  },
+  {
+   "id": "birds-193",
+   "q": "Vermont's official state bird is this spotted-breasted North American songbird of the genus Catharus",
+   "a": "What is the hermit thrush?",
+   "tier": 5
+  },
+  {
+   "id": "birds-194",
+   "q": "Its species name hyemalis means 'of the winter'; this grey, white-bellied New World sparrow is a familiar cold-season visitor across most of the US",
+   "a": "What is the dark-eyed junco (snowbird)?",
+   "tier": 5
+  },
+  {
+   "id": "birds-195",
+   "q": "This pale grey waterfowl with two black stripes across its white head is famous for migrating at extreme altitude over the Himalayas",
+   "a": "What is the bar-headed goose?",
+   "tier": 5
+  },
+  {
+   "id": "birds-196",
+   "q": "Males of these desert birds soak specially adapted belly feathers at water holes and fly back to let their chicks drink",
+   "a": "What are sandgrouse?",
+   "tier": 5
+  },
+  {
+   "id": "birds-197",
+   "q": "Presumed extinct after 1898, this large flightless New Zealand rail was dramatically rediscovered in the Murchison Mountains in 1948",
+   "a": "What is the takahē (takahe)?",
+   "tier": 5
+  },
+  {
+   "id": "birds-198",
+   "q": "Called the guácharo, this cave-nesting South American bird is the world's only nocturnal flying fruit-eater and navigates by echolocation",
+   "a": "What is the oilbird?",
+   "tier": 5
+  },
+  {
+   "id": "birds-199",
+   "q": "This small African weaver, a pest of grain crops, is considered the most numerous wild bird on Earth, peaking at about 1.5 billion",
+   "a": "What is the red-billed quelea?",
+   "tier": 5
+  },
+  {
+   "id": "birds-200",
+   "q": "These African 'banana-eaters' get their green from turacoverdin, the only true green pigment known in birds, and their red from turacin",
+   "a": "What are turacos?",
+   "tier": 5
   }
  ],
  "media": [
@@ -875,6 +1475,266 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/Hylocichla_mustelina_-_Wood_Thrush_XC133908.ogg/Hylocichla_mustelina_-_Wood_Thrush_XC133908.ogg.mp3",
     "page": "https://commons.wikimedia.org/wiki/File:Hylocichla_mustelina_-_Wood_Thrush_XC133908.ogg",
     "credit": "Jonathon Jongsma",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "birds-m22",
+   "tier": 1,
+   "q": "Name this brilliantly colored Chinese gamebird with a yellow crest, a striped cape and a scarlet body",
+   "a": "What is the golden pheasant?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/A_male_Golden_Pheasant_%28Chrysolophus_pictus%29_showing_its_colorful_plumage.jpg/960px-A_male_Golden_Pheasant_%28Chrysolophus_pictus%29_showing_its_colorful_plumage.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_male_Golden_Pheasant_(Chrysolophus_pictus)_showing_its_colorful_plumage.jpg",
+    "credit": "Bhullargraphic",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m23",
+   "tier": 1,
+   "q": "Listen: name the bird whose two-note call gave its name to a famous kind of clock",
+   "a": "What is the cuckoo (common cuckoo)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Cuculus_canorus_-_Common_Cuckoo_XC84060.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus_-_Common_Cuckoo_XC84060.mp3",
+    "credit": "Alexander Kurthy",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m24",
+   "tier": 1,
+   "q": "Name this brilliant red wading bird with a long, down-curved bill, one of the two national birds of Trinidad and Tobago",
+   "a": "What is the scarlet ibis?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Ibis_rouge_%28Eudocimus_ruber%29.jpg/960px-Ibis_rouge_%28Eudocimus_ruber%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ibis_rouge_(Eudocimus_ruber).jpg",
+    "credit": "Clément Bardot",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m25",
+   "tier": 2,
+   "q": "Name this bird from New Guinea with a lacy, white-tipped blue crest, the largest living species of its family",
+   "a": "What is the Victoria crowned pigeon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Victoria_crowned_pigeon_%28Goura_victoria%29.jpg/960px-Victoria_crowned_pigeon_%28Goura_victoria%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Victoria_crowned_pigeon_(Goura_victoria).jpg",
+    "credit": "AntanO",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m26",
+   "tier": 2,
+   "q": "Listen: name this nocturnal bird of prey of European woodlands, also called the brown owl, hooting in the dark",
+   "a": "What is the tawny owl?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bf/Strix_aluco_male.oga/Strix_aluco_male.oga.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Strix_aluco_male.oga",
+    "credit": "Vianney Bajart",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m27",
+   "tier": 2,
+   "q": "Name this songbird of the southern US whose male has a blue head, a green back and red underparts",
+   "a": "What is the painted bunting?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Painted_Bunting_male._%28Passerina_ciris%29_%2838276265506%29.jpg/960px-Painted_Bunting_male._%28Passerina_ciris%29_%2838276265506%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Painted_Bunting_male._(Passerina_ciris)_(38276265506).jpg",
+    "credit": "gailhampshire from Cradley, Malvern, U.K",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "birds-m28",
+   "tier": 2,
+   "q": "Name this bright orange bird of cloud forests in the Andes with a disk-shaped crest, the national bird of Peru",
+   "a": "What is the Andean cock-of-the-rock?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg/960px-Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Andean_cock-of-the-rock_(Rupicola_peruvianus_sanguinolentus)_male_Antioquia.jpg",
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m29",
+   "tier": 3,
+   "q": "Listen: this North American quail is named for the whistled call you hear. Name it",
+   "a": "What is the northern bobwhite (bobwhite)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/33/Bobwhite.ogg/Bobwhite.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Bobwhite.ogg",
+    "credit": "G. McGrane",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "birds-m30",
+   "tier": 3,
+   "q": "Listen: this well-camouflaged North American nightjar is named after the song you hear. Name it",
+   "a": "What is the eastern whip-poor-will (whip-poor-will)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e7/Whip-poor-will.ogg/Whip-poor-will.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Whip-poor-will.ogg",
+    "credit": "G. McGrane",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "birds-m31",
+   "tier": 3,
+   "q": "Name this black-and-white wader with an upturned bill, whose return to Britain made it the logo of the RSPB",
+   "a": "What is the pied avocet (avocet)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Pied_avocet_%28Recurvirostra_avosetta%29.jpg/960px-Pied_avocet_%28Recurvirostra_avosetta%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pied_avocet_(Recurvirostra_avosetta).jpg",
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m32",
+   "tier": 3,
+   "q": "Name this rainbow-hued perching bird of southern and eastern African savannas, with two long outer tail streamers",
+   "a": "What is the lilac-breasted roller?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Lilac-breasted_roller_%28Coracias_caudatus%29_Kruger.jpg/960px-Lilac-breasted_roller_%28Coracias_caudatus%29_Kruger.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lilac-breasted_roller_(Coracias_caudatus)_Kruger.jpg",
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m33",
+   "tier": 4,
+   "q": "Name this dark grey seabird of the Pacific coasts of Peru and Chile, with a red bill and a curling white 'mustache'",
+   "a": "What is the Inca tern?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Larosterna_inca_%28Inca_Tern_-_Inkaseeschwalbe%29_Weltvogelpark_Walsrode_2012-015.jpg/960px-Larosterna_inca_%28Inca_Tern_-_Inkaseeschwalbe%29_Weltvogelpark_Walsrode_2012-015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Larosterna_inca_(Inca_Tern_-_Inkaseeschwalbe)_Weltvogelpark_Walsrode_2012-015.jpg",
+    "credit": "Olaf Oliviero Riemer",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "birds-m34",
+   "tier": 4,
+   "q": "Name this big-headed nocturnal Australian bird, often mistaken for an owl but not one",
+   "a": "What is the tawny frogmouth?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Tawny_frogmouth_wholebody444.jpg/960px-Tawny_frogmouth_wholebody444.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tawny_frogmouth_wholebody444.jpg",
+    "credit": "Benjamint444",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "birds-m35",
+   "tier": 4,
+   "q": "Name this small, multicolored seed-eater native to Australia, whose head may be red, black or yellow",
+   "a": "What is the Gouldian finch?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Chloebia_gouldiae%2C_Nitmiluk%2C_Northern_Territory%2C_Australia_1.jpg/960px-Chloebia_gouldiae%2C_Nitmiluk%2C_Northern_Territory%2C_Australia_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chloebia_gouldiae,_Nitmiluk,_Northern_Territory,_Australia_1.jpg",
+    "credit": "graham_winterflood",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m36",
+   "tier": 4,
+   "q": "Name this Andean nectar-feeder, the only bird whose beak is longer than the rest of its body (not counting the tail)",
+   "a": "What is the sword-billed hummingbird?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Sword-billed_hummingbird_%28Ensifera_ensifera%29_Caldas.jpg/960px-Sword-billed_hummingbird_%28Ensifera_ensifera%29_Caldas.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sword-billed_hummingbird_(Ensifera_ensifera)_Caldas.jpg",
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m37",
+   "tier": 5,
+   "q": "Listen: this deep booming comes from the male of a secretive, reed-dwelling member of the heron family of Europe. Name it",
+   "a": "What is the Eurasian bittern (great bittern)?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/Eurasian_Bittern_%28Botaurus_stellaris%29_%28W_BOTAURUS_STELLARIS_R1_C1%29.ogg/Eurasian_Bittern_%28Botaurus_stellaris%29_%28W_BOTAURUS_STELLARIS_R1_C1%29.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Eurasian_Bittern_(Botaurus_stellaris)_(W_BOTAURUS_STELLARIS_R1_C1).ogg",
+    "credit": "British Library",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m38",
+   "tier": 5,
+   "q": "Name this nocturnal Central and South American bird, the largest of its family, which spends the day perched upright looking like part of a stump",
+   "a": "What is the great potoo?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/040_Great_Potoo_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg/960px-040_Great_Potoo_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:040_Great_Potoo_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+    "credit": "Giles Laurent",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m39",
+   "tier": 5,
+   "q": "Name this highly threatened little wader that breeds by the Bering Sea and is known for its oddly shaped bill",
+   "a": "What is the spoon-billed sandpiper?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Spoon-billed_Sandpiper_in_Bakkhali_May_2026_by_Tisha_Mukherjee_18.jpg/960px-Spoon-billed_Sandpiper_in_Bakkhali_May_2026_by_Tisha_Mukherjee_18.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spoon-billed_Sandpiper_in_Bakkhali_May_2026_by_Tisha_Mukherjee_18.jpg",
+    "credit": "Tisha Mukherjee",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m40",
+   "tier": 5,
+   "q": "Name this glossy black, red-faced bird that vanished from Europe over 300 years ago and is now being reintroduced there",
+   "a": "What is the northern bald ibis (waldrapp)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Northern_bald_ibis_%28Geronticus_eremita%29.jpg/960px-Northern_bald_ibis_%28Geronticus_eremita%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Northern_bald_ibis_(Geronticus_eremita).jpg",
+    "credit": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "birds-m41",
+   "tier": 5,
+   "q": "Name this European waterbird with a spiky head plume and chestnut ruffs, famous for synchronized courtship dances",
+   "a": "What is the great crested grebe?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Podiceps_cristatus_2_-_Lake_Dulverton.jpg/960px-Podiceps_cristatus_2_-_Lake_Dulverton.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Podiceps_cristatus_2_-_Lake_Dulverton.jpg",
+    "credit": "JJ Harrison (https://www.jjharrison.com.au/)",
     "license": "CC BY-SA 3.0"
    }
   }

@@ -303,6 +303,306 @@
    "q": "This branch of chemistry calculates the amounts of reactants and products in a reaction from a balanced equation",
    "a": "What is stoichiometry?",
    "tier": 5
+  },
+  {
+   "id": "chemistry-51",
+   "q": "Iron left out in damp air slowly turns into this flaky, reddish-brown substance",
+   "a": "What is rust?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-52",
+   "q": "Two hydrogen atoms joined to one oxygen atom make one of these particles of water, the smallest unit of a substance that keeps its chemical identity",
+   "a": "What is a molecule?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-53",
+   "q": "This subatomic particle carries a negative electric charge; its flow through a metal wire is what we call electric current",
+   "a": "What is an electron?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-54",
+   "q": "Milk is a famous source of this element, symbol Ca, the most abundant metal in the human body",
+   "a": "What is calcium?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-55",
+   "q": "This form of oxygen with three atoms per molecule, O3, forms a layer in the stratosphere that absorbs most of the Sun's ultraviolet light",
+   "a": "What is ozone?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-56",
+   "q": "Symbol Al, this lightweight silvery metal is used to make soda cans and kitchen foil",
+   "a": "What is aluminum (aluminium)?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-57",
+   "q": "When a puddle dries up on a sunny day without ever boiling, liquid water slowly turns into a gas at its surface by this process",
+   "a": "What is evaporation?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-58",
+   "q": "Oxygen, gold and carbon are each one of these 118 known pure substances made of only one kind of atom",
+   "a": "What is a chemical element (element)?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-59",
+   "q": "This sour kitchen liquid, a dilute solution of acetic acid, makes a fizzy 'volcano' when mixed with baking soda",
+   "a": "What is vinegar?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-60",
+   "q": "Lemon juice tastes sour because it is this kind of substance, with a pH below 7",
+   "a": "What is an acid?",
+   "tier": 1
+  },
+  {
+   "id": "chemistry-61",
+   "q": "With formula NH3, this sharp-smelling gas is used to make fertilizers and is found in some household cleaners",
+   "a": "What is ammonia?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-62",
+   "q": "Bronze, brass, pewter and steel are all examples of this kind of mixture of a metal with other elements",
+   "a": "What is an alloy?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-63",
+   "q": "An atom or molecule that has gained or lost electrons, giving it a net electric charge, is called this",
+   "a": "What is an ion?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-64",
+   "q": "Homes have alarms for this colorless, odorless, poisonous gas, made when fuel burns without enough oxygen",
+   "a": "What is carbon monoxide?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-65",
+   "q": "With formula H2O2, this liquid, often sold in brown bottles, is used as a mild antiseptic and to bleach hair",
+   "a": "What is hydrogen peroxide?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-66",
+   "q": "This noble gas, element 36, shares its name with Superman's home planet",
+   "a": "What is krypton?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-67",
+   "q": "This forerunner of chemistry, practiced for centuries, tried to turn lead into gold and to find the philosopher's stone",
+   "a": "What is alchemy?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-68",
+   "q": "This chemical reaction, the scientific name for burning, combines a fuel with oxygen and gives off heat and light",
+   "a": "What is combustion?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-69",
+   "q": "This value, equal to the count of protons in the nucleus, is 1 for hydrogen and 6 for carbon",
+   "a": "What is the atomic number?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-70",
+   "q": "Element 92, named after a planet discovered in 1781, is the main fuel used in nuclear power plants",
+   "a": "What is uranium?",
+   "tier": 2
+  },
+  {
+   "id": "chemistry-71",
+   "q": "Sometimes said to stand for 'power of hydrogen', this scale measures how acidic or basic a water solution is",
+   "a": "What is pH?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-72",
+   "q": "Symbol Pt, this precious metal is a key part of car catalytic converters and names music awards for top-selling records",
+   "a": "What is platinum?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-73",
+   "q": "Its name means 'color writing' in Greek; this technique separates mixtures, such as splitting black marker ink into colored bands on wet paper",
+   "a": "What is chromatography?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-74",
+   "q": "Oil refineries and some desalination plants use this method, which separates liquids by boiling them and then condensing the vapors",
+   "a": "What is distillation (fractional distillation)?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-75",
+   "q": "Fluorine, chlorine, bromine and iodine belong to this group 17 family, whose name means 'salt former'",
+   "a": "What are the halogens?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-76",
+   "q": "Squeeze an instant cold pack and the chemical inside dissolves in water by this kind of process, which absorbs heat from its surroundings",
+   "a": "What is endothermic (an endothermic reaction)?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-77",
+   "q": "This radioactive noble gas seeps up from the ground into basements; the EPA calls it the second-leading cause of lung cancer in the US",
+   "a": "What is radon?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-78",
+   "q": "Once called oil of vitriol, this compound with formula H2SO4 is the liquid electrolyte in most car batteries",
+   "a": "What is sulfuric acid (sulphuric acid)?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-79",
+   "q": "Dentists use this gas, formula N2O, to calm patients; its nickname is 'laughing gas'",
+   "a": "What is nitrous oxide?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-80",
+   "q": "Wallace Carothers first made this synthetic polymer at DuPont in 1935; it was first sold as toothbrush bristles, then as women's stockings",
+   "a": "What is nylon?",
+   "tier": 3
+  },
+  {
+   "id": "chemistry-81",
+   "q": "This American chemist is the only person to win two unshared Nobel Prizes: Chemistry in 1954 and Peace in 1962",
+   "a": "Who is Linus Pauling?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-82",
+   "q": "This Italian count proposed that equal volumes of gases at the same temperature and pressure contain equal numbers of molecules",
+   "a": "Who is Amedeo Avogadro?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-83",
+   "q": "Often called the first modern chemist, this Anglo-Irish scientist wrote 'The Sceptical Chymist' and has a gas law named after him",
+   "a": "Who is Robert Boyle?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-84",
+   "q": "August Kekule said a daydream of a snake biting its own tail helped him find the ring shape of this C6H6 molecule",
+   "a": "What is benzene?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-85",
+   "q": "First made during the Manhattan Project, this radioactive element number 95 is used in household ionization smoke detectors",
+   "a": "What is americium?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-86",
+   "q": "In the memory aid 'OIL RIG', this is the R: the gain of electrons",
+   "a": "What is reduction?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-87",
+   "q": "Butane and isobutane share the formula C4H10 but have their atoms arranged differently, making them these",
+   "a": "What are isomers (structural isomers)?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-88",
+   "q": "In 1669 Hennig Brand discovered this glowing element while boiling down urine in search of the philosopher's stone",
+   "a": "What is phosphorus?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-89",
+   "q": "Marie and Pierre Curie discovered this radioactive element in 1898 and named it after Marie's homeland",
+   "a": "What is polonium?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-90",
+   "q": "This English chemist set out a modern atomic theory in 1808 and gave the first scientific description of color blindness, which he had himself",
+   "a": "Who is John Dalton?",
+   "tier": 4
+  },
+  {
+   "id": "chemistry-91",
+   "q": "Four elements, including yttrium and erbium, are named after this Swedish village near Stockholm, the richest single source of element discoveries",
+   "a": "What is Ytterby?",
+   "tier": 5
+  },
+  {
+   "id": "chemistry-92",
+   "q": "First made in 2002 at Dubna, Russia, element 118, the last entry in period 7, received this official name in 2016",
+   "a": "What is oganesson?",
+   "tier": 5
+  },
+  {
+   "id": "chemistry-93",
+   "q": "Element 99 was first found in the debris of the first hydrogen bomb explosion in 1952 and was named after a famous physicist",
+   "a": "What is einsteinium?",
+   "tier": 5
+  },
+  {
+   "id": "chemistry-94",
+   "q": "Element 43, whose name comes from the Greek for 'artificial', is the lightest element whose isotopes are all radioactive",
+   "a": "What is technetium?",
+   "tier": 5
+  },
+  {
+   "id": "chemistry-95",
+   "q": "This British chemist used electricity to isolate potassium and sodium in 1807 and invented a safety lamp for coal miners",
+   "a": "Who is Humphry Davy?",
+   "tier": 5
+  },
+  {
+   "id": "chemistry-96",
+   "q": "Before Lavoisier, chemists thought burning objects released this fire-like substance, whose name comes from the Greek for 'burning up'",
+   "a": "What is phlogiston?",
+   "tier": 5
+  },
+  {
+   "id": "chemistry-97",
+   "q": "Named from the Latin word for soap, this reaction uses lye such as sodium hydroxide to break down fats or esters into soap",
+   "a": "What is saponification?",
+   "tier": 5
+  },
+  {
+   "id": "chemistry-98",
+   "q": "Invented by Leo Baekeland in 1907, this was the first plastic made from synthetic components and was molded into old radios and telephones",
+   "a": "What is Bakelite?",
+   "tier": 5
+  },
+  {
+   "id": "chemistry-99",
+   "q": "This American chemist co-discovered plutonium and nine other elements, and had element 106 named after him while he was still alive",
+   "a": "Who is Glenn Seaborg (Glenn T. Seaborg)?",
+   "tier": 5
+  },
+  {
+   "id": "chemistry-100",
+   "q": "Discovered by Marguerite Perey in 1939, this alkali metal, element 87, was the last element first discovered in nature rather than by synthesis",
+   "a": "What is francium?",
+   "tier": 5
   }
  ],
  "media": [
@@ -564,6 +864,266 @@
     "page": "https://commons.wikimedia.org/wiki/File:Purified_lithium_in_an_ampoule_under_argon,_dark_background.png",
     "credit": "AdvancedTinkering",
     "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "chemistry-m21",
+   "tier": 1,
+   "q": "Name this shiny metal, shown as a lab-grown crystal; it conducts electricity better than any other metal",
+   "a": "What is silver?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Silver_crystal.jpg/960px-Silver_crystal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg",
+    "credit": "Alchemist-hp (www.pse-mendelejew.de)",
+    "license": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "id": "chemistry-m22",
+   "tier": 1,
+   "q": "Name these narrow glass lab vessels, closed at one end, standing in a rack with colored samples",
+   "a": "What are test tubes?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Test_tubes.jpeg/960px-Test_tubes.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Test_tubes.jpeg",
+    "credit": "Sush_0809",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m23",
+   "tier": 1,
+   "q": "Name this tall, narrow piece of lab glassware with printed markings, used to measure the volume of a liquid",
+   "a": "What is a graduated cylinder (measuring cylinder)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Glass_graduated_cylinder-250ml_1.jpg/960px-Glass_graduated_cylinder-250ml_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Glass_graduated_cylinder-250ml_1.jpg",
+    "credit": "Lilly_M",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m24",
+   "tier": 1,
+   "q": "Name this frozen substance pouring fog out of a mug; it changes straight from a solid to a gas at about -78.5 °C",
+   "a": "What is dry ice?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Dry_ice_in_cup.jpg/960px-Dry_ice_in_cup.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dry_ice_in_cup.jpg",
+    "credit": "Shawn Henning",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "chemistry-m25",
+   "tier": 2,
+   "q": "Name this metal, a strip of which is burning here with a brilliant white light",
+   "a": "What is magnesium?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Magnesium_ribbon_burning.jpg/960px-Magnesium_ribbon_burning.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Magnesium_ribbon_burning.jpg",
+    "credit": "Capt. John Yossarian",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m26",
+   "tier": 2,
+   "q": "This hazard pictogram, showing liquid eating into a surface and into a hand, warns that a chemical is what?",
+   "a": "What is corrosive (a corrosive substance)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/GHS-pictogram-acid.svg/960px-GHS-pictogram-acid.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:GHS-pictogram-acid.svg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "chemistry-m27",
+   "tier": 2,
+   "q": "Name this bright blue salt, once called blue vitriol, shown here as large crystals and powder",
+   "a": "What is copper sulfate (copper(II) sulfate)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Copper_sulfate_pentahydrate_crystals.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Copper_sulfate_pentahydrate_crystals.jpg",
+    "credit": "W. Oelen",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m28",
+   "tier": 2,
+   "q": "Name this slim glass tube with no tap, used to suck up and transfer a measured volume of liquid",
+   "a": "What is a pipette (pipet)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Glass_Pipette.jpg/960px-Glass_Pipette.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Glass_Pipette.jpg",
+    "credit": "GOKLuLe 盧樂",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m29",
+   "tier": 3,
+   "q": "Name this soft, silvery alkali metal, element 11, stored under oil in this jar because it reacts violently with water",
+   "a": "What is sodium?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sodium_metal_chunks_in_oil.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sodium_metal_chunks_in_oil.jpg",
+    "credit": "W. Oelen",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m30",
+   "tier": 3,
+   "q": "Different metal compounds color these flames pink, yellow, green and violet; name the lab procedure that identifies metals this way",
+   "a": "What is a flame test?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg/960px-Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg",
+    "credit": "Hegelrast",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "chemistry-m31",
+   "tier": 3,
+   "q": "Name this kind of lab vessel with a spherical body and a narrow neck, often used for heating and distilling",
+   "a": "What is a round-bottom flask (round-bottomed flask)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Round_bottom_flask_500ml.jpg/960px-Round_bottom_flask_500ml.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Round_bottom_flask_500ml.jpg",
+    "credit": "Lilly_M",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m32",
+   "tier": 3,
+   "q": "Name this scissor-like lab tool, used to lift small, very hot heat-proof containers out of a flame or furnace",
+   "a": "What are crucible tongs (tongs)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Crucible-tongs-01.jpg/960px-Crucible-tongs-01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crucible-tongs-01.jpg",
+    "credit": "Lilly_M",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m33",
+   "tier": 4,
+   "q": "Name this ultralight solid, made mostly of air, shielding a flower from the flame below",
+   "a": "What is aerogel?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Aerogelflower_filtered.jpg/960px-Aerogelflower_filtered.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerogelflower_filtered.jpg",
+    "credit": "NASA/JPL; derivative work: JovanCormac",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "chemistry-m34",
+   "tier": 4,
+   "q": "Name this fiery mixture of aluminum powder and iron oxide, shown reacting and spraying out molten iron sparks",
+   "a": "What is thermite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/ThermiteReaction.jpg/960px-ThermiteReaction.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ThermiteReaction.jpg",
+    "credit": "User:Nikthestunned (Wikipedia)",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m35",
+   "tier": 4,
+   "q": "Name this long, marked glass tube with a tap at the bottom, used to add liquid drop by drop during titrations",
+   "a": "What is a burette (buret)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/50_mL_Buret.jpg/960px-50_mL_Buret.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:50_mL_Buret.jpg",
+    "credit": "Gemsgy",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "chemistry-m36",
+   "tier": 4,
+   "q": "Name this pear-shaped glass vessel with a long neck and a single etched line, used to make a solution of an exact volume",
+   "a": "What is a volumetric flask?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Volumetric_flask_hg.jpg/960px-Volumetric_flask_hg.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Volumetric_flask_hg.jpg",
+    "credit": "Hannes Grobe",
+    "license": "CC BY-SA 2.5"
+   }
+  },
+  {
+   "id": "chemistry-m37",
+   "tier": 5,
+   "q": "Name this water-jacketed glass tube, named after a 19th-century German chemist, which cools vapors back into liquid",
+   "a": "What is a Liebig condenser (condenser)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/LiebigCondenser.jpg/960px-LiebigCondenser.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LiebigCondenser.jpg",
+    "credit": "Bemoeial (Wikimedia Commons)",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m38",
+   "tier": 5,
+   "q": "Name this 1866 apparatus that uses electricity to split water, collecting hydrogen and oxygen in its two side tubes",
+   "a": "What is a Hofmann voltameter?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Hofmann_voltameter_1866.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hofmann_voltameter_1866.jpg",
+    "credit": "von Hofmann, A. W.",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "chemistry-m39",
+   "tier": 5,
+   "q": "Name this apparatus, invented in 1879, that cycles hot solvent through a solid sample again and again to extract oils",
+   "a": "What is a Soxhlet extractor?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Soxhlet_Extractor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Soxhlet_Extractor.jpg",
+    "credit": "Alex Tan",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "chemistry-m40",
+   "tier": 5,
+   "q": "Name this English chemist and minister, shown here, who isolated oxygen in 1774 and invented carbonated water",
+   "a": "Who is Joseph Priestley?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Priestley.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Priestley.jpg",
+    "credit": "Ellen Sharples",
+    "license": "Public domain"
    }
   }
  ]

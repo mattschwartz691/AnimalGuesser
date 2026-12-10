@@ -176,11 +176,18 @@
    "perTier": 10
   },
   {
-   "slug": "chemistry",
-   "name": "Chemistry",
+   "slug": "biology",
+   "name": "Biology",
    "group": "Science",
    "count": 70,
    "perTier": 10
+  },
+  {
+   "slug": "chemistry",
+   "name": "Chemistry",
+   "group": "Science",
+   "count": 140,
+   "perTier": 20
   },
   {
    "slug": "ecosystems",
@@ -221,8 +228,8 @@
    "slug": "physics",
    "name": "Physics",
    "group": "Science",
-   "count": 70,
-   "perTier": 10
+   "count": 140,
+   "perTier": 20
   },
   {
    "slug": "plants",
@@ -270,8 +277,8 @@
    "slug": "birds",
    "name": "Birds",
    "group": "Animals",
-   "count": 121,
-   "perTier": 20
+   "count": 241,
+   "perTier": 40
   },
   {
    "slug": "bugs",
@@ -372,6 +379,13 @@
    "perTier": 10
   },
   {
+   "slug": "belmont",
+   "name": "Belmont, MA",
+   "group": "Geography",
+   "count": 70,
+   "perTier": 10
+  },
+  {
    "slug": "countries",
    "name": "Countries & Territories",
    "group": "Geography",
@@ -396,8 +410,8 @@
    "slug": "flags",
    "name": "Flags",
    "group": "Geography",
-   "count": 70,
-   "perTier": 10
+   "count": 140,
+   "perTier": 20
   },
   {
    "slug": "islands",
@@ -428,6 +442,13 @@
    "perTier": 10
   },
   {
+   "slug": "ossipee",
+   "name": "Ossipee, NH",
+   "group": "Geography",
+   "count": 69,
+   "perTier": 10
+  },
+  {
    "slug": "national-parks",
    "name": "US National Parks",
    "group": "Geography",
@@ -445,8 +466,8 @@
    "slug": "world-capitals",
    "name": "World Capitals",
    "group": "Geography",
-   "count": 70,
-   "perTier": 10
+   "count": 140,
+   "perTier": 20
   },
   {
    "slug": "ancient-china",
@@ -598,6 +619,13 @@
   {
    "slug": "money",
    "name": "Money & Currency",
+   "group": "Everyday Life",
+   "count": 72,
+   "perTier": 10
+  },
+  {
+   "slug": "sewing-knitting",
+   "name": "Sewing & Knitting",
    "group": "Everyday Life",
    "count": 72,
    "perTier": 10

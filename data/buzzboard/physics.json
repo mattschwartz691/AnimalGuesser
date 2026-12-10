@@ -303,6 +303,306 @@
    "q": "This bongo-playing physicist dunked an O-ring in ice water to explain the Challenger disaster",
    "a": "Who is Richard Feynman?",
    "tier": 5
+  },
+  {
+   "id": "physics-51",
+   "q": "Rubbing a balloon on your hair builds up this kind of charge, making your hair stand up and the balloon cling to a wall",
+   "a": "What is static electricity?",
+   "tier": 1
+  },
+  {
+   "id": "physics-52",
+   "q": "Raising a flag up a flagpole uses this simple machine: a grooved wheel with a rope running over it",
+   "a": "What is a pulley?",
+   "tier": 1
+  },
+  {
+   "id": "physics-53",
+   "q": "Unlike your mass, this pull of gravity on your body, measured in newtons, would be only about one-sixth as big on the Moon",
+   "a": "What is weight?",
+   "tier": 1
+  },
+  {
+   "id": "physics-54",
+   "q": "A mirror works by this: light bouncing back off a smooth surface, leaving at the same angle at which it arrived",
+   "a": "What is reflection?",
+   "tier": 1
+  },
+  {
+   "id": "physics-55",
+   "q": "Rubber, plastic and glass are good examples of these materials, which block the flow of electric current",
+   "a": "What are insulators (electrical insulators)?",
+   "tier": 1
+  },
+  {
+   "id": "physics-56",
+   "q": "You see a lightning flash before you hear the thunder because light travels almost a million times faster through air than this",
+   "a": "What is sound?",
+   "tier": 1
+  },
+  {
+   "id": "physics-57",
+   "q": "This upward push from the water around it is why a giant steel ship can float",
+   "a": "What is buoyancy (buoyant force)?",
+   "tier": 1
+  },
+  {
+   "id": "physics-58",
+   "q": "'For every action, there is an equal and opposite reaction' is the usual summary of this numbered principle from Newton",
+   "a": "What is Newton's third law?",
+   "tier": 1
+  },
+  {
+   "id": "physics-59",
+   "q": "Everything around you is made of these tiny building blocks, whose name comes from a Greek word meaning 'uncuttable'",
+   "a": "What are atoms?",
+   "tier": 1
+  },
+  {
+   "id": "physics-60",
+   "q": "This navigation tool works because its magnetized needle lines up with Earth's magnetic field and points north",
+   "a": "What is a compass?",
+   "tier": 1
+  },
+  {
+   "id": "physics-61",
+   "q": "Named after an English physicist who linked heat to mechanical work, this SI unit of energy equals one watt for one second",
+   "a": "What is the joule?",
+   "tier": 2
+  },
+  {
+   "id": "physics-62",
+   "q": "Around 1800 this Italian physicist built the first electric battery from a stack of metal discs; a unit of electric potential honors him",
+   "a": "Who is Alessandro Volta?",
+   "tier": 2
+  },
+  {
+   "id": "physics-63",
+   "q": "Warm air rising and cool air sinking set up currents that carry heat around a room in this form of heat transfer",
+   "a": "What is convection?",
+   "tier": 2
+  },
+  {
+   "id": "physics-64",
+   "q": "Unlike plain speed, this quantity also includes a direction, such as 60 km/h heading north",
+   "a": "What is velocity?",
+   "tier": 2
+  },
+  {
+   "id": "physics-65",
+   "q": "Measured in meters per second squared, this is the rate at which an object's velocity changes",
+   "a": "What is acceleration?",
+   "tier": 2
+  },
+  {
+   "id": "physics-66",
+   "q": "A stretched rubber band and a roller coaster car paused at the top of its first big hill both hold this stored-up ability to do work, ready to turn into motion",
+   "a": "What is potential energy?",
+   "tier": 2
+  },
+  {
+   "id": "physics-67",
+   "q": "TV remotes and thermal cameras use this invisible light, whose wavelengths are just longer than those of red light",
+   "a": "What is infrared?",
+   "tier": 2
+  },
+  {
+   "id": "physics-68",
+   "q": "Set by a sound wave's frequency, this is how high or low a musical note sounds",
+   "a": "What is pitch?",
+   "tier": 2
+  },
+  {
+   "id": "physics-69",
+   "q": "This thunderlike bang is heard on the ground when a jet flies overhead faster than the speed of sound",
+   "a": "What is a sonic boom?",
+   "tier": 2
+  },
+  {
+   "id": "physics-70",
+   "q": "This physicist directed the Los Alamos lab that built the first atomic bombs and was played by Cillian Murphy in a 2023 film",
+   "a": "Who is J. Robert Oppenheimer?",
+   "tier": 2
+  },
+  {
+   "id": "physics-71",
+   "q": "Named after an Austrian physicist, this ratio compares an object's speed to the local speed of sound; a value of 2 means twice as fast",
+   "a": "What is the Mach number?",
+   "tier": 3
+  },
+  {
+   "id": "physics-72",
+   "q": "Born William Thomson in Belfast, this physicist is honored by the name of the temperature unit that starts counting at absolute zero",
+   "a": "Who is Lord Kelvin?",
+   "tier": 3
+  },
+  {
+   "id": "physics-73",
+   "q": "Household wall outlets supply this kind of electricity, which cycles back and forth 60 times a second in the US",
+   "a": "What is alternating current (AC)?",
+   "tier": 3
+  },
+  {
+   "id": "physics-74",
+   "q": "A singer can shatter a wine glass by holding a loud note at the glass's natural frequency, an example of this effect",
+   "a": "What is resonance?",
+   "tier": 3
+  },
+  {
+   "id": "physics-75",
+   "q": "This spreading of waves as they pass through a gap or around an obstacle helps explain why you can hear people talking around a corner",
+   "a": "What is diffraction?",
+   "tier": 3
+  },
+  {
+   "id": "physics-76",
+   "q": "This turning effect of a force, measured in newton-meters, is why a longer wrench makes it easier to loosen a stubborn bolt",
+   "a": "What is torque?",
+   "tier": 3
+  },
+  {
+   "id": "physics-77",
+   "q": "Alpha particles bouncing back off thin gold foil led Ernest Rutherford to discover this tiny, dense, positively charged core of the atom",
+   "a": "What is the nucleus (atomic nucleus)?",
+   "tier": 3
+  },
+  {
+   "id": "physics-78",
+   "q": "About 27 kilometers around and buried beneath the France-Switzerland border, this is the world's largest particle accelerator",
+   "a": "What is the Large Hadron Collider (LHC)?",
+   "tier": 3
+  },
+  {
+   "id": "physics-79",
+   "q": "This handheld instrument makes a clicking sound each time it detects a burst of ionizing radiation",
+   "a": "What is a Geiger counter (Geiger-Müller counter)?",
+   "tier": 3
+  },
+  {
+   "id": "physics-80",
+   "q": "A spinning figure skater speeds up by pulling in her arms because this rotational quantity is conserved",
+   "a": "What is angular momentum?",
+   "tier": 3
+  },
+  {
+   "id": "physics-81",
+   "q": "This German physicist became the first winner of the Nobel Prize in Physics, in 1901, for discovering X-rays",
+   "a": "Who is Wilhelm Röntgen (Roentgen)?",
+   "tier": 4
+  },
+  {
+   "id": "physics-82",
+   "q": "This British physicist discovered the electron in 1897 and proposed the 'plum pudding' model of the atom",
+   "a": "Who is J. J. Thomson?",
+   "tier": 4
+  },
+  {
+   "id": "physics-83",
+   "q": "This 17th-century Italian physicist, a pupil of Benedetto Castelli, is best known for inventing the barometer",
+   "a": "Who is Evangelista Torricelli?",
+   "tier": 4
+  },
+  {
+   "id": "physics-84",
+   "q": "In 1797-98 this English scientist used a torsion balance to measure the gravity between lead balls, finding Earth's density",
+   "a": "Who is Henry Cavendish?",
+   "tier": 4
+  },
+  {
+   "id": "physics-85",
+   "q": "About 11.2 kilometers per second from Earth's surface, this is the minimum launch pace an unpowered object needs to break free of a planet's gravity for good",
+   "a": "What is escape velocity (escape speed)?",
+   "tier": 4
+  },
+  {
+   "id": "physics-86",
+   "q": "Discovered by Carl Anderson in 1932, this particle has the electron's mass but a positive charge, making it the electron's antimatter twin",
+   "a": "What is the positron (antielectron)?",
+   "tier": 4
+  },
+  {
+   "id": "physics-87",
+   "q": "In 1827 a Scottish botanist saw tiny particles from pollen jiggling in water; in 1905 Einstein explained this random dance",
+   "a": "What is Brownian motion?",
+   "tier": 4
+  },
+  {
+   "id": "physics-88",
+   "q": "The sky looks blue because air molecules scatter short-wavelength light far more than red; this process is named for a British lord",
+   "a": "What is Rayleigh scattering?",
+   "tier": 4
+  },
+  {
+   "id": "physics-89",
+   "q": "On 14 September 2015 the LIGO detectors first directly sensed these ripples in spacetime, sent out by two merging black holes",
+   "a": "What are gravitational waves?",
+   "tier": 4
+  },
+  {
+   "id": "physics-90",
+   "q": "Named for a German physicist, this phenomenon makes a spinning ball swerve through the air, as with a baseball curveball",
+   "a": "What is the Magnus effect?",
+   "tier": 4
+  },
+  {
+   "id": "physics-91",
+   "q": "This Dutch scientist invented the pendulum clock, discovered Saturn's moon Titan and argued that light travels as a wave",
+   "a": "Who is Christiaan Huygens?",
+   "tier": 5
+  },
+  {
+   "id": "physics-92",
+   "q": "This British polymath, who helped decipher the Rosetta Stone, used a famous double-slit experiment to show light behaves as a wave",
+   "a": "Who is Thomas Young?",
+   "tier": 5
+  },
+  {
+   "id": "physics-93",
+   "q": "In his 1924 doctoral thesis, this French aristocrat proposed that electrons, and in fact all matter, have wave properties",
+   "a": "Who is Louis de Broglie?",
+   "tier": 5
+  },
+  {
+   "id": "physics-94",
+   "q": "Named for the English scientist who built one in 1836, this conducting enclosure blocks outside electric fields; a microwave oven's metal mesh door works as one",
+   "a": "What is a Faraday cage (Faraday shield)?",
+   "tier": 5
+  },
+  {
+   "id": "physics-95",
+   "q": "This weird phenomenon of the subatomic world lets a particle pass through an energy barrier that classical physics says it can't get over",
+   "a": "What is quantum tunneling (tunnelling)?",
+   "tier": 5
+  },
+  {
+   "id": "physics-96",
+   "q": "Formulated in 1834, this rule says an induced current flows so that its magnetic field opposes the change that produced it",
+   "a": "What is Lenz's law?",
+   "tier": 5
+  },
+  {
+   "id": "physics-97",
+   "q": "At this one combination of temperature and pressure, a substance's solid, liquid and gas phases can all coexist in equilibrium",
+   "a": "What is the triple point?",
+   "tier": 5
+  },
+  {
+   "id": "physics-98",
+   "q": "Below about 2.17 kelvin, liquid helium-4 turns into this strange state that flows with zero viscosity and can creep up container walls",
+   "a": "What is a superfluid (superfluidity)?",
+   "tier": 5
+  },
+  {
+   "id": "physics-99",
+   "q": "Classical physics wrongly predicted that a hot black body would give off unlimited energy at short wavelengths, a failure nicknamed this",
+   "a": "What is the ultraviolet catastrophe?",
+   "tier": 5
+  },
+  {
+   "id": "physics-100",
+   "q": "In 1785 this French physicist published the law that the force between two electric charges falls off with the square of the distance",
+   "a": "Who is Charles-Augustin de Coulomb?",
+   "tier": 5
   }
  ],
  "media": [
@@ -563,6 +863,266 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Max_Planck_%281858-1947%29.jpg/960px-Max_Planck_%281858-1947%29.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Max_Planck_(1858-1947).jpg",
     "credit": "Unknown photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "physics-m21",
+   "tier": 1,
+   "q": "Name this huge natural electric discharge between a storm cloud and the ground, whose sudden heating of the air causes thunder",
+   "a": "What is lightning?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Cloud_to_ground_lightning_bangalore.jpg/960px-Cloud_to_ground_lightning_bangalore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cloud_to_ground_lightning_bangalore.jpg",
+    "credit": "Ezhuttukari",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "physics-m22",
+   "tier": 1,
+   "q": "Name this British physicist, famous for his work on black holes, shown here floating on a zero-gravity airplane flight",
+   "a": "Who is Stephen Hawking?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Physicist_Stephen_Hawking_in_Zero_Gravity_NASA.jpg/960px-Physicist_Stephen_Hawking_in_Zero_Gravity_NASA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Physicist_Stephen_Hawking_in_Zero_Gravity_NASA.jpg",
+    "credit": "Jim Campbell/Aero-News Network",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "physics-m23",
+   "tier": 1,
+   "q": "Name this Italian scientist, painted in 1636, who studied falling bodies and turned a telescope on the moons of Jupiter",
+   "a": "Who is Galileo Galilei?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg/960px-Justus_Sustermans_-_Portrait_of_Galileo_Galilei%2C_1636.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg",
+    "credit": "Justus Sustermans",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "physics-m24",
+   "tier": 1,
+   "q": "Iron filings sprinkled near a bar magnet line up to reveal the shape of this invisible region of force. Name it",
+   "a": "What is a magnetic field?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Iron-filings-around-magnet.jpg/960px-Iron-filings-around-magnet.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iron-filings-around-magnet.jpg",
+    "credit": "Benjamin Crowell",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "physics-m25",
+   "tier": 2,
+   "q": "Name the machine under this man's hand: its metal dome builds up a huge static charge, making his long hair stand on end",
+   "a": "What is a Van de Graaff generator?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Muller_Van_de_Graaff_generator_demonstration.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Muller_Van_de_Graaff_generator_demonstration.jpg",
+    "credit": "Drbaker171 at English Wikipedia",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "physics-m26",
+   "tier": 2,
+   "q": "Listen: this pure 440 Hz tone, the note A, comes from striking this two-pronged U-shaped steel tool. Name it",
+   "a": "What is a tuning fork?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/70/Tuning-fork-440Hz.ogg/Tuning-fork-440Hz.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuning-fork-440Hz.ogg",
+    "credit": "jmuehlhans",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "physics-m27",
+   "tier": 2,
+   "q": "Name this optical illusion, caused by light bending through hot air, that makes the road ahead look covered in shiny water",
+   "a": "What is a mirage (inferior mirage)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/A_Highway_Mirage_%285994891327%29.jpg/960px-A_Highway_Mirage_%285994891327%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Highway_Mirage_(5994891327).jpg",
+    "credit": "Michael from Calgary, AB, Canada",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "physics-m28",
+   "tier": 2,
+   "q": "Name this New Zealand-born scientist, called the father of nuclear physics, who won the 1908 Nobel Prize in Chemistry",
+   "a": "Who is Ernest Rutherford?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ernest_Rutherford_LOC.jpg/960px-Ernest_Rutherford_LOC.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ernest_Rutherford_LOC.jpg",
+    "credit": "George Grantham Bain Collection (Library of Congress)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "physics-m29",
+   "tier": 3,
+   "q": "Laser light stays trapped inside this clear rod, bouncing off its walls instead of escaping. Name the effect that also makes fiber optics work",
+   "a": "What is total internal reflection?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Propagation_of_light_through_the_core_of_an_optical_fiber._Macro_visualization..JPG/960px-Propagation_of_light_through_the_core_of_an_optical_fiber._Macro_visualization..JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Propagation_of_light_through_the_core_of_an_optical_fiber._Macro_visualization..JPG",
+    "credit": "AZToshkov",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "physics-m30",
+   "tier": 3,
+   "q": "Name this toy: a fast-spinning wheel inside a metal frame that can balance on a point and resists being tipped over",
+   "a": "What is a gyroscope?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Gyroscope_toy.jpg/960px-Gyroscope_toy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gyroscope_toy.jpg",
+    "credit": "Eeleyeg",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "physics-m31",
+   "tier": 3,
+   "q": "Watch: three of these two-armed swinging devices start almost identically but soon move completely differently, a classic demo of chaos. Name the device",
+   "a": "What is a double pendulum?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/3-double-pendulums.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:3-double-pendulums.webm",
+    "credit": "Zvika",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "physics-m32",
+   "tier": 3,
+   "q": "Name this Italian physicist, winner of the 1938 Nobel Prize in Physics, for whom element 100 is named",
+   "a": "Who is Enrico Fermi?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Enrico_Fermi_1943-49.jpg/960px-Enrico_Fermi_1943-49.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg",
+    "credit": "Department of Energy-Office of Public Affairs, restored by Yann",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "physics-m33",
+   "tier": 4,
+   "q": "Name this famous 1927 physics meeting in Belgium, whose group photo includes Albert Einstein, Marie Curie and Niels Bohr",
+   "a": "What is the Solvay Conference (fifth Solvay Conference)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Solvay_conference_1927.jpg/960px-Solvay_conference_1927.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Solvay_conference_1927.jpg",
+    "credit": "Benjamin Couprie",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "physics-m34",
+   "tier": 4,
+   "q": "Name this kind of fusion machine, seen from inside, that holds superhot plasma in a doughnut-shaped magnetic chamber; Soviet physicists first conceived it",
+   "a": "What is a tokamak?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Alcator_C-Mod_Tokamak_Interior.jpg/960px-Alcator_C-Mod_Tokamak_Interior.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alcator_C-Mod_Tokamak_Interior.jpg",
+    "credit": "Mike Garrett",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "physics-m35",
+   "tier": 4,
+   "q": "These particle tracks were photographed in this kind of detector, a vessel of superheated liquid in which charged particles leave trails of tiny vapor pockets. Name it",
+   "a": "What is a bubble chamber?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Leptonic_event_in_Gargamelle_bubble_chamber.jpg/960px-Leptonic_event_in_Gargamelle_bubble_chamber.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Leptonic_event_in_Gargamelle_bubble_chamber.jpg",
+    "credit": "CERN",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "physics-m36",
+   "tier": 4,
+   "q": "Name this 1942 stack of graphite and uranium, built under a university stadium's stands, that was the world's first artificial nuclear reactor",
+   "a": "What is Chicago Pile-1 (CP-1)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Stagg_Field_reactor.jpg/960px-Stagg_Field_reactor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg",
+    "credit": "Melvin A. Miller of the Argonne National Laboratory",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "physics-m37",
+   "tier": 5,
+   "q": "Red laser light reflecting between a curved lens and a flat glass plate makes this pattern of concentric bright and dark bands, named for a famous scientist",
+   "a": "What are Newton's rings?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Newton%27s_rings_%28650nm_red_laser_light%29.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Newton's_rings_(650nm_red_laser_light).jpeg",
+    "credit": "Robert D. Anderson",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "physics-m38",
+   "tier": 5,
+   "q": "Watch: sand on a vibrating metal plate gathers along the lines that stay still, forming these shapes named for a German physicist. Name them",
+   "a": "What are Chladni figures (Chladni patterns)?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f9/Prato_de_Chladni_04.webm/Prato_de_Chladni_04.webm.480p.vp9.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Prato_de_Chladni_04.webm",
+    "credit": "Rodrigo Tetsuo Argenton (exhibit by Estes Objethos Atelier)",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "physics-m39",
+   "tier": 5,
+   "q": "Name this English physicist whose 1928 equation for the electron predicted antimatter; he shared the 1933 Nobel Prize with Schrödinger",
+   "a": "Who is Paul Dirac?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Paul_Dirac%2C_1933.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Paul_Dirac,_1933.jpg",
+    "credit": "Nobel Foundation",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "physics-m40",
+   "tier": 5,
+   "q": "Name this German mathematician whose 1918 theorem showed that every symmetry in physics comes with a conservation law",
+   "a": "Who is Emmy Noether?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Noether.jpg/960px-Noether.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Noether.jpg",
+    "credit": "Unknown author",
     "license": "Public domain"
    }
   }

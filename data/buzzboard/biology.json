@@ -1,0 +1,570 @@
+{
+ "category": "Biology",
+ "slug": "biology",
+ "group": "Science",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "biology-01",
+   "q": "In a eukaryotic cell, this membrane-wrapped control center holds most of the cell's DNA, packed into chromosomes.",
+   "a": "What is the nucleus?",
+   "tier": 1
+  },
+  {
+   "id": "biology-02",
+   "q": "Streptococcus, Salmonella and E. coli are all examples of these single-celled microbes, which have no nucleus.",
+   "a": "What are bacteria?",
+   "tier": 1
+  },
+  {
+   "id": "biology-03",
+   "q": "Flu and the common cold are caused by these tiny infectious particles, which can't reproduce on their own and must hijack a living cell.",
+   "a": "What is a virus (viruses)?",
+   "tier": 1
+  },
+  {
+   "id": "biology-04",
+   "q": "Fish, amphibians, reptiles, birds and mammals together make up this group of animals defined by having a backbone.",
+   "a": "What are vertebrates?",
+   "tier": 1
+  },
+  {
+   "id": "biology-05",
+   "q": "Meaning 'wise man' in Latin, this two-word scientific name belongs to every person alive today.",
+   "a": "What is Homo sapiens?",
+   "tier": 1
+  },
+  {
+   "id": "biology-06",
+   "q": "Mushrooms, molds and yeasts all belong to this kingdom of living things, which absorb their food instead of making it from sunlight.",
+   "a": "What are fungi (fungus)?",
+   "tier": 1
+  },
+  {
+   "id": "biology-07",
+   "q": "This thin, flexible double layer of lipids wraps every bacterium, every amoeba and every one of your muscle fibers, controlling what enters and leaves.",
+   "a": "What is the cell membrane (plasma membrane)?",
+   "tier": 1
+  },
+  {
+   "id": "biology-08",
+   "q": "Having hair or fur, and mothers that nurse their young with milk, are two traits that define this class of animals.",
+   "a": "What are mammals?",
+   "tier": 1
+  },
+  {
+   "id": "biology-09",
+   "q": "Born in 1926, this British naturalist has presented and narrated nature documentaries for seven decades, including Planet Earth and The Blue Planet.",
+   "a": "Who is David Attenborough?",
+   "tier": 1
+  },
+  {
+   "id": "biology-10",
+   "q": "Penicillin is a famous example of these medicines, which fight infections caused by bacteria but are useless against colds and flu.",
+   "a": "What are antibiotics?",
+   "tier": 1
+  },
+  {
+   "id": "biology-11",
+   "q": "Found in the cells of all living things, these tiny particles read messenger RNA and link amino acids together to build proteins.",
+   "a": "What are ribosomes?",
+   "tier": 2
+  },
+  {
+   "id": "biology-12",
+   "q": "This is the movement of water across a semipermeable membrane toward the side with more dissolved stuff — it's why a raisin swells when soaked.",
+   "a": "What is osmosis?",
+   "tier": 2
+  },
+  {
+   "id": "biology-13",
+   "q": "Called the 'molecular unit of currency' for energy in cells, this molecule is broken down into ADP to power things like muscle contraction.",
+   "a": "What is ATP (adenosine triphosphate)?",
+   "tier": 2
+  },
+  {
+   "id": "biology-14",
+   "q": "From the Greek for 'before the kernel', this word describes single-celled organisms such as bacteria whose cells have no nucleus.",
+   "a": "What are prokaryotes?",
+   "tier": 2
+  },
+  {
+   "id": "biology-15",
+   "q": "Made popular by Carl Linnaeus, this naming system gives every species a two-part Latin name, such as Panthera leo for the lion.",
+   "a": "What is binomial nomenclature?",
+   "tier": 2
+  },
+  {
+   "id": "biology-16",
+   "q": "Without oxygen, yeast uses this process to turn sugar into alcohol and carbon dioxide; the gas bubbles make bread dough rise.",
+   "a": "What is fermentation (alcoholic fermentation, ethanol fermentation)?",
+   "tier": 2
+  },
+  {
+   "id": "biology-17",
+   "q": "When this American virologist's polio vaccine was announced as a success in April 1955, he chose not to patent it.",
+   "a": "Who is Jonas Salk?",
+   "tier": 2
+  },
+  {
+   "id": "biology-18",
+   "q": "First isolated by Frederick Banting and Charles Best in 1921, this hormone lowers blood sugar; its name comes from the Latin for 'island'.",
+   "a": "What is insulin?",
+   "tier": 2
+  },
+  {
+   "id": "biology-19",
+   "q": "Koalas, wombats and opossums belong to this group of mammals whose babies are born tiny and usually finish growing in their mother's pouch.",
+   "a": "What are marsupials?",
+   "tier": 2
+  },
+  {
+   "id": "biology-20",
+   "q": "Named for club-shaped spikes that make them look crowned under a microscope, this group of viruses causes COVID-19 and some common colds.",
+   "a": "What are coronaviruses (coronavirus)?",
+   "tier": 2
+  },
+  {
+   "id": "biology-21",
+   "q": "Identified by an Italian scientist in 1898, this organelle of stacked, flattened sacs packages proteins into little bubbles and ships them out.",
+   "a": "What is the Golgi apparatus (Golgi body, Golgi complex)?",
+   "tier": 3
+  },
+  {
+   "id": "biology-22",
+   "q": "With an acidic interior holding over 60 kinds of digestive enzymes, these organelles break down worn-out cell parts and swallowed particles.",
+   "a": "What are lysosomes?",
+   "tier": 3
+  },
+  {
+   "id": "biology-23",
+   "q": "This German doctor discovered the bacteria behind anthrax, tuberculosis and cholera, and gave his name to 'postulates' linking a germ to a disease.",
+   "a": "Who is Robert Koch?",
+   "tier": 3
+  },
+  {
+   "id": "biology-24",
+   "q": "Its name comes from the Greek for 'ancient'; the first members found of this domain of nucleus-free microbes lived in hot springs and salt lakes.",
+   "a": "What are archaea?",
+   "tier": 3
+  },
+  {
+   "id": "biology-25",
+   "q": "This iron-containing protein packed inside red blood cells picks up oxygen in the lungs and carries it around the body.",
+   "a": "What is hemoglobin (haemoglobin)?",
+   "tier": 3
+  },
+  {
+   "id": "biology-26",
+   "q": "First built by Ernst Ruska and Max Knoll in the early 1930s, this instrument magnifies with a beam of charged particles instead of light.",
+   "a": "What is the electron microscope?",
+   "tier": 3
+  },
+  {
+   "id": "biology-27",
+   "q": "This gas-filled organ lets many bony fish adjust their buoyancy, so they can hover at one depth without swimming.",
+   "a": "What is the swim bladder (gas bladder, air bladder)?",
+   "tier": 3
+  },
+  {
+   "id": "biology-28",
+   "q": "In 1628 this English physician published De Motu Cordis, showing that the heart pumps blood around the body in a continuous circuit.",
+   "a": "Who is William Harvey?",
+   "tier": 3
+  },
+  {
+   "id": "biology-29",
+   "q": "Bacteria and archaea multiply by this simple process: one cell copies its DNA and then splits into two identical cells.",
+   "a": "What is binary fission (fission)?",
+   "tier": 3
+  },
+  {
+   "id": "biology-30",
+   "q": "This American scientist studied mountain gorillas in Rwanda from the 1960s until 1985 and described her work in the 1983 book Gorillas in the Mist.",
+   "a": "Who is Dian Fossey?",
+   "tier": 3
+  },
+  {
+   "id": "biology-31",
+   "q": "Identified in 1937 at the University of Sheffield, this loop of reactions in the mitochondria is often named for the biochemist who won a 1953 Nobel for it.",
+   "a": "What is the Krebs cycle (citric acid cycle, TCA cycle)?",
+   "tier": 4
+  },
+  {
+   "id": "biology-32",
+   "q": "This ten-step pathway in the cytosol splits one glucose molecule into two molecules of pyruvate, making a little ATP without needing oxygen.",
+   "a": "What is glycolysis?",
+   "tier": 4
+  },
+  {
+   "id": "biology-33",
+   "q": "This kind of virus infects only bacteria; some look like tiny lunar landers, and its name comes from the Greek for 'to devour'.",
+   "a": "What is a bacteriophage (phage)?",
+   "tier": 4
+  },
+  {
+   "id": "biology-34",
+   "q": "Unlike viruses and bacteria, these infectious agents contain no DNA or RNA at all: they are misfolded proteins that cause mad cow disease.",
+   "a": "What are prions?",
+   "tier": 4
+  },
+  {
+   "id": "biology-35",
+   "q": "Published by Robert Hooke in 1665, this first scientific best-seller showed giant drawings of tiny things seen through lenses and gave biology the word 'cell'.",
+   "a": "What is Micrographia?",
+   "tier": 4
+  },
+  {
+   "id": "biology-36",
+   "q": "These single-celled algae build intricate glassy shells out of silica and produce about 20 to 50 percent of the oxygen made on Earth each year.",
+   "a": "What are diatoms?",
+   "tier": 4
+  },
+  {
+   "id": "biology-37",
+   "q": "The second most abundant polysaccharide in nature after cellulose, this tough material forms insect exoskeletons and fungal cell walls.",
+   "a": "What is chitin?",
+   "tier": 4
+  },
+  {
+   "id": "biology-38",
+   "q": "In cows, sheep and other ruminants, this largest stomach compartment is a fermentation vat where microbes break down tough plant fiber.",
+   "a": "What is the rumen?",
+   "tier": 4
+  },
+  {
+   "id": "biology-39",
+   "q": "Backed with microbial evidence by Lynn Margulis in 1967, this idea says mitochondria and chloroplasts began as free-living prokaryotes swallowed by another cell.",
+   "a": "What is the endosymbiotic theory (symbiogenesis)?",
+   "tier": 4
+  },
+  {
+   "id": "biology-40",
+   "q": "Taken without consent from a 31-year-old woman's tumor in 1951, these are the oldest human cell line and among the most used in labs worldwide.",
+   "a": "What are HeLa cells?",
+   "tier": 4
+  },
+  {
+   "id": "biology-41",
+   "q": "Using ribosomal RNA, this University of Illinois microbiologist defined a new domain of life in 1977, and he first proposed the idea later called the 'RNA world'.",
+   "a": "Who is Carl Woese?",
+   "tier": 5
+  },
+  {
+   "id": "biology-42",
+   "q": "Named for a chemist who won the 1961 Nobel Prize, this set of light-independent reactions in a chloroplast's stroma turns carbon dioxide into sugar.",
+   "a": "What is the Calvin cycle (Calvin–Benson cycle)?",
+   "tier": 5
+  },
+  {
+   "id": "biology-43",
+   "q": "This German 'father of modern pathology' popularized the Latin saying 'Omnis cellula e cellula': all cells come from cells.",
+   "a": "Who is Rudolf Virchow?",
+   "tier": 5
+  },
+  {
+   "id": "biology-44",
+   "q": "Devised by a Danish bacteriologist in 1884, this lab method sorts bacteria into two big groups: those that stay purple with crystal violet and those that turn pink.",
+   "a": "What is the Gram stain (Gram staining)?",
+   "tier": 5
+  },
+  {
+   "id": "biology-45",
+   "q": "Born in Brussels in 1514, this anatomist wrote De humani corporis fabrica (1543), a major advance over the ancient physician Galen's work.",
+   "a": "Who is Andreas Vesalius?",
+   "tier": 5
+  },
+  {
+   "id": "biology-46",
+   "q": "Named for the crop whose leaves it mottles with patches, this RNA plant pathogen was the very first of its type of germ to be discovered, in the late 1800s.",
+   "a": "What is the tobacco mosaic virus (TMV)?",
+   "tier": 5
+  },
+  {
+   "id": "biology-47",
+   "q": "Spain's first scientific Nobel laureate, this neuroscientist shared the 1906 prize with Camillo Golgi; his drawings of branching brain cells are still used in teaching.",
+   "a": "Who is Santiago Ramón y Cajal?",
+   "tier": 5
+  },
+  {
+   "id": "biology-48",
+   "q": "This Austrian zoologist, who shared the 1973 Nobel Prize, became famous for studying imprinting in greylag geese that followed him like a parent.",
+   "a": "Who is Konrad Lorenz?",
+   "tier": 5
+  },
+  {
+   "id": "biology-49",
+   "q": "This Dutch-born physician, who inoculated the Habsburg royal family against smallpox in 1768, showed that plants need light to give off oxygen.",
+   "a": "Who is Jan Ingenhousz?",
+   "tier": 5
+  },
+  {
+   "id": "biology-50",
+   "q": "Named for a 17th-century Italian anatomist, these branching tubes do the job of kidneys in insects, pulling waste out of their hemolymph.",
+   "a": "What are Malpighian tubules?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "biology-m01",
+   "tier": 1,
+   "q": "Name this shallow, lidded lab container, developed in Robert Koch's lab and named for his assistant, used to grow microbes on a layer of agar.",
+   "a": "What is a Petri dish (Petri plate)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Microbial_isolations_on_petri_dish.jpg/960px-Microbial_isolations_on_petri_dish.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Microbial_isolations_on_petri_dish.jpg",
+    "credit": "Luis Fernando Flores LAB",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "biology-m02",
+   "tier": 1,
+   "q": "Name this lab instrument, which uses an eyepiece and several objective lenses to magnify tiny specimens on a glass slide.",
+   "a": "What is a microscope (compound microscope, light microscope)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Compound_Microscope_%28cropped%29.JPG/960px-Compound_Microscope_%28cropped%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Compound_Microscope_(cropped).JPG",
+    "credit": "Acagastya",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "biology-m03",
+   "tier": 1,
+   "q": "Robert Hooke drew this in 1665 from a thin slice of cork. Name the tiny box-like compartments he saw, which gave the basic unit of life its name.",
+   "a": "What are cells?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Micrographia_Schem_11.jpg/960px-Micrographia_Schem_11.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Micrographia_Schem_11.jpg",
+    "credit": "Robert Hooke (1635-1703)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "biology-m04",
+   "tier": 2,
+   "q": "Name this shape-shifting single-celled organism, which crawls and engulfs its food using blob-like 'false feet' called pseudopods.",
+   "a": "What is an amoeba (Amoeba proteus)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Amoeba_proteus_another_form.jpg/960px-Amoeba_proteus_another_form.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amoeba_proteus_another_form.jpg",
+    "credit": "SmallRex",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "biology-m05",
+   "tier": 2,
+   "q": "Watch: name this slipper-shaped single-celled pond organism, which swims by beating thousands of tiny hairlike cilia.",
+   "a": "What is a paramecium (Paramecium)?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/%D0%98%D0%BD%D1%84%D1%83%D0%B7%D0%BE%D1%80%D0%B8%D1%8F_%D1%82%D1%83%D1%84%D0%B5%D0%BB%D1%8C%D0%BA%D0%B0_7.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BD%D1%84%D1%83%D0%B7%D0%BE%D1%80%D0%B8%D1%8F_%D1%82%D1%83%D1%84%D0%B5%D0%BB%D1%8C%D0%BA%D0%B0_7.webm",
+    "credit": "Alexander Klepnev",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "biology-m06",
+   "tier": 2,
+   "q": "Name this poisonous mushroom with a bright red cap covered in white warts, often thought of as the classic red toadstool.",
+   "a": "What is the fly agaric (Amanita muscaria)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Amanita_muscaria_fly_agaric.jpg/960px-Amanita_muscaria_fly_agaric.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amanita_muscaria_fly_agaric.jpg",
+    "credit": "Bernard Spragg. NZ",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "biology-m07",
+   "tier": 2,
+   "q": "Name this tiny see-through pond crustacean, whose jerky, hopping swimming style earned it a nickname after a jumping insect.",
+   "a": "What is Daphnia (water flea)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Daphnia_magna-female_adult.jpg/960px-Daphnia_magna-female_adult.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daphnia_magna-female_adult.jpg",
+    "credit": "Hajime Watanabe",
+    "license": "CC BY 2.5"
+   }
+  },
+  {
+   "id": "biology-m08",
+   "tier": 3,
+   "q": "Name this green alga that forms hollow spheres of up to 50,000 cells, often with daughter colonies growing inside.",
+   "a": "What is Volvox?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Mikrofoto.de-volvox-4.jpg/960px-Mikrofoto.de-volvox-4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mikrofoto.de-volvox-4.jpg",
+    "credit": "Frank Fox",
+    "license": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "id": "biology-m09",
+   "tier": 3,
+   "q": "Name this single-celled pond organism with a red eyespot; it can make food from sunlight like a plant but also absorb food like an animal.",
+   "a": "What is Euglena?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Euglena_sp.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Euglena_sp.jpg",
+    "credit": "Deuterostome",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "biology-m10",
+   "tier": 3,
+   "q": "Name this horn-shaped ciliate, one of the largest single-celled organisms at up to about 2 millimeters long.",
+   "a": "What is Stentor (trumpet animalcule)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Stentor_coeruleus_1.JPG/960px-Stentor_coeruleus_1.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Stentor_coeruleus_1.JPG",
+    "credit": "User:Micropix",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "biology-m11",
+   "tier": 3,
+   "q": "Name this kind of filter-feeding sea animal; its tadpole-like larva has a notochord, making it a close relative of vertebrates.",
+   "a": "What is a sea squirt (tunicate)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Tunicate_komodo.jpg/960px-Tunicate_komodo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tunicate_komodo.jpg",
+    "credit": "Nhobgood Nick Hobgood",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "biology-m12",
+   "tier": 4,
+   "q": "Name this pear-shaped, flagellated parasite, shown by electron microscope, which clings to the small intestine with a sucker-like disc.",
+   "a": "What is Giardia (Giardia lamblia)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Giardia_lamblia_SEM_8698_lores.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardia_lamblia_SEM_8698_lores.jpg",
+    "credit": "CDC / Mahmud Tari",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "biology-m13",
+   "tier": 4,
+   "q": "Name this bright yellow organism, once mistaken for a fungus: one giant cell with many nuclei that spreads as a network of tubes.",
+   "a": "What is a slime mold (Physarum polycephalum)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Physarum_polycephalum.jpg/960px-Physarum_polycephalum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Physarum_polycephalum.jpg",
+    "credit": "HelenGinger",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "biology-m14",
+   "tier": 4,
+   "q": "Name this freshwater green alga, nicknamed 'water silk' or 'mermaid's tresses', whose ribbon-like chloroplasts wind in a helix.",
+   "a": "What is Spirogyra?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Spirogyra_chloroplasts.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spirogyra_chloroplasts.jpg",
+    "credit": "Monica14441",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "biology-m15",
+   "tier": 4,
+   "q": "Name the group of photosynthetic bacteria this bead-chain microbe (Anabaena) belongs to: the first organisms known to produce oxygen.",
+   "a": "What are cyanobacteria (blue-green algae)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Anabaena_sp.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anabaena_sp.jpeg",
+    "credit": "Kristian Peters",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "biology-m16",
+   "tier": 5,
+   "q": "Watch: name this bell-shaped ciliate, which yanks its body back toward its anchor point by coiling up its springy stalk.",
+   "a": "What is Vorticella?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Vorticella_contracting_DSC_1522.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Vorticella_contracting_DSC_1522.webm",
+    "credit": "Brandon Seah",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "biology-m17",
+   "tier": 5,
+   "q": "Name this German physiologist, who extended cell theory to animals, discovered the digestive enzyme pepsin and coined the word 'metabolism'.",
+   "a": "Who is Theodor Schwann?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Theodor_Schwann_Litho.jpg/960px-Theodor_Schwann_Litho.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Theodor_Schwann_Litho.jpg",
+    "credit": "Rudolph Hoffmann",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "biology-m18",
+   "tier": 5,
+   "q": "Name this Italian scientist, drawn here in 1923, whose 'black reaction' stain revealed nerve cells and who shared the 1906 Nobel Prize.",
+   "a": "Who is Camillo Golgi?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Portrait_of_Camillo_Golgi_Wellcome_M0005183.jpg/960px-Portrait_of_Camillo_Golgi_Wellcome_M0005183.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Camillo_Golgi_Wellcome_M0005183.jpg",
+    "credit": "Dorothea Landau Da Fano (drawing), Wellcome Collection",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "biology-m19",
+   "tier": 5,
+   "q": "Name this 17th-century Italian physician, the first to see capillaries: the link between arteries and veins that William Harvey never found.",
+   "a": "Who is Marcello Malpighi?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Marcello_Malpighi_by_Carlo_Cignani.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Marcello_Malpighi_by_Carlo_Cignani.jpg",
+    "credit": "Carlo Cignani",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "biology-m20",
+   "tier": 5,
+   "q": "Name this small, fish-like filter feeder that burrows in seafloor sand; it's an invertebrate chordate, not a true fish.",
+   "a": "What is a lancelet (amphioxus)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Branchiostoma_lanceolatum.jpg/960px-Branchiostoma_lanceolatum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Branchiostoma_lanceolatum.jpg",
+    "credit": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

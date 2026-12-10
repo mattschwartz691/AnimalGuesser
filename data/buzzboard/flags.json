@@ -303,6 +303,306 @@
    "q": "Its blue flag has a yellow triangle beside a diagonal line of white stars",
    "a": "What is Bosnia and Herzegovina?",
    "tier": 5
+  },
+  {
+   "id": "flags-51",
+   "q": "Its plain white, blue and red horizontal tricolor, white on top, is credited to Tsar Peter the Great in the 1690s",
+   "a": "What is Russia?",
+   "tier": 1
+  },
+  {
+   "id": "flags-52",
+   "q": "Its red, white and blue horizontal tricolor grew out of an orange-white-blue 'Prince's Flag' and is called the oldest tricolor still in use",
+   "a": "What is the Netherlands?",
+   "tier": 1
+  },
+  {
+   "id": "flags-53",
+   "q": "Its flag is a simple horizontal bicolor: white on the top half, red on the bottom half",
+   "a": "What is Poland?",
+   "tier": 1
+  },
+  {
+   "id": "flags-54",
+   "q": "Its red, white and black horizontal tricolor has the golden Eagle of Saladin in the white band",
+   "a": "What is Egypt?",
+   "tier": 1
+  },
+  {
+   "id": "flags-55",
+   "q": "Its flag is a vertical tricolor of black, yellow and red, colors taken from the old Duchy of Brabant",
+   "a": "What is Belgium?",
+   "tier": 1
+  },
+  {
+   "id": "flags-56",
+   "q": "Its white flag has a blue Nordic cross; the blue is said to stand for its thousands of lakes and the sky",
+   "a": "What is Finland?",
+   "tier": 1
+  },
+  {
+   "id": "flags-57",
+   "q": "Its flag has three equal horizontal bands, red, white and red, and was first recorded way back in 1230",
+   "a": "What is Austria?",
+   "tier": 1
+  },
+  {
+   "id": "flags-58",
+   "q": "Its blue flag has the Union Jack in the corner and four red stars outlined in white, forming the Southern Cross",
+   "a": "What is New Zealand?",
+   "tier": 1
+  },
+  {
+   "id": "flags-59",
+   "q": "Its sky-blue flag has a red Nordic cross edged in white, colors often said to stand for volcanic fire, snow and sea",
+   "a": "What is Iceland?",
+   "tier": 1
+  },
+  {
+   "id": "flags-60",
+   "q": "Its flag has five horizontal stripes, red, white, blue, white, red, with the blue twice as wide; an older flag showed a white elephant",
+   "a": "What is Thailand?",
+   "tier": 1
+  },
+  {
+   "id": "flags-61",
+   "q": "Its blue-over-red flag has a white triangle with a golden sun and three stars, and is flown red side up in time of war",
+   "a": "What is the Philippines?",
+   "tier": 2
+  },
+  {
+   "id": "flags-62",
+   "q": "Its plain green-white-green vertical flag was designed by Taiwo Akinkunmi, whose entry won a 1959 contest with about 3,000 entries",
+   "a": "What is Nigeria?",
+   "tier": 2
+  },
+  {
+   "id": "flags-63",
+   "q": "Its yellow, blue and red horizontal flag has yellow filling the whole top half, with no stars or coat of arms on the national flag",
+   "a": "What is Colombia?",
+   "tier": 2
+  },
+  {
+   "id": "flags-64",
+   "q": "Its national flag is a plain vertical triband of red, white and red, colors linked by legend to flamingos General San Martín dreamed of",
+   "a": "What is Peru?",
+   "tier": 2
+  },
+  {
+   "id": "flags-65",
+   "q": "Its yellow, blue and red tricolor has an arc of eight white stars in the blue band; the eighth star, for the province of Guayana, was added in 2006",
+   "a": "What is Venezuela?",
+   "tier": 2
+  },
+  {
+   "id": "flags-66",
+   "q": "Its plain horizontal tricolor of red, white and green, with red on top, has had this exact form since 1957",
+   "a": "What is Hungary?",
+   "tier": 2
+  },
+  {
+   "id": "flags-67",
+   "q": "Its 'Lone Star' flag, designed in 1849, has three blue and two white stripes and a red triangle holding a white star",
+   "a": "What is Cuba?",
+   "tier": 2
+  },
+  {
+   "id": "flags-68",
+   "q": "Its flag is white over red, with a blue square in the top corner holding a single white star, adopted in 1817",
+   "a": "What is Chile?",
+   "tier": 2
+  },
+  {
+   "id": "flags-69",
+   "q": "Its plain horizontal tricolor runs white, green and red from top to bottom",
+   "a": "What is Bulgaria?",
+   "tier": 2
+  },
+  {
+   "id": "flags-70",
+   "q": "Its blue, black and white horizontal tricolor began in 1884 as the flag of a student society at the University of Tartu",
+   "a": "What is Estonia?",
+   "tier": 2
+  },
+  {
+   "id": "flags-71",
+   "q": "Its five stripes run blue, white, red, white, blue, with the red twice as wide, almost Thailand's flag with the colors swapped",
+   "a": "What is Costa Rica?",
+   "tier": 3
+  },
+  {
+   "id": "flags-72",
+   "q": "Its red, gold and green tricolor carries a black star, designed in 1957 by the artist Theodosia Okoh",
+   "a": "What is Ghana?",
+   "tier": 3
+  },
+  {
+   "id": "flags-73",
+   "q": "Its black, white and green flag has a red triangle at the hoist holding a white seven-pointed star",
+   "a": "What is Jordan?",
+   "tier": 3
+  },
+  {
+   "id": "flags-74",
+   "q": "Its green, white and red tricolor has 'Allahu Akbar' written 22 times in Kufic script along the edges of the bands",
+   "a": "What is Iran?",
+   "tier": 3
+  },
+  {
+   "id": "flags-75",
+   "q": "Its green, yellow and red tricolor has a yellow pentagram on a blue disc in the center",
+   "a": "What is Ethiopia?",
+   "tier": 3
+  },
+  {
+   "id": "flags-76",
+   "q": "Its red-over-white flag is nearly identical to Indonesia's, but squarer, with a 4:5 shape",
+   "a": "What is Monaco?",
+   "tier": 3
+  },
+  {
+   "id": "flags-77",
+   "q": "Its horizontal tricolor runs yellow, green and red from top to bottom, first adopted in 1918",
+   "a": "What is Lithuania?",
+   "tier": 3
+  },
+  {
+   "id": "flags-78",
+   "q": "Its yellow, blue and red flag shows a coat of arms with a condor spreading its wings above Mount Chimborazo",
+   "a": "What is Ecuador?",
+   "tier": 3
+  },
+  {
+   "id": "flags-79",
+   "q": "Its flag has a gold-edged black diagonal band between green and light blue triangles, adopted in 1964 when two states merged",
+   "a": "What is Tanzania?",
+   "tier": 3
+  },
+  {
+   "id": "flags-80",
+   "q": "Its flag has nine white and blue stripes plus a white canton with the 'Sun of May'",
+   "a": "What is Uruguay?",
+   "tier": 3
+  },
+  {
+   "id": "flags-81",
+   "q": "Its red-blue-red vertical flag has the golden Soyombo symbol on the stripe nearest the pole",
+   "a": "What is Mongolia?",
+   "tier": 4
+  },
+  {
+   "id": "flags-82",
+   "q": "Its 'Moon flag' has a white disc on a wide blue band between two red bands, said to be a full moon over the Mekong",
+   "a": "What is Laos?",
+   "tier": 4
+  },
+  {
+   "id": "flags-83",
+   "q": "Its flag is split into green and white vertical halves with a red crescent and star in the middle",
+   "a": "What is Algeria?",
+   "tier": 4
+  },
+  {
+   "id": "flags-84",
+   "q": "Its red flag has a white disc in the middle holding a red crescent wrapped around a red star",
+   "a": "What is Tunisia?",
+   "tier": 4
+  },
+  {
+   "id": "flags-85",
+   "q": "Its flag has eleven red and white stripes, for the signers of its declaration of independence, and one white star on a blue square",
+   "a": "What is Liberia?",
+   "tier": 4
+  },
+  {
+   "id": "flags-86",
+   "q": "Its seven-striped flag has a white triangle with a red star and a soapstone bird carving found at ancient stone ruins",
+   "a": "What is Zimbabwe?",
+   "tier": 4
+  },
+  {
+   "id": "flags-87",
+   "q": "A white cross splits its flag into blue and red quarters, with a coat of arms showing an open Bible in the center",
+   "a": "What is the Dominican Republic?",
+   "tier": 4
+  },
+  {
+   "id": "flags-88",
+   "q": "Its blue-over-red flag got a gold crown in 1937, after the 1936 Olympics revealed it matched Haiti's flag",
+   "a": "What is Liechtenstein?",
+   "tier": 4
+  },
+  {
+   "id": "flags-89",
+   "q": "Its horizontal tricolor runs red, yellow and green; its constitution also names the checkered Wiphala a national symbol",
+   "a": "What is Bolivia?",
+   "tier": 4
+  },
+  {
+   "id": "flags-90",
+   "q": "Its vertical tricolor of green, red and yellow has one yellow star, the 'star of unity', in the red center stripe",
+   "a": "What is Cameroon?",
+   "tier": 4
+  },
+  {
+   "id": "flags-91",
+   "q": "Its flag, nicknamed 'The Four Bands', has equal horizontal stripes of red, blue, yellow and green",
+   "a": "What is Mauritius?",
+   "tier": 5
+  },
+  {
+   "id": "flags-92",
+   "q": "Its blue flag has a thin gold line for the Equator and a white twelve-pointed star just below it",
+   "a": "What is Nauru?",
+   "tier": 5
+  },
+  {
+   "id": "flags-93",
+   "q": "Its blue, white and green flag, adopted in 2006, shows a black mokorotlo, a traditional cone-shaped hat",
+   "a": "What is Lesotho?",
+   "tier": 5
+  },
+  {
+   "id": "flags-94",
+   "q": "Its flag has a yellow Y shape on red, green and black, with a curled boar's tusk around two namele leaves",
+   "a": "What is Vanuatu?",
+   "tier": 5
+  },
+  {
+   "id": "flags-95",
+   "q": "Its red-bordered flag has seven yellow stars and a nutmeg, honoring its famous spice",
+   "a": "What is Grenada?",
+   "tier": 5
+  },
+  {
+   "id": "flags-96",
+   "q": "Its green flag has a gold crescent and star, with red bands at top and bottom that were added in 2017",
+   "a": "What is Mauritania?",
+   "tier": 5
+  },
+  {
+   "id": "flags-97",
+   "q": "Its maroon flag has a white serrated band with nine points and an unusual 11:28 shape",
+   "a": "What is Qatar?",
+   "tier": 5
+  },
+  {
+   "id": "flags-98",
+   "q": "Its blue flag has orange and white diagonal rays and a white star with 24 points, one for each electoral district",
+   "a": "What are the Marshall Islands?",
+   "tier": 5
+  },
+  {
+   "id": "flags-99",
+   "q": "Its blue, yellow and red vertical tricolor shows an eagle holding a shield with an aurochs head",
+   "a": "What is Moldova?",
+   "tier": 5
+  },
+  {
+   "id": "flags-100",
+   "q": "Its green flag has a red stripe of five carpet designs called guls at the hoist, beside a white crescent and five stars",
+   "a": "What is Turkmenistan?",
+   "tier": 5
   }
  ],
  "media": [
@@ -563,6 +863,266 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kiribati.svg/1280px-Flag_of_Kiribati.svg.png",
     "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg",
     "credit": "User:Hanzlan",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m21",
+   "tier": 1,
+   "q": "Whose flag is this, with red and gold stripes and a crowned coat of arms?",
+   "a": "What is Spain?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/960px-Flag_of_Spain.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Spain.svg",
+    "credit": "RelShot 263, Echando una mano; earlier version was Pedro A. Gracia Fajardo, escudo de Manual de Imagen Institucional de ",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m22",
+   "tier": 1,
+   "q": "Whose flag is this, a simple blue-over-yellow bicolor?",
+   "a": "What is Ukraine?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/960px-Flag_of_Ukraine.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine.svg",
+    "credit": "Government of Ukraine",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m23",
+   "tier": 1,
+   "q": "Whose Nordic-cross flag is this?",
+   "a": "What is Norway?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/960px-Flag_of_Norway.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg",
+    "credit": "Original: Fredrik Meltzer Vector:  Gutten på Hemsen",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m24",
+   "tier": 1,
+   "q": "Whose flag is this, a single gold star on red?",
+   "a": "What is Vietnam?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/960px-Flag_of_Vietnam.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Vietnam.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m25",
+   "tier": 2,
+   "q": "Whose flag is this, with a red-and-white checkerboard shield?",
+   "a": "What is Croatia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/960px-Flag_of_Croatia.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Croatia.svg",
+    "credit": "Nightstallion, Elephantus, Neoneo13, Denelson83, Rainman, R-41, Minestrone, Lupo, Zscout370,MaGa (based on Decision of t",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m26",
+   "tier": 2,
+   "q": "Whose flag is this, with 14 stripes and a crescent beside a 14-pointed star?",
+   "a": "What is Malaysia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/960px-Flag_of_Malaysia.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Malaysia.svg",
+    "credit": "MapGrid (old version SKopp, Zscout370  and  Ranking Update)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m27",
+   "tier": 2,
+   "q": "Whose flag is this, with a crescent and five stars on red over white?",
+   "a": "What is Singapore?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/960px-Flag_of_Singapore.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+    "credit": "Original: Government of Singapore Vector:  Zscout370",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m28",
+   "tier": 2,
+   "q": "Whose flag is this, with a blue triangle at the hoist?",
+   "a": "What is the Czech Republic (Czechia)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/960px-Flag_of_the_Czech_Republic.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg",
+    "credit": "Jaroslav Kursa",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m29",
+   "tier": 3,
+   "q": "Whose flag is this, with a green interlaced star on red?",
+   "a": "What is Morocco?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/960px-Flag_of_Morocco.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Morocco.svg",
+    "credit": "Denelson83, Zscout370",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m30",
+   "tier": 3,
+   "q": "Whose flag is this, a large white star on yellow, green and red?",
+   "a": "What is Myanmar (Burma)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/960px-Flag_of_Myanmar.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Myanmar.svg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m31",
+   "tier": 3,
+   "q": "Whose flag is this? Its coat of arms shows a palm tree, cannons and a drum",
+   "a": "What is Haiti?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/960px-Flag_of_Haiti.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Haiti.svg",
+    "credit": "(colours and size changes of the now deleted versions) Madden, Vzb83, Denelson83, Chanheigeorge, Zscout370 and Nightstal",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m32",
+   "tier": 3,
+   "q": "Whose flag is this, a white-edged black diagonal band on red?",
+   "a": "What is Trinidad and Tobago?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/960px-Flag_of_Trinidad_and_Tobago.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Trinidad_and_Tobago.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m33",
+   "tier": 4,
+   "q": "Whose flag is this, with an orange eagle above three stripes in the fly?",
+   "a": "What is Zambia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Zambia.svg/960px-Flag_of_Zambia.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Zambia.svg",
+    "credit": "Gabriel Ellison",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m34",
+   "tier": 4,
+   "q": "Whose flag is this, with half a gear wheel, a machete and a star?",
+   "a": "What is Angola?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Flag_of_Angola.svg/960px-Flag_of_Angola.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Angola.svg",
+    "credit": "Original: Henrique de Carvalho Santos Vector:  SKopp",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m35",
+   "tier": 4,
+   "q": "Whose flag is this, with a crescent and eight-pointed star on blue, red and green?",
+   "a": "What is Azerbaijan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Azerbaijan.svg/960px-Flag_of_Azerbaijan.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg",
+    "credit": "SKopp and others",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m36",
+   "tier": 4,
+   "q": "Whose flag is this, light blue with a white-edged black stripe?",
+   "a": "What is Botswana?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/960px-Flag_of_Botswana.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Botswana.svg",
+    "credit": "SKopp, Gabbe, Madden",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m37",
+   "tier": 5,
+   "q": "Whose flag is this, with nested triangles on light blue?",
+   "a": "What is Saint Lucia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Saint_Lucia.svg/960px-Flag_of_Saint_Lucia.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg",
+    "credit": "Dunstan St Omer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m38",
+   "tier": 5,
+   "q": "Whose flag is this, with a rising sun inside a red V?",
+   "a": "What is Antigua and Barbuda?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Antigua_and_Barbuda.svg/960px-Flag_of_Antigua_and_Barbuda.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg",
+    "credit": "Original: Sir Reginald Samuel Vector:  David Benbennick",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m39",
+   "tier": 5,
+   "q": "Whose flag is this, with a gold wreath and branch in a red triangle?",
+   "a": "What is Eritrea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_of_Eritrea.svg/960px-Flag_of_Eritrea.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Eritrea.svg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m40",
+   "tier": 5,
+   "q": "Whose flag is this, a yellow sun with eight broadening rays on red?",
+   "a": "What is North Macedonia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_North_Macedonia.svg/960px-Flag_of_North_Macedonia.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg",
+    "credit": "User:SKopp, redrawn by User:Gabbe",
     "license": "Public domain"
    }
   }
