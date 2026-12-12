@@ -85,6 +85,13 @@
    "perTier": 10
   },
   {
+   "slug": "reality-tv",
+   "name": "Reality TV",
+   "group": "Entertainment",
+   "count": 69,
+   "perTier": 10
+  },
+  {
    "slug": "star-wars",
    "name": "Star Wars",
    "group": "Entertainment",
@@ -96,6 +103,13 @@
    "name": "Superheroes",
    "group": "Entertainment",
    "count": 73,
+   "perTier": 10
+  },
+  {
+   "slug": "simpsons",
+   "name": "The Simpsons",
+   "group": "Entertainment",
+   "count": 69,
    "perTier": 10
   },
   {
@@ -498,6 +512,13 @@
    "perTier": 10
   },
   {
+   "slug": "world-events",
+   "name": "Events in World History",
+   "group": "History",
+   "count": 73,
+   "perTier": 10
+  },
+  {
    "slug": "explorers",
    "name": "Explorers",
    "group": "History",
@@ -512,6 +533,13 @@
    "perTier": 10
   },
   {
+   "slug": "notable-women",
+   "name": "Notable Women",
+   "group": "History",
+   "count": 73,
+   "perTier": 10
+  },
+  {
    "slug": "pirates",
    "name": "Pirates",
    "group": "History",
@@ -523,6 +551,13 @@
    "name": "Presidents",
    "group": "History",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "the-1990s",
+   "name": "The 1990s",
+   "group": "History",
+   "count": 69,
    "perTier": 10
   },
   {
@@ -600,6 +635,13 @@
    "name": "Food Around the World",
    "group": "Everyday Life",
    "count": 70,
+   "perTier": 10
+  },
+  {
+   "slug": "gen-alpha",
+   "name": "Gen Alpha",
+   "group": "Everyday Life",
+   "count": 65,
    "perTier": 10
   },
   {

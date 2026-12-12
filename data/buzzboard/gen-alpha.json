@@ -1,0 +1,505 @@
+{
+ "category": "Gen Alpha",
+ "slug": "gen-alpha",
+ "group": "Everyday Life",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "gen-alpha-01",
+   "q": "Born Jimmy Donaldson, this YouTuber known for giant challenge videos runs the most-subscribed channel on YouTube.",
+   "a": "Who is MrBeast?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-02",
+   "q": "In January 2022, this 'doo doo doo' kids' song video became the first YouTube video to reach 10 billion views.",
+   "a": "What is 'Baby Shark'?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-03",
+   "q": "Launched in 2006 and renamed in 2018, this channel of CGI nursery-rhyme videos is one of the most-viewed channels on YouTube.",
+   "a": "What is Cocomelon?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-04",
+   "q": "Usually defined as people born from 1997 to 2012, this cohort's members are informally called 'Zoomers.'",
+   "a": "What is Gen Z (Generation Z)?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-05",
+   "q": "In this YouTube series that began in February 2023, singing heads pop out of bathroom fixtures to battle camera-headed agents.",
+   "a": "What is Skibidi Toilet?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-06",
+   "q": "Adding this two-word phrase to a statement means you're being totally truthful; it comes from slang in which the second word means 'to lie.'",
+   "a": "What is 'no cap'?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-07",
+   "q": "Famous since 1913 for its all-steel vacuum bottles, this brand's Quencher tumblers became a 2020s craze, sharing a name with hockey's famous trophy.",
+   "a": "What is Stanley (Stanley cup)?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-08",
+   "q": "A silicone tray of bubbles you press in and then flip over, this fidget toy blew up on TikTok in spring 2021.",
+   "a": "What is a Pop It (Pop-It)?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-09",
+   "q": "This sometimes-teasing slang term describes a young child who gets all their entertainment from a tablet.",
+   "a": "What is an iPad kid?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-10",
+   "q": "Short for 'suspicious,' this slang word was popularized in 2018 by players of the game Among Us.",
+   "a": "What is sus?",
+   "tier": 1
+  },
+  {
+   "id": "gen-alpha-11",
+   "q": "This baby pygmy hippo from Thailand's Khao Kheow Open Zoo went viral at two months old in September 2024.",
+   "a": "Who is Moo Deng?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-12",
+   "q": "Theater crowds threw popcorn when Jack Black's character Steve shouted this two-word line in 2025's 'A Minecraft Movie.'",
+   "a": "What is 'Chicken jockey!'?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-13",
+   "q": "Directed by Maggie Kang and Chris Appelhans, this 2025 Sony animated film became the most-watched original title in Netflix history.",
+   "a": "What is KPop Demon Hunters?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-14",
+   "q": "Logan Paul and KSI launched this sports drink in 2022; social-media hype left it scarce in stores in early 2023.",
+   "a": "What is Prime (Prime Hydration)?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-15",
+   "q": "Originally from AAVE, this three-letter slang word, which also means 'middle,' describes something mediocre and nothing special.",
+   "a": "What is mid?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-16",
+   "q": "A respelling of 'busting,' this slang word first meant 'delicious' and now means 'really good.'",
+   "a": "What is bussin'?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-17",
+   "q": "Typically defined as people born from 1981 to 1996, this cohort is also called Generation Y.",
+   "a": "Who are millennials?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-18",
+   "q": "Born from 1946 to 1964 in the population surge after World War II, they are the parents of most Gen Xers and millennials.",
+   "a": "Who are the baby boomers (boomers)?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-19",
+   "q": "Spread by video edits of LaMelo Ball, who is listed at that height, this two-number phrase has no fixed meaning but swept schools in 2025.",
+   "a": "What is '6-7' (six seven)?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-20",
+   "q": "Telling someone to do this two-word outdoor activity means they have been online way too long.",
+   "a": "What is 'touch grass'?",
+   "tier": 2
+  },
+  {
+   "id": "gen-alpha-21",
+   "q": "Oxford's 2024 Word of the Year, this two-word term describes low-quality online content and its effect on your mind.",
+   "a": "What is brain rot (brainrot)?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-22",
+   "q": "This children's educator started her 'Songs for Littles' YouTube series in 2019 after her son had a speech delay.",
+   "a": "Who is Ms. Rachel?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-23",
+   "q": "This two-word phrase describes the vibe something has, as in 'That outfit is ___ 1970s.'",
+   "a": "What is 'it's giving'?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-24",
+   "q": "Popularized by K-pop fans, this rhyming clipped slang word means 'delusional.'",
+   "a": "What is delulu?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-25",
+   "q": "Born roughly 1965 to 1980, this cohort between the boomers and millennials was nicknamed the 'Latchkey' kids and the 'MTV' crowd.",
+   "a": "What is Gen X (Generation X)?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-26",
+   "q": "Born Darren Watkins Jr., this energetic streamer and Cristiano Ronaldo superfan began touring the world on livestreams in 2024.",
+   "a": "Who is IShowSpeed (Speed)?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-27",
+   "q": "Released on Roblox in March 2025, this idle farming game set a video-game record with over 16 million players online at once.",
+   "a": "What is Grow a Garden?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-28",
+   "q": "If someone did amazingly well, you might say they did this, usually followed by '...and left no crumbs.'",
+   "a": "What is 'ate'?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-29",
+   "q": "MGA Entertainment launched this unboxing doll line on December 7, 2016; its initials stand for 'Li'l Outrageous Littles.'",
+   "a": "What is L.O.L. Surprise! (LOL Surprise)?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-30",
+   "q": "Spin Master's robotic animals of October 2016 'hatched' themselves out of eggs and faced unexpectedly huge demand.",
+   "a": "What are Hatchimals?",
+   "tier": 3
+  },
+  {
+   "id": "gen-alpha-31",
+   "q": "Named for a member of the streamer group AMP who took cookies from Kai Cenat on stream, this phrase means taking a bite of a friend's food.",
+   "a": "What is the Fanum tax?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-32",
+   "q": "As of 2026 the most-subscribed streamer on Twitch, he passed 1 million subs during his 'Mafiathon 3' subathon in 2025.",
+   "a": "Who is Kai Cenat?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-33",
+   "q": "Cultivating an appearance of effortless, nonchalant charisma is called this, a term that borrows a gaming word for repetitive grinding.",
+   "a": "What is aura farming?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-34",
+   "q": "Starring a young boy named Kaji and his family, this toy-unboxing channel made its star Forbes' highest-paid YouTuber of 2018, 2019 and 2020.",
+   "a": "What is Ryan's World (Ryan ToysReview)?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-35",
+   "q": "Drawn by Phillip Banks, this cartoon dog in a grey sweater, hands in pockets, became a viral 'my new character' meme in 2024.",
+   "a": "Who is Chill Guy?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-36",
+   "q": "In June 2023, McDonald's sold this purple berry milkshake for a mascot's birthday, sparking a spooky TikTok trend.",
+   "a": "What is the Grimace Shake?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-37",
+   "q": "Sung by EJAE, Audrey Nuna and Rei Ami, this 2025 song was the first K-pop song to win an Academy Award.",
+   "a": "What is 'Golden'?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-38",
+   "q": "Announced in September 2024 by MrBeast, Logan Paul and KSI, this snack-kit brand was pitched as a healthier rival to Lunchables.",
+   "a": "What is Lunchly?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-39",
+   "q": "Huggy Wuggy, a plush monster with long limbs, hunts the player in this 2021 horror game set in an abandoned toy factory.",
+   "a": "What is Poppy Playtime?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-40",
+   "q": "Created in 2021 and made viral on TikTok in 2024, this candy bar is filled with pistachio cream and crunchy kadayif pastry.",
+   "a": "What is Dubai chocolate?",
+   "tier": 4
+  },
+  {
+   "id": "gen-alpha-41",
+   "q": "Born 1928 to 1945, between the 'Greatest' cohort and the boomers, this relatively small cohort is also called the Traditionalists.",
+   "a": "What is the Silent Generation?",
+   "tier": 5
+  },
+  {
+   "id": "gen-alpha-42",
+   "q": "This Bulgarian artist's 2022 Romani-language song 'Dom Dom Yes Yes,' mashed up with a Timbaland track, became the theme sung by the heads in a viral 2023 web series.",
+   "a": "Who is Biser King?",
+   "tier": 5
+  },
+  {
+   "id": "gen-alpha-43",
+   "q": "Using Source Filmmaker, this animator, whose YouTube channel was formerly named DaFuq!?Boom!, created the 2023 web series about head-topped bathroom fixtures.",
+   "a": "Who is Alexey Gerasimov?",
+   "tier": 5
+  },
+  {
+   "id": "gen-alpha-44",
+   "q": "A boy dancing coolly at the bow of a long canoe in this traditional race in Kuantan Singingi, Indonesia, went viral in July 2025.",
+   "a": "What is Pacu Jalur?",
+   "tier": 5
+  },
+  {
+   "id": "gen-alpha-45",
+   "q": "Owned by Spin Master and based in Stockholm, this company makes mobile games for young children.",
+   "a": "What is Toca Boca?",
+   "tier": 5
+  },
+  {
+   "id": "gen-alpha-46",
+   "q": "This Australian researcher is generally credited with naming the cohort after Gen Z for the first letter of the Greek alphabet.",
+   "a": "Who is Mark McCrindle?",
+   "tier": 5
+  },
+  {
+   "id": "gen-alpha-47",
+   "q": "Hatched in January 2024 at Sea Life Melbourne Aquarium, this king penguin chick went viral that September for his enormous size.",
+   "a": "Who is Pesto?",
+   "tier": 5
+  },
+  {
+   "id": "gen-alpha-48",
+   "q": "Founded by MrBeast in 2022, this brand's chocolate bars are made in Peru by Machu Picchu Foods.",
+   "a": "What is Feastables?",
+   "tier": 5
+  },
+  {
+   "id": "gen-alpha-49",
+   "q": "Originally developed by Kerestell 'Lemming' Smith, this VR game has players swing their arms to move as legless apes.",
+   "a": "What is Gorilla Tag?",
+   "tier": 5
+  },
+  {
+   "id": "gen-alpha-50",
+   "q": "In a 2025 Netflix film, Rumi, Mira and Zoey form this K-pop girl group whose members secretly hunt demons.",
+   "a": "What is Huntrix (HUNTR/X)?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "gen-alpha-m01",
+   "tier": 1,
+   "q": "Name this fidget toy: a silicone tray of bubbles you press in and flip over, a TikTok craze in 2021.",
+   "a": "What is a Pop It (Pop-It)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Pop_It_Fidget_Toy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pop_It_Fidget_Toy.jpg",
+    "credit": "Doctorine Dark",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m02",
+   "tier": 1,
+   "q": "Name these wireless earbuds, which Apple first announced in September 2016.",
+   "a": "What are AirPods?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/AirPods_%28cropped%29.jpg/960px-AirPods_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AirPods_(cropped).jpg",
+    "credit": "Maurizio Pesce from Milan, Italia",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m03",
+   "tier": 1,
+   "q": "Name this YouTuber, born Jimmy Donaldson, who runs YouTube's most-subscribed channel.",
+   "a": "Who is MrBeast?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/MrBeast_2023_%28cropped%29.jpg/960px-MrBeast_2023_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MrBeast_2023_(cropped).jpg",
+    "credit": "Steven Khan",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m04",
+   "tier": 2,
+   "q": "Name this baby pygmy hippo from Thailand's Khao Kheow Open Zoo, a viral star in September 2024.",
+   "a": "Who is Moo Deng?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Moo_deng_%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%80%E0%B8%94%E0%B9%89%E0%B8%87_%282024-09-11%29_-_img_02.jpg/960px-Moo_deng_%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%80%E0%B8%94%E0%B9%89%E0%B8%87_%282024-09-11%29_-_img_02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moo_deng_%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%80%E0%B8%94%E0%B9%89%E0%B8%87_(2024-09-11)_-_img_02.jpg",
+    "credit": "MGR ภาคกลาง ตะวันออก / MGR Online VDO",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m05",
+   "tier": 2,
+   "q": "Name this actor who played Steve in 2025's 'A Minecraft Movie.'",
+   "a": "Who is Jack Black?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Jack_Black_at_KCAs_2024.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jack_Black_at_KCAs_2024.jpg",
+    "credit": "NickRewind",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m06",
+   "tier": 2,
+   "q": "Released on June 5, 2025, this console's magnetic Joy-Con controllers can work like a computer mouse. Name it.",
+   "a": "What is the Nintendo Switch 2?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Nintendo_Switch_2_%E2%80%93_Tischmodus_20250606.png/960px-Nintendo_Switch_2_%E2%80%93_Tischmodus_20250606.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_%E2%80%93_Tischmodus_20250606.png",
+    "credit": "PantheraLeo1359531",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m07",
+   "tier": 2,
+   "q": "Name this YouTuber who co-founded the Prime sports drink with KSI.",
+   "a": "Who is Logan Paul?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Logan_Paul_%2848086619418%29.jpg/960px-Logan_Paul_%2848086619418%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Logan_Paul_(48086619418).jpg",
+    "credit": "Erik Drost",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m08",
+   "tier": 3,
+   "q": "Name this streamer, born Darren Watkins Jr., a Cristiano Ronaldo superfan who livestreams his tours around the world.",
+   "a": "Who is IShowSpeed (Speed)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/IShowSpeed_at_Chinatown_%28Portrait%29_01.jpg/960px-IShowSpeed_at_Chinatown_%28Portrait%29_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IShowSpeed_at_Chinatown_(Portrait)_01.jpg",
+    "credit": "Chin Yu Chu",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m09",
+   "tier": 3,
+   "q": "Name this viral candy bar, filled with pistachio cream and kadayif pastry, that TikTok made famous in 2024.",
+   "a": "What is Dubai chocolate?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Dubai-Schokolade-Riegel-Angeschnitten.jpg/960px-Dubai-Schokolade-Riegel-Angeschnitten.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dubai-Schokolade-Riegel-Angeschnitten.jpg",
+    "credit": "WiseWoman",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m10",
+   "tier": 3,
+   "q": "Name this YouTuber who co-founded the Prime sports drink with Logan Paul.",
+   "a": "Who is KSI (Olajide Olatunji)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/KSI_in_2024.png",
+    "page": "https://commons.wikimedia.org/wiki/File:KSI_in_2024.png",
+    "credit": "MILLION DOLLAZ WORTH OF GAME - YouTube",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m11",
+   "tier": 4,
+   "q": "Name this streamer, a member of AMP, who as of 2026 was the most-subscribed streamer on Twitch.",
+   "a": "Who is Kai Cenat?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Kai_Cenat_2023_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kai_Cenat_2023_(cropped).jpg",
+    "credit": "MILLION DOLLAZ WORTH OF GAME",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m12",
+   "tier": 4,
+   "q": "Name this NBA player, listed at 6 ft 7 in, whose highlight edits helped spread the '6-7' meme in 2025.",
+   "a": "Who is LaMelo Ball?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/LaMelo_Ball_%28cropped%29.jpg/960px-LaMelo_Ball_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:LaMelo_Ball_(cropped).jpg",
+    "credit": "Erik Drost",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m13",
+   "tier": 5,
+   "q": "Name this king penguin chick at Sea Life Melbourne, who went viral in 2024 for his enormous size.",
+   "a": "Who is Pesto?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Pesto_%28penguin%29_close-up.jpg/960px-Pesto_%28penguin%29_close-up.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pesto_(penguin)_close-up.jpg",
+    "credit": "User:HoseIsFaucet",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "gen-alpha-m14",
+   "tier": 5,
+   "q": "A young dancer at the bow of a long canoe in this Indonesian race inspired 2025's 'aura farming' craze. Name the race.",
+   "a": "What is Pacu Jalur?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Pacu_Jalur_3.jpg/960px-Pacu_Jalur_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pacu_Jalur_3.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "gen-alpha-m15",
+   "tier": 5,
+   "q": "Name this singer, the singing voice of Rumi, who co-wrote the Oscar-winning song 'Golden.'",
+   "a": "Who is EJAE?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ejae_in_April_2026_01.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Ejae_in_April_2026_01.png",
+    "credit": "TV10",
+    "license": "CC BY 4.0"
+   }
+  }
+ ]
+}

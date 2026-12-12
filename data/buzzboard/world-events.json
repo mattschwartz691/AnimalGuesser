@@ -1,0 +1,609 @@
+{
+ "category": "Events in World History",
+ "slug": "world-events",
+ "group": "History",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "world-events-01",
+   "q": "On April 26, 1986, reactor No. 4 exploded at this Soviet power plant near the city of Pripyat, which was soon abandoned.",
+   "a": "What is the Chernobyl disaster?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-02",
+   "q": "Starting in Thomas Farriner's bakery on Pudding Lane in September 1666, this blaze destroyed Old St Paul's Cathedral.",
+   "a": "What is the Great Fire of London?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-03",
+   "q": "On November 4, 1922, Howard Carter's team uncovered the first step down to this nearly intact royal burial in Egypt's Valley of the Kings.",
+   "a": "What is the discovery of Tutankhamun's tomb?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-04",
+   "q": "On May 29, 1953, New Zealander Edmund Hillary and Sherpa Tenzing Norgay achieved this long-sought mountaineering milestone.",
+   "a": "What is the first ascent of Mount Everest?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-05",
+   "q": "Pliny the Younger described this AD 79 catastrophe in two letters; it buried the towns of Pompeii and Herculaneum.",
+   "a": "What is the eruption of Mount Vesuvius?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-06",
+   "q": "Late on November 4, 1605, Guy Fawkes was caught guarding 36 barrels beneath the House of Lords, foiling this scheme.",
+   "a": "What is the Gunpowder Plot?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-07",
+   "q": "In 1928 at St Mary's Hospital in London, Alexander Fleming saw that a mould contaminating a bacterial culture killed the bacteria, leading to this breakthrough.",
+   "a": "What is the discovery of penicillin?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-08",
+   "q": "In a June 2016 referendum, 51.9% of voters backed this move, which finally took effect on January 31, 2020.",
+   "a": "What is Brexit (the UK leaving the EU)?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-09",
+   "q": "On May 6, 1937, this hydrogen-filled German airship caught fire and was destroyed while docking at Lakehurst, New Jersey.",
+   "a": "What is the Hindenburg disaster?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-10",
+   "q": "Of about 270 men who sailed from Spain in 1519, only 18 made it home in 1522 aboard the Victoria, completing this feat.",
+   "a": "What is the first circumnavigation of the globe (the Magellan–Elcano expedition)?",
+   "tier": 1
+  },
+  {
+   "id": "world-events-11",
+   "q": "In August 1947 this division of the British Raj created two independent dominions and displaced between 12 and 20 million people.",
+   "a": "What is the Partition of India?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-12",
+   "q": "In 1812 the Grande Armée reached Moscow only to find it deserted and burning; of roughly 685,000 men, fewer than 70,000 are known to have survived.",
+   "a": "What is Napoleon's invasion of Russia (the French invasion of Russia)?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-13",
+   "q": "On December 26, 2004, a magnitude 9.2–9.3 undersea quake off Sumatra unleashed these deadly waves, up to 30 m (100 ft) high.",
+   "a": "What is the 2004 Indian Ocean tsunami (Boxing Day tsunami)?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-14",
+   "q": "In January 49 BC Julius Caesar took this step with his 13th Legion, entering Italy under arms; today the phrase means passing a point of no return.",
+   "a": "What is the crossing of the Rubicon?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-15",
+   "q": "In 1930 Gandhi led this 24-day, 240-mile walk to a coastal village in Gujarat to protest a British monopoly and tax.",
+   "a": "What is the Salt March (Dandi March)?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-16",
+   "q": "From April to June 1989, students and workers occupied a vast Beijing plaza in these demonstrations; a lone 'Tank Man' became their iconic image.",
+   "a": "What are the 1989 Tiananmen Square protests?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-17",
+   "q": "Sparked in Tunisia in December 2010, this wave of uprisings toppled leaders including Egypt's Hosni Mubarak in 2011.",
+   "a": "What is the Arab Spring?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-18",
+   "q": "From 1845 to 1852, blight destroyed Ireland's staple crop, causing this disaster in which about a million people died and over a million emigrated.",
+   "a": "What is the Great Famine (Irish Potato Famine)?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-19",
+   "q": "Historians often date this to AD 476, when the Germanic king Odoacer deposed Romulus Augustulus, the last emperor in the West.",
+   "a": "What is the fall of the Western Roman Empire (fall of Rome)?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-20",
+   "q": "Launched by Mao Zedong in 1966 and lasting until his death in 1976, this upheaval mobilized young Red Guards across China.",
+   "a": "What is the Cultural Revolution?",
+   "tier": 2
+  },
+  {
+   "id": "world-events-21",
+   "q": "Drafted by a UN committee chaired by Eleanor Roosevelt, this document was adopted at the Palais de Chaillot in Paris on December 10, 1948.",
+   "a": "What is the Universal Declaration of Human Rights?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-22",
+   "q": "Beginning with a slave revolt in Saint-Domingue in August 1791, this uprising ended with independence declared on January 1, 1804.",
+   "a": "What is the Haitian Revolution?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-23",
+   "q": "In 1979 this uprising overthrew Shah Mohammad Reza Pahlavi and brought the cleric Ruhollah Khomeini to power.",
+   "a": "What is the Iranian Revolution (Islamic Revolution)?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-24",
+   "q": "In 1934–35 about 100,000 Chinese Red Army troops retreated roughly 10,000 km from Jiangxi to Yan'an in this epic trek.",
+   "a": "What is the Long March?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-25",
+   "q": "Between late 1946 and early 1947, Bedouin shepherds made this find in caves near Qumran, revealing ancient Jewish biblical manuscripts.",
+   "a": "What is the discovery of the Dead Sea Scrolls?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-26",
+   "q": "On April 24, 1916, Irish rebels seized Dublin's General Post Office and proclaimed a republic in this six-day revolt.",
+   "a": "What is the Easter Rising?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-27",
+   "q": "Organized by Prince Albert and housed in a giant glass-and-iron hall in Hyde Park, this 1851 show celebrated industry from around the world.",
+   "a": "What is the Great Exhibition (Crystal Palace Exhibition)?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-28",
+   "q": "On Christmas Day 800, in St. Peter's Basilica, Pope Leo III proclaimed the King of the Franks 'emperor of the Romans' in this ceremony.",
+   "a": "What is the coronation of Charlemagne?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-29",
+   "q": "Fought from 1839 to 1842 after China seized and destroyed British merchants' drug stocks in Canton, this conflict ended with Hong Kong Island ceded to Britain.",
+   "a": "What is the First Opium War (Anglo-Chinese War)?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-30",
+   "q": "Nicknamed for the three monarchs present, this December 2, 1805, clash near Brno, in today's Czech Republic, was a decisive win for Napoleon over Russia and Austria.",
+   "a": "What is the Battle of Austerlitz?",
+   "tier": 3
+  },
+  {
+   "id": "world-events-31",
+   "q": "On the morning of November 1, 1755 (All Saints' Day), a quake, a tsunami and fires devastated Portugal's capital in this catastrophe.",
+   "a": "What is the 1755 Lisbon earthquake?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-32",
+   "q": "On March 1, 1896, Emperor Menelik II's Ethiopian army defeated an Italian colonial force in this clash, preserving Ethiopia's independence.",
+   "a": "What is the Battle of Adwa (Adowa)?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-33",
+   "q": "Signed in October 1648 in the cities of Osnabrück and Münster, these treaties ended the Thirty Years' War.",
+   "a": "What is the Peace of Westphalia?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-34",
+   "q": "First signed on February 6, 1840, by Captain William Hobson and Māori chiefs, this agreement is a founding document of New Zealand.",
+   "a": "What is the Treaty of Waitangi?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-35",
+   "q": "On August 24, 410, the Visigoths under King Alaric carried out this event, the first time in almost 800 years the city had fallen to a foreign enemy.",
+   "a": "What is the sack of Rome (410)?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-36",
+   "q": "Fought on October 21, 1600, this clash, in which Tokugawa Ieyasu beat Ishida Mitsunari's coalition, is seen as the start of the Tokugawa shogunate.",
+   "a": "What is the Battle of Sekigahara?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-37",
+   "q": "In 1618 Protestant nobles threw two royal governors and their secretary out of a castle window in this event; all three survived the 21-metre fall.",
+   "a": "What is the Defenestration of Prague (of 1618)?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-38",
+   "q": "On August 10, 1628, this Swedish warship sank about 1,300 m into its maiden voyage; after 333 years underwater it was raised nearly intact in 1961.",
+   "a": "What is the sinking of the Vasa?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-39",
+   "q": "At the peak of this Dutch Golden Age craze in February 1637, single flower bulbs sold for more than ten times a skilled artisan's yearly income.",
+   "a": "What is tulip mania?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-40",
+   "q": "Sparked by the Wuchang Uprising on October 10, 1911, this revolt ended the Qing dynasty and over two thousand years of imperial rule in China.",
+   "a": "What is the Xinhai Revolution (1911 Revolution)?",
+   "tier": 4
+  },
+  {
+   "id": "world-events-41",
+   "q": "In September 1260, Egypt's Mamluks under Qutuz won this clash in Galilee, the first major halt to Mongol advances.",
+   "a": "What is the Battle of Ain Jalut?",
+   "tier": 5
+  },
+  {
+   "id": "world-events-42",
+   "q": "Signed in 1689 with its authoritative text in Latin, this Russia–Qing border pact was the first formal agreement of its kind China signed with a Western power.",
+   "a": "What is the Treaty of Nerchinsk?",
+   "tier": 5
+  },
+  {
+   "id": "world-events-43",
+   "q": "In 1720 this financial frenzy sent shares of a British company trading with Spain's American colonies soaring, then crashing, ruining thousands of investors.",
+   "a": "What is the South Sea Bubble?",
+   "tier": 5
+  },
+  {
+   "id": "world-events-44",
+   "q": "Convened by Emperor Constantine I in 325, this gathering of Christian bishops in today's İznik, Turkey, produced an early Nicene Creed and set a rule for dating Easter.",
+   "a": "What is the (First) Council of Nicaea?",
+   "tier": 5
+  },
+  {
+   "id": "world-events-45",
+   "q": "On April 25, 1974, a nearly bloodless military coup in Portugal ended the Estado Novo dictatorship; it is named for flowers placed in soldiers' guns.",
+   "a": "What is the Carnation Revolution?",
+   "tier": 5
+  },
+  {
+   "id": "world-events-46",
+   "q": "In 1861 Tsar Alexander II's manifesto carried out this change, giving liberty to more than 23 million Russian peasants.",
+   "a": "What is the emancipation of the serfs (Emancipation reform of 1861)?",
+   "tier": 5
+  },
+  {
+   "id": "world-events-47",
+   "q": "In August 1071 the Seljuk Turks under Alp Arslan defeated a Byzantine army in this clash in eastern Anatolia and captured Emperor Romanos IV Diogenes.",
+   "a": "What is the Battle of Manzikert?",
+   "tier": 5
+  },
+  {
+   "id": "world-events-48",
+   "q": "On December 6, 1917, the cargo ship Mont-Blanc collided with the Imo in a Nova Scotia harbour, causing this blast, the largest human-made one up to that time.",
+   "a": "What is the Halifax Explosion?",
+   "tier": 5
+  },
+  {
+   "id": "world-events-49",
+   "q": "On June 23, 1757, Robert Clive's East India Company forces defeated Siraj-ud-Daulah, the Nawab of Bengal, in this clash.",
+   "a": "What is the Battle of Plassey?",
+   "tier": 5
+  },
+  {
+   "id": "world-events-50",
+   "q": "Organized by Otto von Bismarck in 1884–85, this meeting of 14 countries set rules for European colonization of Africa, formalizing the 'Scramble.'",
+   "a": "What is the Berlin Conference?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "world-events-m01",
+   "tier": 1,
+   "q": "This painting shows a 1666 blaze seen from the Thames near the Tower. Name the event",
+   "a": "What is the Great Fire of London?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Great_Fire_London.jpg/960px-Great_Fire_London.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Fire_London.jpg",
+    "credit": "Unknown artist",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m02",
+   "tier": 1,
+   "q": "This famous 1937 photo shows which airship accident at Lakehurst, New Jersey?",
+   "a": "What is the Hindenburg disaster?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Hindenburg_disaster.jpg/960px-Hindenburg_disaster.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg",
+    "credit": "Sam Shere",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m03",
+   "tier": 1,
+   "q": "This photo shows the wrecked reactor building after which 1986 Soviet nuclear accident?",
+   "a": "What is the Chernobyl disaster?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/IAEA_02790015_%285613115146%29.jpg/960px-IAEA_02790015_%285613115146%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IAEA_02790015_(5613115146).jpg",
+    "credit": "IAEA Imagebank",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "world-events-m04",
+   "tier": 1,
+   "q": "Howard Carter, kneeling, opens golden shrine doors during which famous 1920s archaeological find in Egypt?",
+   "a": "What is the discovery of Tutankhamun's tomb?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/The_Moment_Carter_Opens_the_Shrine.jpg/960px-The_Moment_Carter_Opens_the_Shrine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Moment_Carter_Opens_the_Shrine.jpg",
+    "credit": "Harry Burton",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m05",
+   "tier": 1,
+   "q": "This photo was taken on May 29, 1953, right after these two men achieved which mountaineering milestone?",
+   "a": "What is the first ascent of Mount Everest?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Edmund_Hillary_and_Tenzing_Norgay.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edmund_Hillary_and_Tenzing_Norgay.jpg",
+    "credit": "Jamling Tenzing Norgay",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-events-m06",
+   "tier": 2,
+   "q": "John Martin's painting shows the towns of Pompeii and Herculaneum being destroyed by which AD 79 event?",
+   "a": "What is the eruption of Mount Vesuvius?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Destruction_of_Pompeii_and_Herculaneum.jpg/960px-Destruction_of_Pompeii_and_Herculaneum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Destruction_of_Pompeii_and_Herculaneum.jpg",
+    "credit": "John Martin",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m07",
+   "tier": 2,
+   "q": "This 1930 photo shows Gandhi on which 24-day protest walk against a British tax?",
+   "a": "What is the Salt March (Dandi March)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Marche_sel.jpg/960px-Marche_sel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m08",
+   "tier": 2,
+   "q": "This picture shows the Grande Armée's IV Corps on which ill-fated 1812 campaign?",
+   "a": "What is Napoleon's invasion of Russia (the French invasion of Russia)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/IV_corpo_durante_la_campagna_di_Russia.jpg/960px-IV_corpo_durante_la_campagna_di_Russia.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IV_corpo_durante_la_campagna_di_Russia.jpg",
+    "credit": "Albrecht Adam",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m09",
+   "tier": 2,
+   "q": "This illustration shows Julius Caesar taking which fateful step in 49 BC, now a phrase for a point of no return?",
+   "a": "What is the crossing of the Rubicon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Crossing_the_Rubicon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crossing_the_Rubicon.jpg",
+    "credit": "Jacob Abbott",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m10",
+   "tier": 2,
+   "q": "François Gérard painted Napoleon at this 1805 victory, nicknamed for the three emperors involved. Name it",
+   "a": "What is the Battle of Austerlitz?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg/960px-La_bataille_d%27Austerlitz._2_decembre_1805_%28Fran%C3%A7ois_G%C3%A9rard%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:La_bataille_d'Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard).jpg",
+    "credit": "François Gérard",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m11",
+   "tier": 3,
+   "q": "This 1978 crowd in Tehran was protesting the Shah during which uprising?",
+   "a": "What is the Iranian Revolution (Islamic Revolution)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mass_demonstration_in_Iran%2C_date_unknown.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mass_demonstration_in_Iran,_date_unknown.jpg",
+    "credit": "Unknown author (sajed.ir)",
+    "license": "GFDL"
+   }
+  },
+  {
+   "id": "world-events-m12",
+   "tier": 3,
+   "q": "This painting shows the steamship Nemesis destroying Chinese war junks in January 1841 during which conflict?",
+   "a": "What is the First Opium War (Anglo-Chinese War)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg/960px-Destroying_Chinese_war_junks%2C_by_E._Duncan_%281843%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Destroying_Chinese_war_junks,_by_E._Duncan_(1843).jpg",
+    "credit": "Edward Duncan",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m13",
+   "tier": 3,
+   "q": "This Swedish warship, now in a Stockholm museum, sank on its maiden voyage in 1628. Name the ship",
+   "a": "What is the Vasa (sinking of the Vasa)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/The_Vasa_from_the_Bow.jpg/960px-The_Vasa_from_the_Bow.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Vasa_from_the_Bow.jpg",
+    "credit": "JavierKohen",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-events-m14",
+   "tier": 3,
+   "q": "This cloud rose over a Nova Scotia harbour in December 1917 after two ships collided. Name the disaster",
+   "a": "What is the Halifax Explosion?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Halifax_Explosion_blast_cloud_restored.jpg/960px-Halifax_Explosion_blast_cloud_restored.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Halifax_Explosion_blast_cloud_restored.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m15",
+   "tier": 3,
+   "q": "Jan Brueghel the Younger's monkeys mock the flower-bulb speculators of which 1630s Dutch craze?",
+   "a": "What is tulip mania?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg/960px-Jan_Brueghel_the_Younger%2C_Satire_on_Tulip_Mania%2C_c._1640.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_the_Younger,_Satire_on_Tulip_Mania,_c._1640.jpg",
+    "credit": "Jan Brueghel the Younger",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m16",
+   "tier": 4,
+   "q": "This 1896 illustration shows Italian troops facing Menelik II's Ethiopian army in which clash?",
+   "a": "What is the Battle of Adwa (Adowa)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Adoua_1.jpg/960px-Adoua_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Adoua_1.jpg",
+    "credit": "The Graphic (1896)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m17",
+   "tier": 4,
+   "q": "This Japanese folding screen shows which 1600 clash that set up the Tokugawa shogunate?",
+   "a": "What is the Battle of Sekigahara?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Sekigaharascreen.jpg/960px-Sekigaharascreen.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sekigaharascreen.jpg",
+    "credit": "Unknown artist (1854 replica of an Edo-period screen)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m18",
+   "tier": 4,
+   "q": "This woodcut from a 1618 leaflet shows royal officials being thrown from a castle window in which event?",
+   "a": "What is the Defenestration of Prague (of 1618)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Prager_Fenstersturz_Wahrhafftige_Zeitung_aus_Prag.JPG/960px-Prager_Fenstersturz_Wahrhafftige_Zeitung_aus_Prag.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Prager_Fenstersturz_Wahrhafftige_Zeitung_aus_Prag.JPG",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m19",
+   "tier": 4,
+   "q": "In 1974 Lisbon crowds climbed onto an army vehicle to celebrate which nearly bloodless coup, named for a flower?",
+   "a": "What is the Carnation Revolution?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Revolu%C3%A7%C3%A3o_dos_Cravos.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Revolu%C3%A7%C3%A3o_dos_Cravos.jpg",
+    "credit": "Unknown author",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "world-events-m20",
+   "tier": 4,
+   "q": "Boris Kustodiev painted villagers hearing Tsar Alexander II's 1861 manifesto announcing which change for Russia's peasants?",
+   "a": "What is the emancipation of the serfs (Emancipation reform of 1861)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Reading_of_the_Manifest_%28Liberation_of_peasants%29_-_Kustodiev%2C_1907.jpg/960px-Reading_of_the_Manifest_%28Liberation_of_peasants%29_-_Kustodiev%2C_1907.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Reading_of_the_Manifest_(Liberation_of_peasants)_-_Kustodiev,_1907.jpg",
+    "credit": "Boris Kustodiev",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m21",
+   "tier": 5,
+   "q": "This 1591 icon by Michael Damaskinos depicts which AD 325 gathering of bishops called by Constantine I?",
+   "a": "What is the (First) Council of Nicaea?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/%CE%9C%CE%B9%CF%87%CE%B1%CE%AE%CE%BB_%CE%94%CE%B1%CE%BC%CE%B1%CF%83%CE%BA%CE%B7%CE%BD%CF%8C%CF%82_-_%CE%91%CE%84_%CE%9F%CE%B9%CE%BA%CE%BF%CF%85%CE%BC%CE%B5%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A3%CF%8D%CE%BD%CE%BF%CE%B4%CE%BF%CF%82_7741.jpg/960px-%CE%9C%CE%B9%CF%87%CE%B1%CE%AE%CE%BB_%CE%94%CE%B1%CE%BC%CE%B1%CF%83%CE%BA%CE%B7%CE%BD%CF%8C%CF%82_-_%CE%91%CE%84_%CE%9F%CE%B9%CE%BA%CE%BF%CF%85%CE%BC%CE%B5%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A3%CF%8D%CE%BD%CE%BF%CE%B4%CE%BF%CF%82_7741.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B9%CF%87%CE%B1%CE%AE%CE%BB_%CE%94%CE%B1%CE%BC%CE%B1%CF%83%CE%BA%CE%B7%CE%BD%CF%8C%CF%82_-_%CE%91%CE%84_%CE%9F%CE%B9%CE%BA%CE%BF%CF%85%CE%BC%CE%B5%CE%BD%CE%B9%CE%BA%CE%AE_%CE%A3%CF%8D%CE%BD%CE%BF%CE%B4%CE%BF%CF%82_7741.jpg",
+    "credit": "Michael Damaskinos (photo: C messier)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m22",
+   "tier": 5,
+   "q": "Francis Hayman painted Robert Clive meeting Mir Jafar after which 1757 victory in Bengal?",
+   "a": "What is the Battle of Plassey?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Lord_Clive_meeting_with_Mir_Jafar_after_the_Battle_of_Plassey.jpg/960px-Lord_Clive_meeting_with_Mir_Jafar_after_the_Battle_of_Plassey.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lord_Clive_meeting_with_Mir_Jafar_after_the_Battle_of_Plassey.jpg",
+    "credit": "Francis Hayman",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "world-events-m23",
+   "tier": 5,
+   "q": "This 1884 drawing shows Otto von Bismarck hosting diplomats who set rules for carving up Africa. Name the meeting",
+   "a": "What is the Berlin Conference?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Kongokonferenz.jpg/960px-Kongokonferenz.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg",
+    "credit": "Adalbert von Roessler",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

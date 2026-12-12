@@ -1,0 +1,557 @@
+{
+ "category": "Reality TV",
+ "slug": "reality-tv",
+ "group": "Entertainment",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "reality-tv-01",
+   "q": "YouTuber MrBeast created and hosts this Prime Video competition, where 1,000 contestants battle for a $5 million prize",
+   "a": "What is Beast Games?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-02",
+   "q": "A longtime coach on The Voice, she won the very first season of American Idol in 2002",
+   "a": "Who is Kelly Clarkson?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-03",
+   "q": "Famous for blunt put-downs, this British judge has sat on Pop Idol, American Idol, The X Factor and Britain's Got Talent",
+   "a": "Who is Simon Cowell?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-04",
+   "q": "He co-hosted American Idol's first season, became its solo host, and in 2024 replaced Pat Sajak on Wheel of Fortune",
+   "a": "Who is Ryan Seacrest?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-05",
+   "q": "Entrepreneurs pitch their businesses to rich investors like Mark Cuban and Lori Greiner on this ABC show",
+   "a": "What is Shark Tank?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-06",
+   "q": "Adam Savage and Jamie Hyneman used the scientific method to test rumors and movie scenes on this Discovery Channel show",
+   "a": "What is MythBusters?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-07",
+   "q": "On this singing competition, coaches sit facing away from the singer and press a button to spin their chairs around",
+   "a": "What is The Voice?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-08",
+   "q": "On America's Got Talent, a judge who presses this sends an act straight through to the live shows",
+   "a": "What is the Golden Buzzer?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-09",
+   "q": "Amateur bakers try, and usually hilariously fail, to copy fancy cakes on this Netflix show hosted by Nicole Byer",
+   "a": "What is Nailed It!?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-10",
+   "q": "Harry Styles and Niall Horan were put together in this boy band on The X Factor in 2010",
+   "a": "What is One Direction?",
+   "tier": 1
+  },
+  {
+   "id": "reality-tv-11",
+   "q": "Ted Allen hosts this Food Network show where chefs must use every ingredient from a mystery basket",
+   "a": "What is Chopped?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-12",
+   "q": "She judged The Great British Bake Off beside Paul Hollywood from 2010 to 2016, and was replaced by Prue Leith when it moved to Channel 4",
+   "a": "Who is Mary Berry?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-13",
+   "q": "Each week on Bake Off, the bakers face a Signature bake, a Technical challenge, and this big final challenge",
+   "a": "What is the showstopper?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-14",
+   "q": "This country star won the fourth season of American Idol in 2005",
+   "a": "Who is Carrie Underwood?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-15",
+   "q": "This Discovery Channel series follows crab fishermen on boats in the freezing Bering Sea",
+   "a": "What is Deadliest Catch?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-16",
+   "q": "Chip and Joanna Gaines renovated homes around Waco, Texas, on this HGTV show",
+   "a": "What is Fixer Upper?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-17",
+   "q": "Twins Drew and Jonathan Scott, one a real estate expert and one a contractor, buy and remodel houses on this show",
+   "a": "What is Property Brothers?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-18",
+   "q": "Survivor players hunt for these secret objects, which can save them from being voted out at Tribal Council",
+   "a": "What is a hidden immunity idol?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-19",
+   "q": "This former SAS trooper hosted Man vs. Wild and took President Obama hiking in Alaska",
+   "a": "Who is Bear Grylls?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-20",
+   "q": "Contestants are watched by cameras around the clock on this show, named after the all-seeing ruler in Orwell's Nineteen Eighty-Four",
+   "a": "What is Big Brother?",
+   "tier": 2
+  },
+  {
+   "id": "reality-tv-21",
+   "q": "He is the fashion expert of the Fab Five on Netflix's Queer Eye",
+   "a": "Who is Tan France?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-22",
+   "q": "Shark Tank is the American version of this British show where investors are called 'dragons'",
+   "a": "What is Dragons' Den?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-23",
+   "q": "This New Zealander has hosted The Amazing Race since its 2001 debut",
+   "a": "Who is Phil Keoghan?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-24",
+   "q": "She hosted Top Chef from season 2 through season 20, telling losing chefs to \"pack your knives and go\"",
+   "a": "Who is Padma Lakshmi?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-25",
+   "q": "This German supermodel hosted Project Runway, sending losing designers off with \"Auf Wiedersehen\"",
+   "a": "Who is Heidi Klum?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-26",
+   "q": "At age 12, this ukulele-playing singer-songwriter won America's Got Talent in 2016 with her own songs",
+   "a": "Who is Grace VanderWaal?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-27",
+   "q": "She finished only seventh on American Idol's third season, then won an Oscar for Dreamgirls",
+   "a": "Who is Jennifer Hudson?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-28",
+   "q": "Lori Greiner's 2012 Shark Tank deal for this kitchen sponge became one of the show's top-grossing products ever",
+   "a": "What is Scrub Daddy?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-29",
+   "q": "Len Goodman was head judge of this BBC ballroom show from 2004 until 2016",
+   "a": "What is Strictly Come Dancing?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-30",
+   "q": "On US Big Brother, the winner of this weekly competition is safe from eviction and nominates players to go",
+   "a": "What is Head of Household (HOH)?",
+   "tier": 3
+  },
+  {
+   "id": "reality-tv-31",
+   "q": "Cake Boss Buddy Valastro's family runs Carlo's Bake Shop in this New Jersey city",
+   "a": "What is Hoboken?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-32",
+   "q": "This tenor won the very first Britain's Got Talent in 2007 singing \"Nessun dorma\"",
+   "a": "Who is Paul Potts?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-33",
+   "q": "Pitched on Shark Tank in 2013 as Doorbot, this video-doorbell company was bought by Amazon in 2018 for about $1 billion",
+   "a": "What is Ring?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-34",
+   "q": "Because this company owns the \"Bake-Off\" trademark in the US, the British show airs there as The Great British Baking Show",
+   "a": "What is Pillsbury?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-35",
+   "q": "After winning Bake Off in 2015, she was chosen to bake Queen Elizabeth II's 90th birthday cake",
+   "a": "Who is Nadiya Hussain?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-36",
+   "q": "Host of Dirty Jobs, his voice is also familiar as the narrator of Deadliest Catch",
+   "a": "Who is Mike Rowe?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-37",
+   "q": "The Fox singing show judged by Simon Cowell from 2002 was spun off from this British series, whose first winner was Will Young",
+   "a": "What is Pop Idol?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-38",
+   "q": "This pro dancer won Dancing with the Stars a record six times before becoming one of its judges",
+   "a": "Who is Derek Hough?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-39",
+   "q": "Starting in 1992, this MTV show opened with \"This is the true story of seven strangers picked to live in a house\"",
+   "a": "What is The Real World?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-40",
+   "q": "Allen Funt created this prank show with concealed cameras, which first aired on TV in 1948",
+   "a": "What is Candid Camera?",
+   "tier": 4
+  },
+  {
+   "id": "reality-tv-41",
+   "q": "Survivor comes from this Swedish series, which premiered in 1997",
+   "a": "What is Expedition Robinson?",
+   "tier": 5
+  },
+  {
+   "id": "reality-tv-42",
+   "q": "The winner of Top Chef's 10th season, she took over as host starting with season 21",
+   "a": "Who is Kristen Kish?",
+   "tier": 5
+  },
+  {
+   "id": "reality-tv-43",
+   "q": "MasterChef's first blind contestant, she won the American show's third season in 2012",
+   "a": "Who is Christine Ha?",
+   "tier": 5
+  },
+  {
+   "id": "reality-tv-44",
+   "q": "In 2015 this rock climber became the first person to win American Ninja Warrior's $1 million prize",
+   "a": "Who is Isaac Caldiero?",
+   "tier": 5
+  },
+  {
+   "id": "reality-tv-45",
+   "q": "This 1973 PBS series about the Louds of Santa Barbara is often called the first US reality show",
+   "a": "What is An American Family?",
+   "tier": 5
+  },
+  {
+   "id": "reality-tv-46",
+   "q": "This Dutch media tycoon created both Big Brother and The Voice of Holland",
+   "a": "Who is John de Mol (John de Mol Jr.)?",
+   "tier": 5
+  },
+  {
+   "id": "reality-tv-47",
+   "q": "The Got Talent Golden Buzzer was first used in 2012 on the version of the show made in this country",
+   "a": "What is Germany?",
+   "tier": 5
+  },
+  {
+   "id": "reality-tv-48",
+   "q": "This designer became Project Runway's youngest winner when he won its fourth season",
+   "a": "Who is Christian Siriano?",
+   "tier": 5
+  },
+  {
+   "id": "reality-tv-49",
+   "q": "This London street-dance troupe won Britain's Got Talent in 2009, beating Susan Boyle in the final",
+   "a": "What is Diversity?",
+   "tier": 5
+  },
+  {
+   "id": "reality-tv-50",
+   "q": "A former carpenter on Trading Spaces, he hosted ABC's Extreme Makeover: Home Edition",
+   "a": "Who is Ty Pennington?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "reality-tv-m01",
+   "tier": 1,
+   "q": "Name this chef, a judge on the American MasterChef alongside Joe Bastianich",
+   "a": "Who is Gordon Ramsay?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Gordon_Ramsay.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gordon_Ramsay.jpg",
+    "credit": "Dave Pullig",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "reality-tv-m02",
+   "tier": 1,
+   "q": "Name this host, who has run Survivor's Tribal Councils since the show began in 2000",
+   "a": "Who is Jeff Probst?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Jeff_Probst_at_2009_Primetime_Emmy_Awards.jpg/960px-Jeff_Probst_at_2009_Primetime_Emmy_Awards.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeff_Probst_at_2009_Primetime_Emmy_Awards.jpg",
+    "credit": "Greg Hernandez",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "reality-tv-m03",
+   "tier": 1,
+   "q": "Name this bread expert, a judge on The Great British Bake Off from its first series in 2010",
+   "a": "Who is Paul Hollywood?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Paul_Hollywood.jpg/960px-Paul_Hollywood.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Paul_Hollywood.jpg",
+    "credit": "Tim Fields",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "reality-tv-m04",
+   "tier": 1,
+   "q": "Name this Shark Tank investor (2012-2025), longtime owner of the NBA's Dallas Mavericks",
+   "a": "Who is Mark Cuban?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Mark_Cuban_by_Gage_Skidmore.jpg/960px-Mark_Cuban_by_Gage_Skidmore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mark_Cuban_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reality-tv-m05",
+   "tier": 2,
+   "q": "Name this supermodel, creator of America's Next Top Model and host of Dancing with the Stars in 2020",
+   "a": "Who is Tyra Banks?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Tyra_Banks_2011.jpg/960px-Tyra_Banks_2011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tyra_Banks_2011.jpg",
+    "credit": "Toglenn",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reality-tv-m06",
+   "tier": 2,
+   "q": "Name this country singer, a coach on The Voice from 2011 to 2023 whose team won nine times",
+   "a": "Who is Blake Shelton?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Blake_Shelton_July_2017_%28cropped%29.jpg/960px-Blake_Shelton_July_2017_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Blake_Shelton_July_2017_(cropped).jpg",
+    "credit": "DoD News",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "reality-tv-m07",
+   "tier": 2,
+   "q": "Name this Scottish singer, runner-up on Britain's Got Talent in 2009, whose debut album became the UK's best-selling debut ever",
+   "a": "Who is Susan Boyle?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Susan_Boyle_Nov_2009.jpg/960px-Susan_Boyle_Nov_2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Susan_Boyle_Nov_2009.jpg",
+    "credit": "Deborah Wilbanks",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reality-tv-m08",
+   "tier": 2,
+   "q": "Name this special-effects expert, who co-hosted MythBusters with Jamie Hyneman",
+   "a": "Who is Adam Savage?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Adam_Savage_by_Gage_Skidmore.jpg/960px-Adam_Savage_by_Gage_Skidmore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Adam_Savage_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reality-tv-m09",
+   "tier": 3,
+   "q": "Name this Canadian Shark Tank investor, nicknamed \"Mr. Wonderful\"",
+   "a": "Who is Kevin O'Leary?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Kevin_O%27Leary_2012-crop.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kevin_O'Leary_2012-crop.jpg",
+    "credit": "Randstad Canada",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "reality-tv-m10",
+   "tier": 3,
+   "q": "Name this Shark Tank investor and inventor, nicknamed the \"Queen of QVC\"",
+   "a": "Who is Lori Greiner?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Lori_Greiner_%28cropped%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Lori_Greiner_(cropped).png",
+    "credit": "©2015 Lori Greiner.",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "reality-tv-m11",
+   "tier": 3,
+   "q": "Name this beret-wearing MythBusters co-host, partner of Adam Savage, whose San Francisco workshop was the show's base",
+   "a": "Who is Jamie Hyneman?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Jamie_Hyneman_in_2016.jpg/960px-Jamie_Hyneman_in_2016.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jamie_Hyneman_in_2016.jpg",
+    "credit": "Okras",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reality-tv-m12",
+   "tier": 3,
+   "q": "Name this actor, the current host of America's Got Talent",
+   "a": "Who is Terry Crews?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Terry_Crews_by_Gage_Skidmore_5.jpg/960px-Terry_Crews_by_Gage_Skidmore_5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Terry_Crews_by_Gage_Skidmore_5.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "reality-tv-m13",
+   "tier": 4,
+   "q": "Name this actor, Carlton on The Fresh Prince of Bel-Air, who won Dancing with the Stars' 19th season and now co-hosts it",
+   "a": "Who is Alfonso Ribeiro?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Alfonso_Ribeiro_%2826780366536%29.jpg/960px-Alfonso_Ribeiro_%2826780366536%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfonso_Ribeiro_(26780366536).jpg",
+    "credit": "Greg2600",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "reality-tv-m14",
+   "tier": 4,
+   "q": "Name this cook, who replaced Mary Berry as a Bake Off judge when the show moved to Channel 4 in 2017",
+   "a": "Who is Prue Leith?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Prue_Leith_20181206.jpg/960px-Prue_Leith_20181206.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Prue_Leith_20181206.jpg",
+    "credit": "Edwardx",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reality-tv-m15",
+   "tier": 4,
+   "q": "Name this mentor, who coached the designers on Project Runway until 2018",
+   "a": "Who is Tim Gunn?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/TimGunnSmileAAFeb09_portrait_crop.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:TimGunnSmileAAFeb09_portrait_crop.jpg",
+    "credit": "TimGunnSmileAAFeb09.jpg: Chrisa Hickey at https://www.flickr.com/photos/chrisahickey/\nderivative work: Beao",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "reality-tv-m16",
+   "tier": 4,
+   "q": "Name this British presenting duo, hosts of Britain's Got Talent",
+   "a": "Who are Ant and Dec (Ant & Dec)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Ant_%26_Dec_2.jpg/960px-Ant_%26_Dec_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ant_%26_Dec_2.jpg",
+    "credit": "Amy Martin Photography",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "reality-tv-m17",
+   "tier": 5,
+   "q": "Name this dance judge, who has sat on the panels of both Strictly Come Dancing and Dancing with the Stars",
+   "a": "Who is Bruno Tonioli?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Bruno_Tonioli_in_2015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruno_Tonioli_in_2015.jpg",
+    "credit": "Beautiful: The Carole King Musical Opening Night Video",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "reality-tv-m18",
+   "tier": 5,
+   "q": "Name this Norwegian-American crab boat captain of the FV Northwestern, seen on Deadliest Catch since 2005",
+   "a": "Who is Sig Hansen?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Capt._Sig_Hansen_2010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Capt._Sig_Hansen_2010.jpg",
+    "credit": "Broadbandito",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "reality-tv-m19",
+   "tier": 5,
+   "q": "Name this chef, a longtime judge on Top Chef",
+   "a": "Who is Tom Colicchio?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Tom_Colicchio_-_David_Shankbone.jpg/960px-Tom_Colicchio_-_David_Shankbone.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tom_Colicchio_-_David_Shankbone.jpg",
+    "credit": "David Shankbone",
+    "license": "CC BY 2.0"
+   }
+  }
+ ]
+}

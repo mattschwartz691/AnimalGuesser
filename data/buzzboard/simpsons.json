@@ -1,0 +1,557 @@
+{
+ "category": "The Simpsons",
+ "slug": "simpsons",
+ "group": "Entertainment",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "simpsons-01",
+   "q": "Homer's annoyed grunt, spelled this way, entered the Oxford English Dictionary in 2001",
+   "a": "What is \"D'oh!\"?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-02",
+   "q": "Born Marjorie Bouvier, this mom piles her blue hair into a towering beehive",
+   "a": "Who is Marge Simpson (Marge)?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-03",
+   "q": "Bart's name was picked because it is an anagram of this word for a badly behaved kid",
+   "a": "What is brat?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-04",
+   "q": "He runs the Kwik-E-Mart and sends shoppers off with \"Thank you, come again!\"",
+   "a": "Who is Apu (Apu Nahasapeemapetilon)?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-05",
+   "q": "Bart loves making prank phone calls to this grumpy tavern owner",
+   "a": "Who is Moe (Moe Szyslak)?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-06",
+   "q": "The family's greyhound, he was adopted in the very first episode after finishing last in a race",
+   "a": "Who is Santa's Little Helper?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-07",
+   "q": "Homer works as a safety inspector in Sector 7G of this workplace",
+   "a": "What is the Springfield Nuclear Power Plant (power plant)?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-08",
+   "q": "This ancient, super-rich boss steeples his fingers and mutters \"Excellent...\"",
+   "a": "Who is Mr. Burns (Montgomery Burns)?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-09",
+   "q": "Each opening ends with the family racing into the living room for this joke, which changes every episode",
+   "a": "What is the couch gag?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-10",
+   "q": "Bart's best friend, this nerdy kid can't see a thing without his thick glasses",
+   "a": "Who is Milhouse (Milhouse Van Houten)?",
+   "tier": 1
+  },
+  {
+   "id": "simpsons-11",
+   "q": "The school bully, he points at others' misfortune with a mocking \"Ha-ha!\"",
+   "a": "Who is Nelson Muntz (Nelson)?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-12",
+   "q": "She was Bart's long-suffering fourth-grade teacher at Springfield Elementary",
+   "a": "Who is Edna Krabappel (Mrs. Krabappel)?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-13",
+   "q": "The police chief's son, this sweet but clueless boy said \"Me fail English? That's unpossible!\"",
+   "a": "Who is Ralph Wiggum (Ralph)?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-14",
+   "q": "This ponytailed shop owner judges everything with his catchphrase \"Worst ___ ever!\"",
+   "a": "Who is Comic Book Guy?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-15",
+   "q": "Ned Flanders runs this mall store that sells only products for left-handed people",
+   "a": "What is the Leftorium?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-16",
+   "q": "The show's yearly Halloween episodes, usually split into three spooky segments, go by this name",
+   "a": "What is Treehouse of Horror?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-17",
+   "q": "In the 1995 two-part mystery about who shot Mr. Burns, the culprit turned out to be this family member",
+   "a": "Who is Maggie Simpson (Maggie)?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-18",
+   "q": "In 1998 Time magazine named this cartoon 10-year-old one of the most important people of the 20th century",
+   "a": "Who is Bart Simpson (Bart)?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-19",
+   "q": "Bart's TV hero, this kids'-show entertainer also owns a fast-food chain named after himself",
+   "a": "Who is Krusty the Clown (Krusty)?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-20",
+   "q": "Homer sent his dad, Grampa Abe Simpson, to live at this run-down home for seniors",
+   "a": "What is the Springfield Retirement Castle?",
+   "tier": 2
+  },
+  {
+   "id": "simpsons-21",
+   "q": "Before getting their own series, the family appeared in short cartoons on this Fox sketch-comedy program from 1987",
+   "a": "What is The Tracey Ullman Show?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-22",
+   "q": "The Kwik-E-Mart's signature frozen slush drink is sold under this name",
+   "a": "What is a Squishee?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-23",
+   "q": "Springfield Elementary's red-bearded groundskeeper is fiercely proud of coming from this country",
+   "a": "What is Scotland?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-24",
+   "q": "In the 2007 movie, Homer rescues a farm animal named Plopper and sings to it under this superhero-style name",
+   "a": "What is Spider-Pig?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-25",
+   "q": "In the 2007 movie, the Environmental Protection Agency traps the whole town under this huge structure",
+   "a": "What is a glass dome (dome)?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-26",
+   "q": "In July 2007, this convenience-store chain turned 12 of its real stores into Kwik-E-Marts",
+   "a": "What is 7-Eleven?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-27",
+   "q": "In \"22 Short Films About Springfield,\" Principal Skinner serves Krusty Burger patties to Superintendent Chalmers under this made-up name",
+   "a": "What are steamed hams?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-28",
+   "q": "This washed-up actor introduces himself with \"You may remember me from such films as...\"",
+   "a": "Who is Troy McClure?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-29",
+   "q": "In \"Bart to the Future\" (2000), President Lisa inherits a budget crisis from this predecessor",
+   "a": "Who is Donald Trump?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-30",
+   "q": "This Apollo 11 moonwalker guest-starred as himself when Homer went into space with NASA",
+   "a": "Who is Buzz Aldrin?",
+   "tier": 3
+  },
+  {
+   "id": "simpsons-31",
+   "q": "This former Beatle and his wife Linda guest-starred on the condition that Lisa stay vegetarian for the rest of the series",
+   "a": "Who is Paul McCartney?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-32",
+   "q": "In a 1992 flashback episode, baby Lisa finally speaks, and her very first word is this",
+   "a": "What is \"Bart\"?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-33",
+   "q": "In \"Lisa the Iconoclast,\" Lisa discovers that this revered town founder was secretly a pirate",
+   "a": "Who is Jebediah Springfield?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-34",
+   "q": "Before hosting late-night TV, he wrote the classic episode in which a fast-talking salesman sells the town a monorail",
+   "a": "Who is Conan O'Brien?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-35",
+   "q": "In \"Homer at the Bat,\" Mr. Burns hires Ken Griffey Jr. and eight other big-leaguers as ringers for his plant's team in this sport",
+   "a": "What is softball?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-36",
+   "q": "The town's motto declares that \"A noble spirit ___ the smallest man\"",
+   "a": "What is embiggens?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-37",
+   "q": "When Homer's snowplow business takes off, his buddy Barney starts this rival company",
+   "a": "What is the Plow King?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-38",
+   "q": "Watching a space broadcast, this TV news anchor declared, \"I, for one, welcome our new insect overlords\"",
+   "a": "Who is Kent Brockman?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-39",
+   "q": "In 1991's \"Stark Raving Dad,\" this pop superstar voiced Homer's mental-hospital roommate, credited under the fake name John Jay Smith",
+   "a": "Who is Michael Jackson?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-40",
+   "q": "This drooling, tentacled green alien duo in space helmets pops up in the show's Halloween episodes",
+   "a": "Who are Kang and Kodos?",
+   "tier": 4
+  },
+  {
+   "id": "simpsons-41",
+   "q": "Matt Groening quickly invented the family while waiting in the lobby of this producer's office for a pitch meeting",
+   "a": "Who is James L. Brooks?",
+   "tier": 5
+  },
+  {
+   "id": "simpsons-42",
+   "q": "This Hollywood legend voiced baby Maggie's first word, \"Daddy\"",
+   "a": "Who is Elizabeth Taylor?",
+   "tier": 5
+  },
+  {
+   "id": "simpsons-43",
+   "q": "Using the fake name Sam Etic, this movie star voiced Lisa's beloved substitute teacher, Mr. Bergstrom",
+   "a": "Who is Dustin Hoffman?",
+   "tier": 5
+  },
+  {
+   "id": "simpsons-44",
+   "q": "This New England town beat more than a dozen same-named towns in a USA Today online vote to host the 2007 movie's US premiere",
+   "a": "What is Springfield, Vermont?",
+   "tier": 5
+  },
+  {
+   "id": "simpsons-45",
+   "q": "According to the show's producers, the family's hometown was named after this real town near Matt Groening's hometown of Portland",
+   "a": "What is Springfield, Oregon?",
+   "tier": 5
+  },
+  {
+   "id": "simpsons-46",
+   "q": "Coined in \"Lisa the Iconoclast\" alongside \"embiggen,\" this made-up word for \"fine\" or \"acceptable\" later entered real dictionaries",
+   "a": "What is cromulent?",
+   "tier": 5
+  },
+  {
+   "id": "simpsons-47",
+   "q": "Hank Azaria based this nerdy scientist's voice on Jerry Lewis's movie character Julius Kelp",
+   "a": "Who is Professor Frink?",
+   "tier": 5
+  },
+  {
+   "id": "simpsons-48",
+   "q": "In the episode \"Rosebud,\" Mr. Burns longs for this lost childhood teddy bear",
+   "a": "Who is Bobo?",
+   "tier": 5
+  },
+  {
+   "id": "simpsons-49",
+   "q": "George Harrison made a cameo in the episode about this barbershop quartet formed by Homer, Apu, Skinner and Barney",
+   "a": "What are the Be Sharps?",
+   "tier": 5
+  },
+  {
+   "id": "simpsons-50",
+   "q": "Kang and Kodos hail from this fictional planet, which shares its name with a bright star in Orion",
+   "a": "What is Rigel VII?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "simpsons-m01",
+   "tier": 1,
+   "q": "Homer drools over treats like this one. Name the snack",
+   "a": "What is a doughnut (donut)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Pink_Donut.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pink_Donut.jpg",
+    "credit": "Coggah22",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "simpsons-m02",
+   "tier": 1,
+   "q": "The family dog, Santa's Little Helper, is this breed of racing dog. Name it",
+   "a": "What is a greyhound?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Racing_Greyhound_%28US%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Racing_Greyhound_(US).jpg",
+    "credit": "Matt Schumitz",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "simpsons-m03",
+   "tier": 1,
+   "q": "Lisa plays this big instrument in the show's opening sequence. Name it",
+   "a": "What is a baritone saxophone (saxophone)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Baritone_saxophone.jpg/960px-Baritone_saxophone.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Baritone_saxophone.jpg",
+    "credit": "Sylenius",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "simpsons-m04",
+   "tier": 1,
+   "q": "In a classic episode, a fast-talking salesman sells Springfield one of these. Name this kind of train",
+   "a": "What is a monorail?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Vegas_monorail_2007.jpg/960px-Vegas_monorail_2007.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegas_monorail_2007.jpg",
+    "credit": "Larry D. Moore",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "simpsons-m05",
+   "tier": 1,
+   "q": "Name this cartoonist, who created the show and named most of the family after his own relatives",
+   "a": "Who is Matt Groening?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/MattGroening-byPhilipRomano.jpg/960px-MattGroening-byPhilipRomano.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MattGroening-byPhilipRomano.jpg",
+    "credit": "PhilipRomanoPhoto",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "simpsons-m06",
+   "tier": 2,
+   "q": "Homer buys one of these to start a driveway-clearing business in a 1992 episode. Name the vehicle",
+   "a": "What is a snowplow?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Snowplow_truck_in_Dnipro.jpg/960px-Snowplow_truck_in_Dnipro.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Snowplow_truck_in_Dnipro.jpg",
+    "credit": "Alex Blokha",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "simpsons-m07",
+   "tier": 2,
+   "q": "In July 2007, real convenience stores were dressed up like this one to promote which film?",
+   "a": "What is The Simpsons Movie?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Kwik_E_Mart_exterior_%28705866717%29.jpg/960px-Kwik_E_Mart_exterior_%28705866717%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kwik_E_Mart_exterior_(705866717).jpg",
+    "credit": "Yaffa Phillips",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "simpsons-m08",
+   "tier": 2,
+   "q": "This house in Henderson, Nevada, was built in 1997 as a real-life copy of which TV family's home?",
+   "a": "Who are the Simpsons?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/The_Simpsons_house.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Simpsons_house.jpg",
+    "credit": "Scott Jones (Flickr profile)",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "simpsons-m09",
+   "tier": 3,
+   "q": "Name this actor, the voice of Homer since 1987",
+   "a": "Who is Dan Castellaneta?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Dan_Castellaneta_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dan_Castellaneta_2.jpg",
+    "credit": "Kevin Stockdale",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "simpsons-m10",
+   "tier": 3,
+   "q": "Name this actress, who came to audition for Lisa but ended up as the voice of Bart",
+   "a": "Who is Nancy Cartwright?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Nancy_Cartwright_by_Gage_Skidmore.jpg/960px-Nancy_Cartwright_by_Gage_Skidmore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nancy_Cartwright_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "simpsons-m11",
+   "tier": 3,
+   "q": "Name this actress, the voice of Lisa, who was told her voice was too high to play Bart",
+   "a": "Who is Yeardley Smith?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Yeardley_Smith_by_Gage_Skidmore.jpg/960px-Yeardley_Smith_by_Gage_Skidmore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yeardley_Smith_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "simpsons-m12",
+   "tier": 4,
+   "q": "Name this actor, the voice of Moe and Chief Wiggum, who stopped voicing Apu in 2020",
+   "a": "Who is Hank Azaria?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hank_Azaria_%2825755582981%29_%28cropped%29.jpg/960px-Hank_Azaria_%2825755582981%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hank_Azaria_(25755582981)_(cropped).jpg",
+    "credit": "Greg2600",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "simpsons-m13",
+   "tier": 4,
+   "q": "Name this actress, the voice of Marge and of her sisters Patty and Selma",
+   "a": "Who is Julie Kavner?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Julie_Kavner.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Julie_Kavner.jpg",
+    "credit": "bradcerenzia",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "simpsons-m14",
+   "tier": 4,
+   "q": "Name the British-born comedian (front, center) whose Fox sketch show first aired the family's cartoons in 1987",
+   "a": "Who is Tracey Ullman?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/The_Tracey_Ullman_Show_%281988_cast_FOX_publicity_photo%29.jpg/960px-The_Tracey_Ullman_Show_%281988_cast_FOX_publicity_photo%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Tracey_Ullman_Show_(1988_cast_FOX_publicity_photo).jpg",
+    "credit": "FOX Broadcasting Company",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "simpsons-m15",
+   "tier": 5,
+   "q": "Name this actor, who voices both Mr. Burns and Smithers and co-created This Is Spinal Tap",
+   "a": "Who is Harry Shearer?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Harry_Shearer_%2833906701158%29_%28cropped%29.jpg/960px-Harry_Shearer_%2833906701158%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harry_Shearer_(33906701158)_(cropped).jpg",
+    "credit": "Greg2600",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "simpsons-m16",
+   "tier": 5,
+   "q": "Name this composer, a former Oingo Boingo frontman, who wrote the show's theme music in 1989",
+   "a": "Who is Danny Elfman?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Danny_Elfman_cropped.jpg/960px-Danny_Elfman_cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Danny_Elfman_cropped.jpg",
+    "credit": "Danny_Elfman.jpg: The Kuhnster\nderivative work: Electroguv (talk)",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "simpsons-m17",
+   "tier": 5,
+   "q": "Name this producer: Matt Groening invented the family while waiting in his office lobby",
+   "a": "Who is James L. Brooks?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Jameslbrooks_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jameslbrooks_(cropped).jpg",
+    "credit": "Tim from Keene, NH, USA",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "simpsons-m18",
+   "tier": 5,
+   "q": "Name this voice actress, also Dot on Animaniacs, who has voiced Principal Skinner's mother Agnes since 1990",
+   "a": "Who is Tress MacNeille?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Tress_MacNeille_by_Gage_Skidmore.jpg/960px-Tress_MacNeille_by_Gage_Skidmore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tress_MacNeille_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "simpsons-m19",
+   "tier": 5,
+   "q": "Name this writer, who first ran the show in 1991 and became its showrunner again in 2001",
+   "a": "Who is Al Jean?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Al_Jean_by_Gage_Skidmore.jpg/960px-Al_Jean_by_Gage_Skidmore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Al_Jean_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  }
+ ]
+}

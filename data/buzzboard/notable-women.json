@@ -1,0 +1,609 @@
+{
+ "category": "Notable Women",
+ "slug": "notable-women",
+ "group": "History",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "notable-women-01",
+   "q": "In 1932 this aviator became the first woman to fly solo nonstop across the Atlantic, landing in a pasture near Derry, Northern Ireland.",
+   "a": "Who is Amelia Earhart?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-02",
+   "q": "In 2014, at age 17, this Pakistani champion of girls' education became the youngest Nobel Prize laureate in history.",
+   "a": "Who is Malala Yousafzai?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-03",
+   "q": "Her birthday, May 12, is celebrated as International Nurses Day; she earned a famous lamp-related nickname making night rounds in the Crimean War.",
+   "a": "Who is Florence Nightingale?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-04",
+   "q": "This American won 23 Grand Slam singles titles; the last, the 2017 Australian Open, came while she was already pregnant.",
+   "a": "Who is Serena Williams?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-05",
+   "q": "Left unable to see or hear by an illness at 19 months old, she learned language from teacher Anne Sullivan and later graduated from Radcliffe College.",
+   "a": "Who is Helen Keller?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-06",
+   "q": "Born in Skopje to an Albanian family, this Catholic nun founded the Missionaries of Charity in India and won the 1979 Nobel Peace Prize.",
+   "a": "Who is Mother Teresa (Saint Teresa of Calcutta)?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-07",
+   "q": "In August 2018, at 15, this Swedish student began a solo school strike for the climate outside her country's parliament, inspiring Fridays for Future.",
+   "a": "Who is Greta Thunberg?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-08",
+   "q": "A Soviet journalist dubbed her 'the Iron Lady'; in 1979 she became the first woman to serve as British prime minister.",
+   "a": "Who is Margaret Thatcher?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-09",
+   "q": "Her Chicago-based daytime talk show ran 25 years, until 2011, and she was once the world's only Black billionaire.",
+   "a": "Who is Oprah Winfrey?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-10",
+   "q": "At the 1976 Montreal Olympics, this 14-year-old Romanian gymnast earned the Games' first perfect 10, which the scoreboard could only show as 1.00.",
+   "a": "Who is Nadia Comăneci?",
+   "tier": 1
+  },
+  {
+   "id": "notable-women-11",
+   "q": "This 1940s Hollywood film star co-invented a frequency-hopping radio system with composer George Antheil to keep torpedoes from being jammed.",
+   "a": "Who is Hedy Lamarr?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-12",
+   "q": "Nicknamed 'the Notorious R.B.G.,' she became the second woman ever to serve on the U.S. Supreme Court, in 1993.",
+   "a": "Who is Ruth Bader Ginsburg?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-13",
+   "q": "In 1903 this British activist founded the Women's Social and Political Union, whose motto was 'Deeds, not words.'",
+   "a": "Who is Emmeline Pankhurst?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-14",
+   "q": "The daughter of Jawaharlal Nehru, she is so far the first and only woman to serve as India's prime minister.",
+   "a": "Who is Indira Gandhi?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-15",
+   "q": "Holding a doctorate in quantum chemistry, she served as Germany's chancellor from 2005 to 2021, the first woman in that job.",
+   "a": "Who is Angela Merkel?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-16",
+   "q": "After overcoming polio as a child, this Tennessee sprinter won three gold medals at the 1960 Rome Olympics.",
+   "a": "Who is Wilma Rudolph?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-17",
+   "q": "Unable to get flight training in the U.S., she learned to fly in France and in 1921 became the first African American woman to hold a pilot license.",
+   "a": "Who is Bessie Coleman?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-18",
+   "q": "In November 1960, at age six, she became the first Black child to attend the formerly whites-only William Frantz Elementary School in New Orleans.",
+   "a": "Who is Ruby Bridges?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-19",
+   "q": "This Argentine first lady, who died in 1952 at age 33, is the subject of the Andrew Lloyd Webber musical with 'Don't Cry for Me Argentina.'",
+   "a": "Who is Eva Perón (Evita)?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-20",
+   "q": "Born in India, this NASA astronaut flew on the space shuttle in 1997 to become the first woman of Indian heritage in space.",
+   "a": "Who is Kalpana Chawla?",
+   "tier": 2
+  },
+  {
+   "id": "notable-women-21",
+   "q": "This Jamaican-born businesswoman ran the 'British Hotel' for sick and recovering officers in the Crimean War; a 2004 poll named her the greatest Black Briton.",
+   "a": "Who is Mary Seacole?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-22",
+   "q": "In 1988 she became the first woman elected to head a democratic government in a Muslim-majority country, as Pakistan's prime minister.",
+   "a": "Who is Benazir Bhutto?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-23",
+   "q": "Born in Kyiv and raised in Milwaukee, where she trained as a teacher, she served as Israel's prime minister from 1969 to 1974.",
+   "a": "Who is Golda Meir?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-24",
+   "q": "In 1889–90 this New York World reporter traveled around the globe in 72 days, beating the time of Jules Verne's fictional Phileas Fogg.",
+   "a": "Who is Nellie Bly?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-25",
+   "q": "This Polish social worker helped smuggle Jewish children out of the Warsaw Ghetto, burying lists of their real names in jars.",
+   "a": "Who is Irena Sendler?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-26",
+   "q": "This American-born dancer became a star in Paris, aided the French Resistance in WWII, and in 2021 became the first Black woman honored in the Panthéon.",
+   "a": "Who is Josephine Baker?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-27",
+   "q": "In 1907 this Italian physician opened her first Casa dei Bambini, or 'Children's House,' in Rome, launching a world-famous teaching method.",
+   "a": "Who is Maria Montessori?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-28",
+   "q": "In January 1849, at Geneva Medical College in New York, she became the first woman to earn a medical degree in the United States.",
+   "a": "Who is Elizabeth Blackwell?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-29",
+   "q": "In 1926 this American swimmer became the first woman to swim the English Channel, beating the men's record by almost two hours.",
+   "a": "Who is Gertrude Ederle?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-30",
+   "q": "Taking office in January 2006 as Liberia's president, she became the first elected female head of state in Africa.",
+   "a": "Who is Ellen Johnson Sirleaf?",
+   "tier": 3
+  },
+  {
+   "id": "notable-women-31",
+   "q": "On May 16, 1975, this Japanese mountaineer became the first woman to reach the summit of Mount Everest.",
+   "a": "Who is Junko Tabei?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-32",
+   "q": "Author of 1792's 'A Vindication of the Rights of Woman,' she died days after giving birth to the future author of Frankenstein.",
+   "a": "Who is Mary Wollstonecraft?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-33",
+   "q": "Born Manikarnika Tambe, this Indian queen became a leading figure of the 1857 rebellion and died fighting the British at Gwalior in 1858.",
+   "a": "Who is Lakshmibai (the Rani of Jhansi)?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-34",
+   "q": "In AD 40 these two Vietnamese siblings led a revolt against Chinese Han rule and then reigned for about three years.",
+   "a": "Who are the Trưng sisters (Hai Bà Trưng)?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-35",
+   "q": "A former actress, this wife of Justinian I became Byzantine empress and played a crucial role in putting down the Nika riots of 532.",
+   "a": "Who is Theodora?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-36",
+   "q": "This Italian Baroque painter, known for 'Judith Slaying Holofernes,' was the first woman to become a member of Florence's Accademia delle Arti del Disegno.",
+   "a": "Who is Artemisia Gentileschi?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-37",
+   "q": "This Chinese scientist discovered the malaria drug artemisinin and in 2015 won a Nobel Prize in Physiology or Medicine.",
+   "a": "Who is Tu Youyou?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-38",
+   "q": "This American astronomer's studies of how fast galaxies rotate gave key evidence for dark matter; a big telescope observatory in Chile bears her name.",
+   "a": "Who is Vera Rubin?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-39",
+   "q": "This member of Munich's White Rose resistance group was arrested in February 1943 for distributing anti-Nazi leaflets at her university.",
+   "a": "Who is Sophie Scholl?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-40",
+   "q": "In 1960 she became the world's first democratically elected female prime minister, in Ceylon (now Sri Lanka).",
+   "a": "Who is Sirimavo Bandaranaike?",
+   "tier": 4
+  },
+  {
+   "id": "notable-women-41",
+   "q": "In 1791 this French playwright answered the Declaration of the Rights of Man with her own 'Declaration of the Rights of Woman and of the Female Citizen.'",
+   "a": "Who is Olympe de Gouges?",
+   "tier": 5
+  },
+  {
+   "id": "notable-women-42",
+   "q": "Born in Venice in 1364, this writer at the French court is called Europe's first professional woman of letters; she wrote 'The Book of the City of Ladies.'",
+   "a": "Who is Christine de Pizan?",
+   "tier": 5
+  },
+  {
+   "id": "notable-women-43",
+   "q": "In 1900 this Queen Mother of Ejisu led the Ashanti in the War of the Golden Stool against the British Empire.",
+   "a": "Who is Yaa Asantewaa?",
+   "tier": 5
+  },
+  {
+   "id": "notable-women-44",
+   "q": "With her husband Menelik II, this Ethiopian empress founded Addis Ababa, and she commanded cannoneers at the Battle of Adwa in 1896.",
+   "a": "Who is Taytu Betul?",
+   "tier": 5
+  },
+  {
+   "id": "notable-women-45",
+   "q": "This guerrilla leader from what is now Bolivia fought Spain alongside her husband; in 2015 a giant statue of her replaced one of Columbus in Buenos Aires.",
+   "a": "Who is Juana Azurduy (de Padilla)?",
+   "tier": 5
+  },
+  {
+   "id": "notable-women-46",
+   "q": "In the 1940s this Nigerian activist led the Abeokuta Women's Union against unfair taxes on market women; her son was Afrobeat star Fela.",
+   "a": "Who is Funmilayo Ransome-Kuti?",
+   "tier": 5
+  },
+  {
+   "id": "notable-women-47",
+   "q": "Ruling from 1236 to 1240, she was the first Muslim woman to rule in the Indian subcontinent and the only female Muslim ruler of Delhi.",
+   "a": "Who is Razia Sultan (Razia Sultana)?",
+   "tier": 5
+  },
+  {
+   "id": "notable-women-48",
+   "q": "On March 8, 1910, this Frenchwoman became the world's first woman to receive a licence to fly an airplane.",
+   "a": "Who is Raymonde de Laroche?",
+   "tier": 5
+  },
+  {
+   "id": "notable-women-49",
+   "q": "This Harvard astronomer classified about 350,000 stars by hand and helped create the O, B, A, F, G, K, M system of star types.",
+   "a": "Who is Annie Jump Cannon?",
+   "tier": 5
+  },
+  {
+   "id": "notable-women-50",
+   "q": "In 1947 this Prague-born biochemist became the first woman to win the Nobel Prize in Physiology or Medicine, sharing it with her husband Carl.",
+   "a": "Who is Gerty Cori?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "notable-women-m01",
+   "tier": 1,
+   "q": "This aviator was photographed in 1937 beneath the nose of the Lockheed Electra she flew on her last flight. Name her",
+   "a": "Who is Amelia Earhart?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra,_small_(cropped).jpg",
+    "credit": "Underwood & Underwood",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m02",
+   "tier": 1,
+   "q": "Name this nun, shown in 1995 in the blue-striped white sari of the order she founded in India",
+   "a": "Who is Mother Teresa (Saint Teresa of Calcutta)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Mother_Teresa_1.jpg/960px-Mother_Teresa_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mother_Teresa_1.jpg",
+    "credit": "Kingkongphoto & www.celebrity-photos.com",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "notable-women-m03",
+   "tier": 1,
+   "q": "Name this activist for girls' education, the youngest Nobel Prize laureate ever",
+   "a": "Who is Malala Yousafzai?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_%28cropped%29.jpg/960px-Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_(cropped).jpg",
+    "credit": "Jonathan Mazin",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "notable-women-m04",
+   "tier": 1,
+   "q": "Shown here around 1904, this author lost her sight and hearing as a baby and learned to communicate with Anne Sullivan. Name her",
+   "a": "Who is Helen Keller?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Helen_Keller_%28circa_1904%29.jpg/960px-Helen_Keller_%28circa_1904%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Helen_Keller_(circa_1904).jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m05",
+   "tier": 2,
+   "q": "Listen: this 1890 wax-cylinder recording preserves the voice of which famous nurse?",
+   "a": "Who is Florence Nightingale?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6f/Florence_Nightingale_voice_-_1576A_2nd_Rendition_Crop.ogg/Florence_Nightingale_voice_-_1576A_2nd_Rendition_Crop.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_voice_-_1576A_2nd_Rendition_Crop.ogg",
+    "credit": "Florence Nightingale",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m06",
+   "tier": 2,
+   "q": "Name this former research chemist, Germany's chancellor from 2005 to 2021",
+   "a": "Who is Angela Merkel?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Angela_Merkel_2019_cropped.jpg/960px-Angela_Merkel_2019_cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg",
+    "credit": "Raimond Spekking",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "notable-women-m07",
+   "tier": 2,
+   "q": "This 1944 publicity photo shows a film star who co-invented a frequency-hopping radio system. Name her",
+   "a": "Who is Hedy Lamarr?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m08",
+   "tier": 2,
+   "q": "Name this leader of Britain's suffragettes, photographed in 1913",
+   "a": "Who is Emmeline Pankhurst?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Emmeline_Pankhurst%2C_seated_%281913%29.jpg/960px-Emmeline_Pankhurst%2C_seated_%281913%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst,_seated_(1913).jpg",
+    "credit": "Unknown photographer (restoration: Adam Cuerden)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m09",
+   "tier": 2,
+   "q": "Photographed in 1923 in her flying cap, she was the first African American woman to hold a pilot license. Name her",
+   "a": "Who is Bessie Coleman?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Bessie_Coleman_in_1923.jpg/960px-Bessie_Coleman_in_1923.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bessie_Coleman_in_1923.jpg",
+    "credit": "Unknown",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m10",
+   "tier": 2,
+   "q": "Name this sprinter, who had polio as a child, photographed at Amsterdam's Schiphol airport in 1960",
+   "a": "Who is Wilma Rudolph?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Wilma_Rudolph_1960.jpg/960px-Wilma_Rudolph_1960.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wilma_Rudolph_1960.jpg",
+    "credit": "Henk Lindeboom / Anefo",
+    "license": "CC BY-SA 3.0 nl"
+   }
+  },
+  {
+   "id": "notable-women-m11",
+   "tier": 3,
+   "q": "Photographed in 1964 as foreign minister, she later became Israel's prime minister. Name her",
+   "a": "Who is Golda Meir?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Golda_Meir_%281964%29_cropped.jpg/960px-Golda_Meir_%281964%29_cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Golda_Meir_(1964)_cropped.jpg",
+    "credit": "Willem van de Poll",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "notable-women-m12",
+   "tier": 3,
+   "q": "Name this reporter, who went around the world in 72 days in 1889–90",
+   "a": "Who is Nellie Bly?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Nellie_Bly_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nellie_Bly_2.jpg",
+    "credit": "H. J. Myers, photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m13",
+   "tier": 3,
+   "q": "Name this Paris-based entertainer and French Resistance agent, photographed by Studio Harcourt in 1940",
+   "a": "Who is Josephine Baker?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Baker_Harcourt_1940_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Baker_Harcourt_1940_2.jpg",
+    "credit": "Studio Harcourt",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m14",
+   "tier": 3,
+   "q": "Name this Italian doctor who opened her first 'Children's House' school in Rome in 1907",
+   "a": "Who is Maria Montessori?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Maria_Montessori_%28portrait%29.jpg/960px-Maria_Montessori_%28portrait%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Maria_Montessori_(portrait).jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m15",
+   "tier": 3,
+   "q": "Name this Jamaican-born nurse and businesswoman who ran the 'British Hotel' during the Crimean War",
+   "a": "Who is Mary Seacole?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Mary_Jane_Seacole.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mary_Jane_Seacole.jpeg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m16",
+   "tier": 4,
+   "q": "John Opie painted this English writer of 'A Vindication of the Rights of Woman.' Name her",
+   "a": "Who is Mary Wollstonecraft?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Mary_Wollstonecraft_Portrait.jpg/960px-Mary_Wollstonecraft_Portrait.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_Portrait.jpg",
+    "credit": "John Opie",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m17",
+   "tier": 4,
+   "q": "In this self-portrait, which Italian Baroque artist shows herself as the allegory of painting?",
+   "a": "Who is Artemisia Gentileschi?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Self-portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg/960px-Self-portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg",
+    "credit": "Artemisia Gentileschi",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m18",
+   "tier": 4,
+   "q": "This 6th-century mosaic in Ravenna's San Vitale shows which Byzantine empress, wife of Justinian I?",
+   "a": "Who is Theodora?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Theodora_mosaic_-_Basilica_San_Vitale_%28Ravenna%29_v2.jpg/960px-Theodora_mosaic_-_Basilica_San_Vitale_%28Ravenna%29_v2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Theodora_mosaic_-_Basilica_San_Vitale_(Ravenna)_v2.jpg",
+    "credit": "Petar Milošević",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "notable-women-m19",
+   "tier": 4,
+   "q": "Name this Chinese scientist, photographed in 2015, who discovered the malaria drug artemisinin",
+   "a": "Who is Tu Youyou?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg/960px-D810_4987_Tu_Youyou%2C_medicine_%2822945001843%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:D810_4987_Tu_Youyou,_medicine_(22945001843)_(cropped).jpg",
+    "credit": "Bengt Nyman",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "notable-women-m20",
+   "tier": 5,
+   "q": "This medieval manuscript picture shows which Venice-born writer of 'The Book of the City of Ladies' at her desk?",
+   "a": "Who is Christine de Pizan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Christine_de_pisan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Christine_de_pisan.jpg",
+    "credit": "Unknown illuminator (uploaded by Kelson, French Wikipedia)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m21",
+   "tier": 5,
+   "q": "Name this Harvard astronomer, shown in 1922, who classified about 350,000 stars by their spectra",
+   "a": "Who is Annie Jump Cannon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Annie_Jump_Cannon_1922_Portrait.jpg/960px-Annie_Jump_Cannon_1922_Portrait.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Annie_Jump_Cannon_1922_Portrait.jpg",
+    "credit": "New York World-Telegram and the Sun Newspaper",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m22",
+   "tier": 5,
+   "q": "In 1910 this Frenchwoman became the first woman licensed to fly an airplane. Name her",
+   "a": "Who is Raymonde de Laroche?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Raymonde_de_LaRoche_Head.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Raymonde_de_LaRoche_Head.jpg",
+    "credit": "Bain News Service, publisher",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "notable-women-m23",
+   "tier": 5,
+   "q": "Name this French playwright who wrote the 1791 'Declaration of the Rights of Woman and of the Female Citizen'",
+   "a": "Who is Olympe de Gouges?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Olympe_de_Gouges.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Olympe_de_Gouges.png",
+    "credit": "Alexander Kucharsky",
+    "license": "Public domain"
+   }
+  }
+ ]
+}
