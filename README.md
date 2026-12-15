@@ -43,7 +43,7 @@ switcher at the top right (Animals · Things · Buzzboard) moves between all thr
   categories is drawn. Each team bets up to its score (0 if it's at or below zero),
   everyone answers the same hard clue (30 s on the timer), and the host marks each
   team right or wrong to add or take away its bet.
-- **Picture, sound and video clues:** every category has about 20, a few have 40 (2,390 in all:
+- **Picture, sound and video clues:** every category has about 20, a few have 40 to 60 (2,459 in all:
   photos, paintings, maps, flags, bird calls, instrument recordings, national
   anthems, classical pieces, frog calls, historic speeches, NASA and nature videos). Every board puts exactly
   one in each column, at a random point value. They all come from Wikimedia
@@ -98,7 +98,7 @@ The code is in `web/buzzboard-live.js`.
 | Questions | Where they come from |
 |---|---|
 | 11 original categories (US History, World History, Literature, Authors, Animals, Myths, Movies, Actors: 100 each; Birds: 200; Countries & Territories: 87, after dropping "highest point of this country" clues; Word Meanings: 144) | Adapted from English Wikipedia leads (CC BY-SA 4.0) and Wikidata (CC0); Word Meanings rewritten by hand in Dec 2026 so every clue has exactly one answer (exact words, -phobias/-ologies, animal group names, borrowed words, eponyms, homophones, vocabulary with first letter + length) |
-| 101 teen-friendly categories, 50 each, Flags, World Capitals, Physics and Chemistry 100 each (The Simpsons, Notable Women, Events in World History, Reality TV, The 1990s, Gen Alpha, Ossipee NH, Belmont MA, Biology, Sewing & Knitting, Video Games, Star Wars, World War I, Kings & Queens, Math & Numbers, Toys, Kitchen & Cooking, Clothing & Fashion, Oceans & Seas, Maps, Borders & Time Zones, Genetics & Evolution, Ecosystems & Biomes, Famous Villains, Extreme Sports, Rocks & Minerals, Reptiles & Amphibians, Rockets & Spaceflight, Famous Cities, The Wild West, Aztecs, Maya & Inca, Theme Parks & Roller Coasters, Classical Music & Composers, Basketball, Lacrosse, Space, Cats, Dogs, Invertebrates, Flags, Presidents, Pirates, Shakespeare, Disney, Memes, Literary Characters, Candy & Snacks, Art & Artists, …) | Written for Buzzboard; dates and numbers spot-checked against Wikipedia where its API allowed |
+| 101 teen-friendly categories, 50 each, Flags and World Capitals 150 each, Physics, Chemistry, Pop Culture and US States 100 each (The Simpsons, Notable Women, Events in World History, Reality TV, The 1990s, Gen Alpha, Ossipee NH, Belmont MA, Biology, Sewing & Knitting, Video Games, Star Wars, World War I, Kings & Queens, Math & Numbers, Toys, Kitchen & Cooking, Clothing & Fashion, Oceans & Seas, Maps, Borders & Time Zones, Genetics & Evolution, Ecosystems & Biomes, Famous Villains, Extreme Sports, Rocks & Minerals, Reptiles & Amphibians, Rockets & Spaceflight, Famous Cities, The Wild West, Aztecs, Maya & Inca, Theme Parks & Roller Coasters, Classical Music & Composers, Basketball, Lacrosse, Space, Cats, Dogs, Invertebrates, Flags, Presidents, Pirates, Shakespeare, Disney, Memes, Literary Characters, Candy & Snacks, Art & Artists, …) | Written for Buzzboard; dates and numbers spot-checked against Wikipedia where its API allowed |
 
 The questions live in `data/buzzboard/` (one JSON file per category plus
 `index.json`). They are built in a separate project and copied here by its

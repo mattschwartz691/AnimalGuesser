@@ -303,6 +303,306 @@
    "q": "This squishy toy made of about 2,000 rubber filaments was invented by Scott Stillinger in the 1980s",
    "a": "What is a Koosh ball?",
    "tier": 5
+  },
+  {
+   "id": "pop-culture-51",
+   "q": "Though he sold the business in 1964, this goateed Kentucky entrepreneur in a white suit is still the face and logo of the fried chicken chain he founded",
+   "a": "Who is Colonel Sanders (Harland Sanders)?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-52",
+   "q": "Since 1999 this white bird has quacked the name of a supplemental insurance company, often in frustration, in TV commercials",
+   "a": "Who is the Aflac Duck?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-53",
+   "q": "Drake's hit 'The Motto' made this four-letter acronym a 2012 catchphrase for seizing the moment, since you get just one life",
+   "a": "What is YOLO?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-54",
+   "q": "Oxford Dictionaries named this word, for a photo you snap of yourself, usually at arm's length, its Word of the Year for 2013",
+   "a": "What is a selfie?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-55",
+   "q": "Cam Newton's 2015 touchdown celebrations spread this move: tuck your face into the crook of one bent arm while the other arm points out straight",
+   "a": "What is the dab (dabbing)?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-56",
+   "q": "In summer 2016, crowds wandered parks staring at their phones to catch creatures in this augmented-reality game from Niantic",
+   "a": "What is Pokémon Go?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-57",
+   "q": "Created in 1963 and also called Sir Charms, this small green-hatted mascot guards a cereal of oats and good-luck-shaped marshmallows",
+   "a": "Who is Lucky the Leprechaun (Lucky)?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-58",
+   "q": "This soft-spoken PBS painter with a famous permed hairdo hosted 'The Joy of Painting' and loved to add 'happy little trees'",
+   "a": "Who is Bob Ross?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-59",
+   "q": "This spiky-haired Food Network star won 'The Next Food Network Star' in 2006, then toured the country for 'Diners, Drive-Ins and Dives'",
+   "a": "Who is Guy Fieri?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-60",
+   "q": "This green owl, mascot of a language-learning app, became a meme for 'threatening' users who skip their daily lessons",
+   "a": "Who is Duo (the Duolingo owl)?",
+   "tier": 1
+  },
+  {
+   "id": "pop-culture-61",
+   "q": "These three cartoon mascots of Rice Krispies cereal are named for the sounds the cereal makes when you pour on milk",
+   "a": "Who are Snap, Crackle and Pop?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-62",
+   "q": "Since 1959 this cartoon cereal mascot has schemed to get a bowl of fruity corn puffs, only to be told they're 'for kids'",
+   "a": "Who is the Trix Rabbit?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-63",
+   "q": "In a 2011 ad, a suspicious wife grabs her husband's late-night phone call and asks this insurance agent what he's wearing: 'Uh, khakis'",
+   "a": "Who is Jake from State Farm?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-64",
+   "q": "Played by comedian Stephanie Courtney in more than 100 commercials since 2008, this cheerful saleswoman pitches Progressive insurance",
+   "a": "Who is Flo?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-65",
+   "q": "Created in 1986, this cool cartoon cat in dark sunglasses declared 'It's not easy being cheesy' in ads for orange puffed-corn snacks",
+   "a": "Who is Chester Cheetah?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-66",
+   "q": "Winners at this annual ceremony honoring the best clips of the year, first held in 1984, take home a 'Moon Person' statuette of an astronaut on the Moon",
+   "a": "What are the VMAs (MTV Video Music Awards)?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-67",
+   "q": "Founded in 1970, this huge Southern California fan convention unveils movie trailers in Hall H, which seats over 6,000 people",
+   "a": "What is San Diego Comic-Con (Comic-Con)?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-68",
+   "q": "Founded in London in 1835 by a French sculptor, this attraction now has branches on four continents showing lifelike wax figures of celebrities",
+   "a": "What is Madame Tussauds?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-69",
+   "q": "This video-rental chain had more than 9,000 stores at its 2004 peak; today its only remaining store is in Bend, Oregon",
+   "a": "What is Blockbuster?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-70",
+   "q": "Launched in 2003 with vocals by Justin Timberlake, this fast-food slogan comes with a 'ba da ba ba ba' jingle",
+   "a": "What is \"I'm lovin' it\"?",
+   "tier": 2
+  },
+  {
+   "id": "pop-culture-71",
+   "q": "Until 2023 these film and TV honors, handed out each January, were run by the Hollywood Foreign Press Association",
+   "a": "What are the Golden Globes (Golden Globe Awards)?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-72",
+   "q": "Winners at this Fox ceremony, decided by a popularity vote of young viewers from 1999 to 2019, took home real custom-made surfboards",
+   "a": "What are the Teen Choice Awards?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-73",
+   "q": "Collins English Dictionary's 2015 Word of the Year means watching episode after episode of a show in one long sitting",
+   "a": "What is binge-watch (binge-watching)?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-74",
+   "q": "A joke 2019 Facebook event drew over 2 million RSVPs to 'storm' this secret Nevada Air Force site in search of aliens; about 150 people showed up",
+   "a": "What is Area 51?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-75",
+   "q": "Turkish butcher and chef Nusret Gökçe went viral in 2017 under this nickname for his showy way of seasoning meat",
+   "a": "Who is Salt Bae?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-76",
+   "q": "On this YouTube interview show, host Sean Evans questions celebrities as they eat chicken wings coated in ever-spicier sauces",
+   "a": "What is Hot Ones?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-77",
+   "q": "In April 1985 the world's top cola maker changed its secret formula; fans revolted, and the original was back as 'Classic' within three months",
+   "a": "What is New Coke?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-78",
+   "q": "This Tucson artist's rainbow-and-neon unicorns, dolphins and pandas decorated countless 1980s and 1990s stickers, folders and lunchboxes",
+   "a": "Who is Lisa Frank?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-79",
+   "q": "This fleece blanket with sleeves, worn like a backward bathrobe, became a much-mocked infomercial craze starting in 2008",
+   "a": "What is the Snuggie?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-80",
+   "q": "In 2010 ads, actor Isaiah Mustafa played 'the man your man could smell like' for this men's grooming brand",
+   "a": "What is Old Spice?",
+   "tier": 3
+  },
+  {
+   "id": "pop-culture-81",
+   "q": "In 1970s ads for Life cereal, two brothers had their picky little brother try it, then cried 'He likes it!' and called out his name",
+   "a": "Who is Mikey?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-82",
+   "q": "Animated in clay by Will Vinton's studio, these wrinkly dried-fruit characters sang 'I Heard It Through the Grapevine' in 1986 commercials",
+   "a": "Who are the California Raisins?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-83",
+   "q": "In a 1987 public service ad, an egg cracked into a sizzling frying pan illustrated this famous anti-drug line",
+   "a": "What is \"This is your brain on drugs\"?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-84",
+   "q": "Named in a 1980 nationwide contest, this trench-coated cartoon bloodhound became the Ad Council's safety spokesdog",
+   "a": "Who is McGruff the Crime Dog?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-85",
+   "q": "This bearded, loud TV pitchman, who died in 2009, opened his OxiClean commercials by announcing himself by name",
+   "a": "Who is Billy Mays?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-86",
+   "q": "This 1998 animatronic fish, mounted on a trophy plaque, turned its head and sang 'Take Me to the River'",
+   "a": "What is Big Mouth Billy Bass?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-87",
+   "q": "Starting in 2004, an insurer's ads featured urbane prehistoric men offended by the claim that its website was 'so easy' even one of them could use it",
+   "a": "Who are the GEICO cavemen?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-88",
+   "q": "In this 2006–2009 Apple ad campaign, actor Justin Long and humorist John Hodgman personified two rival kinds of computers",
+   "a": "What is \"Get a Mac\" (I'm a Mac)?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-89",
+   "q": "In 2015 Oxford Dictionaries chose this pictograph, not a word, as its Word of the Year",
+   "a": "What is the Face with Tears of Joy emoji (laughing-crying emoji)?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-90",
+   "q": "Living at an aquarium in Oberhausen, Germany, this eight-armed 'oracle' correctly picked the winners of all of Germany's 2010 World Cup matches",
+   "a": "Who is Paul the Octopus?",
+   "tier": 4
+  },
+  {
+   "id": "pop-culture-91",
+   "q": "Created in 1970 for the U.S. Forest Service, this anti-litter mascot's original motto was 'Give a hoot! Don't pollute'",
+   "a": "Who is Woodsy Owl?",
+   "tier": 5
+  },
+  {
+   "id": "pop-culture-92",
+   "q": "In 1989 LifeCall medical-alert commercials, an elderly 'Mrs. Fletcher', lying on the bathroom floor, spoke this famous line",
+   "a": "What is \"I've fallen, and I can't get up!\"?",
+   "tier": 5
+  },
+  {
+   "id": "pop-culture-93",
+   "q": "This founder of Ronco coined the infomercial phrase 'Set it, and forget it!' for his Showtime Rotisserie",
+   "a": "Who is Ron Popeil?",
+   "tier": 5
+  },
+  {
+   "id": "pop-culture-94",
+   "q": "Voiced by Michael Ian Black, this microphone-holding mascot became a symbol of the 2000 dot-com crash when its online animal-supplies company folded",
+   "a": "Who is the Pets.com sock puppet?",
+   "tier": 5
+  },
+  {
+   "id": "pop-culture-95",
+   "q": "Domino's ads from 1986 told customers to avoid this slapstick pest, who personified everything that could go wrong with a pizza delivery",
+   "a": "Who is the Noid?",
+   "tier": 5
+  },
+  {
+   "id": "pop-culture-96",
+   "q": "A 2016 Super Bowl ad for Mountain Dew Kickstart starred this dancing creature with a pug's head, a primate's torso and an infant's diapered legs",
+   "a": "Who is Puppy Monkey Baby?",
+   "tier": 5
+  },
+  {
+   "id": "pop-culture-97",
+   "q": "In a 1979 Coca-Cola ad, this limping Pittsburgh Steelers lineman accepts a boy's soda and tosses him his jersey: 'Hey kid, catch!'",
+   "a": "Who is Mean Joe Greene?",
+   "tier": 5
+  },
+  {
+   "id": "pop-culture-98",
+   "q": "Time magazine's 2006 Person of the Year was this pronoun, honoring everyone posting content online; the cover had a reflective mirror-like screen",
+   "a": "What is \"You\"?",
+   "tier": 5
+  },
+  {
+   "id": "pop-culture-99",
+   "q": "Stephen Colbert coined this word in 2005 for a claim that feels right regardless of the facts; it was Merriam-Webster's 2006 Word of the Year",
+   "a": "What is truthiness?",
+   "tier": 5
+  },
+  {
+   "id": "pop-culture-100",
+   "q": "On May 25, 1986, about 5 million people tried to link up in a coast-to-coast human chain to fight hunger and homelessness in this event",
+   "a": "What is Hands Across America?",
+   "tier": 5
   }
  ],
  "media": [
@@ -577,6 +877,253 @@
     "page": "https://commons.wikimedia.org/wiki/File:ErnoRubik_01.jpg",
     "credit": "fdecomite",
     "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pop-culture-m22",
+   "tier": 1,
+   "q": "Name this mirrored, spinning party decoration that scattered spots of light across 1970s dance floors",
+   "a": "What is a disco ball (mirror ball)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Mirrored_Disco_Ball_with_Light_and_Motor.jpg/960px-Mirrored_Disco_Ball_with_Light_and_Motor.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mirrored_Disco_Ball_with_Light_and_Motor.jpg",
+    "credit": "Catboy69",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "pop-culture-m23",
+   "tier": 1,
+   "q": "This gilded gramophone trophy is music's top honor, handed out by the Recording Academy. Name it",
+   "a": "What is a Grammy (Grammy Award)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Grammy_Award_trophies_-_Kenny_Rogers_%22The_Gambler%22_%28cropped%29.jpg/960px-Grammy_Award_trophies_-_Kenny_Rogers_%22The_Gambler%22_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grammy_Award_trophies_-_Kenny_Rogers_%22The_Gambler%22_(cropped).jpg",
+    "credit": "Thank You (23 Millions+) views from Los Angeles, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pop-culture-m24",
+   "tier": 1,
+   "q": "Name this kind of collectible figurine, with an oversized head on a spring, often given away at ballparks",
+   "a": "What is a bobblehead?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Amos_Otis_Bobble_Head.jpg/960px-Amos_Otis_Bobble_Head.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Amos_Otis_Bobble_Head.jpg",
+    "credit": "SS2027",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "pop-culture-m25",
+   "tier": 1,
+   "q": "Name this portable cassette-and-radio stereo, carried on the shoulder in the late 1970s and 1980s",
+   "a": "What is a boombox?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Sharp_GF-777_Boombox_-_Ghettoblaster_%28edited_and_cropped%29.jpg/960px-Sharp_GF-777_Boombox_-_Ghettoblaster_%28edited_and_cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sharp_GF-777_Boombox_-_Ghettoblaster_(edited_and_cropped).jpg",
+    "credit": "Sharpoff at Russian Wikipedia",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pop-culture-m26",
+   "tier": 2,
+   "q": "Name these fabric-covered elastic hair ties, huge in the 1980s and 1990s and back in style today",
+   "a": "What are scrunchies?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Chouchou.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chouchou.jpg",
+    "credit": "User:Nami-ja",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pop-culture-m27",
+   "tier": 2,
+   "q": "Name this zippered pouch worn on a belt-like strap around the hips, a 1980s and 1990s fashion staple",
+   "a": "What is a fanny pack (waist bag, bumbag)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Fannypack1a.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fannypack1a.jpg",
+    "credit": "No machine-readable author provided. RJFJR assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "pop-culture-m28",
+   "tier": 2,
+   "q": "Name this Australian zookeeper, the 'Crocodile Hunter', shown in his trademark khaki shirt",
+   "a": "Who is Steve Irwin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Steve_Irwin.jpg/960px-Steve_Irwin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Steve_Irwin.jpg",
+    "credit": "Richard Giles, aka User rich115 on Flickr",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pop-culture-m29",
+   "tier": 2,
+   "q": "Name this lifestyle mogul, shown here, whose empire of cooking and home-decorating magazines and TV shows bears her name",
+   "a": "Who is Martha Stewart?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Martha_Stewart_by_Gage_Skidmore.jpg/960px-Martha_Stewart_by_Gage_Skidmore.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Martha_Stewart_by_Gage_Skidmore.jpg",
+    "credit": "Gage Skidmore",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "pop-culture-m30",
+   "tier": 3,
+   "q": "This 55-foot fiberglass statue in a small Minnesota town depicts which leafy advertising mascot for canned and frozen vegetables?",
+   "a": "Who is the Jolly Green Giant?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Jolly_Green_Giant_statue_Blue_Earth_Minnesota_2026.jpg/960px-Jolly_Green_Giant_statue_Blue_Earth_Minnesota_2026.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jolly_Green_Giant_statue_Blue_Earth_Minnesota_2026.jpg",
+    "credit": "Czbik",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "pop-culture-m31",
+   "tier": 3,
+   "q": "Name this curly-haired musician, shown here, famous for accordion polkas and comedy parodies of other artists' hits",
+   "a": "Who is \"Weird Al\" Yankovic?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Weird_Al_Yankovic_%2854245179895%29.jpg/960px-Weird_Al_Yankovic_%2854245179895%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Weird_Al_Yankovic_(54245179895).jpg",
+    "credit": "John Manard for Super Festivals from Ft. Lauderdale, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pop-culture-m32",
+   "tier": 3,
+   "q": "Name this actress, shown here in 2010, who played Rose Nylund on 'The Golden Girls'",
+   "a": "Who is Betty White?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Betty_White_2010.jpg/960px-Betty_White_2010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Betty_White_2010.jpg",
+    "credit": "David Shankbone",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "pop-culture-m33",
+   "tier": 3,
+   "q": "Name this blond, horseshoe-mustached wrestler, shown about 1985, whose WWF stardom helped launch the 1980s wrestling boom",
+   "a": "Who is Hulk Hogan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Hulk_Hogan%2C_circa_1985.jpg/960px-Hulk_Hogan%2C_circa_1985.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hulk_Hogan,_circa_1985.jpg",
+    "credit": "Unknown photographer",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pop-culture-m34",
+   "tier": 3,
+   "q": "Designed in 1957 by artist Don Featherstone, these kitschy wading-bird figures became America's classic yard ornament. Name them",
+   "a": "What are plastic pink flamingos (lawn flamingos)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/At_the_junction_of_Bee_Caves_Road_and_Capital_of_Texas_Highway%2C_is_this_flock_of_plastic_pink_flamingos_-_at_a_local_nursery_in_Austin_%282458613657%29.jpg/960px-At_the_junction_of_Bee_Caves_Road_and_Capital_of_Texas_Highway%2C_is_this_flock_of_plastic_pink_flamingos_-_at_a_local_nursery_in_Austin_%282458613657%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:At_the_junction_of_Bee_Caves_Road_and_Capital_of_Texas_Highway,_is_this_flock_of_plastic_pink_flamingos_-_at_a_local_nursery_in_Austin_(2458613657).jpg",
+    "credit": "cogdogblog",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "pop-culture-m35",
+   "tier": 4,
+   "q": "Name this astrophysicist, shown here, director of New York's Hayden Planetarium since 1996",
+   "a": "Who is Neil deGrasse Tyson?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/2014_Neil_deGrasse_Tyson_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2014_Neil_deGrasse_Tyson_(cropped).jpg",
+    "credit": "NASA",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pop-culture-m36",
+   "tier": 4,
+   "q": "Invented in Oregon in 1972, this small bag is kept in the air with only the feet by circles of players. Name it by its famous brand name",
+   "a": "What is a Hacky Sack (footbag)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Hacky_Sack_on_White_Background.jpg/960px-Hacky_Sack_on_White_Background.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hacky_Sack_on_White_Background.jpg",
+    "credit": "Jforder2",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "pop-culture-m37",
+   "tier": 4,
+   "q": "Name this game-show host, shown in 1975, who ran 'The Price Is Right' from 1972 to 2007",
+   "a": "Who is Bob Barker?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bob_Barker_1975.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bob_Barker_1975.jpg",
+    "credit": "Unknown",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "pop-culture-m38",
+   "tier": 4,
+   "q": "First sold in 1967, this toy lets you push colored plastic pegs into a light box to make glowing pictures. Name it",
+   "a": "What is Lite-Brite?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Lite-bright_%287928305212%29.jpg/960px-Lite-bright_%287928305212%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lite-bright_(7928305212).jpg",
+    "credit": "Nicole Bratt from Seattle, WA, USA",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "pop-culture-m39",
+   "tier": 5,
+   "q": "Played by Ted Giannoulas since 1974, when he first suited up for a radio station promotion, this costumed bird is one of sports' best-known mascots. Name it",
+   "a": "Who is the San Diego Chicken (the Famous Chicken)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/San_Diego_Chicken_2009.jpg/960px-San_Diego_Chicken_2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Diego_Chicken_2009.jpg",
+    "credit": "Chris Vaughan",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "pop-culture-m40",
+   "tier": 5,
+   "q": "Name this TV host, shown in 1961, who ran 'American Bandstand' from 1956 to 1989 and later hosted a Times Square New Year's Eve show",
+   "a": "Who is Dick Clark?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dick_Clark_American_Bandstand_1961.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Dick_Clark_American_Bandstand_1961.JPG",
+    "credit": "ABC Television",
+    "license": "Public domain"
    }
   }
  ]

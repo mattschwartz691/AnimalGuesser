@@ -6,302 +6,302 @@
  "clues": [
   {
    "id": "ossipee-01",
-   "q": "Ossipee is the seat of this one of New Hampshire's 10 counties, named for the last surviving signer of the Declaration of Independence",
-   "a": "What is Carroll County?",
+   "q": "Ossipee teens attend Kingswood Regional High School in Wolfeboro, whose sports teams use this nickname — a good fit for a school whose name starts with 'King'",
+   "a": "What are the Knights?",
    "tier": 1
   },
   {
    "id": "ossipee-02",
-   "q": "The Ossipee River drains Ossipee Lake and flows east out of New Hampshire into this neighboring state",
-   "a": "What is Maine?",
+   "q": "Kingswood's big sports rival is this high school up Route 16 in Conway",
+   "a": "What is Kennett?",
    "tier": 1
   },
   {
    "id": "ossipee-03",
-   "q": "Built in 1870 and now open only to walkers, West Ossipee's Whittier span over the Bearcamp is a wooden crossing of this roofed type",
-   "a": "What is a covered bridge?",
+   "q": "Ossipee Central School on Main Street in Center Ossipee calls itself the 'Home of the' these big cats",
+   "a": "What are the Wildcats?",
    "tier": 1
   },
   {
    "id": "ossipee-04",
-   "q": "At 3,257 acres, the town's namesake water body ranks only sixth in New Hampshire; this one, just south of the Ossipee Mountains, is the state's largest",
-   "a": "What is Lake Winnipesaukee?",
+   "q": "Ossipee's Fourth of July fireworks are set off every year at this town-owned spot off Long Sands Road, and hundreds of boaters watch from the lake",
+   "a": "What is Constitution Park?",
    "tier": 1
   },
   {
    "id": "ossipee-05",
-   "q": "The ring-shaped Ossipee Mountains are the worn-down roots of one of these, which was active about 125 million years ago",
-   "a": "What is a volcano?",
+   "q": "Ossipee is the seat of this group of 18 New Hampshire towns, a region framed by the White Mountain National Forest to the north and Lake Winnipesaukee to the south",
+   "a": "What is Carroll County?",
    "tier": 1
   },
   {
    "id": "ossipee-06",
-   "q": "The Ossipee range sits just south of the Sandwich Range, the southernmost part of this famous New Hampshire mountain region",
-   "a": "What are the White Mountains?",
+   "q": "Also called the White Mountain Highway, this busy state road runs through Ossipee and carries summer traffic north to Conway",
+   "a": "What is Route 16 (NH 16)?",
    "tier": 1
   },
   {
    "id": "ossipee-07",
-   "q": "In December 1940 Ossipee Lake was the center of two moderate ones of these, felt in all six New England states",
-   "a": "What are earthquakes?",
+   "q": "One of Ossipee's largest employers, this supermarket chain has its local store at 891 Route 16",
+   "a": "What is Hannaford?",
    "tier": 1
   },
   {
    "id": "ossipee-08",
-   "q": "In Oliver Butterworth's book 'The Enormous Egg', set in Freedom, NH, a hen's egg hatches this three-horned dinosaur",
-   "a": "What is a triceratops?",
+   "q": "Housed in a farm building from the 1800s at 1860 Route 16 in Center Ossipee, this restaurant's pepperoni pie draws fans all the way from Boston",
+   "a": "What is the Pizza Barn?",
    "tier": 1
   },
   {
    "id": "ossipee-09",
-   "q": "Ossipee was incorporated as a town on February 22, 1785 — the 53rd birthday of this Virginian",
-   "a": "Who is George Washington?",
+   "q": "Shared by the town and its northern neighbor, this 3,257-acre body of water is fed by the Bearcamp, Lovell and Pine rivers",
+   "a": "What is Ossipee Lake (Lake Ossipee)?",
    "tier": 1
   },
   {
    "id": "ossipee-10",
-   "q": "Ossipee is a major source of sand and gravel, which is carried by railroad to this big city",
-   "a": "What is Boston?",
+   "q": "The town website calls Ossipee a geologist's dream: the ring-shaped mountains on its west side are what's left of this kind of ancient fiery mountain",
+   "a": "What is a volcano?",
    "tier": 1
   },
   {
    "id": "ossipee-11",
-   "q": "Ossipee Lake lies partly in Ossipee and partly in this town, which took its name in 1831 to celebrate splitting away from Effingham",
-   "a": "What is Freedom?",
+   "q": "Run by The Nature Conservancy, this 2,700-acre sandy preserve is New Hampshire's last intact woodland of its kind and gets planned fires each August to October",
+   "a": "What are the Ossipee Pine Barrens?",
    "tier": 2
   },
   {
    "id": "ossipee-12",
-   "q": "The Ossipee people, who lived along the shores of Ossipee Lake, are classed as a band of this larger Native nation of northern New England",
-   "a": "What is the Abenaki?",
+   "q": "Drivers on Route 16 in West Ossipee still pass under the towers and cables of this kind of ski lift, left over from a ski area that closed in 1985",
+   "a": "What is a gondola?",
    "tier": 2
   },
   {
    "id": "ossipee-13",
-   "q": "This 22nd and 24th U.S. president summered in Tamworth, where his son Francis later founded a famous summer stage company",
-   "a": "Who is Grover Cleveland?",
+   "q": "This West Ossipee barbecue restaurant goes all-in on pigs, with its Pig Pals Pub and Wild Hog Pizzeria",
+   "a": "What is the Yankee Smokehouse?",
    "tier": 2
   },
   {
    "id": "ossipee-14",
-   "q": "Ossipee's neighbor to the south, this Lake Winnipesaukee town uses the motto 'The Oldest Summer Resort in America'",
-   "a": "What is Wolfeboro?",
+   "q": "Ossipee's neighbor to the north, which shares the big lake with it, has this patriotic one-word name",
+   "a": "What is Freedom?",
    "tier": 2
   },
   {
    "id": "ossipee-15",
-   "q": "This 32-mile scenic road, the eastern part of NH Route 112, crosses the White Mountains from Lincoln to Conway",
-   "a": "What is the Kancamagus Highway?",
+   "q": "Lifted off its abutments in 2008 and set back over the river in December 2022, this 1870 wooden span near West Ossipee is open only to people on foot",
+   "a": "What is the Whittier Bridge (Whittier Covered Bridge)?",
    "tier": 2
   },
   {
    "id": "ossipee-16",
-   "q": "In 1867 the warship USS Ossipee carried Russian commissioners to Sitka for the ceremony handing this territory to the United States",
-   "a": "What is Alaska?",
+   "q": "The 1870 covered bridge near West Ossipee crosses this stream, which runs along that village and enters the big lake from the west",
+   "a": "What is the Bearcamp River?",
    "tier": 2
   },
   {
    "id": "ossipee-17",
-   "q": "Bill Murray plays a clingy patient who follows his psychotherapist (Richard Dreyfuss) on vacation to Lake Winnipesaukee in this 1991 comedy",
-   "a": "What is \"What About Bob?\"?",
+   "q": "Ossipee Recreation has put on a 5K where runners get doused in bright-colored powder, a type of race called this",
+   "a": "What is a color run?",
    "tier": 2
   },
   {
    "id": "ossipee-18",
-   "q": "This Quaker poet of 'Snow-Bound' summered at the West Ossipee Hotel in the 1870s; a covered bridge and a peak in the Ossipee Mountains are named for him",
-   "a": "Who is John Greenleaf Whittier?",
+   "q": "At Ossipee's Fourth of July festivities, local crafters set up in the park with this open-sided, roofed structure in it",
+   "a": "What is a gazebo?",
    "tier": 2
   },
   {
    "id": "ossipee-19",
-   "q": "After leaving New Hampshire, the Ossipee empties into this waterway, which rises in Crawford Notch and flows through Conway on its way to the Atlantic",
-   "a": "What is the Saco River?",
+   "q": "The town's highest ground, about 2,080 feet up, is an unnamed ridge in this ring-shaped range on the town's western side",
+   "a": "What are the Ossipee Mountains?",
    "tier": 2
   },
   {
    "id": "ossipee-20",
-   "q": "The volcano that formed the Ossipee Mountains was active about 125 million years ago, during this last period of the age of dinosaurs",
-   "a": "What is the Cretaceous?",
+   "q": "Heading east from its junction with the White Mountain Highway, this state road follows the Ossipee River into Maine",
+   "a": "What is Route 25 (NH 25)?",
    "tier": 2
   },
   {
    "id": "ossipee-21",
-   "q": "This village at the northern junction of Routes 16 and 25, near the Tamworth line, has its own ZIP code, 03890, and the Whittier covered bridge just outside it",
-   "a": "What is West Ossipee?",
+   "q": "Mail with ZIP code 03814 goes to this village, home of the elementary school at 68 Main Street",
+   "a": "What is Center Ossipee?",
    "tier": 3
   },
   {
    "id": "ossipee-22",
-   "q": "Called the White Mountain Highway between Milton and Chocorua, this state road carries traffic north through Ossipee toward Conway",
-   "a": "What is Route 16 (NH 16)?",
+   "q": "This village with its own ZIP code, 03890, sits where Routes 16 and 25 split at the town's north end, near Tamworth",
+   "a": "What is West Ossipee?",
    "tier": 3
   },
   {
    "id": "ossipee-23",
-   "q": "Shoe millionaire Thomas Plant gave his 1914 mansion in the Ossipee Mountains, now Castle in the Clouds, this name — the same as a city in India",
-   "a": "What is Lucknow?",
+   "q": "Ossipee doesn't have just one fire department: it has this many, each covering its own part of town",
+   "a": "What is three?",
    "tier": 3
   },
   {
    "id": "ossipee-24",
-   "q": "At 2,990 feet, this peak on the Moultonborough–Tuftonboro line is the highest summit of the Ossipee range",
-   "a": "What is Mount Shaw?",
+   "q": "This nighttime bird, named for its call, is one of the declining species protected in the Nature Conservancy's barrens preserve in Ossipee",
+   "a": "What is the whip-poor-will?",
    "tier": 3
   },
   {
    "id": "ossipee-25",
-   "q": "Ossipee has been a county seat since this year, when Carroll County was created from towns taken out of Strafford County",
-   "a": "What is 1840?",
+   "q": "The Historical Society's museum, open summer Tuesday, Thursday and Saturday mornings, began life as a family-named store and was moved to its present spot",
+   "a": "What is Grant Hall?",
    "tier": 3
   },
   {
    "id": "ossipee-26",
-   "q": "Ossipee resident Dale Bozzio, who also sang for Frank Zappa, was the lead singer of this 1980s new wave band",
-   "a": "What is Missing Persons?",
+   "q": "This old West Ossipee ski area, closed since 1985, actually sat on Nickerson Mountain rather than the peak it was named after",
+   "a": "What is Mount Whittier?",
    "tier": 3
   },
   {
    "id": "ossipee-27",
-   "q": "An Effingham-born real estate investor, born in 1821, founded this Los Angeles–area city, which bears his surname",
-   "a": "What is Burbank (Burbank, California)?",
+   "q": "Since 2024, Ossipee has had its own low-power community radio station, WGGG-LP, at this spot on the FM dial",
+   "a": "What is 102.3?",
    "tier": 3
   },
   {
    "id": "ossipee-28",
-   "q": "Center Ossipee native Chester Merrow, a 10-term congressman, served 1946–49 on the U.S. delegation to this Paris-based UN agency",
-   "a": "What is UNESCO?",
+   "q": "Starting in West Ossipee, Route 41 runs about five miles north to this body of water in Madison",
+   "a": "What is Silver Lake?",
    "tier": 3
   },
   {
    "id": "ossipee-29",
-   "q": "Geologists call the Ossipee Mountains, about 14 km across, a classic example of this circular formation of once-molten rock",
-   "a": "What is a ring dike (ring dyke)?",
-   "tier": 3
-  },
-  {
-   "id": "ossipee-30",
-   "q": "Shown on topographic maps simply by the town's name, this village sits 5 miles south of the town's other main village, at Routes 28 and 171",
+   "q": "This village where Routes 28 and 171 meet, in the south part of town, is labeled with just the town's name on topographic maps",
    "a": "What is Ossipee Corner?",
    "tier": 3
   },
   {
+   "id": "ossipee-30",
+   "q": "Route 171 passes just south of this deep, cold water body shared by Ossipee and Tuftonboro, which plunges to 130 feet",
+   "a": "What is Dan Hole Pond?",
+   "tier": 3
+  },
+  {
    "id": "ossipee-31",
-   "q": "Born in Ossipee in 1879, he played for baseball's Boston Beaneaters before serving as New Hampshire's 59th governor and a U.S. senator",
-   "a": "Who is Fred H. Brown?",
+   "q": "The old road through Center Ossipee that the highway now bypasses is still labeled with this designation on its street signs",
+   "a": "What is Route 16B (NH 16B)?",
    "tier": 4
   },
   {
    "id": "ossipee-32",
-   "q": "In 1725 this militia captain built a fort at Ossipee, then marched on to attack the Abenaki town of Pequawket, where he was killed",
-   "a": "Who is John Lovewell?",
+   "q": "Route 171 enters town at this spot near the Tuftonboro line; the road named for it is where the county's administrative offices are",
+   "a": "What is Water Village?",
    "tier": 4
   },
   {
    "id": "ossipee-33",
-   "q": "Pequawket, the Abenaki town attacked in 1725 by militiamen who had built a fort at Ossipee, stood where this Maine town is today",
-   "a": "What is Fryeburg?",
+   "q": "This small village lies directly west of Center Ossipee, and the road named for it is where the new rail trail's trailhead is",
+   "a": "What is Moultonville?",
    "tier": 4
   },
   {
    "id": "ossipee-34",
-   "q": "This 19-mile stream flows northwest from Wakefield through a sandy valley, beside a long esker mostly dug away for gravel, to reach Ossipee Lake from the south",
-   "a": "What is the Pine River?",
+   "q": "In fall 2026 a 2.8-mile stretch of this old railroad line through Ossipee opened as a rail trail for walkers, bikers, skiers and snowmobilers",
+   "a": "What is the Conway Branch?",
    "tier": 4
   },
   {
    "id": "ossipee-35",
-   "q": "The oldest floating U.S. post office still running, this boat delivers mail to Lake Winnipesaukee islands every summer",
-   "a": "What is the Sophie C.?",
+   "q": "When this Center Ossipee course was built, workers found wood and a brass gate bolt from Captain Lovewell's fort near today's second green",
+   "a": "What is Indian Mound Golf Club (Indian Mound)?",
    "tier": 4
   },
   {
    "id": "ossipee-36",
-   "q": "Shared by Ossipee and Tuftonboro on the south side of the Ossipee Mountains, this 443-acre water body is up to 130 feet deep and feeds a river of the same name",
-   "a": "What is Dan Hole Pond?",
+   "q": "The big town park's accessible stone-dust and boardwalk trail, which crosses a wetland to the shore of the big lake, has this animal-themed name",
+   "a": "What is Deer Run?",
    "tier": 4
   },
   {
    "id": "ossipee-37",
-   "q": "Tamworth's White Lake State Park protects a 72-acre stand of this tree species, named a National Natural Landmark in 1980",
-   "a": "What is pitch pine?",
+   "q": "In 2025, Ossipee's Fourth of July parade stepped off at 10 a.m. from this spot and marched to the town hall",
+   "a": "What is Dorrs Corner?",
    "tier": 4
   },
   {
    "id": "ossipee-38",
-   "q": "Straddling the NH–Maine line in Effingham and Wakefield, this shallow 968-acre water body drains north via the South River to the Ossipee River",
-   "a": "What is Province Lake?",
+   "q": "The town's 2025 Fourth of July parade, themed 'The Golden Years,' celebrated 50 years of this local nonprofit, known by the initials OCC",
+   "a": "What is Ossipee Concerned Citizens?",
    "tier": 4
   },
   {
    "id": "ossipee-39",
-   "q": "Founded in Tamworth in 1931 by a president's son, this troupe is called the oldest ongoing professional summer theatre in the U.S.",
-   "a": "What are the Barnstormers?",
+   "q": "Ossipee high schoolers can take career and technical classes at this school on the Kingswood campus, which also serves Prospect Mountain students",
+   "a": "What is the Lakes Region Technology Center?",
    "tier": 4
   },
   {
    "id": "ossipee-40",
-   "q": "Opened in 1912 on Wolfeboro's Winter Harbor by Dr. Henry ___, this was New Hampshire's first exhibit hall devoted solely to the state's natural history",
-   "a": "What is the Libby Museum?",
+   "q": "Ossipee Recreation's 'Party in the Park' has been paired with this hands-on kids' event where children climb aboard big vehicles",
+   "a": "What is Touch-A-Truck?",
    "tier": 4
   },
   {
    "id": "ossipee-41",
-   "q": "Before taking its present name, Ossipee was known first as 'Wigwam Village' and then by this two-word name",
-   "a": "What is New Garden?",
+   "q": "The Historical Society once bought this 1916 brick building in Ossipee village for $1, then gave it back to its original owner in 2022",
+   "a": "What is the old Carroll County Courthouse (Carroll County Court House)?",
    "tier": 5
   },
   {
    "id": "ossipee-42",
-   "q": "The old Mount Whittier ski area's 1963 gondola didn't climb Mount Whittier at all — it ran up this neighboring peak in the northeastern Ossipees",
-   "a": "What is Nickerson Mountain?",
+   "q": "This sandy stretch of the state's natural area on the big lake, where part of the shore is fenced off so rare plants can recover, shares its name with a local road",
+   "a": "What is Long Sands?",
    "tier": 5
   },
   {
    "id": "ossipee-43",
-   "q": "Ossipee's 1870 Whittier Bridge is a rare surviving example of this wooden framework design, named for builder Peter ___",
-   "a": "What is the Paddleford truss?",
+   "q": "This 431-acre bay, shared by Ossipee and its northern neighbor, links the big lake to Leavitt Bay and Berry Bay on the way to Effingham Falls",
+   "a": "What is Broad Bay?",
    "tier": 5
   },
   {
    "id": "ossipee-44",
-   "q": "Built around 1810, Ossipee's Early Settlers Meeting House was the town's first church of this Baptist branch",
-   "a": "What are the Free Will Baptists?",
+   "q": "Each summer, in August, the Historical Society holds its annual Sunday service with a pump organ at this old building at Leighton's Corner on Granite Road",
+   "a": "What is the Early Settlers Meeting House (Early Settlers' Meeting House)?",
    "tier": 5
   },
   {
    "id": "ossipee-45",
-   "q": "The Ossipee River begins at a dam in this village, at the outlet of Berry Bay, the last of a chain of bays below Ossipee Lake",
-   "a": "What is Effingham Falls?",
+   "q": "Before it was called New Garden, and long before it became Ossipee, the town went by this name",
+   "a": "What is Wigwam Village?",
    "tier": 5
   },
   {
    "id": "ossipee-46",
-   "q": "Rising between Faraway Mountain and Mount Shaw, this stream flows east out of the Ossipee Mountains to a small delta on Ossipee Lake",
-   "a": "What is the Lovell River?",
+   "q": "Named for a tree, this stream is crossed by Route 171 near the Tuftonboro line and joins another tree-named stream just east of Center Ossipee",
+   "a": "What is the Beech River?",
    "tier": 5
   },
   {
    "id": "ossipee-47",
-   "q": "In 1859 Ossipee had twelve sawmills, five gristmills and four of these businesses, which turned animal hides into leather",
-   "a": "What are tanneries?",
+   "q": "One of the six trails at the town's fireworks park is named for this long, snaking ridge of sand and gravel left behind by a glacier",
+   "a": "What is an esker?",
    "tier": 5
   },
   {
    "id": "ossipee-48",
-   "q": "In 1830 the Effingham Union Academy building became home to New Hampshire's first institution of this kind, created to train teachers",
-   "a": "What is a normal school?",
+   "q": "Kingswood's $60-million-plus renovation included drilling more than 300 wells for this kind of heating that uses the earth's warmth",
+   "a": "What is geothermal?",
    "tier": 5
   },
   {
    "id": "ossipee-49",
-   "q": "This heir to New Hampshire's huge 'Masonian' land claim sold it in 1746; the town just southwest of Ossipee is named for him",
-   "a": "Who is John Tufton Mason?",
+   "q": "Trains first reached the town in 1871; passenger service ended in this year, though freight trains ran until 1972",
+   "a": "What is 1961?",
    "tier": 5
   },
   {
    "id": "ossipee-50",
-   "q": "In 1771 colonial governor John Wentworth built this estate beside a Wolfeboro lake — called the first summer country estate in northern New England",
-   "a": "What is Kingswood?",
+   "q": "The town's sandy glacial soil supports this local sand-and-gravel company, listed among the town's largest employers",
+   "a": "What is Ossipee Aggregates?",
    "tier": 5
   }
  ],
@@ -369,19 +369,6 @@
     "page": "https://commons.wikimedia.org/wiki/File:WHITTIER_BIRDGE.jpg",
     "credit": "JERRYE & ROY KLOTZ MD",
     "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "ossipee-m06",
-   "tier": 2,
-   "q": "Name this train line, the world's first mountain-climbing rack railroad, shown in fall on New England's highest peak",
-   "a": "What is the Mount Washington Cog Railway?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Mount_Washington_Cog_Railway_October_2021_015_edit.jpg/960px-Mount_Washington_Cog_Railway_October_2021_015_edit.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Mount_Washington_Cog_Railway_October_2021_015_edit.jpg",
-    "credit": "King of Hearts",
-    "license": "CC BY-SA 4.0"
    }
   },
   {
@@ -463,34 +450,8 @@
    }
   },
   {
-   "id": "ossipee-m13",
-   "tier": 3,
-   "q": "Name this body of water, the second-largest lying wholly in New Hampshire, where 'On Golden Pond' was filmed",
-   "a": "What is Squam Lake?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/SquamLake.JPG/960px-SquamLake.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:SquamLake.JPG",
-    "credit": "Linda Cendes",
-    "license": "Public domain"
-   }
-  },
-  {
-   "id": "ossipee-m14",
-   "tier": 4,
-   "q": "This musher from Wonalancet, shown in 1922 with his lead dog, founded New Hampshire's state dog breed. Name him.",
-   "a": "Who is Arthur Walden (Arthur Treadwell Walden)?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Arthur_T._Walden_and_Chinook.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Arthur_T._Walden_and_Chinook.JPG",
-    "credit": "Evening Express (1922)",
-    "license": "Public domain"
-   }
-  },
-  {
    "id": "ossipee-m15",
-   "tier": 4,
+   "tier": 5,
    "q": "Name the West Ossipee ski resort, closed in 1985, whose 1963 gondola tower still stands beside Route 16",
    "a": "What is Mount Whittier (Mount Whittier Ski Area)?",
    "media": {
@@ -524,32 +485,6 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Bird%27s-eye_View_of_Center_Ossipee%2C_NH.jpg/960px-Bird%27s-eye_View_of_Center_Ossipee%2C_NH.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Bird's-eye_View_of_Center_Ossipee,_NH.jpg",
     "credit": "Frank W. Swallow Post Card Co.",
-    "license": "Public domain"
-   }
-  },
-  {
-   "id": "ossipee-m18",
-   "tier": 5,
-   "q": "Name this 1869 Paddleford-truss covered span over the Cold River in Sandwich",
-   "a": "What is the Durgin Bridge?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/SandwichNH_DurginBridge_1.jpg/960px-SandwichNH_DurginBridge_1.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:SandwichNH_DurginBridge_1.jpg",
-    "credit": "Magicpiano",
-    "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "ossipee-m19",
-   "tier": 5,
-   "q": "This poet spent his summers at this farm near Silver Lake in Madison until his death in 1962. Name him.",
-   "a": "Who is E. E. Cummings?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Joy_Farm%2C_Silver_Lake_%28Carroll_County%2C_New_Hampshire%29.jpg/960px-Joy_Farm%2C_Silver_Lake_%28Carroll_County%2C_New_Hampshire%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Joy_Farm,_Silver_Lake_(Carroll_County,_New_Hampshire).jpg",
-    "credit": "National Park Service",
     "license": "Public domain"
    }
   }

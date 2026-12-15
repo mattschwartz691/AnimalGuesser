@@ -303,6 +303,306 @@
    "q": "This songbird is the state bird of six states: Kansas, Montana, Nebraska, North Dakota, Oregon and Wyoming",
    "a": "What is the western meadowlark (meadowlark)?",
    "tier": 5
+  },
+  {
+   "id": "us-states-51",
+   "q": "Both the highest point in the 48 contiguous states, Mount Whitney, and the lowest point in North America, Badwater Basin, lie in this state, under 85 miles apart",
+   "a": "What is California?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-52",
+   "q": "The Wright brothers made the first powered airplane flights in December 1903 on sand dunes near Kitty Hawk in this state",
+   "a": "What is North Carolina?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-53",
+   "q": "Every February 2, a groundhog named Phil 'predicts' the weather on Gobbler's Knob, a hill outside a small town in this state",
+   "a": "What is Pennsylvania?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-54",
+   "q": "This state grows more apples than any other, about 70 percent of the U.S. crop, and also most of the country's hops and sweet cherries",
+   "a": "What is Washington?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-55",
+   "q": "This small New England state is the top U.S. producer of maple syrup, with a record 2.5 million gallons in 2022",
+   "a": "What is Vermont?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-56",
+   "q": "Elvis Presley was born in Tupelo in this state in 1935; his family moved to Memphis when he was 13",
+   "a": "What is Mississippi?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-57",
+   "q": "Neil Armstrong, the first person to walk on the Moon, and John Glenn, the first American to orbit Earth, were both born in this state",
+   "a": "What is Ohio?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-58",
+   "q": "Francis Scott Key wrote 'The Star-Spangled Banner' after watching the British bombard Fort McHenry, in this state, in 1814",
+   "a": "What is Maryland?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-59",
+   "q": "Near the southern tip of this state, American crocodiles and American alligators live side by side in the wild",
+   "a": "What is Florida?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-60",
+   "q": "Two music legends were born in this state: Prince, in 1958, and Bob Dylan, in 1941",
+   "a": "What is Minnesota?",
+   "tier": 1
+  },
+  {
+   "id": "us-states-61",
+   "q": "On December 7, 1787, this state became the first to ratify the U.S. Constitution",
+   "a": "What is Delaware?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-62",
+   "q": "This state banned drivers from pumping their own gas in 1949; since Oregon began allowing self-service in 2023, it's the only state with such a ban",
+   "a": "What is New Jersey?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-63",
+   "q": "Mark Twain grew up in the Mississippi River town of Hannibal in this state, the model for Tom Sawyer's hometown",
+   "a": "What is Missouri?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-64",
+   "q": "The two rival presidents of the Civil War, Abraham Lincoln and Jefferson Davis, were both born in this state",
+   "a": "What is Kentucky?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-65",
+   "q": "Admitted in 1863, this is the only state formed by separating from a Confederate state during the Civil War",
+   "a": "What is West Virginia?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-66",
+   "q": "Basketball was invented in Springfield in this state in 1891, and volleyball was invented in nearby Holyoke four years later",
+   "a": "What is Massachusetts?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-67",
+   "q": "Nicknamed the 'Mother of Presidents', this state was the birthplace of eight U.S. presidents, including four of the first five",
+   "a": "What is Virginia?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-68",
+   "q": "The Old Man of the Mountain, a granite face shown on this state's quarter and license plates, collapsed on May 3, 2003",
+   "a": "What is New Hampshire?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-69",
+   "q": "Custer's Last Stand, the 1876 Battle of the Little Bighorn, was fought in what is now this state",
+   "a": "What is Montana?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-70",
+   "q": "In December 1860 this became the first state to secede, and the Civil War began with the shelling of Fort Sumter in its Charleston Harbor",
+   "a": "What is South Carolina?",
+   "tier": 2
+  },
+  {
+   "id": "us-states-71",
+   "q": "NASA's Marshall Space Flight Center, where the Saturn V moon rocket was developed, is near Huntsville in this state",
+   "a": "What is Alabama?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-72",
+   "q": "This state's flag, with the Big Dipper and the North Star in gold on blue, was designed in a 1927 contest by a teenage boy named Benny Benson",
+   "a": "What is Alaska?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-73",
+   "q": "In 1968 an American businessman bought London Bridge; its 1830s granite was shipped over and rebuilt at a lake resort town in this state",
+   "a": "What is Arizona?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-74",
+   "q": "President Herbert Hoover was born in the town of West Branch in this state, and is buried there next to his presidential library",
+   "a": "What is Iowa?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-75",
+   "q": "Aviator Amelia Earhart was born in 1897 in the town of Atchison in this state",
+   "a": "What is Kansas?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-76",
+   "q": "This is the only state whose private law is based on the civil-law tradition of French and Spanish codes rather than English common law",
+   "a": "What is Louisiana?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-77",
+   "q": "George Washington took the oath as the first president in 1789 at Federal Hall on Wall Street, in this state",
+   "a": "What is New York?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-78",
+   "q": "Nike's world headquarters are near the city of Beaverton in this state",
+   "a": "What is Oregon?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-79",
+   "q": "Since 1914, land speed records have been set on the Bonneville Salt Flats in this state",
+   "a": "What is Utah?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-80",
+   "q": "In 1906 President Theodore Roosevelt made Devils Tower in this state the first U.S. national monument",
+   "a": "What is Wyoming?",
+   "tier": 3
+  },
+  {
+   "id": "us-states-81",
+   "q": "Its capital won the 1976 Winter Olympics, but in 1972 this state's voters refused to fund them, so the Games moved to Innsbruck, Austria",
+   "a": "What is Colorado?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-82",
+   "q": "USS Nautilus, the world's first nuclear-powered submarine, is now a museum ship in Groton in this state",
+   "a": "What is Connecticut?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-83",
+   "q": "Monks Mound, the largest pre-Columbian earthwork in the Americas, is at the Cahokia Mounds site near Collinsville in this state",
+   "a": "What is Illinois?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-84",
+   "q": "West Quoddy Head, in the town of Lubec, is the easternmost point of the 48 contiguous states; it's in this state",
+   "a": "What is Maine?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-85",
+   "q": "Since the late 1800s, almost all motor vehicles have been banned on this state's Mackinac Island, where people get around by horse and bicycle",
+   "a": "What is Michigan?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-86",
+   "q": "The 'World's Only Corn Palace', covered each year in new murals made of corn and other grains, is in the city of Mitchell in this state",
+   "a": "What is South Dakota?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-87",
+   "q": "Oak Ridge, nicknamed the 'Secret City', was built in this state in 1942 as a production site for the Manhattan Project",
+   "a": "What is Tennessee?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-88",
+   "q": "Dr Pepper was created in the 1880s by pharmacist Charles Alderton at a drugstore in Waco, in this state",
+   "a": "What is Texas?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-89",
+   "q": "ʻIolani Palace, home of the last monarchs of a kingdom, is the only royal palace on U.S. soil; it's in this state",
+   "a": "What is Hawaii?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-90",
+   "q": "Visitors to Crater of Diamonds State Park, near Murfreesboro in this state, can dig for real diamonds and keep any gems they find",
+   "a": "What is Arkansas?",
+   "tier": 4
+  },
+  {
+   "id": "us-states-91",
+   "q": "Emma Edwards Green, the only woman ever to design a U.S. state seal, created this state's seal in the 1890s; it shows a miner and a woman",
+   "a": "What is Idaho?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-92",
+   "q": "In 1964 a researcher cut down Prometheus, a bristlecone pine nearly 5,000 years old, on Wheeler Peak in this state",
+   "a": "What is Nevada?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-93",
+   "q": "A stone marker in the town of Rugby, in this state, claims to mark the geographic center of the continent",
+   "a": "What is North Dakota?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-94",
+   "q": "This state skipped the 1787 Constitutional Convention and, on May 29, 1790, was the last of the original 13 states to ratify the Constitution",
+   "a": "What is Rhode Island?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-95",
+   "q": "This state grows more cranberries than any other, about 59 percent of the U.S. crop in 2021",
+   "a": "What is Wisconsin?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-96",
+   "q": "Under a 1986 state law, only sweet onions grown in a set area of about 20 counties in this state may be sold as Vidalia onions",
+   "a": "What is Georgia?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-97",
+   "q": "Because of its name, the post office in the town of Santa Claus, in this state's Spencer County, gets thousands of letters to Santa each year",
+   "a": "What is Indiana?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-98",
+   "q": "Founded in 1610, this state's capital is the oldest state capital in the U.S., and it sits at a higher altitude than any other",
+   "a": "What is New Mexico?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-99",
+   "q": "Since 1937 this state's legislature has had just one chamber, and its members are elected without party labels: the only one like it",
+   "a": "What is Nebraska?",
+   "tier": 5
+  },
+  {
+   "id": "us-states-100",
+   "q": "Active oil wells pump on the grounds of this state's capitol, the only state capitol grounds in the U.S. with working oil rigs",
+   "a": "What is Oklahoma?",
+   "tier": 5
   }
  ],
  "media": [
@@ -564,6 +864,266 @@
     "page": "https://commons.wikimedia.org/wiki/File:Iowa_in_United_States.svg",
     "credit": "TUBS",
     "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "us-states-m21",
+   "tier": 1,
+   "q": "Name the state that flies this flag",
+   "a": "What is Texas?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Flag_of_Texas.svg/960px-Flag_of_Texas.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Texas.svg",
+    "credit": "Paul B. Joiner",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m22",
+   "tier": 1,
+   "q": "Name the state that flies this flag",
+   "a": "What is Colorado?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Flag_of_Colorado.svg/960px-Flag_of_Colorado.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Colorado.svg",
+    "credit": "Original: Andrew Carlyle Carson Vector:  Fleminra",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m23",
+   "tier": 2,
+   "q": "Name the state that flies this flag, with 13 red and gold rays and a copper star",
+   "a": "What is Arizona?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Flag_of_Arizona.svg/960px-Flag_of_Arizona.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Arizona.svg",
+    "credit": "Original: Unknown author Vector:  Madden",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m24",
+   "tier": 2,
+   "q": "Name the state that flies this flag, the only U.S. state flag that isn't a rectangle",
+   "a": "What is Ohio?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Ohio.svg/960px-Flag_of_Ohio.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ohio.svg",
+    "credit": "John Eisenmann",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m25",
+   "tier": 2,
+   "q": "Name the state that flies this flag, with the British Union Jack in its corner",
+   "a": "What is Hawaii?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Hawaii.svg/960px-Flag_of_Hawaii.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Hawaii.svg",
+    "credit": "Dbenbenn",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m26",
+   "tier": 2,
+   "q": "This volcano blew its top off in a huge 1980 eruption. In which state does it stand?",
+   "a": "What is Washington?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Mount_St._Helens_USA_20120607.jpg/960px-Mount_St._Helens_USA_20120607.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_St._Helens_USA_20120607.jpg",
+    "credit": "Brigitte Werner  (werner22brigitte)",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "us-states-m27",
+   "tier": 3,
+   "q": "Name the state that flies this flag, based on the coats of arms of the Calvert and Crossland families",
+   "a": "What is Maryland?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_Maryland.svg/960px-Flag_of_Maryland.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Maryland.svg",
+    "credit": "Michael Wheeler",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m28",
+   "tier": 3,
+   "q": "Name the state that flies this flag, with the red sun symbol of the Zia Pueblo",
+   "a": "What is New Mexico?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_New_Mexico.svg/960px-Flag_of_New_Mexico.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Mexico.svg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m29",
+   "tier": 3,
+   "q": "This two-tier waterfall, 620 feet tall, is the tallest in the state where it stands. Name the state",
+   "a": "What is Oregon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Multnomah_Falls_1.jpg/960px-Multnomah_Falls_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Multnomah_Falls_1.jpg",
+    "credit": "Slinkyo",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "us-states-m30",
+   "tier": 3,
+   "q": "This spiral-striped lighthouse, the tallest brick lighthouse in the U.S., stands on the Outer Banks of which state?",
+   "a": "What is North Carolina?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Cape_hatteras_lighthouse_img_0529.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cape_hatteras_lighthouse_img_0529.jpg",
+    "credit": "Henryhartley",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "us-states-m31",
+   "tier": 3,
+   "q": "This bird is the official state bird of just one U.S. state, which also shows it on its flag. Name the state",
+   "a": "What is Louisiana?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Adult_Brown_Pelican_%28Pelecanus_occidentalis%29_%285115282321%29.jpg/960px-Adult_Brown_Pelican_%28Pelecanus_occidentalis%29_%285115282321%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Adult_Brown_Pelican_(Pelecanus_occidentalis)_(5115282321).jpg",
+    "credit": "Dawn Beattie from Morro Bay, CA, USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "us-states-m32",
+   "tier": 4,
+   "q": "Name the state that flies this flag, whose three stars stand for its three 'grand divisions'",
+   "a": "What is Tennessee?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Tennessee.svg/960px-Flag_of_Tennessee.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Tennessee.svg",
+    "credit": "-xfi-",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m33",
+   "tier": 4,
+   "q": "Name the state that flies this flag: a crimson saltire (X-shaped cross) on a white field",
+   "a": "What is Alabama?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Alabama.svg/960px-Flag_of_Alabama.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Alabama.svg",
+    "credit": "Steve Hall",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m34",
+   "tier": 4,
+   "q": "This 215-foot-tall stone arch in Rockbridge County is now a state park. In which state is it?",
+   "a": "What is Virginia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Natural_Bridge_%28Virginia%29.jpg/960px-Natural_Bridge_%28Virginia%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Natural_Bridge_(Virginia).jpg",
+    "credit": "Quintin Soloviev",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "us-states-m35",
+   "tier": 4,
+   "q": "This goose, the nene, is the official state bird of which state?",
+   "a": "What is Hawaii?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Nene_goose_Branta_sandvicensis_Kauai_6152.jpg/960px-Nene_goose_Branta_sandvicensis_Kauai_6152.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nene_goose_Branta_sandvicensis_Kauai_6152.jpg",
+    "credit": "ImagePerson",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "us-states-m36",
+   "tier": 4,
+   "q": "Hoodoos (tall rock spires) fill this national park's amphitheater. Name the state",
+   "a": "What is Utah?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Bryce_Amphitheater_from_Sunrise_Point_Highres_2013.jpg/960px-Bryce_Amphitheater_from_Sunrise_Point_Highres_2013.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bryce_Amphitheater_from_Sunrise_Point_Highres_2013.jpg",
+    "credit": "Tuxyso",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "us-states-m37",
+   "tier": 5,
+   "q": "Name the state that adopted this flag, with a beehive and snowy mountains, in 2024",
+   "a": "What is Utah?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Utah.svg/960px-Flag_of_Utah.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Utah.svg",
+    "credit": "The State of Utah",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m38",
+   "tier": 5,
+   "q": "Name the state that adopted this flag, with an eight-pointed star, in 2024",
+   "a": "What is Minnesota?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Flag_of_Minnesota.svg/960px-Flag_of_Minnesota.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Minnesota.svg",
+    "credit": "Original: Minnesota State Emblems Redesign Commission Vector:  Jamie Eilat, Undertiago",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m39",
+   "tier": 5,
+   "q": "This colorful geyser sits on a private ranch north of the town of Gerlach. Name the state",
+   "a": "What is Nevada?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Fly_geyser.jpg/960px-Fly_geyser.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fly_geyser.jpg",
+    "credit": "Jeremy C. Munns",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "us-states-m40",
+   "tier": 5,
+   "q": "This bird, the willow ptarmigan, is the official state bird of which state?",
+   "a": "What is Alaska?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Willow_ptarmigan_%28Lagopus_lagopus%29_2018_01.jpg/960px-Willow_ptarmigan_%28Lagopus_lagopus%29_2018_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Willow_ptarmigan_(Lagopus_lagopus)_2018_01.jpg",
+    "credit": "TRinaud",
+    "license": "CC BY 4.0"
    }
   }
  ]

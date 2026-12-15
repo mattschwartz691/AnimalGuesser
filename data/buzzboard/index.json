@@ -74,8 +74,8 @@
    "slug": "pop-culture",
    "name": "Pop Culture",
    "group": "Entertainment",
-   "count": 71,
-   "perTier": 10
+   "count": 140,
+   "perTier": 20
   },
   {
    "slug": "pop-music",
@@ -396,7 +396,7 @@
    "slug": "belmont",
    "name": "Belmont, MA",
    "group": "Geography",
-   "count": 70,
+   "count": 65,
    "perTier": 10
   },
   {
@@ -424,8 +424,8 @@
    "slug": "flags",
    "name": "Flags",
    "group": "Geography",
-   "count": 140,
-   "perTier": 20
+   "count": 210,
+   "perTier": 30
   },
   {
    "slug": "islands",
@@ -459,7 +459,7 @@
    "slug": "ossipee",
    "name": "Ossipee, NH",
    "group": "Geography",
-   "count": 69,
+   "count": 64,
    "perTier": 10
   },
   {
@@ -473,15 +473,15 @@
    "slug": "us-states",
    "name": "US States",
    "group": "Geography",
-   "count": 70,
-   "perTier": 10
+   "count": 140,
+   "perTier": 20
   },
   {
    "slug": "world-capitals",
    "name": "World Capitals",
    "group": "Geography",
-   "count": 140,
-   "perTier": 20
+   "count": 210,
+   "perTier": 30
   },
   {
    "slug": "ancient-china",

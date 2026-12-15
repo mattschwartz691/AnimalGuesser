@@ -603,6 +603,306 @@
    "q": "Its green flag has a red stripe of five carpet designs called guls at the hoist, beside a white crescent and five stars",
    "a": "What is Turkmenistan?",
    "tier": 5
+  },
+  {
+   "id": "flags-101",
+   "q": "This UK nation's flag, the Saltire, is a white diagonal X-shaped cross on a blue field, honoring the apostle St Andrew",
+   "a": "What is Scotland?",
+   "tier": 1
+  },
+  {
+   "id": "flags-102",
+   "q": "This UK nation's flag, the Cross of St George, is a single plain red upright cross on a white field",
+   "a": "What is England?",
+   "tier": 1
+  },
+  {
+   "id": "flags-103",
+   "q": "This Southeast Asian country's 2:3 flag, nicknamed 'Sang Saka Merah-Putih', is simply red over white, almost identical to Monaco's",
+   "a": "What is Indonesia?",
+   "tier": 1
+  },
+  {
+   "id": "flags-104",
+   "q": "This US territory's flag looks like Cuba's with the colors swapped: five red and white stripes and a blue triangle with one white star",
+   "a": "What is Puerto Rico?",
+   "tier": 1
+  },
+  {
+   "id": "flags-105",
+   "q": "This tiny state's square flag is split into yellow and white halves, with crossed gold and silver keys under a papal tiara",
+   "a": "What is Vatican City (the Holy See)?",
+   "tier": 1
+  },
+  {
+   "id": "flags-106",
+   "q": "This special administrative region's red flag shows a white five-petaled bauhinia flower with a small red star on each petal",
+   "a": "What is Hong Kong?",
+   "tier": 1
+  },
+  {
+   "id": "flags-107",
+   "q": "This European country's blue, yellow and red vertical tricolor is nearly identical to Chad's, whose blue is just a bit darker",
+   "a": "What is Romania?",
+   "tier": 1
+  },
+  {
+   "id": "flags-108",
+   "q": "This Asian country's flag has a wide red band bordered by thin white stripes and blue bands, with a red star in a white disc near the hoist",
+   "a": "What is North Korea?",
+   "tier": 1
+  },
+  {
+   "id": "flags-109",
+   "q": "This Central American country's flag is split into four quarters: white with a blue star, plain red, plain blue, and white with a red star",
+   "a": "What is Panama?",
+   "tier": 1
+  },
+  {
+   "id": "flags-110",
+   "q": "This huge Arctic island's flag is white over red, with a circle set toward the hoist whose top half is red and bottom half white",
+   "a": "What is Greenland?",
+   "tier": 1
+  },
+  {
+   "id": "flags-111",
+   "q": "This Canadian province's blue flag, the Fleurdelisé, has a white cross and a white fleur-de-lis in each of its four quarters",
+   "a": "What is Quebec?",
+   "tier": 2
+  },
+  {
+   "id": "flags-112",
+   "q": "Its flag has horizontal green, white and black stripes beside a single vertical red band at the hoist",
+   "a": "What is the United Arab Emirates (UAE)?",
+   "tier": 2
+  },
+  {
+   "id": "flags-113",
+   "q": "Its flag has horizontal green, white and red stripes with a black trapezoid at the hoist",
+   "a": "What is Kuwait?",
+   "tier": 2
+  },
+  {
+   "id": "flags-114",
+   "q": "Its white, blue and red horizontal tricolor carries a red shield with a white double cross standing on three blue hills",
+   "a": "What is Slovakia?",
+   "tier": 2
+  },
+  {
+   "id": "flags-115",
+   "q": "Its horizontal tricolor runs red, blue and white from top to bottom, with a white double-headed eagle in its coat of arms",
+   "a": "What is Serbia?",
+   "tier": 2
+  },
+  {
+   "id": "flags-116",
+   "q": "Its flag has aquamarine, gold and aquamarine horizontal stripes and a black triangle pointing in from the hoist",
+   "a": "What are the Bahamas?",
+   "tier": 2
+  },
+  {
+   "id": "flags-117",
+   "q": "Its white 'Five Cross Flag', adopted in 2004, has a large red cross with a smaller red cross in each of the four quarters",
+   "a": "What is Georgia (the country)?",
+   "tier": 2
+  },
+  {
+   "id": "flags-118",
+   "q": "This North Atlantic archipelago's flag, Merkið, has a red Nordic cross edged in blue on a white field",
+   "a": "What are the Faroe Islands?",
+   "tier": 2
+  },
+  {
+   "id": "flags-119",
+   "q": "Its red, white and light blue horizontal tricolor is almost the same as the Netherlands' but longer and in lighter shades",
+   "a": "What is Luxembourg?",
+   "tier": 2
+  },
+  {
+   "id": "flags-120",
+   "q": "Its vertical tricolor of orange, white and green, with orange at the hoist, is a mirror image of Ireland's flag",
+   "a": "What is Ivory Coast (Côte d'Ivoire)?",
+   "tier": 2
+  },
+  {
+   "id": "flags-121",
+   "q": "Its white, blue and red tricolor has a shield showing the three white peaks of Mount Triglav beneath three gold stars",
+   "a": "What is Slovenia?",
+   "tier": 3
+  },
+  {
+   "id": "flags-122",
+   "q": "Its carmine red flag with a narrow white band across the middle is described in a chronicle from the 13th century",
+   "a": "What is Latvia?",
+   "tier": 3
+  },
+  {
+   "id": "flags-123",
+   "q": "Its red, white and black tricolor has the words 'Allahu Akbar' written in green Kufic script in the white band",
+   "a": "What is Iraq?",
+   "tier": 3
+  },
+  {
+   "id": "flags-124",
+   "q": "Its flag, adopted when north and south united in 1990, is a plain red, white and black horizontal tricolor with no emblem",
+   "a": "What is Yemen?",
+   "tier": 3
+  },
+  {
+   "id": "flags-125",
+   "q": "Its red, white and black horizontal tricolor has a green triangle at the hoist",
+   "a": "What is Sudan?",
+   "tier": 3
+  },
+  {
+   "id": "flags-126",
+   "q": "Its sky-blue and white vertical flag shows a quetzal bird perched on a scroll above crossed rifles and swords",
+   "a": "What is Guatemala?",
+   "tier": 3
+  },
+  {
+   "id": "flags-127",
+   "q": "Its horizontal tricolor runs red, blue and apricot-orange from top to bottom",
+   "a": "What is Armenia?",
+   "tier": 3
+  },
+  {
+   "id": "flags-128",
+   "q": "Its light blue flag carries just one large white five-pointed star in the center",
+   "a": "What is Somalia?",
+   "tier": 3
+  },
+  {
+   "id": "flags-129",
+   "q": "This Irish Sea island's red flag shows a triskelion: three armored legs joined at the thigh, wearing golden spurs",
+   "a": "What is the Isle of Man?",
+   "tier": 3
+  },
+  {
+   "id": "flags-130",
+   "q": "Its blue-white-blue flag has five blue stars in an X pattern, one for each nation of the old Federal Republic of Central America",
+   "a": "What is Honduras?",
+   "tier": 3
+  },
+  {
+   "id": "flags-131",
+   "q": "This British territory's flag shows a red three-towered castle with a golden key hanging from its gate, above a red stripe",
+   "a": "What is Gibraltar?",
+   "tier": 4
+  },
+  {
+   "id": "flags-132",
+   "q": "This British territory flies a red ensign whose arms show a red lion holding a shield that pictures a shipwreck",
+   "a": "What is Bermuda?",
+   "tier": 4
+  },
+  {
+   "id": "flags-133",
+   "q": "Its yellow flag is crossed by diagonal white and black bands, with a red crest of a crescent, a parasol and two raised hands",
+   "a": "What is Brunei?",
+   "tier": 4
+  },
+  {
+   "id": "flags-134",
+   "q": "Its flag has a red diagonal band edged in white, between a blue triangle with a golden sun and a green triangle",
+   "a": "What is Namibia?",
+   "tier": 4
+  },
+  {
+   "id": "flags-135",
+   "q": "Its sky-blue, yellow and green flag, adopted in 2001, has a golden sun with 24 rays in the upper fly corner",
+   "a": "What is Rwanda?",
+   "tier": 4
+  },
+  {
+   "id": "flags-136",
+   "q": "Its blue, white and green flag has a white crescent and 12 white stars in the blue band, with thin red lines between the bands",
+   "a": "What is Uzbekistan?",
+   "tier": 4
+  },
+  {
+   "id": "flags-137",
+   "q": "Its black, red and green horizontal flag has a red rising sun with 31 rays on the top black band",
+   "a": "What is Malawi?",
+   "tier": 4
+  },
+  {
+   "id": "flags-138",
+   "q": "Its red-over-green flag has a vertical strip of red-and-white folk embroidery pattern at the hoist",
+   "a": "What is Belarus?",
+   "tier": 4
+  },
+  {
+   "id": "flags-139",
+   "q": "Its light blue ensign has a shield with a lion holding a cocoa pod above sugar cane, a coconut palm, bananas and a dove",
+   "a": "What is Fiji?",
+   "tier": 4
+  },
+  {
+   "id": "flags-140",
+   "q": "Its red flag has a thin gold border and a golden double-headed eagle holding a shield with a lion",
+   "a": "What is Montenegro?",
+   "tier": 4
+  },
+  {
+   "id": "flags-141",
+   "q": "Its light blue ensign shows nine yellow stars laid out like a map of its nine islands",
+   "a": "What is Tuvalu?",
+   "tier": 5
+  },
+  {
+   "id": "flags-142",
+   "q": "Its flag has a thin yellow diagonal stripe between a blue triangle with five white stars and a green triangle",
+   "a": "What are the Solomon Islands?",
+   "tier": 5
+  },
+  {
+   "id": "flags-143",
+   "q": "Its light blue flag has a yellow disc, standing for the full moon, set slightly toward the hoist",
+   "a": "What is Palau?",
+   "tier": 5
+  },
+  {
+   "id": "flags-144",
+   "q": "Its light blue flag has four white stars arranged in a diamond, one for each of its member island groups",
+   "a": "What is Micronesia (Federated States of Micronesia)?",
+   "tier": 5
+  },
+  {
+   "id": "flags-145",
+   "q": "Its green and red flag has a black diagonal band edged in yellow, carrying two white stars",
+   "a": "What is Saint Kitts and Nevis?",
+   "tier": 5
+  },
+  {
+   "id": "flags-146",
+   "q": "Its blue flag has a thin white-red-white stripe below the middle and a circle of ten yellow stars, one for each main island",
+   "a": "What is Cape Verde (Cabo Verde)?",
+   "tier": 5
+  },
+  {
+   "id": "flags-147",
+   "q": "Its green-yellow-green flag has a red triangle at the hoist and two black stars on the yellow band",
+   "a": "What is São Tomé and Príncipe?",
+   "tier": 5
+  },
+  {
+   "id": "flags-148",
+   "q": "Its red, white and green horizontal flag has a gold crown beneath an arc of seven gold stars in the wide white band",
+   "a": "What is Tajikistan?",
+   "tier": 5
+  },
+  {
+   "id": "flags-149",
+   "q": "Its four stripes of yellow, white, red and blue meet a green triangle holding a white crescent and four white stars",
+   "a": "What is Comoros?",
+   "tier": 5
+  },
+  {
+   "id": "flags-150",
+   "q": "Nicknamed 'The Golden Arrowhead', its green flag has a red triangle edged in black inside a yellow triangle edged in white",
+   "a": "What is Guyana?",
+   "tier": 5
   }
  ],
  "media": [
@@ -1123,6 +1423,266 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_North_Macedonia.svg/960px-Flag_of_North_Macedonia.svg.png",
     "page": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Macedonia.svg",
     "credit": "User:SKopp, redrawn by User:Gabbe",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m41",
+   "tier": 1,
+   "q": "Name this Persian Gulf island kingdom from its flag: a white band at the hoist with five zigzag points into red",
+   "a": "What is Bahrain?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Bahrain.svg/960px-Flag_of_Bahrain.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg",
+    "credit": "SKopp, Zscout370 (Wikimedia Commons)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m42",
+   "tier": 1,
+   "q": "Name this North African country from its flag, which it brought back into use in 2011",
+   "a": "What is Libya?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/960px-Flag_of_Libya.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Libya.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m43",
+   "tier": 1,
+   "q": "Name this Italian island region from its flag",
+   "a": "What is Sicily?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_Sicily.svg/960px-Flag_of_Sicily.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Sicily.svg",
+    "credit": "Angelo Romano",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m44",
+   "tier": 1,
+   "q": "Name this West African country from its flag",
+   "a": "What is Senegal?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/960px-Flag_of_Senegal.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Senegal.svg",
+    "credit": "Nightstallion (Wikimedia Commons)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m45",
+   "tier": 2,
+   "q": "Name this Dutch Caribbean island from its flag",
+   "a": "What is Aruba?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Aruba.svg/960px-Flag_of_Aruba.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Aruba.svg",
+    "credit": "Whitney Smith (design); Wester (vector)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m46",
+   "tier": 2,
+   "q": "Name this Pacific island kingdom from its flag",
+   "a": "What is Tonga?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Tonga.svg/960px-Flag_of_Tonga.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg",
+    "credit": "Uelingatoni Ngu Tupoumalohi",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m47",
+   "tier": 2,
+   "q": "Name this Indian Ocean island nation from its flag",
+   "a": "What are the Maldives?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/960px-Flag_of_Maldives.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m48",
+   "tier": 2,
+   "q": "Name this large Central African country from its flag",
+   "a": "What is the Democratic Republic of the Congo (DR Congo)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg/960px-Flag_of_the_Democratic_Republic_of_the_Congo.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Democratic_Republic_of_the_Congo.svg",
+    "credit": "Nightstallion (Wikimedia Commons)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m49",
+   "tier": 3,
+   "q": "Name this autonomous Baltic island group from its flag",
+   "a": "What is Åland (the Åland Islands)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Flag_of_%C3%85land.svg/960px-Flag_of_%C3%85land.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_%C3%85land.svg",
+    "credit": "Zscout370 (Wikimedia Commons)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m50",
+   "tier": 3,
+   "q": "Name this island country off Africa from its flag",
+   "a": "What is Madagascar?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Madagascar.svg/960px-Flag_of_Madagascar.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Madagascar.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m51",
+   "tier": 3,
+   "q": "Name this former Portuguese colony, now a special administrative region of China, from its flag",
+   "a": "What is Macau (Macao)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Flag_of_Macau.svg/960px-Flag_of_Macau.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Macau.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m52",
+   "tier": 3,
+   "q": "Name this West African country from its flag, designed in 1960 by the artist Paul Ahyi",
+   "a": "What is Togo?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Flag_of_Togo.svg/960px-Flag_of_Togo.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m53",
+   "tier": 4,
+   "q": "Name this Italian island region from its flag",
+   "a": "What is Sardinia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Sardinia%2C_Italy.svg/960px-Flag_of_Sardinia%2C_Italy.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Sardinia,_Italy.svg",
+    "credit": "Angelus",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "flags-m54",
+   "tier": 4,
+   "q": "Name this East African country from its flag",
+   "a": "What is Burundi?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Flag_of_Burundi.svg/960px-Flag_of_Burundi.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Burundi.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m55",
+   "tier": 4,
+   "q": "Name this Southeast Asian country, independent since 2002, from its flag",
+   "a": "What is East Timor (Timor-Leste)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_East_Timor.svg/960px-Flag_of_East_Timor.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_East_Timor.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m56",
+   "tier": 4,
+   "q": "Name this Dutch Caribbean island from its flag",
+   "a": "What is Curaçao?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_Cura%C3%A7ao.svg/960px-Flag_of_Cura%C3%A7ao.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Cura%C3%A7ao.svg",
+    "credit": "David Benbennick (vector)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m57",
+   "tier": 5,
+   "q": "Name this Pacific island group, in free association with New Zealand, from its flag",
+   "a": "What are the Cook Islands?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Flag_of_the_Cook_Islands.svg/960px-Flag_of_the_Cook_Islands.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Cook_Islands.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m58",
+   "tier": 5,
+   "q": "Name this West African country from its flag",
+   "a": "What is the Gambia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_The_Gambia.svg/960px-Flag_of_The_Gambia.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_The_Gambia.svg",
+    "credit": "Vzb83 (Wikimedia Commons)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m59",
+   "tier": 5,
+   "q": "Name this South American country from its flag",
+   "a": "What is Suriname?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Flag_of_Suriname.svg/960px-Flag_of_Suriname.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Suriname.svg",
+    "credit": "Wikimedia Commons contributors",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "flags-m60",
+   "tier": 5,
+   "q": "Name this Pacific island country from its flag",
+   "a": "What is Samoa?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Samoa.svg/960px-Flag_of_Samoa.svg.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg",
+    "credit": "Malietoa Tanumafili II and Tupua Tamasese Meaʻole (design)",
     "license": "Public domain"
    }
   }

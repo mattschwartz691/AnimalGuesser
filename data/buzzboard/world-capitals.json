@@ -603,6 +603,306 @@
    "q": "Honduras moved its capital from Comayagua to this city in 1880",
    "a": "What is Tegucigalpa?",
    "tier": 5
+  },
+  {
+   "id": "world-capitals-101",
+   "q": "Since 1949 this has been the seat of the Republic of China government; its 508-meter skyscraper was the world's tallest building until the Burj Khalifa passed it",
+   "a": "What is Taipei?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-102",
+   "q": "The first Congress under the new Constitution met in this place, the U.S. capital from 1789 until Philadelphia took over in 1790",
+   "a": "What is New York City (New York)?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-103",
+   "q": "Founded by the Spanish in 1519, this capital sits at the Pacific entrance of the famous canal that shares its country's name",
+   "a": "What is Panama City?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-104",
+   "q": "The largest city in Wales, it was officially proclaimed the Welsh capital only in 1955",
+   "a": "What is Cardiff?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-105",
+   "q": "The RMS Titanic was built at the Harland & Wolff shipyard in this city, now the capital of Northern Ireland",
+   "a": "What is Belfast?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-106",
+   "q": "Before Canberra was ready, this city in Victoria served as Australia's interim seat of government from 1901 until 1927",
+   "a": "What is Melbourne?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-107",
+   "q": "Nigeria's largest city, it was the country's capital until the government officially moved to Abuja in December 1991",
+   "a": "What is Lagos?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-108",
+   "q": "Founded by the Spanish in 1521, the capital of the U.S. territory of Puerto Rico is the oldest European-founded city under U.S. rule",
+   "a": "What is San Juan?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-109",
+   "q": "In 1845 King Kamehameha III moved the Hawaiian Kingdom's capital from Lahaina to this city on Oahu, still Hawaii's capital today",
+   "a": "What is Honolulu?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-110",
+   "q": "After earthquakes ruined the old capital, Antigua, in 1773, the Spanish built this new capital, which shares its name with its country",
+   "a": "What is Guatemala City?",
+   "tier": 1
+  },
+  {
+   "id": "world-capitals-111",
+   "q": "Nicknamed 'the Jacaranda City' for the tens of thousands of purple-blooming trees on its streets, this is South Africa's executive capital",
+   "a": "What is Pretoria?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-112",
+   "q": "Beethoven's birthplace, this city on the Rhine was the capital of West Germany from 1949 until 1990",
+   "a": "What is Bonn?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-113",
+   "q": "Once a notorious stronghold of pirates, this capital sits on New Providence island, home to about three-quarters of the Bahamas' people",
+   "a": "What is Nassau?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-114",
+   "q": "Founded by the French in 1749, it is the capital of the country that in 1804 became the first sovereign state in the Caribbean",
+   "a": "What is Port-au-Prince?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-115",
+   "q": "Called Léopoldville until 1966, this capital of the Democratic Republic of the Congo is the world's largest officially French-speaking urban area",
+   "a": "What is Kinshasa?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-116",
+   "q": "Split by a UN buffer zone called the Green Line, this capital of Cyprus is called the last divided capital in Europe",
+   "a": "What is Nicosia?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-117",
+   "q": "The capital of the British territory of Bermuda, famous for its 'Triangle', moved from St. George's to this town in 1815",
+   "a": "What is Hamilton?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-118",
+   "q": "Home of the golden Shwedagon Pagoda and once called Rangoon, this city was Myanmar's capital until 2006",
+   "a": "What is Yangon?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-119",
+   "q": "Named after Saint Joseph, this is the capital of the Central American country that abolished its army after a 1948 civil war",
+   "a": "What is San José (San Jose)?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-120",
+   "q": "Founded by the Phoenicians in the 7th century BC as Oea, this Mediterranean port is Libya's capital",
+   "a": "What is Tripoli?",
+   "tier": 2
+  },
+  {
+   "id": "world-capitals-121",
+   "q": "This capital stands where the Blue Nile meets the White Nile; its name may come from the Arabic word for 'trunk'",
+   "a": "What is Khartoum?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-122",
+   "q": "Nicaragua's capital, it lies on the shore of a large lake and was devastated by an earthquake in 1972",
+   "a": "What is Managua?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-123",
+   "q": "Kazakhstan's biggest city, it was called Alma-Ata in Soviet times and was the country's capital until 1997",
+   "a": "What is Almaty?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-124",
+   "q": "Pakistan's largest city and port on the Arabian Sea, it was the country's first federal capital, from 1947 to 1959",
+   "a": "What is Karachi?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-125",
+   "q": "Its name is Arabic for 'abode of peace'; it was Tanzania's capital until the move to Dodoma was completed in 1996",
+   "a": "What is Dar es Salaam?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-126",
+   "q": "Founded in 1890 as Fort Salisbury, Zimbabwe's capital got its present name in 1982",
+   "a": "What is Harare?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-127",
+   "q": "Founded by the Portuguese in 1576, Angola's capital is the world's most populous Portuguese-speaking national capital",
+   "a": "What is Luanda?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-128",
+   "q": "The famous TT motorcycle races start and finish in this port, the capital of the Isle of Man, a British Crown Dependency",
+   "a": "What is Douglas?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-129",
+   "q": "Founded by the French in 1888 on the Gulf of Tadjoura, this Horn of Africa port is the capital of the small country that shares its name",
+   "a": "What is Djibouti (Djibouti City)?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-130",
+   "q": "Nearly destroyed by Hurricane Hattie in 1961, this port was the capital of British Honduras until the government moved inland in 1970",
+   "a": "What is Belize City?",
+   "tier": 3
+  },
+  {
+   "id": "world-capitals-131",
+   "q": "Founded in 1822 by the American Colonization Society, this West African capital is named after a U.S. president",
+   "a": "What is Monrovia?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-132",
+   "q": "Founded in 1792 by about 1,200 African American settlers at the foot of a giant cotton tree, this is Sierra Leone's capital",
+   "a": "What is Freetown?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-133",
+   "q": "A small fishing village until it was chosen in 1958, this Atlantic coast capital of Mauritania was planned for just 15,000 people",
+   "a": "What is Nouakchott?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-134",
+   "q": "Named after a chief of the Tlokwa people, this planned capital of Botswana was built in the 1960s close to the South African border",
+   "a": "What is Gaborone?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-135",
+   "q": "This city replaced Zomba as Malawi's capital in 1975",
+   "a": "What is Lilongwe?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-136",
+   "q": "Named after a weekly Monday bazaar, this Tajik capital was called Stalinabad from 1929 to 1961",
+   "a": "What is Dushanbe?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-137",
+   "q": "Nicknamed the 'Garden City of the Caribbean', this capital at the mouth of the Demerara River is the capital of the only mainland South American country with English as its official language",
+   "a": "What is Georgetown?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-138",
+   "q": "Long known in English by its Russian name, Kishinev, this Moldovan capital hosts a national wine festival every October",
+   "a": "What is Chișinău (Chisinau)?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-139",
+   "q": "A 1751 trip made this Caribbean capital, now Barbados' capital, the only city outside the present-day U.S. that George Washington ever visited",
+   "a": "What is Bridgetown?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-140",
+   "q": "Japan's first permanent capital, from 710 to 784, this city's park is famous for more than 1,000 free-roaming sika deer",
+   "a": "What is Nara?",
+   "tier": 4
+  },
+  {
+   "id": "world-capitals-141",
+   "q": "In October 2006 this settlement on Babeldaob island replaced Koror as Palau's capital",
+   "a": "What is Ngerulmud?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-142",
+   "q": "More people live on this atoll capital than in the rest of Tuvalu combined",
+   "a": "What is Funafuti?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-143",
+   "q": "Capital of the Solomon Islands, it lies on Guadalcanal near Henderson Field, scene of a famous 1942 battle",
+   "a": "What is Honiara?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-144",
+   "q": "In 2019 Burundi made this central-plateau town, an old royal capital, its political capital in place of Bujumbura",
+   "a": "What is Gitega?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-145",
+   "q": "Once called Santa Isabel, this city on Bioko island was Equatorial Guinea's capital until the new inland capital, Ciudad de la Paz, took over in 2026",
+   "a": "What is Malabo?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-146",
+   "q": "Its name means 'at the river'; this is the capital of the Comoros, on the island of Ngazidja (Grande Comore)",
+   "a": "What is Moroni?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-147",
+   "q": "A traffic circle called 'The Circus', modeled on London's Piccadilly Circus, is the hub of this capital of St. Kitts and Nevis",
+   "a": "What is Basseterre?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-148",
+   "q": "Named after the Russian empress Maria Alexandrovna, this port is the capital of Åland, a Swedish-speaking autonomous region of Finland",
+   "a": "What is Mariehamn?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-149",
+   "q": "Founded as a planned community in 1970, Belize's capital is the smallest capital by population in the continental Americas",
+   "a": "What is Belmopan?",
+   "tier": 5
+  },
+  {
+   "id": "world-capitals-150",
+   "q": "Nobel laureates Derek Walcott (literature) and Arthur Lewis (economics) were both born in this capital of Saint Lucia",
+   "a": "What is Castries?",
+   "tier": 5
   }
  ],
  "media": [
@@ -1123,6 +1423,266 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Sebilj_fountain%2C_Sarajevo.jpg/960px-Sebilj_fountain%2C_Sarajevo.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Sebilj_fountain,_Sarajevo.jpg",
     "credit": "Pudelek (Marcin Szala)",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-capitals-m41",
+   "tier": 1,
+   "q": "Name the capital where this statue-topped basilica facade stands",
+   "a": "What is Vatican City?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/St_Peter%27s_Basilica_fa%C3%A7ade.jpg/960px-St_Peter%27s_Basilica_fa%C3%A7ade.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Peter's_Basilica_fa%C3%A7ade.jpg",
+    "credit": "Modussiccandi",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m42",
+   "tier": 1,
+   "q": "Name the former imperial capital where this golden pavilion is reflected in a pond",
+   "a": "What is Kyoto?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Kinkaku-ji_in_November_2016_-02.jpg/960px-Kinkaku-ji_in_November_2016_-02.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kinkaku-ji_in_November_2016_-02.jpg",
+    "credit": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m43",
+   "tier": 1,
+   "q": "Name the capital where this castle crowns a rocky crag above a park",
+   "a": "What is Edinburgh?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Edinburgh_Castle_from_Princes_Street_-_geograph.org.uk_-_3188294.jpg/960px-Edinburgh_Castle_from_Princes_Street_-_geograph.org.uk_-_3188294.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Princes_Street_-_geograph.org.uk_-_3188294.jpg",
+    "credit": "kim traynor",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "world-capitals-m44",
+   "tier": 1,
+   "q": "Name the former national capital seen here, with a famous statue atop the peak in the center",
+   "a": "What is Rio de Janeiro?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Rio_de_Janeiro_skyline_and_Sugarloaf_Mountain_at_sunset%2C_Brazil_3.jpg/960px-Rio_de_Janeiro_skyline_and_Sugarloaf_Mountain_at_sunset%2C_Brazil_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_skyline_and_Sugarloaf_Mountain_at_sunset,_Brazil_3.jpg",
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "world-capitals-m45",
+   "tier": 2,
+   "q": "Name the former imperial capital where this domed, minaret-ringed building stands",
+   "a": "What is Istanbul (Constantinople)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/960px-Hagia_Sophia_Mars_2013.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+    "credit": "Arild Vågen",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-capitals-m46",
+   "tier": 2,
+   "q": "Name the former imperial capital where this onion-domed church stands beside a canal",
+   "a": "What is Saint Petersburg (St. Petersburg)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/View_of_the_Church_of_the_Savior_on_Blood_from_the_Griboedov_Canal.jpg/960px-View_of_the_Church_of_the_Savior_on_Blood_from_the_Griboedov_Canal.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Church_of_the_Savior_on_Blood_from_the_Griboedov_Canal.jpg",
+    "credit": "Wolfgang Moroder",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-capitals-m47",
+   "tier": 2,
+   "q": "Name the former national capital where this brick building with a white clock tower stands",
+   "a": "What is Philadelphia?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg/960px-Exterior_of_the_Independence_Hall%2C_Aug_2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Independence_Hall,_Aug_2019.jpg",
+    "credit": "Mys 721tx",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-capitals-m48",
+   "tier": 2,
+   "q": "Name the city, one of its country's three capitals, that lies beneath this flat-topped mountain",
+   "a": "What is Cape Town?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Table_Mountain_from_Blouberg_beach_%288675288066%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Table_Mountain_from_Blouberg_beach_(8675288066).jpg",
+    "credit": "South African Tourism from South Africa",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "world-capitals-m49",
+   "tier": 3,
+   "q": "Name the former royal capital where this castle with a round brick tower stands on a riverside hill",
+   "a": "What is Kraków (Krakow)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Wawel_Castle_view_from_south._Krakow%2C_Poland.jpg/960px-Wawel_Castle_view_from_south._Krakow%2C_Poland.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Wawel_Castle_view_from_south._Krakow,_Poland.jpg",
+    "credit": "Ввласенко",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-capitals-m50",
+   "tier": 3,
+   "q": "Name the former colonial capital where this white marble memorial to a queen stands",
+   "a": "What is Kolkata (Calcutta)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Victoria_Memorial_situated_in_Kolkata.jpg/960px-Victoria_Memorial_situated_in_Kolkata.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_situated_in_Kolkata.jpg",
+    "credit": "Subhrajyoti07",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m51",
+   "tier": 3,
+   "q": "Name the capital of a tiny republic where this fortress perches on a mountain cliff",
+   "a": "What is San Marino (City of San Marino)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fortress_of_Guaita_2013-09-19.jpg/960px-Fortress_of_Guaita_2013-09-19.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fortress_of_Guaita_2013-09-19.jpg",
+    "credit": "Max_Ryazanov",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "world-capitals-m52",
+   "tier": 3,
+   "q": "Name the city-state capital where this palace, guarded by cannons, stands on a rocky headland",
+   "a": "What is Monaco (Monaco-Ville)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Palais_princier_de_Monaco_f%C3%A9vrier_2022.jpg/960px-Palais_princier_de_Monaco_f%C3%A9vrier_2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_princier_de_Monaco_f%C3%A9vrier_2022.jpg",
+    "credit": "Ismael zniber",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m53",
+   "tier": 4,
+   "q": "Name the Southeast Asian capital where this golden-domed mosque rises over a lagoon",
+   "a": "What is Bandar Seri Begawan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Omar_Ali_Saifuddien_Mosque%2C_Bandar_Seri_Begawan%3B_March_2009.jpg/960px-Omar_Ali_Saifuddien_Mosque%2C_Bandar_Seri_Begawan%3B_March_2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Omar_Ali_Saifuddien_Mosque,_Bandar_Seri_Begawan%3B_March_2009.jpg",
+    "credit": "Bernard Spragg. NZ",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "world-capitals-m54",
+   "tier": 4,
+   "q": "Name the Persian Gulf capital where these twin sail-shaped towers carry wind turbines on bridges between them",
+   "a": "What is Manama?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Manama_Bahrain_World_Trade_Centre_04.jpg/960px-Manama_Bahrain_World_Trade_Centre_04.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Manama_Bahrain_World_Trade_Centre_04.jpg",
+    "credit": "Zairon",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m55",
+   "tier": 4,
+   "q": "Name the Arctic territory's capital seen here, with its colorful houses on a rocky shore",
+   "a": "What is Nuuk?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Very_colorful_houses_along_coast_Nuuk_Greenland.jpg/960px-Very_colorful_houses_along_coast_Nuuk_Greenland.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Very_colorful_houses_along_coast_Nuuk_Greenland.jpg",
+    "credit": "amanderson2",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "world-capitals-m56",
+   "tier": 4,
+   "q": "Name the Balkan capital where this giant warrior-on-horseback statue rises over a fountain",
+   "a": "What is Skopje?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Warrior_on_a_Horse_%28Skopje%29_in_2019.01.jpg/960px-Warrior_on_a_Horse_%28Skopje%29_in_2019.01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Warrior_on_a_Horse_(Skopje)_in_2019.01.jpg",
+    "credit": "CAPTAIN RAJU",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "world-capitals-m57",
+   "tier": 5,
+   "q": "Name the West African capital where this huge basilica, whose dome was inspired by St. Peter's in Rome, stands",
+   "a": "What is Yamoussoukro?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Basilique_notre_Dame_de_la_Paix_de_Yamoussoukro_1.jpg/960px-Basilique_notre_Dame_de_la_Paix_de_Yamoussoukro_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilique_notre_Dame_de_la_Paix_de_Yamoussoukro_1.jpg",
+    "credit": "Didierwiki",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "world-capitals-m58",
+   "tier": 5,
+   "q": "Name the East African capital where this 1938 Futurist gas station with wing-like canopies stands",
+   "a": "What is Asmara?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Fiat_Tagliero_Building.jpg/960px-Fiat_Tagliero_Building.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fiat_Tagliero_Building.jpg",
+    "credit": "David Stanley",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "world-capitals-m59",
+   "tier": 5,
+   "q": "Name the Southeast Asian capital overlooked by this Christ statue standing on a globe",
+   "a": "What is Dili?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Cristo_Rei_of_Dili%2C_Timor-Leste.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cristo_Rei_of_Dili,_Timor-Leste.jpg",
+    "credit": "Naval Surface Warriors",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "world-capitals-m60",
+   "tier": 5,
+   "q": "Name the North Atlantic territory's capital where these turf-roofed red buildings on a rocky point house its government",
+   "a": "What is Tórshavn (Torshavn)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Tinganes%2C_T%C3%B3rshavn_2004.1.jpg/960px-Tinganes%2C_T%C3%B3rshavn_2004.1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tinganes,_T%C3%B3rshavn_2004.1.jpg",
+    "credit": "Erik Christensen",
     "license": "CC BY-SA 3.0"
    }
   }

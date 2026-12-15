@@ -6,302 +6,302 @@
  "clues": [
   {
    "id": "belmont-01",
-   "q": "Belmont's two commuter rail stops, Belmont Center and Waverley, are on this MBTA commuter rail route, which runs from Boston's North Station out to central Massachusetts.",
-   "a": "What is the Fitchburg Line?",
+   "q": "Belmont High School's sports teams are named for this kind of plunderer, and the school's mascot is drawn as a pirate.",
+   "a": "Who are the Marauders?",
    "tier": 1
   },
   {
    "id": "belmont-02",
-   "q": "Belmont was formed in 1859 from pieces of Watertown, Waltham and this town to the north, which back then was called West Cambridge.",
-   "a": "What is Arlington?",
+   "q": "Every Thanksgiving week, Belmont High's football team plays its century-old rivalry game against the Raiders of this town on Belmont's southern border.",
+   "a": "What is Watertown?",
    "tier": 1
   },
   {
    "id": "belmont-03",
-   "q": "Belmont, Cambridge, Waltham and Lexington all lie in this Massachusetts county, which shares its name with a historic county in England.",
-   "a": "What is Middlesex?",
+   "q": "For Town Day, usually held in May, this main road of Belmont Center is closed to cars and filled with tables, kiddie rides and a dunk tank.",
+   "a": "What is Leonard Street?",
    "tier": 1
   },
   {
    "id": "belmont-04",
-   "q": "Masako Owada, who graduated from Belmont High School in 1981 and was president of its National Honor Society, later became empress of this country.",
-   "a": "What is Japan?",
+   "q": "At Belmont Center's yearly 'Turn On the Town' holiday tree lighting, Santa and Mrs. Claus arrive riding on top of one of these.",
+   "a": "What is a fire engine (fire truck)?",
    "tier": 1
   },
   {
    "id": "belmont-05",
-   "q": "Mitt Romney lived in Belmont for decades before becoming a U.S. senator from this western state, where he later moved his main home.",
-   "a": "What is Utah?",
+   "q": "In January 2026, more than 5,000 people came to the opening weekend of this new $39.5 million town building.",
+   "a": "What is the Belmont Public Library (the new library)?",
    "tier": 1
   },
   {
    "id": "belmont-06",
-   "q": "Every year the Belmont Woman's Club hosts a festival celebrating this red fruit; it was first held in the same year the town was founded.",
-   "a": "What are strawberries?",
+   "q": "Belmont's two commuter rail stops, Belmont Center and Waverley, are on this MBTA commuter rail route out of Boston's North Station.",
+   "a": "What is the Fitchburg Line?",
    "tier": 1
   },
   {
    "id": "belmont-07",
-   "q": "In 1937, Byron Nelson won the Belmont International Open, a match-play tournament in this sport held at Belmont Country Club.",
-   "a": "What is golf?",
+   "q": "Massachusetts Route 60 runs north to south through the middle of Belmont under this everyday name.",
+   "a": "What is Pleasant Street?",
    "tier": 1
   },
   {
    "id": "belmont-08",
-   "q": "Belmont officially became a town on March 18 of this year, two years before the Civil War began.",
-   "a": "What is 1859?",
-   "tier": 1
-  },
-  {
-   "id": "belmont-09",
-   "q": "This town on Belmont's northwest border is famous for its Battle Green, where the first shots of the American Revolution were fired on April 19, 1775.",
-   "a": "What is Lexington?",
-   "tier": 1
-  },
-  {
-   "id": "belmont-10",
-   "q": "Near Belmont's eastern border in Cambridge, this station is the western end of the MBTA Red Line.",
+   "q": "In North Cambridge near Belmont, this station with a five-story parking garage is the northwest end of the Red Line; it's named for a fish.",
    "a": "What is Alewife?",
    "tier": 1
   },
   {
+   "id": "belmont-09",
+   "q": "This Leonard Street ice cream shop, with sister stores in Lexington and Newton, was started by a man who had worked alongside his brother at Cambridge's Toscanini's.",
+   "a": "What is Rancatore's?",
+   "tier": 1
+  },
+  {
+   "id": "belmont-10",
+   "q": "Belmont's outdoor town swimming spot, a rich family's gift that opened in 1912 and was rebuilt in 2015, is often called the oldest outdoor public one in the U.S.",
+   "a": "What is the Underwood Pool?",
+   "tier": 1
+  },
+  {
    "id": "belmont-11",
-   "q": "In 1880 this city annexed Belmont's easternmost section, including part of Fresh Pond, to protect its water supply from a nearby slaughterhouse.",
-   "a": "What is Cambridge?",
+   "q": "Belmont's farmers' market sets up in a Belmont Center parking lot every week from June through October on this afternoon; 2025 was its 20th season.",
+   "a": "What is Thursday?",
    "tier": 2
   },
   {
    "id": "belmont-12",
-   "q": "Belmont High School's sports teams go by this pirate-themed name.",
-   "a": "Who are the Marauders?",
+   "q": "Burbank, Butler and Wellington are three of Belmont's four public elementary schools (grades K to 3). Name the fourth.",
+   "a": "What is Winn Brook (the Winn Brook School)?",
    "tier": 2
   },
   {
    "id": "belmont-13",
-   "q": "A gold statue of this angel tops the spire of the Latter-day Saint temple that stands on Belmont's highest ground.",
-   "a": "Who is Moroni?",
-   "tier": 2
-  },
-  {
-   "id": "belmont-14",
-   "q": "Winona Ryder and Angelina Jolie starred in the 1999 film of this memoir by Susanna Kaysen, set at Belmont's McLean Hospital.",
-   "a": "What is Girl, Interrupted?",
-   "tier": 2
-  },
-  {
-   "id": "belmont-15",
-   "q": "Before moving to New York City in 1859, this painter, later best known for scenes of the sea, lived in Belmont, where his uncle's mansion inspired several of his early paintings.",
-   "a": "Who is Winslow Homer?",
-   "tier": 2
-  },
-  {
-   "id": "belmont-16",
-   "q": "Belmont's middle and high school building, finished in 2023, burns no fossil fuels: 283 wells tap this underground heat source to warm and cool it.",
+   "q": "Belmont's middle and high school building, finished in 2023, burns no fossil fuels: 283 wells tap this to heat and cool it.",
    "a": "What is geothermal energy?",
    "tier": 2
   },
   {
+   "id": "belmont-14",
+   "q": "In 2017, Belmont High's girls won Massachusetts' first-ever high school state championship in this sport, and by 2024 they had won six.",
+   "a": "What is rugby?",
+   "tier": 2
+  },
+  {
+   "id": "belmont-15",
+   "q": "The Town Field playground renovation at Beech and Waverley Streets, approved in 2022, included four courts for this fast-growing paddle sport.",
+   "a": "What is pickleball?",
+   "tier": 2
+  },
+  {
+   "id": "belmont-16",
+   "q": "This bookstore opened in June 2017 on Leonard Street in the town center, in the building that had been home to Filene's and then Macy's.",
+   "a": "What is Belmont Books?",
+   "tier": 2
+  },
+  {
    "id": "belmont-17",
-   "q": "Belmont's founders wanted a 'dry' town where this could not be sold; the rule has since been dropped.",
-   "a": "What is alcohol?",
+   "q": "Mass Audubon runs this nature preserve at 10 Juniper Road; its name is the word for the natural home of an animal or plant.",
+   "a": "What is Habitat (the Habitat Education Center)?",
    "tier": 2
   },
   {
    "id": "belmont-18",
-   "q": "This state highway forms much of Belmont's northern border with Arlington, and has five signed exits in the small town.",
-   "a": "What is Route 2?",
+   "q": "Since a 2024 shake-up, all Belmont public students in grades 4 to 6 attend this 'upper elementary,' named for Winthrop L. ___.",
+   "a": "What is the Chenery (Chenery School)?",
    "tier": 2
   },
   {
    "id": "belmont-19",
-   "q": "Samuel Wilson, a meat packer born in what is now Arlington, is said to be the source of this personification of the United States.",
-   "a": "Who is Uncle Sam?",
+   "q": "The town buys its electricity from this municipal utility, which it has owned and run since 1898.",
+   "a": "What is Belmont Light?",
    "tier": 2
   },
   {
    "id": "belmont-20",
-   "q": "Belmont's western neighbor, home of Brandeis and Bentley universities, is nicknamed the 'Watch City.'",
-   "a": "What is Waltham?",
+   "q": "Masako Owada, who graduated from Belmont High in 1981, is now empress of this country.",
+   "a": "What is Japan?",
    "tier": 2
   },
   {
    "id": "belmont-21",
-   "q": "This business district in the south of town, one of Belmont's three main commercial centers, is named for the China trader whose estate gave Belmont its name.",
-   "a": "What is Cushing Square?",
+   "q": "The town's fossil-fuel-free hockey arena, finished in 2025, kept the name of the beloved old arena it replaced.",
+   "a": "What is the Skip Viglirolo Rink?",
    "tier": 3
   },
   {
    "id": "belmont-22",
-   "q": "Born in Belmont in 1962, this journalist wrote 'The Perfect Storm: A True Story of Men Against the Sea.'",
-   "a": "Who is Sebastian Junger?",
+   "q": "While the new library was being built, the Belmont Public Library ran temporarily out of this town building for seniors.",
+   "a": "What is the Beech Street Center?",
    "tier": 3
   },
   {
    "id": "belmont-23",
-   "q": "In 2016 this Belmont runner became the first American woman to finish the World Marathon Challenge: seven marathons on seven continents in seven days.",
-   "a": "Who is Becca Pizzi?",
+   "q": "This business district in the south of town is named for the China trader whose estate gave Belmont its name.",
+   "a": "What is Cushing Square?",
    "tier": 3
   },
   {
    "id": "belmont-24",
-   "q": "Raised in Belmont and a Belmont Hill School graduate, this former lawyer became the TV writer-producer behind 'Ally McBeal' and 'Boston Legal.'",
-   "a": "Who is David E. Kelley?",
+   "q": "Belmont High plays its home football games, including the big Thanksgiving-week rivalry game, on this home ground.",
+   "a": "What is Harris Field?",
    "tier": 3
   },
   {
    "id": "belmont-25",
-   "q": "Locals know Massachusetts Route 60 by this name as it runs north to south through the middle of Belmont.",
-   "a": "What is Pleasant Street?",
+   "q": "Belmont's Victory Gardens, about 130 community garden plots, have been at this Mill Street conservation land since 1969.",
+   "a": "What is Rock Meadow?",
    "tier": 3
   },
   {
    "id": "belmont-26",
-   "q": "Running along Belmont's southern edge, this busy street crosses over the sunken commuter rail tracks at Waverley Square.",
-   "a": "What is Trapelo Road?",
+   "q": "Until March 2022, the 73 bus from Waverley Square to Harvard ran as one of these electric vehicles powered by overhead wires.",
+   "a": "What is a trackless trolley (trolleybus)?",
    "tier": 3
   },
   {
    "id": "belmont-27",
-   "q": "In 2017, Belmont High's girls won Massachusetts' first-ever high school state championship in this sport, the first state-sponsored title in it in the U.S.",
-   "a": "What is rugby?",
+   "q": "This conservation land, deeded to the town by McLean Hospital in 2005, was named in 2010 for a view of one solitary trunk in its meadow.",
+   "a": "What is Lone Tree Hill?",
    "tier": 3
   },
   {
    "id": "belmont-28",
-   "q": "Belmont-born Patty Shea was the U.S. goalkeeper in this sport at the 1996 Atlanta Olympics, where the American women finished fifth.",
-   "a": "What is field hockey?",
+   "q": "Mail to a Belmont street address carries this five-digit ZIP code.",
+   "a": "What is 02478?",
    "tier": 3
   },
   {
    "id": "belmont-29",
-   "q": "This landscape architect of New York's Central Park was consulted on choosing the site of McLean Hospital's Belmont campus in the 1890s.",
-   "a": "Who is Frederick Law Olmsted?",
+   "q": "This road crosses Belmont from east to west; the high school sits on it, and the new library (No. 336) and the town clerk's office (No. 455) have addresses on it.",
+   "a": "What is Concord Avenue?",
    "tier": 3
   },
   {
    "id": "belmont-30",
-   "q": "The Perkins School, founded in 1829 as the first school for the blind in the U.S., is in this city on Belmont's southern border.",
-   "a": "What is Watertown?",
+   "q": "The holiday tree in Belmont Center is lit next to this café, whose name uses the double-L spelling of the estate the town was named for.",
+   "a": "What is the Bellmont Cafe?",
    "tier": 3
   },
   {
    "id": "belmont-31",
-   "q": "This Harvard astronomer, who grew roses at his Belmont home, proposed the 'dirty snowball' model of comets.",
-   "a": "Who is Fred Whipple (Fred Lawrence Whipple)?",
+   "q": "The family that gave Belmont its 1912 pool was tied to a Boston food company famous for this canned spread with a red devil logo.",
+   "a": "What is deviled ham?",
    "tier": 4
   },
   {
    "id": "belmont-32",
-   "q": "Mark Twain visited this realist author eight times at the shingle-style house he rented on Belmont Hill, designed by his wife's brother, the architect Mead.",
-   "a": "Who is William Dean Howells?",
+   "q": "Before it was flooded in 1933, the site of Clay Pit Pond was a pit where clay was dug from 1888 to 1926 to make these.",
+   "a": "What are bricks?",
    "tier": 4
   },
   {
    "id": "belmont-33",
-   "q": "Gen. Mark Milley and Patriots president Jonathan Kraft both attended this all-boys academy for grades 7 to 12, founded in town in 1923.",
-   "a": "What is Belmont Hill School?",
+   "q": "Belmont's tap water, supplied through the MWRA, comes from the Wachusett and from this bigger water supply about 65 miles west of Boston.",
+   "a": "What is the Quabbin Reservoir?",
    "tier": 4
   },
   {
    "id": "belmont-34",
-   "q": "Belmont Center's 1908 fieldstone train station building is now owned and used by this service organization.",
-   "a": "What is the Lions Club?",
+   "q": "This apartment-and-shops complex in Cushing Square was planned as 'Cushing Village' until Toll Brothers gave it the name of a kind of pear tree.",
+   "a": "What is The Bradford?",
    "tier": 4
   },
   {
    "id": "belmont-35",
-   "q": "Before writing 'The Story of Ferdinand,' about a gentle bull, this author taught English at Belmont Hill School in 1929.",
-   "a": "Who is Munro Leaf?",
+   "q": "This single-screen movie theater at 376 Trapelo Road opened in 1921 as the Strand and was later sold to a church.",
+   "a": "What is the Studio Cinema?",
    "tier": 4
   },
   {
    "id": "belmont-36",
-   "q": "Belmont-born actress Jean Rogers played Dale Arden opposite this space hero in 1930s movie serials.",
-   "a": "Who is Flash Gordon?",
+   "q": "Phase 1 of this planned walking and biking trail runs along the train tracks to the Cambridge line, with a tunnel under the tracks at Alexander Avenue to reach the new schools.",
+   "a": "What is the Belmont Community Path?",
    "tier": 4
   },
   {
    "id": "belmont-37",
-   "q": "Dedicated in 2000, the Latter-day Saint temple in Belmont completed a goal set by church president Gordon B. Hinckley: it was the church's operating temple number this.",
-   "a": "What is 100 (the 100th)?",
+   "q": "Belmont was formed in 1859 from parts of Watertown, Waltham and this northern neighbor, which was then called West Cambridge.",
+   "a": "What is Arlington?",
    "tier": 4
   },
   {
    "id": "belmont-38",
-   "q": "In 1979, Bob Frankston and Dan Bricklin developed this, the first spreadsheet program for personal computers, in an Arlington attic.",
-   "a": "What is VisiCalc?",
+   "q": "Belmont Center's 1908 fieldstone train depot is owned and used by this service organization, outside whose building a flower and plant sale is held on Town Day.",
+   "a": "What is the Lions Club?",
    "tier": 4
   },
   {
    "id": "belmont-39",
-   "q": "This Waltham property, a filming location for Greta Gerwig's 2019 'Little Women,' has a greenhouse thought to be the oldest in the U.S.",
-   "a": "What is the Lyman Estate (The Vale)?",
+   "q": "Belmont's legislature isn't open to every voter: it's this kind of assembly, with 36 members elected from each of eight precincts.",
+   "a": "What is a representative town meeting?",
    "tier": 4
   },
   {
    "id": "belmont-40",
-   "q": "This 10-mile rail trail runs from Bedford through Lexington and Arlington to Alewife, roughly following Paul Revere's 1775 route.",
-   "a": "What is the Minuteman Bikeway?",
+   "q": "This Belmont runner, who started the Belmont Track Club, became in 2016 the first American woman to finish seven marathons on seven continents in seven days.",
+   "a": "Who is Becca Pizzi?",
    "tier": 4
   },
   {
    "id": "belmont-41",
-   "q": "Born in Belmont in 1918, this ornithologist banded the Laysan albatross Wisdom in 1956; she became the oldest verified wild bird.",
-   "a": "Who is Chandler Robbins?",
+   "q": "Cambridge's drinking water is pumped uphill to the underground ___ Reservoir in Belmont, then flows back to Cambridge by gravity. Fill in the blank.",
+   "a": "What is Payson Park?",
    "tier": 5
   },
   {
    "id": "belmont-42",
-   "q": "Founded in 1958 by retired candy maker Robert Welch, this anti-communist group was headquartered in Belmont until 1989.",
-   "a": "What is the John Birch Society?",
+   "q": "In 1880, Cambridge annexed Belmont's easternmost corner, including part of Fresh Pond, to protect its water from one of these businesses.",
+   "a": "What is a slaughterhouse?",
    "tier": 5
   },
   {
    "id": "belmont-43",
-   "q": "This MIT engineer, who led U.S. scientific research and development during World War II, died in Belmont in 1974.",
-   "a": "Who is Vannevar Bush?",
+   "q": "Before the 1970 building next to Clay Pit Pond, Belmont High stood on this road, where the school was badly damaged by a fire in 1967.",
+   "a": "What is Orchard Street?",
    "tier": 5
   },
   {
    "id": "belmont-44",
-   "q": "Belmont-born Emily Cook competed at three Winter Olympics in this freestyle event, placing eighth at Sochi in 2014.",
-   "a": "What are aerials (aerial skiing)?",
+   "q": "This former elementary, closed in the 1980s because of population shifts, became an arts center before it was destroyed by fire.",
+   "a": "What is the Kendall School?",
    "tier": 5
   },
   {
    "id": "belmont-45",
-   "q": "This American composer and Harvard music professor, born in Rockland, Maine, died at his Belmont home in 1976.",
-   "a": "Who is Walter Piston?",
+   "q": "Henry O. Underwood's 1902 gift to the town, a library on Pleasant Street, is now used as this office for the public schools.",
+   "a": "What is the School Administration Building?",
    "tier": 5
   },
   {
    "id": "belmont-46",
-   "q": "Beaver Brook Reservation was created in 1893 to protect a stand of 22 ancient trees, defended by landscape architect Charles Eliot, known by this name.",
-   "a": "What are the Waverly Oaks?",
+   "q": "With nothing like it in America, the town's 1912 outdoor pool was modeled on outdoor municipal pools in this country.",
+   "a": "What is Germany?",
    "tier": 5
   },
   {
    "id": "belmont-47",
-   "q": "This Harvard scholar and U.S. ambassador to Japan designed his Belmont house with his wife; it later housed visiting scholars of Japan.",
-   "a": "Who is Edwin O. Reischauer?",
+   "q": "In 1933, the town diverted this stream through a culvert to flood the old clay pit with 80 million gallons, creating Clay Pit Pond.",
+   "a": "What is Wellington Brook?",
    "tier": 5
   },
   {
    "id": "belmont-48",
-   "q": "Known as Boston's 'Ice King,' this merchant made a fortune shipping ice, including ice cut from Arlington's ponds, as far as India.",
-   "a": "Who is Frederic Tudor?",
+   "q": "The 365 tons of fieldstone in the town center's 1908 train depot were quarried by a local farmer from this part of town.",
+   "a": "What is Belmont Hill?",
    "tier": 5
   },
   {
    "id": "belmont-49",
-   "q": "One of Waltham's industrial firsts came from this self-taught Raytheon engineer, credited as the inventor of the microwave oven.",
-   "a": "Who is Percy Spencer?",
+   "q": "This tavern, opened in 2018 at 75 Leonard Street, is named for a long-gone tavern at the railroad station that served Belmont Center until 1879.",
+   "a": "What is The Wellington?",
    "tier": 5
   },
   {
    "id": "belmont-50",
-   "q": "Founded in Waltham by Francis Cabot Lowell and partners, this was the first integrated textile mill in the United States.",
-   "a": "What is the Boston Manufacturing Company?",
+   "q": "Belmont's Victory Gardens began near the town center, on the site of what is now this, until it was needed for athletic fields in 1969.",
+   "a": "What is the high school campus?",
    "tier": 5
   }
  ],
@@ -309,7 +309,7 @@
   {
    "id": "belmont-m01",
    "tier": 1,
-   "q": "Name this 1881 red-brick building, designed by Hartwell and Richardson, that serves as the seat of local government.",
+   "q": "Name this 1881 red-brick building, the seat of local government.",
    "a": "What is the Belmont Town Hall?",
    "media": {
     "type": "image",
@@ -322,7 +322,7 @@
   {
    "id": "belmont-m02",
    "tier": 1,
-   "q": "Name this building, dedicated in 2000 on the highest ground in town and topped by a gold angel.",
+   "q": "Name this white granite building on the highest ground in town, topped by a gold angel.",
    "a": "What is the Boston Massachusetts Temple (the Belmont LDS temple)?",
    "media": {
     "type": "image",
@@ -333,35 +333,9 @@
    }
   },
   {
-   "id": "belmont-m03",
-   "tier": 1,
-   "q": "Name this woman, who graduated from the local high school in 1981 and later married a crown prince.",
-   "a": "Who is Empress Masako (Masako Owada)?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Emperor_Naruhito_and_Empress_Masako_%28cropped_1%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Emperor_Naruhito_and_Empress_Masako_(cropped_1).jpg",
-    "credit": "在サンパウロ日本国総領事館",
-    "license": "CC BY 4.0"
-   }
-  },
-  {
-   "id": "belmont-m04",
-   "tier": 2,
-   "q": "Name the lawn game in this 1860s painting by an artist whose uncle's Belmont mansion inspired his pictures of it.",
-   "a": "What is croquet?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Winslow_Homer_-_Croquet_Scene_-_Google_Art_Project.jpg/960px-Winslow_Homer_-_Croquet_Scene_-_Google_Art_Project.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Croquet_Scene_-_Google_Art_Project.jpg",
-    "credit": "Winslow Homer",
-    "license": "Public domain"
-   }
-  },
-  {
    "id": "belmont-m05",
-   "tier": 2,
-   "q": "Name this man-made body of water beside the high school, created in 1933 by flooding an old brickyard dig.",
+   "tier": 1,
+   "q": "Name this body of water right beside the middle and high school.",
    "a": "What is Clay Pit Pond?",
    "media": {
     "type": "image",
@@ -386,8 +360,8 @@
   },
   {
    "id": "belmont-m07",
-   "tier": 2,
-   "q": "Name this 103-acre glacial kettle hole near Arlington's center, where ice was once harvested and shipped as far as India.",
+   "tier": 3,
+   "q": "Name this 103-acre body of water in Arlington, beside the Minuteman Bikeway.",
    "a": "What is Spy Pond?",
    "media": {
     "type": "image",
@@ -399,7 +373,7 @@
   },
   {
    "id": "belmont-m08",
-   "tier": 3,
+   "tier": 2,
    "q": "Name this psychiatric institution, which moved to Belmont in 1895; its Administration Building is shown.",
    "a": "What is McLean Hospital?",
    "media": {
@@ -425,8 +399,8 @@
   },
   {
    "id": "belmont-m10",
-   "tier": 3,
-   "q": "This waterfall is in the 1893 park on the Belmont-Waltham line that was the Metropolitan Park Commission's first ever. Name the park.",
+   "tier": 2,
+   "q": "Name the state park on the Belmont–Waltham line where this waterfall is.",
    "a": "What is Beaver Brook Reservation?",
    "media": {
     "type": "image",
@@ -437,22 +411,9 @@
    }
   },
   {
-   "id": "belmont-m11",
-   "tier": 3,
-   "q": "Name this Belmont-raised Chicago White Sox pitcher, who threw his knuckleball about 80 percent of the time.",
-   "a": "Who is Wilbur Wood?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Wilbur_Wood_White_Sox.jpg/960px-Wilbur_Wood_White_Sox.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Wilbur_Wood_White_Sox.jpg",
-    "credit": "Chicago White Sox",
-    "license": "Public domain"
-   }
-  },
-  {
    "id": "belmont-m12",
-   "tier": 4,
-   "q": "Name this 1853 Italianate mansion on Pleasant Street, saved by the local Woman's Club in 1927 and tied to a famous painter.",
+   "tier": 3,
+   "q": "Name this 1853 mansion on Pleasant Street, home of the Belmont Woman's Club.",
    "a": "What is the Homer House (William Flagg Homer House)?",
    "media": {
     "type": "image",
@@ -460,19 +421,6 @@
     "page": "https://commons.wikimedia.org/wiki/File:Belmont_Woman's_Club,_the_William_Flagg_Homer_House,_c._1853_-_Belmont,_MA_-_DSC07877.jpg",
     "credit": "Daderot",
     "license": "Public domain"
-   }
-  },
-  {
-   "id": "belmont-m13",
-   "tier": 4,
-   "q": "Name the Arlington sculptor of this Boston statue, who was also an Olympic archer.",
-   "a": "Who is Cyrus Dallin (Cyrus Edwin Dallin)?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Paul_Revere_Statue_by_Cyrus_E._Dallin%2C_North_End%2C_Boston%2C_MA.JPG/960px-Paul_Revere_Statue_by_Cyrus_E._Dallin%2C_North_End%2C_Boston%2C_MA.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Paul_Revere_Statue_by_Cyrus_E._Dallin,_North_End,_Boston,_MA.JPG",
-    "credit": "The original uploader was Daderot at English Wikipedia.",
-    "license": "CC BY-SA 3.0"
    }
   },
   {
@@ -490,9 +438,9 @@
   },
   {
    "id": "belmont-m15",
-   "tier": 4,
-   "q": "This 1900 statue on Lexington's Battle Green represents the leader of the local militia on April 19, 1775. Name him.",
-   "a": "Who is Captain John Parker?",
+   "tier": 1,
+   "q": "This 1900 Minuteman statue stands on the Battle Green of which town on Belmont's northwest border?",
+   "a": "What is Lexington?",
    "media": {
     "type": "image",
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Minute_Man_Statue_Lexington_Massachusetts_cropped.jpg",
@@ -528,19 +476,6 @@
    }
   },
   {
-   "id": "belmont-m18",
-   "tier": 5,
-   "q": "Name this Arlington building, on a site in continuous use as a working shop since 1650, said to be the longest such run in the country.",
-   "a": "What is the Old Schwamb Mill (Schwamb Mill)?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Old_Schwamb_Mill_-_Arlington%2C_MA_-_DSC05470.jpg/960px-Old_Schwamb_Mill_-_Arlington%2C_MA_-_DSC05470.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Old_Schwamb_Mill_-_Arlington,_MA_-_DSC05470.jpg",
-    "credit": "Daderot",
-    "license": "CC0"
-   }
-  },
-  {
    "id": "belmont-m19",
    "tier": 5,
    "q": "Name this 1806 Waltham mansion of a Massachusetts governor, now a museum that hosts a yearly sheepshearing festival.",
@@ -555,7 +490,7 @@
   },
   {
    "id": "belmont-m20",
-   "tier": 5,
+   "tier": 4,
    "q": "Name this First Period home on Pleasant Street, built around 1725 to 1750 and considered one of the oldest buildings in Belmont.",
    "a": "What is the Abraham Hill House?",
    "media": {
