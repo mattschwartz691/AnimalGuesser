@@ -6,302 +6,302 @@
  "clues": [
   {
    "id": "belmont-01",
-   "q": "Belmont High School's sports teams are named for this kind of plunderer, and the school's mascot is drawn as a pirate.",
+   "q": "Belmont High School's sports teams are named for this kind of plunderer, and the school's mascot is a pirate.",
    "a": "Who are the Marauders?",
    "tier": 1
   },
   {
    "id": "belmont-02",
-   "q": "Every Thanksgiving week, Belmont High's football team plays its century-old rivalry game against the Raiders of this town on Belmont's southern border.",
+   "q": "Belmont High's big football rivalry game, played every Thanksgiving week for over a century, is against this town next door.",
    "a": "What is Watertown?",
    "tier": 1
   },
   {
    "id": "belmont-03",
-   "q": "For Town Day, usually held in May, this main road of Belmont Center is closed to cars and filled with tables, kiddie rides and a dunk tank.",
+   "q": "On Town Day, this main shopping road in Belmont Center closes to cars and fills with tables, kiddie rides and a dunk tank.",
    "a": "What is Leonard Street?",
    "tier": 1
   },
   {
    "id": "belmont-04",
-   "q": "At Belmont Center's yearly 'Turn On the Town' holiday tree lighting, Santa and Mrs. Claus arrive riding on top of one of these.",
+   "q": "At the holiday tree lighting in Belmont Center, Santa and Mrs. Claus arrive riding on top of one of these.",
    "a": "What is a fire engine (fire truck)?",
    "tier": 1
   },
   {
    "id": "belmont-05",
-   "q": "In January 2026, more than 5,000 people came to the opening weekend of this new $39.5 million town building.",
-   "a": "What is the Belmont Public Library (the new library)?",
-   "tier": 1
-  },
-  {
-   "id": "belmont-06",
-   "q": "Belmont's two commuter rail stops, Belmont Center and Waverley, are on this MBTA commuter rail route out of Boston's North Station.",
-   "a": "What is the Fitchburg Line?",
-   "tier": 1
-  },
-  {
-   "id": "belmont-07",
-   "q": "Massachusetts Route 60 runs north to south through the middle of Belmont under this everyday name.",
-   "a": "What is Pleasant Street?",
-   "tier": 1
-  },
-  {
-   "id": "belmont-08",
-   "q": "In North Cambridge near Belmont, this station with a five-story parking garage is the northwest end of the Red Line; it's named for a fish.",
-   "a": "What is Alewife?",
-   "tier": 1
-  },
-  {
-   "id": "belmont-09",
-   "q": "This Leonard Street ice cream shop, with sister stores in Lexington and Newton, was started by a man who had worked alongside his brother at Cambridge's Toscanini's.",
+   "q": "This Leonard Street ice cream shop also has stores in Lexington and Newton.",
    "a": "What is Rancatore's?",
    "tier": 1
   },
   {
+   "id": "belmont-06",
+   "q": "This independent bookstore on Leonard Street opened in 2017 and is still a favorite in town.",
+   "a": "What is Belmont Books?",
+   "tier": 1
+  },
+  {
+   "id": "belmont-07",
+   "q": "This big new building on Concord Avenue opened in January 2026, with a children's room twice the size of the old one and 3D printers in the teen space.",
+   "a": "What is the Belmont Public Library (the new library)?",
+   "tier": 1
+  },
+  {
+   "id": "belmont-08",
+   "q": "Belmont public school kids in grades 4, 5 and 6 all go to this one school.",
+   "a": "What is the Chenery (Chenery Upper Elementary)?",
+   "tier": 1
+  },
+  {
+   "id": "belmont-09",
+   "q": "The 73 bus, which runs along Trapelo Road and Belmont Street, ends here, in Cambridge.",
+   "a": "What is Harvard Square (Harvard)?",
+   "tier": 1
+  },
+  {
    "id": "belmont-10",
-   "q": "Belmont's outdoor town swimming spot, a rich family's gift that opened in 1912 and was rebuilt in 2015, is often called the oldest outdoor public one in the U.S.",
-   "a": "What is the Underwood Pool?",
+   "q": "Fresh Pond, with a 2.25-mile loop popular with walkers and runners, is in this city on Belmont's eastern border.",
+   "a": "What is Cambridge?",
    "tier": 1
   },
   {
    "id": "belmont-11",
-   "q": "Belmont's farmers' market sets up in a Belmont Center parking lot every week from June through October on this afternoon; 2025 was its 20th season.",
+   "q": "Belmont's farmers' market sets up in a Belmont Center parking lot every week, June through October, on this afternoon.",
    "a": "What is Thursday?",
    "tier": 2
   },
   {
    "id": "belmont-12",
-   "q": "Burbank, Butler and Wellington are three of Belmont's four public elementary schools (grades K to 3). Name the fourth.",
-   "a": "What is Winn Brook (the Winn Brook School)?",
+   "q": "Belmont's two commuter rail stops, Belmont Center and Waverley, are on this MBTA commuter rail route out of North Station.",
+   "a": "What is the Fitchburg Line?",
    "tier": 2
   },
   {
    "id": "belmont-13",
-   "q": "Belmont's middle and high school building, finished in 2023, burns no fossil fuels: 283 wells tap this to heat and cool it.",
-   "a": "What is geothermal energy?",
+   "q": "Many Belmont commuters drive or bike to this Red Line station just over the line in Cambridge; it has a huge parking garage.",
+   "a": "What is Alewife?",
    "tier": 2
   },
   {
    "id": "belmont-14",
-   "q": "In 2017, Belmont High's girls won Massachusetts' first-ever high school state championship in this sport, and by 2024 they had won six.",
-   "a": "What is rugby?",
+   "q": "Massachusetts Route 60 runs north to south through the middle of Belmont under this everyday name.",
+   "a": "What is Pleasant Street?",
    "tier": 2
   },
   {
    "id": "belmont-15",
-   "q": "The Town Field playground renovation at Beech and Waverley Streets, approved in 2022, included four courts for this fast-growing paddle sport.",
-   "a": "What is pickleball?",
+   "q": "Burbank, Butler and Wellington are three of Belmont's four public elementary schools. Name the fourth.",
+   "a": "What is Winn Brook (the Winn Brook School)?",
    "tier": 2
   },
   {
    "id": "belmont-16",
-   "q": "This bookstore opened in June 2017 on Leonard Street in the town center, in the building that had been home to Filene's and then Macy's.",
-   "a": "What is Belmont Books?",
+   "q": "The town's community garden plots, the Victory Gardens, are at this big Mill Street conservation land.",
+   "a": "What is Rock Meadow?",
    "tier": 2
   },
   {
    "id": "belmont-17",
-   "q": "Mass Audubon runs this nature preserve at 10 Juniper Road; its name is the word for the natural home of an animal or plant.",
-   "a": "What is Habitat (the Habitat Education Center)?",
+   "q": "The high school and the new library are both on this road, and the 74 and 75 buses run along it.",
+   "a": "What is Concord Avenue?",
    "tier": 2
   },
   {
    "id": "belmont-18",
-   "q": "Since a 2024 shake-up, all Belmont public students in grades 4 to 6 attend this 'upper elementary,' named for Winthrop L. ___.",
-   "a": "What is the Chenery (Chenery School)?",
+   "q": "The Minuteman Bikeway runs through this town on Belmont's northern border on its way to Alewife.",
+   "a": "What is Arlington?",
    "tier": 2
   },
   {
    "id": "belmont-19",
-   "q": "The town buys its electricity from this municipal utility, which it has owned and run since 1898.",
-   "a": "What is Belmont Light?",
+   "q": "A state park with a waterfall and a wading pool sits on Belmont's border with this city to the west.",
+   "a": "What is Waltham?",
    "tier": 2
   },
   {
    "id": "belmont-20",
-   "q": "Masako Owada, who graduated from Belmont High in 1981, is now empress of this country.",
-   "a": "What is Japan?",
+   "q": "The Town Field playground makeover at Beech and Waverley Streets, approved in 2022, included four courts for this paddle sport.",
+   "a": "What is pickleball?",
    "tier": 2
   },
   {
    "id": "belmont-21",
-   "q": "The town's fossil-fuel-free hockey arena, finished in 2025, kept the name of the beloved old arena it replaced.",
-   "a": "What is the Skip Viglirolo Rink?",
-   "tier": 3
-  },
-  {
-   "id": "belmont-22",
-   "q": "While the new library was being built, the Belmont Public Library ran temporarily out of this town building for seniors.",
-   "a": "What is the Beech Street Center?",
-   "tier": 3
-  },
-  {
-   "id": "belmont-23",
-   "q": "This business district in the south of town is named for the China trader whose estate gave Belmont its name.",
-   "a": "What is Cushing Square?",
-   "tier": 3
-  },
-  {
-   "id": "belmont-24",
-   "q": "Belmont High plays its home football games, including the big Thanksgiving-week rivalry game, on this home ground.",
+   "q": "Belmont High plays its home football games, including the Thanksgiving-week game, on this home ground.",
    "a": "What is Harris Field?",
    "tier": 3
   },
   {
+   "id": "belmont-22",
+   "q": "Belmont High's girls won Massachusetts' first-ever high school state title in this sport in 2017, and had won six by 2024.",
+   "a": "What is rugby?",
+   "tier": 3
+  },
+  {
+   "id": "belmont-23",
+   "q": "Belmont's middle and high school building, finished in 2023, burns no fossil fuels: 283 wells use this to heat and cool it.",
+   "a": "What is geothermal energy?",
+   "tier": 3
+  },
+  {
+   "id": "belmont-24",
+   "q": "Trapelo Road's old single-screen movie theater, which opened in 1921, closed and was sold to a church around 2020.",
+   "a": "What is the Studio Cinema?",
+   "tier": 3
+  },
+  {
    "id": "belmont-25",
-   "q": "Belmont's Victory Gardens, about 130 community garden plots, have been at this Mill Street conservation land since 1969.",
-   "a": "What is Rock Meadow?",
+   "q": "Town residents pay their electric bill to this town-owned utility instead of a big power company.",
+   "a": "What is Belmont Light?",
    "tier": 3
   },
   {
    "id": "belmont-26",
-   "q": "Until March 2022, the 73 bus from Waverley Square to Harvard ran as one of these electric vehicles powered by overhead wires.",
-   "a": "What is a trackless trolley (trolleybus)?",
-   "tier": 3
-  },
-  {
-   "id": "belmont-27",
-   "q": "This conservation land, deeded to the town by McLean Hospital in 2005, was named in 2010 for a view of one solitary trunk in its meadow.",
+   "q": "This conservation land with meadows and trails used to be part of the McLean Hospital grounds; it's named for a view of one solitary trunk in a meadow.",
    "a": "What is Lone Tree Hill?",
    "tier": 3
   },
   {
+   "id": "belmont-27",
+   "q": "The stone building at the Belmont Center commuter rail stop is the clubhouse of this service organization.",
+   "a": "What is the Lions Club?",
+   "tier": 3
+  },
+  {
    "id": "belmont-28",
-   "q": "Mail to a Belmont street address carries this five-digit ZIP code.",
-   "a": "What is 02478?",
+   "q": "This apartment-and-shops complex, planned as 'Cushing Village,' was renamed for a kind of pear tree.",
+   "a": "What is The Bradford?",
    "tier": 3
   },
   {
    "id": "belmont-29",
-   "q": "This road crosses Belmont from east to west; the high school sits on it, and the new library (No. 336) and the town clerk's office (No. 455) have addresses on it.",
-   "a": "What is Concord Avenue?",
+   "q": "This planned walking and biking trail along the commuter rail tracks will include a tunnel under the tracks at Alexander Avenue leading to the new middle and high school.",
+   "a": "What is the Belmont Community Path?",
    "tier": 3
   },
   {
    "id": "belmont-30",
-   "q": "The holiday tree in Belmont Center is lit next to this café, whose name uses the double-L spelling of the estate the town was named for.",
-   "a": "What is the Bellmont Cafe?",
+   "q": "This local nonprofit TV station, founded in 2005, offers studios, equipment and video classes to residents.",
+   "a": "What is the Belmont Media Center?",
    "tier": 3
   },
   {
    "id": "belmont-31",
-   "q": "The family that gave Belmont its 1912 pool was tied to a Boston food company famous for this canned spread with a red devil logo.",
-   "a": "What is deviled ham?",
+   "q": "Belmont became a town on March 18 of this year, two years before the Civil War began.",
+   "a": "What is 1859?",
    "tier": 4
   },
   {
    "id": "belmont-32",
-   "q": "Before it was flooded in 1933, the site of Clay Pit Pond was a pit where clay was dug from 1888 to 1926 to make these.",
-   "a": "What are bricks?",
+   "q": "Belmont was formed from parts of Watertown, Waltham and this town, which is what Arlington was called back then.",
+   "a": "What is West Cambridge?",
    "tier": 4
   },
   {
    "id": "belmont-33",
-   "q": "Belmont's tap water, supplied through the MWRA, comes from the Wachusett and from this bigger water supply about 65 miles west of Boston.",
-   "a": "What is the Quabbin Reservoir?",
+   "q": "The Underwood Pool, often called the oldest outdoor public pool in the country, first opened in this year.",
+   "a": "What is 1912?",
    "tier": 4
   },
   {
    "id": "belmont-34",
-   "q": "This apartment-and-shops complex in Cushing Square was planned as 'Cushing Village' until Toll Brothers gave it the name of a kind of pear tree.",
-   "a": "What is The Bradford?",
+   "q": "Before it was flooded to make a pond, Clay Pit Pond was a pit where clay was dug to make these.",
+   "a": "What are bricks?",
    "tier": 4
   },
   {
    "id": "belmont-35",
-   "q": "This single-screen movie theater at 376 Trapelo Road opened in 1921 as the Strand and was later sold to a church.",
-   "a": "What is the Studio Cinema?",
+   "q": "Belmont's tap water, supplied by the MWRA, comes from the Wachusett and from this bigger water supply about 65 miles west of Boston.",
+   "a": "What is the Quabbin Reservoir?",
    "tier": 4
   },
   {
    "id": "belmont-36",
-   "q": "Phase 1 of this planned walking and biking trail runs along the train tracks to the Cambridge line, with a tunnel under the tracks at Alexander Avenue to reach the new schools.",
-   "a": "What is the Belmont Community Path?",
-   "tier": 4
-  },
-  {
-   "id": "belmont-37",
-   "q": "Belmont was formed in 1859 from parts of Watertown, Waltham and this northern neighbor, which was then called West Cambridge.",
-   "a": "What is Arlington?",
-   "tier": 4
-  },
-  {
-   "id": "belmont-38",
-   "q": "Belmont Center's 1908 fieldstone train depot is owned and used by this service organization, outside whose building a flower and plant sale is held on Town Day.",
-   "a": "What is the Lions Club?",
-   "tier": 4
-  },
-  {
-   "id": "belmont-39",
-   "q": "Belmont's legislature isn't open to every voter: it's this kind of assembly, with 36 members elected from each of eight precincts.",
+   "q": "Instead of a gathering open to all voters, Belmont's lawmaking body is this kind of assembly, with 36 members elected from each of eight precincts.",
    "a": "What is a representative town meeting?",
    "tier": 4
   },
   {
+   "id": "belmont-37",
+   "q": "Both Town Day and the 'Turn On the Town' holiday tree lighting are put on by this group of shops and businesses.",
+   "a": "What is the Belmont Center Business Association?",
+   "tier": 4
+  },
+  {
+   "id": "belmont-38",
+   "q": "This nonprofit weekly newspaper, founded in 2023, is the town's newest paper.",
+   "a": "What is the Belmont Voice?",
+   "tier": 4
+  },
+  {
+   "id": "belmont-39",
+   "q": "Belmont High's sports teams compete in this athletic conference, named for the county.",
+   "a": "What is the Middlesex League?",
+   "tier": 4
+  },
+  {
    "id": "belmont-40",
-   "q": "This Belmont runner, who started the Belmont Track Club, became in 2016 the first American woman to finish seven marathons on seven continents in seven days.",
+   "q": "This Belmont runner, who started the Belmont Track Club, was the first American woman to run seven marathons on seven continents in seven days.",
    "a": "Who is Becca Pizzi?",
    "tier": 4
   },
   {
    "id": "belmont-41",
-   "q": "Cambridge's drinking water is pumped uphill to the underground ___ Reservoir in Belmont, then flows back to Cambridge by gravity. Fill in the blank.",
-   "a": "What is Payson Park?",
+   "q": "The town's new fossil-fuel-free hockey arena, finished in 2025, kept the name of the old arena it replaced.",
+   "a": "What is the Skip Viglirolo Rink?",
    "tier": 5
   },
   {
    "id": "belmont-42",
-   "q": "In 1880, Cambridge annexed Belmont's easternmost corner, including part of Fresh Pond, to protect its water from one of these businesses.",
-   "a": "What is a slaughterhouse?",
+   "q": "Mail to a Belmont street address carries this five-digit ZIP code.",
+   "a": "What is 02478?",
    "tier": 5
   },
   {
    "id": "belmont-43",
-   "q": "Before the 1970 building next to Clay Pit Pond, Belmont High stood on this road, where the school was badly damaged by a fire in 1967.",
-   "a": "What is Orchard Street?",
+   "q": "The Belmont Center holiday tree is lit next to this café, whose name has the old double-L spelling of the estate the town was named for.",
+   "a": "What is the Bellmont Cafe?",
    "tier": 5
   },
   {
    "id": "belmont-44",
-   "q": "This former elementary, closed in the 1980s because of population shifts, became an arts center before it was destroyed by fire.",
-   "a": "What is the Kendall School?",
+   "q": "While the new library was being built, the library ran temporarily out of this town building for seniors.",
+   "a": "What is the Beech Street Center?",
    "tier": 5
   },
   {
    "id": "belmont-45",
-   "q": "Henry O. Underwood's 1902 gift to the town, a library on Pleasant Street, is now used as this office for the public schools.",
-   "a": "What is the School Administration Building?",
+   "q": "Until March 2022, the 73 bus to Harvard was one of these electric vehicles, powered by overhead wires.",
+   "a": "What is a trackless trolley (trolleybus)?",
    "tier": 5
   },
   {
    "id": "belmont-46",
-   "q": "With nothing like it in America, the town's 1912 outdoor pool was modeled on outdoor municipal pools in this country.",
-   "a": "What is Germany?",
+   "q": "Rancatore's founder learned the ice cream trade working with his brother at this famous Central Square, Cambridge, ice cream shop.",
+   "a": "What is Toscanini's?",
    "tier": 5
   },
   {
    "id": "belmont-47",
-   "q": "In 1933, the town diverted this stream through a culvert to flood the old clay pit with 80 million gallons, creating Clay Pit Pond.",
-   "a": "What is Wellington Brook?",
+   "q": "The conservation land on the old McLean grounds got its official name, Lone Tree Hill, in this year.",
+   "a": "What is 2010?",
    "tier": 5
   },
   {
    "id": "belmont-48",
-   "q": "The 365 tons of fieldstone in the town center's 1908 train depot were quarried by a local farmer from this part of town.",
-   "a": "What is Belmont Hill?",
+   "q": "In 2013, nearly 300 residents turned out on the final build day to rebuild this playground next to the Winn Brook School.",
+   "a": "What is Joey's Park?",
    "tier": 5
   },
   {
    "id": "belmont-49",
-   "q": "This tavern, opened in 2018 at 75 Leonard Street, is named for a long-gone tavern at the railroad station that served Belmont Center until 1879.",
-   "a": "What is The Wellington?",
+   "q": "Belmont High School's student-run newspaper goes by this name.",
+   "a": "What is the Highpoint?",
    "tier": 5
   },
   {
    "id": "belmont-50",
-   "q": "Belmont's Victory Gardens began near the town center, on the site of what is now this, until it was needed for athletic fields in 1969.",
-   "a": "What is the high school campus?",
+   "q": "On Town Day, this group holds its yearly flower and plant sale by the World War I memorial on Common Street.",
+   "a": "What is the Belmont Garden Club?",
    "tier": 5
   }
  ],
@@ -346,35 +346,35 @@
    }
   },
   {
-   "id": "belmont-m06",
-   "tier": 2,
-   "q": "Name this business district in western Belmont, one of the town's three main commercial centers.",
-   "a": "What is Waverley Square?",
+   "id": "belmont-m15",
+   "tier": 1,
+   "q": "This Minuteman statue stands on the Battle Green of which town on Belmont's northwest border?",
+   "a": "What is Lexington?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/A_look_across_Waverley_Square%2C_Belmont.jpg/960px-A_look_across_Waverley_Square%2C_Belmont.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:A_look_across_Waverley_Square,_Belmont.jpg",
-    "credit": "CaribDigita",
-    "license": "CC BY-SA 4.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Minute_Man_Statue_Lexington_Massachusetts_cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Minute_Man_Statue_Lexington_Massachusetts_cropped.jpg",
+    "credit": "Henry Hudson Kitson",
+    "license": "Public domain"
    }
   },
   {
-   "id": "belmont-m07",
-   "tier": 3,
-   "q": "Name this 103-acre body of water in Arlington, beside the Minuteman Bikeway.",
-   "a": "What is Spy Pond?",
+   "id": "belmont-m21",
+   "tier": 1,
+   "q": "Name what's housed in this brick building, finished in 2023 next to Clay Pit Pond.",
+   "a": "What is Belmont High School (Belmont Middle and High School)?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Spy_Pond_-_Arlington%2C_MA_-_DSC01381.jpg/960px-Spy_Pond_-_Arlington%2C_MA_-_DSC01381.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Spy_Pond_-_Arlington,_MA_-_DSC01381.jpg",
-    "credit": "Daderot",
-    "license": "CC0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Belmont_High_School.jpg/960px-Belmont_High_School.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Belmont_High_School.jpg",
+    "credit": "Forethought314",
+    "license": "CC BY-SA 4.0"
    }
   },
   {
    "id": "belmont-m08",
    "tier": 2,
-   "q": "Name this psychiatric institution, which moved to Belmont in 1895; its Administration Building is shown.",
+   "q": "Name this famous psychiatric institution, whose campus has been in Belmont since 1895.",
    "a": "What is McLean Hospital?",
    "media": {
     "type": "image",
@@ -386,8 +386,8 @@
   },
   {
    "id": "belmont-m09",
-   "tier": 3,
-   "q": "Built in 1908 of fieldstone after the tracks were raised, this building is now a service club's home. Name the rail stop it was built for.",
+   "tier": 2,
+   "q": "Name the commuter rail stop this 1908 fieldstone depot was built for.",
    "a": "What is Belmont Center?",
    "media": {
     "type": "image",
@@ -398,9 +398,22 @@
    }
   },
   {
-   "id": "belmont-m10",
+   "id": "belmont-m23",
    "tier": 2,
-   "q": "Name the state park on the Belmont–Waltham line where this waterfall is.",
+   "q": "Name the highway shown here, which forms much of the town's northern border with Arlington.",
+   "a": "What is Route 2?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Pedestrian_bridge_across_Route_2_between_Belmont_and_Arlington_MA_August_2026_1.jpg/960px-Pedestrian_bridge_across_Route_2_between_Belmont_and_Arlington_MA_August_2026_1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pedestrian_bridge_across_Route_2_between_Belmont_and_Arlington_MA_August_2026_1.jpg",
+    "credit": "4300streetcar",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "belmont-m10",
+   "tier": 3,
+   "q": "Name this state park on Belmont's western edge, home of this waterfall.",
    "a": "What is Beaver Brook Reservation?",
    "media": {
     "type": "image",
@@ -411,94 +424,68 @@
    }
   },
   {
-   "id": "belmont-m12",
+   "id": "belmont-m25",
    "tier": 3,
-   "q": "Name this 1853 mansion on Pleasant Street, home of the Belmont Woman's Club.",
-   "a": "What is the Homer House (William Flagg Homer House)?",
+   "q": "Name the business district in the south of town that this 73 bus is driving through.",
+   "a": "What is Cushing Square?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Belmont_Woman%27s_Club%2C_the_William_Flagg_Homer_House%2C_c._1853_-_Belmont%2C_MA_-_DSC07877.jpg/960px-Belmont_Woman%27s_Club%2C_the_William_Flagg_Homer_House%2C_c._1853_-_Belmont%2C_MA_-_DSC07877.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Belmont_Woman's_Club,_the_William_Flagg_Homer_House,_c._1853_-_Belmont,_MA_-_DSC07877.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/MBTA_route_73_trolleybus_at_Cushing_Square%2C_November_2018.jpg/960px-MBTA_route_73_trolleybus_at_Cushing_Square%2C_November_2018.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MBTA_route_73_trolleybus_at_Cushing_Square,_November_2018.jpg",
+    "credit": "Beantowndude316 from USA",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "belmont-m24",
+   "tier": 4,
+   "q": "Name the private all-boys academy for grades 7 to 12 whose campus is shown.",
+   "a": "What is Belmont Hill School?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Belmont_Hill_School_-_IMG_1791.JPG/960px-Belmont_Hill_School_-_IMG_1791.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Belmont_Hill_School_-_IMG_1791.JPG",
     "credit": "Daderot",
     "license": "Public domain"
    }
   },
   {
-   "id": "belmont-m14",
+   "id": "belmont-m07",
    "tier": 4,
-   "q": "This tower stands in the 1831 burial ground straddling Cambridge and Watertown, the first 'rural' or garden-style one in the U.S. Name it.",
-   "a": "What is Mount Auburn Cemetery?",
+   "q": "Name this 103-acre body of water beside the Minuteman Bikeway, in the town just north of Belmont.",
+   "a": "What is Spy Pond?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Washington_Tower%2C_Mount_Auburn_Cemetery.JPG/960px-Washington_Tower%2C_Mount_Auburn_Cemetery.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Washington_Tower,_Mount_Auburn_Cemetery.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Spy_Pond_-_Arlington%2C_MA_-_DSC01381.jpg/960px-Spy_Pond_-_Arlington%2C_MA_-_DSC01381.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Spy_Pond_-_Arlington,_MA_-_DSC01381.jpg",
     "credit": "Daderot",
-    "license": "Public domain"
+    "license": "CC0"
    }
   },
   {
-   "id": "belmont-m15",
-   "tier": 1,
-   "q": "This 1900 Minuteman statue stands on the Battle Green of which town on Belmont's northwest border?",
-   "a": "What is Lexington?",
+   "id": "belmont-m26",
+   "tier": 5,
+   "q": "This red-brick former fire station stands in which business district in western Belmont?",
+   "a": "What is Waverley Square?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Minute_Man_Statue_Lexington_Massachusetts_cropped.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Minute_Man_Statue_Lexington_Massachusetts_cropped.jpg",
-    "credit": "Henry Hudson Kitson",
-    "license": "Public domain"
-   }
-  },
-  {
-   "id": "belmont-m16",
-   "tier": 4,
-   "q": "This one-room building near Belmont Center, built in the 1840s as a private school, served the Fitchburg Railroad from 1852 to 1879. Name it.",
-   "a": "What is the Wellington Hill Station?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Wellington_Hill_Station%2C_Belmont_MA.jpg/960px-Wellington_Hill_Station%2C_Belmont_MA.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Wellington_Hill_Station,_Belmont_MA.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Former_Waverley_Square_Fire_Station%2C_Waverley_MA.jpg/960px-Former_Waverley_Square_Fire_Station%2C_Waverley_MA.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Former_Waverley_Square_Fire_Station,_Waverley_MA.jpg",
     "credit": "John Phelan",
     "license": "CC BY 4.0"
    }
   },
   {
-   "id": "belmont-m17",
+   "id": "belmont-m27",
    "tier": 5,
-   "q": "Name this National Historic Landmark house on Belmont Hill, nicknamed for the color of its original wooden shingle roof.",
-   "a": "What is Redtop?",
+   "q": "This moss-roofed building and trail are at which Mass Audubon nature preserve on Juniper Road?",
+   "a": "What is Habitat (Habitat Education Center & Wildlife Sanctuary)?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Redtop_%28Belmont%2C_Massachusetts%29.JPG/960px-Redtop_%28Belmont%2C_Massachusetts%29.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Redtop_(Belmont,_Massachusetts).JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Building_-_Habitat_Education_Center_%26_Wildlife_Sanctuary_-_Belmont%2C_MA_-_20200622_084140.jpg/960px-Building_-_Habitat_Education_Center_%26_Wildlife_Sanctuary_-_Belmont%2C_MA_-_20200622_084140.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_-_Habitat_Education_Center_%26_Wildlife_Sanctuary_-_Belmont,_MA_-_20200622_084140.jpg",
     "credit": "Daderot",
-    "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "belmont-m19",
-   "tier": 5,
-   "q": "Name this 1806 Waltham mansion of a Massachusetts governor, now a museum that hosts a yearly sheepshearing festival.",
-   "a": "What is Gore Place?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Gore_Place%2C_Waltham%2C_Massachusetts_-_lawn_side_exterior.JPG/960px-Gore_Place%2C_Waltham%2C_Massachusetts_-_lawn_side_exterior.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:Gore_Place,_Waltham,_Massachusetts_-_lawn_side_exterior.JPG",
-    "credit": "Daderot at en.wikipedia",
-    "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "belmont-m20",
-   "tier": 4,
-   "q": "Name this First Period home on Pleasant Street, built around 1725 to 1750 and considered one of the oldest buildings in Belmont.",
-   "a": "What is the Abraham Hill House?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Abraham_Hill_House%2C_Belmont_MA.jpg/960px-Abraham_Hill_House%2C_Belmont_MA.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Abraham_Hill_House,_Belmont_MA.jpg",
-    "credit": "John Phelan",
-    "license": "CC BY 3.0"
+    "license": "CC0"
    }
   }
  ]
