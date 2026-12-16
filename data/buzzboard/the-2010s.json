@@ -42,26 +42,26 @@
   },
   {
    "id": "the-2010s-07",
-   "q": "Tim Cook unveiled this smartwatch, with a 'digital crown' dial on its side, in September 2014; it went on sale in April 2015.",
-   "a": "What is the Apple Watch?",
+   "q": "Released by Scott Cawthon in August 2014, this horror game has a night guard survive from midnight to 6 a.m. at a pizza restaurant full of animatronics.",
+   "a": "What is Five Nights at Freddy's?",
    "tier": 1
   },
   {
    "id": "the-2010s-08",
-   "q": "In this 2015 Psyonix game, players drive boost-powered cars that flip and fly to smack a giant ball into the other team's goal.",
-   "a": "What is Rocket League?",
+   "q": "Released by Niantic in July 2016, this free augmented-reality phone game used GPS to send millions of players walking outdoors to catch creatures.",
+   "a": "What is Pokémon Go?",
    "tier": 1
   },
   {
    "id": "the-2010s-09",
-   "q": "Apple announced these wireless earbuds in September 2016, alongside the iPhone 7, the first iPhone without a headphone jack.",
-   "a": "What are AirPods?",
+   "q": "Idina Menzel voiced Queen Elsa and sang the Oscar-winning 'Let It Go' in this 2013 Disney film, the highest-grossing animated movie until August 2019.",
+   "a": "What is Frozen?",
    "tier": 1
   },
   {
    "id": "the-2010s-10",
-   "q": "Released by Scott Cawthon in August 2014, this horror game has a night guard survive from midnight to 6 a.m. at a pizza restaurant full of animatronics.",
-   "a": "What is Five Nights at Freddy's?",
+   "q": "In November 2016 this businessman and former host of TV's 'The Apprentice' won the US presidency with 304 electoral votes while losing the popular vote.",
+   "a": "Who is Donald Trump?",
    "tier": 1
   },
   {
@@ -72,56 +72,56 @@
   },
   {
    "id": "the-2010s-12",
-   "q": "Launched in 2014 by Shanghai-based founders Alex Zhu and Luyu Yang, this lip-syncing video app was bought by ByteDance in 2017 and merged into TikTok in 2018.",
-   "a": "What is Musical.ly?",
-   "tier": 2
-  },
-  {
-   "id": "the-2010s-13",
    "q": "Mark Ronson and Bruno Mars spent 14 straight weeks at No. 1 on the Billboard Hot 100 with this 2014 retro party song.",
    "a": "What is 'Uptown Funk'?",
    "tier": 2
   },
   {
-   "id": "the-2010s-14",
-   "q": "Launched in 2006, this NASA probe flew 12,500 km above Pluto on July 14, 2015, becoming the first spacecraft to explore the dwarf planet.",
-   "a": "What is New Horizons?",
-   "tier": 2
-  },
-  {
-   "id": "the-2010s-15",
-   "q": "This eyeglass-style wearable computer from a search giant went to $1,500-paying 'Explorers' in 2013 before going on public sale in 2014.",
-   "a": "What is Google Glass?",
-   "tier": 2
-  },
-  {
-   "id": "the-2010s-16",
+   "id": "the-2010s-13",
    "q": "King released this free match-three puzzle game on Facebook in April 2012; at its peak the company reportedly earned almost $1 million a day.",
    "a": "What is Candy Crush Saga?",
    "tier": 2
   },
   {
-   "id": "the-2010s-17",
+   "id": "the-2010s-14",
    "q": "In May 2018 Prince Harry married this American actress, who played Rachel Zane on the legal drama 'Suits,' at St George's Chapel, Windsor.",
    "a": "Who is Meghan Markle (Meghan, Duchess of Sussex)?",
    "tier": 2
   },
   {
-   "id": "the-2010s-18",
-   "q": "James Park and Eric Friedman founded this company, whose wristband trackers made counting daily steps a 2010s habit; Google bought it in 2021.",
-   "a": "What is Fitbit?",
-   "tier": 2
-  },
-  {
-   "id": "the-2010s-19",
+   "id": "the-2010s-15",
    "q": "Introducing Rey, Finn and BB-8, this 2015 film became the highest-grossing movie ever in the United States and Canada.",
    "a": "What is Star Wars: The Force Awakens?",
    "tier": 2
   },
   {
-   "id": "the-2010s-20",
+   "id": "the-2010s-16",
    "q": "While hosting the 2014 Oscars, this comedian rounded up stars for a group selfie, snapped by Bradley Cooper, that became the most retweeted tweet ever at the time.",
    "a": "Who is Ellen DeGeneres?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-17",
+   "q": "In December 2012 South Korean singer Psy's song with a famous horse-riding dance became the first YouTube video to reach one billion views.",
+   "a": "What is 'Gangnam Style'?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-18",
+   "q": "In summer 2014 celebrities and millions of others filmed themselves getting soaked with freezing water in this viral stunt that raised money to fight ALS.",
+   "a": "What is the Ice Bucket Challenge?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-19",
+   "q": "The morning after Britain's June 2016 vote on this, Prime Minister David Cameron announced he would resign; the name blends two words.",
+   "a": "What is Brexit?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-20",
+   "q": "On 29 April 2011 she married Prince William at Westminster Abbey, while about a million people lined the route to Buckingham Palace.",
+   "a": "Who is Kate Middleton (Catherine, Princess of Wales)?",
    "tier": 2
   },
   {
@@ -150,38 +150,38 @@
   },
   {
    "id": "the-2010s-25",
-   "q": "Microsoft's 2010 motion-sensing camera for the Xbox 360 let you play with no controller and set a Guinness record as the fastest-selling consumer electronics device.",
-   "a": "What is the Kinect?",
-   "tier": 3
-  },
-  {
-   "id": "the-2010s-26",
-   "q": "The first Falcon Heavy launch, in February 2018, sent Elon Musk's cherry-red Tesla Roadster into orbit around the Sun with this spacesuited mannequin at the wheel.",
-   "a": "Who is Starman?",
-   "tier": 3
-  },
-  {
-   "id": "the-2010s-27",
    "q": "Norwegian comedy duo Ylvis released this 2013 viral novelty song, which wonders aloud what noise a certain bushy-tailed animal makes.",
    "a": "What is 'The Fox (What Does the Fox Say?)'?",
    "tier": 3
   },
   {
-   "id": "the-2010s-28",
-   "q": "Named for a Denver Broncos quarterback, this 2011 fad meant dropping to one knee in prayer, head bowed, an arm resting on the bent knee.",
-   "a": "What is Tebowing?",
-   "tier": 3
-  },
-  {
-   "id": "the-2010s-29",
+   "id": "the-2010s-26",
    "q": "A South Korean company recalled this 2016 big-screen phone worldwide after its batteries overheated and caught fire; many airlines banned it on board.",
    "a": "What is the Samsung Galaxy Note 7?",
    "tier": 3
   },
   {
-   "id": "the-2010s-30",
+   "id": "the-2010s-27",
    "q": "In 2013 Jorge Mario Bergoglio of Buenos Aires became the first Jesuit and the first Latin American to lead the Catholic Church, under this name.",
    "a": "Who is Pope Francis?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-28",
+   "q": "Sparked by a Tunisian street vendor's protest in December 2010, this wave of uprisings is named in echo of 1848's 'Springtime of Nations'.",
+   "a": "What is the Arab Spring?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-29",
+   "q": "The largest Atlantic tropical cyclone on record by diameter, this October 2012 storm came ashore in New Jersey and flooded New York City's subway tunnels.",
+   "a": "What is Hurricane Sandy (Superstorm Sandy)?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-30",
+   "q": "At the 2016 Rio Olympics this 19-year-old American gymnast won four gold medals: team, all-around, vault and floor exercise.",
+   "a": "Who is Simone Biles?",
    "tier": 3
   },
   {
@@ -192,116 +192,116 @@
   },
   {
    "id": "the-2010s-32",
-   "q": "Nintendo's 2012 home console with a touchscreen GamePad controller sold just 13.56 million units, making it the company's lowest-selling home console.",
-   "a": "What is the Wii U?",
-   "tier": 4
-  },
-  {
-   "id": "the-2010s-33",
-   "q": "Microsoft's 2014 voice assistant took its name, and its US voice actress Jen Taylor, from an artificial-intelligence character in the Halo games.",
-   "a": "What is Cortana?",
-   "tier": 4
-  },
-  {
-   "id": "the-2010s-34",
    "q": "In November 2019 New Zealand MP Chlöe Swarbrick answered an older MP who interrupted her speech in parliament with this two-word retort, then viral on TikTok.",
    "a": "What is 'OK boomer'?",
    "tier": 4
   },
   {
-   "id": "the-2010s-35",
-   "q": "Palmer Luckey built this VR headset's first prototype at 18 in his parents' garage; after a 2012 Kickstarter, Facebook bought his company for $2 billion.",
-   "a": "What is the Oculus Rift?",
-   "tier": 4
-  },
-  {
-   "id": "the-2010s-36",
+   "id": "the-2010s-33",
    "q": "The first-ever image of a black hole, released in April 2019 by the Event Horizon Telescope, showed the one at the center of this giant galaxy.",
    "a": "What is M87 (Messier 87)?",
    "tier": 4
   },
   {
-   "id": "the-2010s-37",
-   "q": "Carried by the Rosetta spacecraft, this European lander bounced twice before making the first soft landing on a comet, in November 2014.",
-   "a": "What is Philae?",
-   "tier": 4
-  },
-  {
-   "id": "the-2010s-38",
-   "q": "On 15 February 2013 a superbolide streaked over this Russian city in the Urals; its shock wave blew in windows, and about 1,500 people sought medical help.",
-   "a": "What is Chelyabinsk?",
-   "tier": 4
-  },
-  {
-   "id": "the-2010s-39",
-   "q": "This US observatory, with detectors in Hanford, Washington, and Livingston, Louisiana, made the first direct detection of gravitational waves in September 2015.",
-   "a": "What is LIGO?",
-   "tier": 4
-  },
-  {
-   "id": "the-2010s-40",
+   "id": "the-2010s-34",
    "q": "Belgian-Australian singer Gotye and New Zealander Kimbra topped the US Billboard Hot 100 in 2012 with this breakup duet.",
    "a": "What is 'Somebody That I Used to Know'?",
    "tier": 4
   },
   {
+   "id": "the-2010s-35",
+   "q": "An April 2010 explosion on this BP-operated drilling rig in the Gulf of Mexico caused the largest marine leak of crude in the petroleum industry's history.",
+   "a": "What is Deepwater Horizon?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-36",
+   "q": "In June 2013 this former NSA contractor leaked classified files revealing global surveillance programs, then spent a month in a Moscow airport before getting asylum.",
+   "a": "Who is Edward Snowden?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-37",
+   "q": "In March 2014, after a referendum held under Russian occupation, Russia annexed this Black Sea peninsula from Ukraine.",
+   "a": "What is Crimea?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-38",
+   "q": "On 9 September 2015 Elizabeth II passed this great-great-grandmother of hers to become the longest-reigning monarch in British history.",
+   "a": "Who is Queen Victoria?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-39",
+   "q": "The March 2011 Tōhoku earthquake and tsunami knocked out cooling at this Japanese power plant, causing the worst nuclear accident since Chernobyl.",
+   "a": "What is Fukushima Daiichi (Fukushima)?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-40",
+   "q": "In a July 2010 ESPN special called 'The Decision,' LeBron James announced he was leaving the Cleveland Cavaliers to sign with this team.",
+   "a": "What is the Miami Heat?",
+   "tier": 4
+  },
+  {
    "id": "the-2010s-41",
-   "q": "Spotted by the Pan-STARRS telescope in Hawaii in October 2017, this body with a Hawaiian name was the first confirmed interstellar object seen passing through our solar system.",
-   "a": "What is 'Oumuamua?",
-   "tier": 5
-  },
-  {
-   "id": "the-2010s-42",
-   "q": "On New Year's Day 2019 New Horizons flew past this Kuiper belt object, then nicknamed Ultima Thule, the farthest object ever visited by a spacecraft.",
-   "a": "What is Arrokoth?",
-   "tier": 5
-  },
-  {
-   "id": "the-2010s-43",
-   "q": "In January 2019 this Chinese mission, carrying the rover Yutu-2, made the first soft landing on the far side of the Moon.",
-   "a": "What is Chang'e 4?",
-   "tier": 5
-  },
-  {
-   "id": "the-2010s-44",
-   "q": "In 2012 NASA lowered the Curiosity rover onto Mars on three nylon tethers from this hovering, eight-engine rocket platform.",
-   "a": "What is the sky crane?",
-   "tier": 5
-  },
-  {
-   "id": "the-2010s-45",
-   "q": "Brazilians call their 7-1 home loss to Germany in the 2014 World Cup semifinal in Belo Horizonte by this name, a play on the stadium's name, Mineirão.",
-   "a": "What is the Mineiraço (Mineirazo)?",
-   "tier": 5
-  },
-  {
-   "id": "the-2010s-46",
-   "q": "On this Super Bowl LII trick play, Philadelphia quarterback Nick Foles caught a touchdown pass from tight end Trey Burton.",
-   "a": "What is the Philly Special?",
-   "tier": 5
-  },
-  {
-   "id": "the-2010s-47",
-   "q": "This e-paper smartwatch raised $10.3 million from 68,929 backers on Kickstarter in 2012, then the most-funded project in the site's history.",
-   "a": "What is the Pebble?",
-   "tier": 5
-  },
-  {
-   "id": "the-2010s-48",
    "q": "In October 2010, 33 men trapped 700 meters underground for 69 days were winched up one at a time from this copper-gold dig in Chile's Atacama Desert.",
    "a": "What is the San José Mine?",
    "tier": 5
   },
   {
-   "id": "the-2010s-49",
+   "id": "the-2010s-42",
    "q": "In February 2013 he announced he would step down, becoming the first pope to give up the office since Gregory XII in 1415.",
    "a": "Who is Benedict XVI?",
    "tier": 5
   },
   {
+   "id": "the-2010s-43",
+   "q": "In May 2011 US Navy SEALs raided a compound in this Pakistani city, ending the nearly ten-year hunt for Osama bin Laden.",
+   "a": "What is Abbottabad?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-44",
+   "q": "This 5-4 US Supreme Court ruling of June 26, 2015, held that same-sex couples have a constitutional right to marry in every state.",
+   "a": "What is Obergefell v. Hodges?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-45",
+   "q": "Negotiated by 196 parties at a December 2015 UN summit in France, this treaty aims to keep global warming 'well below 2 °C' above pre-industrial levels.",
+   "a": "What is the Paris Agreement (Paris Accords)?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-46",
+   "q": "In April 2010 ash from this Icelandic glacier-capped volcano shut most of Europe's airspace, the worst air-travel disruption since World War II.",
+   "a": "What is Eyjafjallajökull?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-47",
+   "q": "Rated 5000-to-1 underdogs by bookmakers before the season, this club won England's Premier League in 2015-16, its first top-flight title ever.",
+   "a": "What is Leicester City (Leicester City F.C.)?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-48",
+   "q": "After David Cameron resigned in 2016, she became Britain's second female prime minister and triggered Article 50 to start leaving the EU.",
+   "a": "Who is Theresa May?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-49",
+   "q": "Under the slogan 'We are the 99%,' this protest movement camped in Zuccotti Park in New York's Financial District for 59 days in fall 2011.",
+   "a": "What is Occupy Wall Street?",
+   "tier": 5
+  },
+  {
    "id": "the-2010s-50",
-   "q": "In 2019 this Toronto Raptors star hit the first Game 7 buzzer-beater in NBA history, beating the Philadelphia 76ers 92-90.",
-   "a": "Who is Kawhi Leonard?",
+   "q": "The magnitude-7.0 earthquake that struck Haiti on 12 January 2010 had its epicenter about 25 km west of this capital city, which suffered major damage.",
+   "a": "What is Port-au-Prince?",
    "tier": 5
   }
  ],
@@ -360,45 +360,19 @@
   },
   {
    "id": "the-2010s-m05",
-   "tier": 2,
-   "q": "Name this 2013 wearable computer from a search giant, with a tiny see-through display block on its frame.",
-   "a": "What is Google Glass?",
+   "tier": 1,
+   "q": "Name this three-lobed toy with a ball bearing in the middle, a classroom craze in 2017.",
+   "a": "What is a fidget spinner?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Google_Glass_Explorer_Edition.jpeg/960px-Google_Glass_Explorer_Edition.jpeg",
-    "page": "https://commons.wikimedia.org/wiki/File:Google_Glass_Explorer_Edition.jpeg",
-    "credit": "Ted Eytan",
-    "license": "CC BY-SA 2.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Fidget_spinner_red%2C_cropped.jpg/960px-Fidget_spinner_red%2C_cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fidget_spinner_red,_cropped.jpg",
+    "credit": "Árni Dagur",
+    "license": "CC0"
    }
   },
   {
    "id": "the-2010s-m06",
-   "tier": 2,
-   "q": "Name this motion-sensing camera bar, launched in November 2010, that let Xbox 360 players use their bodies as the controller.",
-   "a": "What is the Kinect?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Kinect_Sensor_at_E3_2010_%28front%29.jpg/960px-Kinect_Sensor_at_E3_2010_%28front%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Kinect_Sensor_at_E3_2010_(front).jpg",
-    "credit": "James Pfaff (litheon)",
-    "license": "CC BY 2.0"
-   }
-  },
-  {
-   "id": "the-2010s-m07",
-   "tier": 2,
-   "q": "This true-color view of Pluto, with its pale heart-shaped plain, was made from July 2015 images taken by which NASA probe?",
-   "a": "What is New Horizons?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/960px-Pluto_in_True_Color_-_High-Res.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
-    "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
-    "license": "Public domain"
-   }
-  },
-  {
-   "id": "the-2010s-m08",
    "tier": 2,
    "q": "Name this man, pictured in March 2013, the month he became the first Latin American head of the Catholic Church.",
    "a": "Who is Pope Francis?",
@@ -411,7 +385,7 @@
    }
   },
   {
-   "id": "the-2010s-m09",
+   "id": "the-2010s-m07",
    "tier": 2,
    "q": "Name this rapper, whose country-rap hit 'Old Town Road' spent 19 straight weeks at No. 1 on the Billboard Hot 100 in 2019.",
    "a": "Who is Lil Nas X?",
@@ -424,7 +398,46 @@
    }
   },
   {
+   "id": "the-2010s-m08",
+   "tier": 2,
+   "q": "Name this South Korean singer, shown performing in 2013, whose horse-dance hit was the first YouTube video to reach a billion views.",
+   "a": "Who is Psy?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Psy_performing_Gangnam_Style_in_George_Town%2C_Penang_in_2013.jpg/960px-Psy_performing_Gangnam_Style_in_George_Town%2C_Penang_in_2013.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Psy_performing_Gangnam_Style_in_George_Town,_Penang_in_2013.jpg",
+    "credit": "Vnonymous",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "the-2010s-m09",
+   "tier": 2,
+   "q": "Name this Swedish teenager, shown in August 2018 outside her country's parliament at the start of her school strike for the climate.",
+   "a": "Who is Greta Thunberg?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Greta_Thunberg_4.jpg/960px-Greta_Thunberg_4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Greta_Thunberg_4.jpg",
+    "credit": "Anders Hellberg",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
    "id": "the-2010s-m10",
+   "tier": 2,
+   "q": "Name this French cathedral, shown burning on 15 April 2019, when fire destroyed its wooden spire and most of its roof.",
+   "a": "What is Notre-Dame (Notre-Dame de Paris)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Notre-Dame_en_feu%2C_20h06.jpg/960px-Notre-Dame_en_feu%2C_20h06.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Notre-Dame_en_feu,_20h06.jpg",
+    "credit": "GodefroyParis",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "the-2010s-m11",
    "tier": 3,
    "q": "Name this electric luxury car, shown in a 2015 version, whose series production began in Fremont, California, in June 2012.",
    "a": "What is the Tesla Model S?",
@@ -437,33 +450,7 @@
    }
   },
   {
-   "id": "the-2010s-m11",
-   "tier": 3,
-   "q": "Name this SpaceX rocket, shown on its first launch on February 6, 2018, with three booster cores strapped side by side.",
-   "a": "What is the Falcon Heavy?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Falcon_Heavy_Demo_Mission_%2840126461851%29.jpg/960px-Falcon_Heavy_Demo_Mission_%2840126461851%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Falcon_Heavy_Demo_Mission_(40126461851).jpg",
-    "credit": "SpaceX",
-    "license": "CC0"
-   }
-  },
-  {
    "id": "the-2010s-m12",
-   "tier": 3,
-   "q": "Name the spacesuited mannequin at the wheel of this red Tesla Roadster, photographed with Earth behind it in February 2018.",
-   "a": "Who is Starman?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Elon_Musk%27s_Tesla_Roadster_%2840110304192%29.jpg/960px-Elon_Musk%27s_Tesla_Roadster_%2840110304192%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Elon_Musk's_Tesla_Roadster_(40110304192).jpg",
-    "credit": "SpaceX",
-    "license": "CC0"
-   }
-  },
-  {
-   "id": "the-2010s-m13",
    "tier": 3,
    "q": "Name this New York Knicks guard, pictured in March 2012, a month after his surprise hot streak set off a craze.",
    "a": "Who is Jeremy Lin?",
@@ -476,72 +463,46 @@
    }
   },
   {
-   "id": "the-2010s-m14",
+   "id": "the-2010s-m13",
    "tier": 3,
-   "q": "Name this pyramid-shaped glass skyscraper in Southwark, London, designed by Renzo Piano and inaugurated in July 2012.",
-   "a": "What is the Shard?",
+   "q": "Name this Pakistani campaigner for girls' education, shown in 2015, who at 17 became the youngest Nobel Prize laureate ever.",
+   "a": "Who is Malala Yousafzai (Malala)?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Shard_from_Southwark_Bridge%2C_2017-05-27.jpg/960px-The_Shard_from_Southwark_Bridge%2C_2017-05-27.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Shard_from_Southwark_Bridge,_2017-05-27.jpg",
-    "credit": "Lewis Hulbert",
-    "license": "CC BY-SA 4.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Malala_Yousafzai_2015.jpg/960px-Malala_Yousafzai_2015.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Malala_Yousafzai_2015.jpg",
+    "credit": "DFID - UK Department for International Development",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m14",
+   "tier": 3,
+   "q": "Name the leader on the left, shaking hands with Donald Trump in Singapore in June 2018, the first-ever meeting of their two countries' leaders.",
+   "a": "Who is Kim Jong Un (Kim Jong-un)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Kim_and_Trump_shaking_hands_at_the_red_carpet_during_the_DPRK%E2%80%93USA_Singapore_Summit.jpg/960px-Kim_and_Trump_shaking_hands_at_the_red_carpet_during_the_DPRK%E2%80%93USA_Singapore_Summit.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kim_and_Trump_shaking_hands_at_the_red_carpet_during_the_DPRK%E2%80%93USA_Singapore_Summit.jpg",
+    "credit": "Shealeah Craighead",
+    "license": "Public domain"
    }
   },
   {
    "id": "the-2010s-m15",
-   "tier": 4,
-   "q": "This 2019 picture, the first image ever made of a black hole, shows the giant one at the center of which galaxy?",
-   "a": "What is M87 (Messier 87)?",
+   "tier": 3,
+   "q": "Name this American gymnast, shown at the 2016 Rio Olympics, where she won four gold medals, including the individual all-around.",
+   "a": "Who is Simone Biles?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Black_hole_-_Messier_87.jpg/960px-Black_hole_-_Messier_87.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg",
-    "credit": "Event Horizon Telescope",
-    "license": "CC BY 4.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Simone_Biles_Rio_2016b.jpg/960px-Simone_Biles_Rio_2016b.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Simone_Biles_Rio_2016b.jpg",
+    "credit": "Fernando Frazão/Agência Brasil",
+    "license": "CC BY 3.0 br"
    }
   },
   {
    "id": "the-2010s-m16",
-   "tier": 4,
-   "q": "Name this European lander, shown in an artist's view, which touched down on comet 67P in November 2014.",
-   "a": "What is Philae?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Philae_over_a_comet.jpg/960px-Philae_over_a_comet.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Philae_over_a_comet.jpg",
-    "credit": "DLR",
-    "license": "CC BY 3.0 de"
-   }
-  },
-  {
-   "id": "the-2010s-m17",
-   "tier": 4,
-   "q": "This bright trail crossed the sky on 15 February 2013 when a meteor exploded over which Russian city?",
-   "a": "What is Chelyabinsk?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/2013_Chelyabinsk_meteor_trace.jpg/960px-2013_Chelyabinsk_meteor_trace.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:2013_Chelyabinsk_meteor_trace.jpg",
-    "credit": "Alex Alishevskikh",
-    "license": "CC BY-SA 2.0"
-   }
-  },
-  {
-   "id": "the-2010s-m18",
-   "tier": 4,
-   "q": "Name this Toronto Raptors star, shown in 2019, whose Game 7 buzzer-beater that year knocked out the Philadelphia 76ers.",
-   "a": "Who is Kawhi Leonard?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/1_kawhi_leonard_2019.jpg/960px-1_kawhi_leonard_2019.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:1_kawhi_leonard_2019.jpg",
-    "credit": "Chensiyuan",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "the-2010s-m19",
    "tier": 4,
    "q": "Name this man, shown in Berlin in 2011, who in 2013 became the first pope to resign since Gregory XII in 1415.",
    "a": "Who is Benedict XVI?",
@@ -554,55 +515,81 @@
    }
   },
   {
-   "id": "the-2010s-m20",
-   "tier": 5,
-   "q": "Name the first confirmed interstellar object, shown in this artist's impression, which was discovered passing through our solar system in 2017.",
-   "a": "What is 'Oumuamua?",
+   "id": "the-2010s-m17",
+   "tier": 4,
+   "q": "Name this former NSA contractor, shown in Moscow in October 2013, months after he leaked secret files about government surveillance.",
+   "a": "Who is Edward Snowden?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Artist%E2%80%99s_impression_of_the_interstellar_asteroid_%60Oumuamua.jpg/960px-Artist%E2%80%99s_impression_of_the_interstellar_asteroid_%60Oumuamua.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_interstellar_asteroid_%60Oumuamua.jpg",
-    "credit": "ESA/Hubble, NASA, ESO, M. Kornmesser",
-    "license": "CC BY 4.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Edward_Snowden_2013-10-9_%281%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_(1)_(cropped).jpg",
+    "credit": "WikiLeaks (video still)",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "the-2010s-m18",
+   "tier": 4,
+   "q": "Name this politician, shown in 2015 as Home Secretary, who succeeded David Cameron as UK prime minister in July 2016.",
+   "a": "Who is Theresa May?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Theresa_May_%282015%29_%28cropped%29.jpg/960px-Theresa_May_%282015%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Theresa_May_(2015)_(cropped).jpg",
+    "credit": "Home Office",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m19",
+   "tier": 4,
+   "q": "Name this offshore drilling rig, shown burning in the Gulf of Mexico in April 2010 before it sank and set off a huge leak of crude.",
+   "a": "What is Deepwater Horizon?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg/960px-Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Deepwater_Horizon_offshore_drilling_unit_on_fire_2010.jpg",
+    "credit": "US Coast Guard",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "the-2010s-m20",
+   "tier": 5,
+   "q": "Name this Icelandic volcano, shown erupting in May 2010, whose ash cloud shut most of Europe's airspace that April.",
+   "a": "What is Eyjafjallajökull?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Eyjafjallaj%C3%B6kull_major_eruption_20100510.jpg/960px-Eyjafjallaj%C3%B6kull_major_eruption_20100510.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eyjafjallaj%C3%B6kull_major_eruption_20100510.jpg",
+    "credit": "David Karnå",
+    "license": "CC BY 1.0"
    }
   },
   {
    "id": "the-2010s-m21",
    "tier": 5,
-   "q": "Name this rocket-powered system, shown in an artist's concept, that lowered the Curiosity rover onto Mars on nylon tethers in 2012.",
-   "a": "What is the sky crane?",
+   "q": "Name this striker, who scored in a record 11 straight Premier League games in 2015-16 as 5000-to-1 outsiders Leicester City won the title.",
+   "a": "Who is Jamie Vardy?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/593484main_pia14839_full_Curiosity%27s_Sky_Crane_Maneuver%2C_Artist%27s_Concept.jpg/960px-593484main_pia14839_full_Curiosity%27s_Sky_Crane_Maneuver%2C_Artist%27s_Concept.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:593484main_pia14839_full_Curiosity's_Sky_Crane_Maneuver,_Artist's_Concept.jpg",
-    "credit": "NASA/JPL-Caltech",
-    "license": "Public domain"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Jamie_Vardy_2018_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jamie_Vardy_2018_(cropped).jpg",
+    "credit": "Кирилл Венедиктов",
+    "license": "CC BY-SA 3.0"
    }
   },
   {
    "id": "the-2010s-m22",
    "tier": 5,
-   "q": "Name this Belo Horizonte stadium, where host Brazil lost 7-1 to Germany in a 2014 World Cup semifinal.",
-   "a": "What is the Mineirão?",
+   "q": "Name this public plaza in Cairo, shown packed with protesters on 8 February 2011, days before Egypt's President Hosni Mubarak resigned.",
+   "a": "What is Tahrir Square (Tahrir)?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Mineir%C3%A3o_A%C3%A9rea.jpg/960px-Mineir%C3%A3o_A%C3%A9rea.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Mineir%C3%A3o_A%C3%A9rea.jpg",
-    "credit": "Rodrigo Lima/Portal da Copa",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Tahrir_Square_during_8_February_2011.jpg/960px-Tahrir_Square_during_8_February_2011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_during_8_February_2011.jpg",
+    "credit": "Mona",
     "license": "CC BY 2.0"
-   }
-  },
-  {
-   "id": "the-2010s-m23",
-   "tier": 5,
-   "q": "Name this Kuiper belt object, imaged by New Horizons on January 1, 2019, the farthest object ever visited by a spacecraft.",
-   "a": "What is Arrokoth (Ultima Thule)?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/UltimaThule_CA06_color_20190516.png/960px-UltimaThule_CA06_color_20190516.png",
-    "page": "https://commons.wikimedia.org/wiki/File:UltimaThule_CA06_color_20190516.png",
-    "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Roman Tkachenko.",
-    "license": "Public domain"
    }
   }
  ]

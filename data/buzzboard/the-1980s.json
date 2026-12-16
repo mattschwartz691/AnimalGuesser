@@ -30,56 +30,56 @@
   },
   {
    "id": "the-1980s-05",
-   "q": "Tenderheart, Grumpy and Funshine belong to this group of colorful characters, first painted in 1981 for American Greetings cards, each with a symbol on the tummy.",
-   "a": "Who are the Care Bears?",
-   "tier": 1
-  },
-  {
-   "id": "the-1980s-06",
-   "q": "First sold in Japan in October 1982, this 120 mm optical music format from Sony and Philips usually held up to 74 minutes of audio.",
-   "a": "What is the compact disc (CD)?",
-   "tier": 1
-  },
-  {
-   "id": "the-1980s-07",
-   "q": "Defending Castle Grayskull and the planet Eternia from his archenemy Skeletor, this Mattel hero starred in a hit 1980s cartoon.",
-   "a": "Who is He-Man?",
-   "tier": 1
-  },
-  {
-   "id": "the-1980s-08",
    "q": "Michael Jackson made this backward-gliding dance move world-famous while performing 'Billie Jean' on the TV special Motown 25 in 1983.",
    "a": "What is the moonwalk?",
    "tier": 1
   },
   {
-   "id": "the-1980s-09",
+   "id": "the-1980s-06",
    "q": "Launched on August 1, 1981, this cable channel originally showed music videos introduced by hosts called VJs.",
    "a": "What is MTV?",
    "tier": 1
   },
   {
-   "id": "the-1980s-10",
+   "id": "the-1980s-07",
    "q": "In this 1987 film, the farmhand Westley answers every command from Buttercup with 'As you wish.'",
    "a": "What is The Princess Bride?",
    "tier": 1
   },
   {
+   "id": "the-1980s-08",
+   "q": "On November 9, 1989, East German guards opened crossings such as Bornholmer Straße, and crowds began celebrating atop this barrier that had split a city for 28 years.",
+   "a": "What is the Berlin Wall?",
+   "tier": 1
+  },
+  {
+   "id": "the-1980s-09",
+   "q": "This 1982 Steven Spielberg movie passed Star Wars as the highest-grossing film ever and boosted Reese's Pieces sales after its alien hero followed a trail of them.",
+   "a": "What is E.T. the Extra-Terrestrial (E.T.)?",
+   "tier": 1
+  },
+  {
+   "id": "the-1980s-10",
+   "q": "Ray Parker Jr.'s No. 1 theme for this 1984 comedy asks, 'Who ya gonna call?' so that a crowd can shout the movie's title right back.",
+   "a": "What is Ghostbusters?",
+   "tier": 1
+  },
+  {
    "id": "the-1980s-11",
+   "q": "First sold in Japan in October 1982, this 120 mm optical music format from Sony and Philips usually held up to 74 minutes of audio.",
+   "a": "What is the compact disc (CD)?",
+   "tier": 2
+  },
+  {
+   "id": "the-1980s-12",
    "q": "Test-marketed in the US in October 1985, this console was the North American version of Japan's Famicom and helped revive video games after the 1983 crash.",
    "a": "What is the Nintendo Entertainment System (NES)?",
    "tier": 2
   },
   {
-   "id": "the-1980s-12",
+   "id": "the-1980s-13",
    "q": "Held on 13 July 1985 at London's Wembley Stadium and Philadelphia's JFK Stadium, this 'global jukebox' concert raised money for famine relief in Ethiopia.",
    "a": "What is Live Aid?",
-   "tier": 2
-  },
-  {
-   "id": "the-1980s-13",
-   "q": "Known for his mohawk-style hair, piles of gold jewelry and 'I pity the fool!', this actor played B.A. Baracus on The A-Team.",
-   "a": "Who is Mr. T?",
    "tier": 2
   },
   {
@@ -90,218 +90,218 @@
   },
   {
    "id": "the-1980s-15",
-   "q": "Developed from a hack called Crazy Otto, this 1982 arcade sequel starred the wife of a famous yellow dot-eater.",
-   "a": "What is Ms. Pac-Man?",
-   "tier": 2
-  },
-  {
-   "id": "the-1980s-16",
    "q": "Five teenagers from different high-school cliques spend a Saturday detention together in this 1985 John Hughes film.",
    "a": "What is The Breakfast Club?",
    "tier": 2
   },
   {
-   "id": "the-1980s-17",
-   "q": "This hairstyle, short at the front, top and sides but long at the back, was 'everywhere' in the 1980s: 'business up front, party in the back.'",
-   "a": "What is the mullet?",
-   "tier": 2
-  },
-  {
-   "id": "the-1980s-18",
+   "id": "the-1980s-16",
    "q": "In this 1983 film, the Rebels attack the Empire's second Death Star while Luke Skywalker tries to bring his father, Darth Vader, back from the dark side.",
    "a": "What is Return of the Jedi?",
    "tier": 2
   },
   {
+   "id": "the-1980s-17",
+   "q": "In 1984 this US president won re-election in a landslide over Walter Mondale, carrying 49 of the 50 states and 525 electoral votes.",
+   "a": "Who is Ronald Reagan?",
+   "tier": 2
+  },
+  {
+   "id": "the-1980s-18",
+   "q": "In 1980 the bulging north face of this Washington State volcano slid away in the largest landslide in recorded history, setting off a huge sideways blast.",
+   "a": "What is Mount St. Helens?",
+   "tier": 2
+  },
+  {
    "id": "the-1980s-19",
-   "q": "In this 1981 Konami arcade game, you guide amphibians home across a busy road and then over a river by hopping on logs, turtles and alligators.",
-   "a": "What is Frogger?",
+   "q": "Radiation alarms at Sweden's Forsmark nuclear plant, more than 1,000 km away, revealed this April 1986 Soviet accident before Moscow publicly admitted it.",
+   "a": "What is the Chernobyl disaster (Chernobyl)?",
    "tier": 2
   },
   {
    "id": "the-1980s-20",
-   "q": "Seen from Earth roughly every 74 to 79 years, this icy visitor last swung through the inner solar system in 1986, when ESA's Giotto probe studied it up close.",
-   "a": "What is Halley's Comet?",
+   "q": "In July 1981 her gown's 25-foot train was badly crushed in the glass coach that carried her to St Paul's Cathedral to marry the heir to the British throne.",
+   "a": "Who is Lady Diana Spencer (Princess Diana, Diana, Princess of Wales)?",
    "tier": 2
   },
   {
    "id": "the-1980s-21",
-   "q": "At the 1984 Los Angeles Olympics, this gymnast from Fairmont, West Virginia, became the first American woman to win the all-around gold.",
-   "a": "Who is Mary Lou Retton?",
+   "q": "Defending Castle Grayskull and the planet Eternia from his archenemy Skeletor, this Mattel hero starred in a hit 1980s cartoon.",
+   "a": "Who is He-Man?",
    "tier": 3
   },
   {
    "id": "the-1980s-22",
-   "q": "This furry alien from the planet Melmac crash-landed into the Tanner family's garage on a 1986 to 1990 NBC sitcom.",
-   "a": "Who is ALF (Gordon Shumway)?",
+   "q": "Known for his mohawk-style hair, piles of gold jewelry and 'I pity the fool!', this actor played B.A. Baracus on The A-Team.",
+   "a": "Who is Mr. T?",
    "tier": 3
   },
   {
    "id": "the-1980s-23",
+   "q": "This hairstyle, short at the front, top and sides but long at the back, was 'everywhere' in the 1980s: 'business up front, party in the back.'",
+   "a": "What is the mullet?",
+   "tier": 3
+  },
+  {
+   "id": "the-1980s-24",
    "q": "On the 1980s TV series Knight Rider, Michael Knight fought crime alongside this artificially intelligent, talking Pontiac Trans Am.",
    "a": "Who is KITT?",
    "tier": 3
   },
   {
-   "id": "the-1980s-24",
+   "id": "the-1980s-25",
    "q": "A Minneapolis superstar made his feature film debut playing 'the Kid,' a rising musician, in this 1984 movie whose soundtrack includes 'When Doves Cry.'",
    "a": "What is Purple Rain?",
    "tier": 3
   },
   {
-   "id": "the-1980s-25",
-   "q": "Frank Zappa's 1982 song featuring his 14-year-old daughter Moon spread slang like 'gag me with a spoon' and made this Southern California teen stereotype famous.",
-   "a": "What is a Valley girl?",
-   "tier": 3
-  },
-  {
    "id": "the-1980s-26",
-   "q": "Meaning 'openness,' this Russian word was popularized in the mid-1980s by the last leader of the Soviet Union as a slogan for more government transparency.",
-   "a": "What is glasnost?",
-   "tier": 3
-  },
-  {
-   "id": "the-1980s-27",
-   "q": "Founded on June 1, 1980, by Ted Turner and Reese Schonfeld, this Atlanta-based channel was the first to offer 24-hour news coverage.",
-   "a": "What is CNN?",
-   "tier": 3
-  },
-  {
-   "id": "the-1980s-28",
-   "q": "This English ski jumper became a beloved underdog at the 1988 Calgary Winter Olympics despite finishing last in both of his events.",
-   "a": "Who is Eddie the Eagle (Michael Edwards)?",
-   "tier": 3
-  },
-  {
-   "id": "the-1980s-29",
    "q": "Dorothy, Rose, Blanche and Sophia, four older women sharing a house in Miami, were the stars of this 1985 to 1992 NBC sitcom.",
    "a": "What is The Golden Girls?",
    "tier": 3
   },
   {
-   "id": "the-1980s-30",
+   "id": "the-1980s-27",
    "q": "Winning his first title belt at age 20 in 1986, this boxer became the youngest heavyweight champion in history.",
    "a": "Who is Mike Tyson?",
    "tier": 3
   },
   {
+   "id": "the-1980s-28",
+   "q": "Re-elected in landslides in 1983 and 1987, this Conservative leader became the longest-serving British prime minister of the 20th century.",
+   "a": "Who is Margaret Thatcher?",
+   "tier": 3
+  },
+  {
+   "id": "the-1980s-29",
+   "q": "In the 1981–82 season this Edmonton Oilers star set NHL records with 92 goals and 212 points, becoming the only player ever to top 200 points in a season.",
+   "a": "Who is Wayne Gretzky?",
+   "tier": 3
+  },
+  {
+   "id": "the-1980s-30",
+   "q": "Two days before beating Finland to clinch gold, Herb Brooks's mostly amateur US hockey team upset the heavily favored Soviets 4–3 at Lake Placid in this 1980 game.",
+   "a": "What is the Miracle on Ice?",
+   "tier": 3
+  },
+  {
    "id": "the-1980s-31",
-   "q": "Founded in August 1980 at the Lenin Shipyard in Gdańsk, this was the first independent trade union to be recognized by the state in a Warsaw Pact country.",
-   "a": "What is Solidarity (Solidarność)?",
+   "q": "At the 1984 Los Angeles Olympics, this gymnast from Fairmont, West Virginia, became the first American woman to win the all-around gold.",
+   "a": "Who is Mary Lou Retton?",
    "tier": 4
   },
   {
    "id": "the-1980s-32",
-   "q": "In 1982 Argentina and the United Kingdom fought a ten-week war over this South Atlantic archipelago.",
-   "a": "What are the Falklands (Falkland Islands, Islas Malvinas)?",
+   "q": "This furry alien from the planet Melmac crash-landed into the Tanner family's garage on a 1986 to 1990 NBC sitcom.",
+   "a": "Who is ALF (Gordon Shumway)?",
    "tier": 4
   },
   {
    "id": "the-1980s-33",
-   "q": "Named for its non-violent nature, this November 1989 uprising ended communist rule in Czechoslovakia; playwright Václav Havel became president.",
-   "a": "What is the Velvet Revolution?",
+   "q": "Frank Zappa's 1982 song featuring his 14-year-old daughter Moon spread slang like 'gag me with a spoon' and made this Southern California teen stereotype famous.",
+   "a": "What is a Valley girl?",
    "tier": 4
   },
   {
    "id": "the-1980s-34",
-   "q": "In 1989 this NASA probe flew past Neptune; it is still the only spacecraft to have visited Uranus or Neptune.",
-   "a": "What is Voyager 2?",
+   "q": "Founded on June 1, 1980, by Ted Turner and Reese Schonfeld, this Atlanta-based channel was the first to offer 24-hour news coverage.",
+   "a": "What is CNN?",
    "tier": 4
   },
   {
    "id": "the-1980s-35",
-   "q": "In March 1989 this supertanker struck Bligh Reef in Alaska's Prince William Sound, spilling more than 10 million gallons of crude oil.",
-   "a": "What is the Exxon Valdez (Exxon Valdez oil spill)?",
+   "q": "This English ski jumper became a beloved underdog at the 1988 Calgary Winter Olympics despite finishing last in both of his events.",
+   "a": "Who is Eddie the Eagle (Michael Edwards)?",
    "tier": 4
   },
   {
    "id": "the-1980s-36",
-   "q": "Skating to Ravel's Boléro at the 1984 Sarajevo Olympics, this British ice-dance pair got perfect 6.0s for artistic impression from every judge.",
-   "a": "Who are Torvill and Dean (Jayne Torvill and Christopher Dean)?",
-   "tier": 4
-  },
-  {
-   "id": "the-1980s-37",
-   "q": "The 1988 NL MVP, this Dodger hit a pinch-hit walk-off home run off Dennis Eckersley in Game 1 of that year's World Series.",
-   "a": "Who is Kirk Gibson?",
-   "tier": 4
-  },
-  {
-   "id": "the-1980s-38",
-   "q": "Unveiled in 1983 and priced at $3,995 when it went on sale in 1984, this was the first commercially available handheld cellular phone.",
-   "a": "What is the DynaTAC (Motorola DynaTAC 8000X)?",
-   "tier": 4
-  },
-  {
-   "id": "the-1980s-39",
    "q": "An Argentine star's illegal opening goal against England in the 1986 World Cup quarter-final is known by this nickname, taken from his own answer about it.",
    "a": "What is the Hand of God?",
    "tier": 4
   },
   {
-   "id": "the-1980s-40",
+   "id": "the-1980s-37",
    "q": "In 1985 this social studies teacher from Concord, New Hampshire, was selected from more than 11,000 applicants to be the first teacher to fly in space.",
    "a": "Who is Christa McAuliffe?",
    "tier": 4
   },
   {
+   "id": "the-1980s-38",
+   "q": "On May 30, 1989, art students erected a 10-meter foam and papier-mâché 'Goddess of Democracy' statue facing Mao's portrait in this Beijing plaza.",
+   "a": "What is Tiananmen Square?",
+   "tier": 4
+  },
+  {
+   "id": "the-1980s-39",
+   "q": "Nominated by Ronald Reagan in 1981, this former Arizona state senator and judge became the first woman to serve on the US Supreme Court.",
+   "a": "Who is Sandra Day O'Connor?",
+   "tier": 4
+  },
+  {
+   "id": "the-1980s-40",
+   "q": "Held for 444 days, 52 Americans taken at the US Embassy in Tehran were freed in January 1981, minutes after Ronald Reagan's inauguration, ending this standoff.",
+   "a": "What is the Iran hostage crisis?",
+   "tier": 4
+  },
+  {
    "id": "the-1980s-41",
-   "q": "Invented by Kary Mullis in 1983, this lab method quickly makes huge numbers of copies of a specific DNA sequence; it earned him a 1993 Nobel Prize.",
-   "a": "What is PCR (polymerase chain reaction)?",
+   "q": "Meaning 'openness,' this Russian word was popularized in the mid-1980s by the last leader of the Soviet Union as a slogan for more government transparency.",
+   "a": "What is glasnost?",
    "tier": 5
   },
   {
    "id": "the-1980s-42",
-   "q": "Light from this explosion in the Large Magellanic Cloud reached Earth on February 23, 1987; it was the closest observed supernova since Kepler's in 1604.",
-   "a": "What is SN 1987A?",
+   "q": "Founded in August 1980 at the Lenin Shipyard in Gdańsk, this was the first independent trade union to be recognized by the state in a Warsaw Pact country.",
+   "a": "What is Solidarity (Solidarność)?",
    "tier": 5
   },
   {
    "id": "the-1980s-43",
-   "q": "In 1982, Barney Clark lived 112 days with this device, the first artificial heart permanently implanted in a human patient.",
-   "a": "What is the Jarvik-7?",
+   "q": "In 1982 Argentina and the United Kingdom fought a ten-week war over this South Atlantic archipelago.",
+   "a": "What are the Falklands (Falkland Islands, Islas Malvinas)?",
    "tier": 5
   },
   {
    "id": "the-1980s-44",
-   "q": "Unveiled in January 1983 for $9,995, this was the first mass-market computer run through a graphical user interface; Steve Jobs said it was named for his daughter.",
-   "a": "What is the Apple Lisa (Lisa)?",
+   "q": "Named for its non-violent nature, this November 1989 uprising ended communist rule in Czechoslovakia; playwright Václav Havel became president.",
+   "a": "What is the Velvet Revolution?",
    "tier": 5
   },
   {
    "id": "the-1980s-45",
-   "q": "Animated by ex-Disney artist Don Bluth, this 1983 arcade game used LaserDisc technology to show film-quality cartoon graphics.",
-   "a": "What is Dragon's Lair?",
+   "q": "In March 1989 this supertanker struck Bligh Reef in Alaska's Prince William Sound, spilling more than 10 million gallons of crude oil.",
+   "a": "What is the Exxon Valdez (Exxon Valdez oil spill)?",
    "tier": 5
   },
   {
    "id": "the-1980s-46",
-   "q": "Advertised as 'the first computer-generated TV presenter,' this stuttering 1985 Channel 4 character was really actor Matt Frewer in prosthetic makeup.",
-   "a": "Who is Max Headroom?",
-   "tier": 5
-  },
-  {
-   "id": "the-1980s-47",
-   "q": "In 1981, during a craze named after him, this Mexican Dodgers pitcher became the only player ever to win Rookie of the Year and the Cy Young Award in the same season.",
-   "a": "Who is Fernando Valenzuela?",
-   "tier": 5
-  },
-  {
-   "id": "the-1980s-48",
-   "q": "After the 1983 video game crash, Nintendo pitched its 1985 American console launch as a sophisticated toy by bundling this little robot accessory.",
-   "a": "Who is R.O.B. (Robotic Operating Buddy)?",
-   "tier": 5
-  },
-  {
-   "id": "the-1980s-49",
    "q": "Agreed in September 1987, this international treaty protects the ozone layer by phasing out ozone-depleting substances.",
    "a": "What is the Montreal Protocol?",
    "tier": 5
   },
   {
+   "id": "the-1980s-47",
+   "q": "Named for a nearby peak in the Santa Cruz Mountains, this magnitude 6.9 quake hit the San Francisco Bay Area on October 17, 1989, just before a World Series game.",
+   "a": "What is the Loma Prieta earthquake?",
+   "tier": 5
+  },
+  {
+   "id": "the-1980s-48",
+   "q": "On October 19, 1987, the Dow Jones Industrial Average fell 508 points, or 22.6%, its largest one-day percentage drop ever, in this crash named for a day of the week.",
+   "a": "What is Black Monday?",
+   "tier": 5
+  },
+  {
+   "id": "the-1980s-49",
+   "q": "Revealed in November 1986, this political scandal involved secret US arms sales to Ayatollah Khomeini's government, with proceeds used to fund rebels fighting Nicaragua's government.",
+   "a": "What is the Iran–Contra affair (Iran-Contra)?",
+   "tier": 5
+  },
+  {
    "id": "the-1980s-50",
-   "q": "Released seven weeks before they won the NFL title in January 1986, this Chicago Bears charity single earned a Grammy nomination.",
-   "a": "What is 'The Super Bowl Shuffle'?",
+   "q": "Walter Mondale's 1984 running mate, this New York congresswoman was the first woman nominated for vice president by a major American party.",
+   "a": "Who is Geraldine Ferraro?",
    "tier": 5
   }
  ],
@@ -399,6 +399,32 @@
   },
   {
    "id": "the-1980s-m08",
+   "tier": 2,
+   "q": "Name this singer, shown in 1988; that April she became the first artist with seven consecutive No. 1 singles on the Billboard Hot 100.",
+   "a": "Who is Whitney Houston?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Whitney_Houston_in_1988.png/960px-Whitney_Houston_in_1988.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Whitney_Houston_in_1988.png",
+    "credit": "Galaxy Artist Management",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "the-1980s-m09",
+   "tier": 2,
+   "q": "Name this New Jersey rocker, shown in 1987, whose band's 1986 album Slippery When Wet included the No. 1 hit 'Livin' on a Prayer.'",
+   "a": "Who is Jon Bon Jovi (Bon Jovi)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Jon_Bon_Jovi_87.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jon_Bon_Jovi_87.jpg",
+    "credit": "Jonathan King",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "the-1980s-m10",
    "tier": 3,
    "q": "Name this singer nicknamed 'the Boss,' shown on the tour for his 1984 album Born in the U.S.A., his most successful.",
    "a": "Who is Bruce Springsteen?",
@@ -411,7 +437,7 @@
    }
   },
   {
-   "id": "the-1980s-m09",
+   "id": "the-1980s-m11",
    "tier": 3,
    "q": "Name this Sony brand of portable CD player; the first model, the D-50, launched in 1984.",
    "a": "What is the Discman?",
@@ -424,7 +450,7 @@
    }
   },
   {
-   "id": "the-1980s-m10",
+   "id": "the-1980s-m12",
    "tier": 3,
    "q": "Name this French wrestler, billed as 'the Eighth Wonder of the World,' who headlined WrestleMania III against Hulk Hogan in 1987.",
    "a": "Who is André the Giant?",
@@ -437,8 +463,21 @@
    }
   },
   {
-   "id": "the-1980s-m11",
+   "id": "the-1980s-m13",
    "tier": 3,
+   "q": "Name this man, shown as vice president; in 1988 he became the first sitting vice president elected president since Martin Van Buren in 1836.",
+   "a": "Who is George H. W. Bush?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/George_H._W._Bush_vice_presidential_portrait_%28cropped_3x4%29.jpg/960px-George_H._W._Bush_vice_presidential_portrait_%28cropped_3x4%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:George_H._W._Bush_vice_presidential_portrait_(cropped_3x4).jpg",
+    "credit": "Official US government portrait (unknown photographer)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "the-1980s-m14",
+   "tier": 4,
    "q": "Name this English band, fronted by Boy George, whose 'Karma Chameleon' was the UK's biggest-selling single of 1983.",
    "a": "Who are Culture Club?",
    "media": {
@@ -450,33 +489,7 @@
    }
   },
   {
-   "id": "the-1980s-m12",
-   "tier": 3,
-   "q": "Name this 4×4×4 puzzle, released in 1981 as a harder follow-up to a famous cube; it was nearly called the Sebestiny Cube.",
-   "a": "What is Rubik's Revenge?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Rubiks_revenge_scrambled.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Rubiks_revenge_scrambled.jpg",
-    "credit": "Mike Gonzalez (TheCoffee)",
-    "license": "CC BY-SA 3.0"
-   }
-  },
-  {
-   "id": "the-1980s-m13",
-   "tier": 3,
-   "q": "In 1984 Bruce McCandless made the first untethered spacewalk using this backpack device. Name it.",
-   "a": "What is the Manned Maneuvering Unit (MMU)?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Bruce_McCandless_II_during_EVA_in_1984.jpg/960px-Bruce_McCandless_II_during_EVA_in_1984.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Bruce_McCandless_II_during_EVA_in_1984.jpg",
-    "credit": "NASA",
-    "license": "Public domain"
-   }
-  },
-  {
-   "id": "the-1980s-m14",
+   "id": "the-1980s-m15",
    "tier": 4,
    "q": "Name this Birmingham band, stars of the New Romantic scene, known for 'Hungry Like the Wolf' and 'Rio.'",
    "a": "Who are Duran Duran?",
@@ -489,7 +502,7 @@
    }
   },
   {
-   "id": "the-1980s-m15",
+   "id": "the-1980s-m16",
    "tier": 4,
    "q": "Name this Gdańsk shipyard electrician, shown in 1980, who led the Solidarity union and won the 1983 Nobel Peace Prize.",
    "a": "Who is Lech Wałęsa?",
@@ -502,28 +515,15 @@
    }
   },
   {
-   "id": "the-1980s-m16",
-   "tier": 4,
-   "q": "Name this giant storm on Neptune, photographed by a NASA probe in 1989.",
-   "a": "What is the Great Dark Spot?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Great_Dark_Spot_%28cropped%29.jpg/960px-Great_Dark_Spot_%28cropped%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Great_Dark_Spot_(cropped).jpg",
-    "credit": "NASA",
-    "license": "Public domain"
-   }
-  },
-  {
    "id": "the-1980s-m17",
    "tier": 4,
-   "q": "In 1983 this US Air Force pilot became the first African American to fly in space. Name him.",
-   "a": "Who is Guion Bluford (Guy Bluford)?",
+   "q": "Name this Queens hip-hop trio, shown in 1986, the first hip-hop act to go platinum; their 'Walk This Way' remake featured Aerosmith.",
+   "a": "Who are Run-DMC?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Guion_Bluford_-_1978_%28close_up_cropped%29.jpg/960px-Guion_Bluford_-_1978_%28close_up_cropped%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Guion_Bluford_-_1978_(close_up_cropped).jpg",
-    "credit": "NASA",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Run-DMC_in_1986.jpg/960px-Run-DMC_in_1986.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Run-DMC_in_1986.jpg",
+    "credit": "Not credited",
     "license": "Public domain"
    }
   },
@@ -543,19 +543,6 @@
   {
    "id": "the-1980s-m19",
    "tier": 5,
-   "q": "In October 1986 a US president and a Soviet leader held talks in this white house, Höfði. Name the meeting.",
-   "a": "What is the Reykjavík Summit?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/H%C3%B6f%C3%B0i.jpg/960px-H%C3%B6f%C3%B0i.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B6f%C3%B0i.jpg",
-    "credit": "Polarlys",
-    "license": "CC BY 2.5"
-   }
-  },
-  {
-   "id": "the-1980s-m20",
-   "tier": 5,
    "q": "Watch: on 23 August 1989 about two million people joined hands across Estonia, Latvia and Lithuania. Name this protest.",
    "a": "What is the Baltic Way (Baltic Chain)?",
    "media": {
@@ -564,6 +551,32 @@
     "page": "https://commons.wikimedia.org/wiki/File:Baltic_Way_super_8_footage_by_Margus_Kiis.webm",
     "credit": "Margus Kiis",
     "license": "CC BY 3.0"
+   }
+  },
+  {
+   "id": "the-1980s-m20",
+   "tier": 5,
+   "q": "Name this woman, shown in 1986, who became the Philippines' first female president after the People Power Revolution ousted Ferdinand Marcos.",
+   "a": "Who is Corazon Aquino (Cory Aquino)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Corazon_Aquino_1986.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Corazon_Aquino_1986.jpg",
+    "credit": "Airman Gerald B. Johnson",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "the-1980s-m21",
+   "tier": 5,
+   "q": "Name this leader, shown in 1989; after the 1988 election she became the first woman elected to head a democratic government in a Muslim-majority country.",
+   "a": "Who is Benazir Bhutto?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Benazir_bhutto_1989_cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Benazir_bhutto_1989_cropped.jpg",
+    "credit": "SRA Gerald B. Johnson, United States Department of Defense",
+    "license": "Public domain"
    }
   }
  ]

@@ -30,8 +30,8 @@
   },
   {
    "id": "the-1990s-05",
-   "q": "Tinky Winky, Dipsy, Laa-Laa and Po are the four screen-bellied characters of this BBC preschool show that debuted in 1997.",
-   "a": "What are the Teletubbies?",
+   "q": "Elton John and Tim Rice wrote the songs for this 1994 Disney film about the young prince Simba, the highest-grossing movie of that year.",
+   "a": "What is The Lion King?",
    "tier": 1
   },
   {
@@ -78,13 +78,13 @@
   },
   {
    "id": "the-1990s-13",
-   "q": "Airing 1993–1999 and winning 19 Emmy Awards, this Seattle-made kids' show was known for quirky humor and rapid-fire, MTV-style pacing.",
-   "a": "What is Bill Nye the Science Guy?",
+   "q": "This former Arkansas governor beat incumbent George H. W. Bush and Ross Perot in the 1992 election to become the 42nd US president.",
+   "a": "Who is Bill Clinton?",
    "tier": 2
   },
   {
    "id": "the-1990s-14",
-   "q": "Opened in 1994, this 50-km railway link between Folkestone and Coquelles has the world's longest undersea section of its kind.",
+   "q": "Opened in 1994, this 50-km undersea rail link is still the only fixed link between Great Britain and mainland Europe.",
    "a": "What is the Channel Tunnel (Chunnel)?",
    "tier": 2
   },
@@ -114,8 +114,8 @@
   },
   {
    "id": "the-1990s-19",
-   "q": "Premiering on Nick Jr. in 1996, this show had host Steve and viewers follow paw prints left by an animated puppy.",
-   "a": "What is Blue's Clues?",
+   "q": "Freed in 1990 after 27 years in prison, this anti-apartheid leader became South Africa's first Black president in 1994.",
+   "a": "Who is Nelson Mandela?",
    "tier": 2
   },
   {
@@ -138,50 +138,50 @@
   },
   {
    "id": "the-1990s-23",
-   "q": "These 1990s books of autostereograms hid 3D images that popped out only if you relaxed your focus and stared 'through' the page.",
-   "a": "What is Magic Eye?",
-   "tier": 3
-  },
-  {
-   "id": "the-1990s-24",
    "q": "Regis Philbin hosted the US version of this game show, which premiered in 1999 and asked contestants if that was their 'final answer.'",
    "a": "What is Who Wants to Be a Millionaire?",
    "tier": 3
   },
   {
-   "id": "the-1990s-25",
+   "id": "the-1990s-24",
    "q": "Launched in June 1999 by Shawn Fanning and Sean Parker, this file-sharing service let users swap MP3s until lawsuits shut it down in 2001.",
    "a": "What is Napster?",
    "tier": 3
   },
   {
-   "id": "the-1990s-26",
+   "id": "the-1990s-25",
    "q": "Operation Desert Storm, launched in January 1991, was the combat phase of this conflict to free Kuwait from Iraq.",
    "a": "What is the Gulf War (Persian Gulf War)?",
    "tier": 3
   },
   {
-   "id": "the-1990s-27",
+   "id": "the-1990s-26",
    "q": "Designed by Jony Ive's team, this 1998 Apple all-in-one computer had a translucent, teardrop-shaped plastic case.",
    "a": "What is the iMac (iMac G3)?",
    "tier": 3
   },
   {
-   "id": "the-1990s-28",
-   "q": "Brothers Isaac, Taylor and Zac from Tulsa hit No. 1 in the US and UK in 1997 with this nonsense-titled song.",
-   "a": "What is 'MMMBop'?",
-   "tier": 3
-  },
-  {
-   "id": "the-1990s-29",
+   "id": "the-1990s-27",
    "q": "This man became Russia's first popularly elected head of state in 1991 and served as its president until 1999.",
    "a": "Who is Boris Yeltsin?",
    "tier": 3
   },
   {
-   "id": "the-1990s-30",
+   "id": "the-1990s-28",
    "q": "Sarah Michelle Gellar starred in this 1997 TV series as a teenager chosen to fight the forces of darkness in Sunnydale, California.",
    "a": "What is Buffy the Vampire Slayer?",
+   "tier": 3
+  },
+  {
+   "id": "the-1990s-29",
+   "q": "Boosted by a Bayside Boys remix, this Spanish duo's song spent 14 weeks at No. 1 on the Billboard Hot 100 in 1996 and set off a famous dance craze.",
+   "a": "What is the 'Macarena'?",
+   "tier": 3
+  },
+  {
+   "id": "the-1990s-30",
+   "q": "On Christmas Day 1991, Mikhail Gorbachev resigned and the red hammer-and-sickle flag came down over the Kremlin as this country ceased to exist.",
+   "a": "What is the Soviet Union (USSR)?",
    "tier": 3
   },
   {
@@ -192,116 +192,116 @@
   },
   {
    "id": "the-1990s-32",
-   "q": "Created as a prop for Kevin in 'Home Alone 2', this Tiger Electronics cassette recorder with a voice changer became a must-have toy in 1993.",
-   "a": "What is the Talkboy?",
-   "tier": 4
-  },
-  {
-   "id": "the-1990s-33",
-   "q": "Discovered separately by two astronomers on July 23, 1995, this bright visitor stayed visible to the naked eye for a record 18 months.",
-   "a": "What is Hale–Bopp (Comet Hale–Bopp)?",
-   "tier": 4
-  },
-  {
-   "id": "the-1990s-34",
-   "q": "Perry Farrell of Jane's Addiction created this music festival in 1991 as a farewell tour; it now runs each summer in Chicago's Grant Park.",
-   "a": "What is Lollapalooza?",
-   "tier": 4
-  },
-  {
-   "id": "the-1990s-35",
    "q": "Known as the 'Queen of Tejano Music,' this Texas singer won a Grammy for her album 'Live!' at the 1994 ceremony.",
    "a": "Who is Selena (Selena Quintanilla)?",
    "tier": 4
   },
   {
-   "id": "the-1990s-36",
-   "q": "Microsoft sold this digital multimedia encyclopedia, first on CD-ROM, from 1993 to 2009.",
-   "a": "What is Encarta?",
-   "tier": 4
-  },
-  {
-   "id": "the-1990s-37",
+   "id": "the-1990s-33",
    "q": "Adopted in December 1997 in a Japanese city, this treaty committed developed countries to cut greenhouse gas emissions.",
    "a": "What is the Kyoto Protocol?",
    "tier": 4
   },
   {
+   "id": "the-1990s-34",
+   "q": "Brothers Isaac, Taylor and Zac from Tulsa hit No. 1 in the US and UK in 1997 with this nonsense-titled song.",
+   "a": "What is 'MMMBop'?",
+   "tier": 4
+  },
+  {
+   "id": "the-1990s-35",
+   "q": "At midnight on July 1, 1997, Britain handed this territory over to China, ending 156 years of British rule.",
+   "a": "What is Hong Kong?",
+   "tier": 4
+  },
+  {
+   "id": "the-1990s-36",
+   "q": "Born at Scotland's Roslin Institute in July 1996, this Finn-Dorset ewe was the first mammal ever cloned from an adult cell.",
+   "a": "Who is Dolly (Dolly the sheep)?",
+   "tier": 4
+  },
+  {
+   "id": "the-1990s-37",
+   "q": "In June 1994, TV networks cut away from the NBA Finals to show this ex-NFL star riding in a white Ford Bronco; his 1995 trial ended in acquittal.",
+   "a": "Who is O. J. Simpson?",
+   "tier": 4
+  },
+  {
    "id": "the-1990s-38",
-   "q": "Oasis, Blur, Suede and Pulp were the 'big four' of this 1990s UK music movement, which peaked with a 1995 chart battle.",
-   "a": "What is Britpop?",
+   "q": "Its name blends the Japanese words for 'egg' and 'watch'; this Bandai digital pet, which needed feeding and cleaning, became a global fad in 1997.",
+   "a": "What is the Tamagotchi?",
    "tier": 4
   },
   {
    "id": "the-1990s-39",
-   "q": "On this 1993–95 Nickelodeon game show, kid teams like the Blue Barracudas and Purple Parrots took advice from a talking stone head named Olmec.",
-   "a": "What is Legends of the Hidden Temple?",
+   "q": "Magic Johnson, Larry Bird and Michael Jordan led this US squad, the first Olympic roster with active NBA players, to gold at the 1992 Barcelona Games.",
+   "a": "What is the Dream Team?",
    "tier": 4
   },
   {
    "id": "the-1990s-40",
-   "q": "This Finnish software engineer began writing the Linux kernel in 1991.",
-   "a": "Who is Linus Torvalds?",
+   "q": "Companies spent hundreds of billions fixing this glitch before January 1, 2000, because old programs stored years as two digits.",
+   "a": "What is Y2K (the Y2K bug, millennium bug)?",
    "tier": 4
   },
   {
    "id": "the-1990s-41",
-   "q": "Fragments of this icy body, torn apart by Jupiter's gravity in 1992, slammed into the planet in July 1994, the first collision of Solar System objects ever directly observed.",
-   "a": "What is Shoemaker–Levy 9?",
-   "tier": 5
-  },
-  {
-   "id": "the-1990s-42",
    "q": "Signed on April 10, 1998, this pair of agreements ended most of the violence of Northern Ireland's Troubles.",
    "a": "What is the Good Friday Agreement (Belfast Agreement)?",
    "tier": 5
   },
   {
-   "id": "the-1990s-43",
+   "id": "the-1990s-42",
    "q": "Concluded in 1992 by twelve countries and named for a Dutch city, this pact founded the European Union.",
    "a": "What is the Maastricht Treaty?",
    "tier": 5
   },
   {
-   "id": "the-1990s-44",
-   "q": "Founded by Canadian singer Sarah McLachlan, this touring festival of 1997–1999 featured only female solo artists and female-led bands.",
-   "a": "What is Lilith Fair?",
-   "tier": 5
-  },
-  {
-   "id": "the-1990s-45",
+   "id": "the-1990s-43",
    "q": "Named for the city where secret talks began, these 1993 and 1995 agreements had Israel and the PLO formally recognize each other.",
    "a": "What are the Oslo Accords?",
    "tier": 5
   },
   {
-   "id": "the-1990s-46",
+   "id": "the-1990s-44",
    "q": "Coca-Cola launched Tab Clear as a copy to sabotage this rival clear cola, which hit US shelves in 1992 and was gone by late 1993.",
    "a": "What is Crystal Pepsi?",
    "tier": 5
   },
   {
+   "id": "the-1990s-45",
+   "q": "Perry Farrell of Jane's Addiction created this music festival in 1991 as a farewell tour; it now runs each summer in Chicago's Grant Park.",
+   "a": "What is Lollapalooza?",
+   "tier": 5
+  },
+  {
+   "id": "the-1990s-46",
+   "q": "Oasis, Blur, Suede and Pulp were the 'big four' of this 1990s UK music movement, which peaked with a 1995 chart battle.",
+   "a": "What is Britpop?",
+   "tier": 5
+  },
+  {
    "id": "the-1990s-47",
-   "q": "Galoob's mid-1990s dolls had foam wings and flew up, spinning like a helicopter, when you pulled a string on the base.",
-   "a": "What are Sky Dancers?",
+   "q": "This Philippine volcano's June 1991 blast, the second-largest volcanic eruption of the 20th century, sent an ash cloud 35 km into the sky.",
+   "a": "What is Mount Pinatubo (Pinatubo)?",
    "tier": 5
   },
   {
    "id": "the-1990s-48",
-   "q": "In 1994, math professor Thomas Nicely found that this Intel chip line sometimes divided numbers wrong, leading to the first full recall of a computer chip.",
-   "a": "What is the Pentium (Pentium processor)?",
+   "q": "Striking Homestead, Florida, as a Category 5 storm in August 1992, it was the costliest storm to hit the US until Katrina in 2005.",
+   "a": "What is Hurricane Andrew?",
    "tier": 5
   },
   {
    "id": "the-1990s-49",
-   "q": "Its name came from the phrase 'I seek you'; this Israeli-made instant messenger launched in November 1996 and was bought by AOL in 1998.",
-   "a": "What is ICQ?",
+   "q": "Leading 'New Labour' to a 418-seat landslide in May 1997, he became Britain's youngest prime minister of the 20th century.",
+   "a": "Who is Tony Blair?",
    "tier": 5
   },
   {
    "id": "the-1990s-50",
-   "q": "Launched in December 1995, this Palo Alto search engine, whose name means 'high view' in Spanish, is credited with the first CAPTCHA.",
-   "a": "What is AltaVista?",
+   "q": "Muhammad Ali lit the Olympic cauldron to open the 1996 Summer Games in this city, held 100 years after the first modern Olympics.",
+   "a": "What is Atlanta?",
    "tier": 5
   }
  ],
@@ -347,6 +347,32 @@
   },
   {
    "id": "the-1990s-m04",
+   "tier": 1,
+   "q": "Name this owl-like talking robot toy from Tiger Electronics, the must-have gift of the 1998 holiday season.",
+   "a": "What is a Furby?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/1998_Furby_yayyyy.jpg/960px-1998_Furby_yayyyy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1998_Furby_yayyyy.jpg",
+    "credit": "Hydra1979",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "the-1990s-m05",
+   "tier": 1,
+   "q": "Name this man, who served two terms as US president from 1993 to 2001.",
+   "a": "Who is Bill Clinton?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/960px-Bill_Clinton.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg",
+    "credit": "Bob McNeely, The White House",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "the-1990s-m06",
    "tier": 2,
    "q": "Listen: this screeching sound was made by what kind of 1990s connection to the internet?",
    "a": "What is dial-up (a dial-up modem)?",
@@ -359,7 +385,7 @@
    }
   },
   {
-   "id": "the-1990s-m05",
+   "id": "the-1990s-m07",
    "tier": 2,
    "q": "Name this pocket gadget, widely used through the late 1990s, that received short messages on a tiny screen.",
    "a": "What is a pager (beeper)?",
@@ -372,7 +398,7 @@
    }
   },
   {
-   "id": "the-1990s-m06",
+   "id": "the-1990s-m08",
    "tier": 2,
    "q": "Name this golfer, shown in 1997, the year he won the Masters by a record 12 strokes at age 21.",
    "a": "Who is Tiger Woods?",
@@ -385,7 +411,7 @@
    }
   },
   {
-   "id": "the-1990s-m07",
+   "id": "the-1990s-m09",
    "tier": 2,
    "q": "Name this bow-tied TV host whose fast-paced 1990s show taught kids physics, biology and more.",
    "a": "Who is Bill Nye (the Science Guy)?",
@@ -398,8 +424,21 @@
    }
   },
   {
-   "id": "the-1990s-m08",
+   "id": "the-1990s-m10",
    "tier": 2,
+   "q": "Name this leader, shown casting his ballot in 1994 in the election that made him South Africa's president.",
+   "a": "Who is Nelson Mandela?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Mandela_voting_in_1994.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mandela_voting_in_1994.jpg",
+    "credit": "Paul Weinberg",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "the-1990s-m11",
+   "tier": 3,
    "q": "Name this Canadian singer whose 'My Heart Will Go On' was the love theme from 1997's 'Titanic.'",
    "a": "Who is Celine Dion?",
    "media": {
@@ -411,7 +450,7 @@
    }
   },
   {
-   "id": "the-1990s-m09",
+   "id": "the-1990s-m12",
    "tier": 3,
    "q": "Burning oil wells like these, photographed south of Kuwait City, came at the end of which 1991 war?",
    "a": "What is the Gulf War (Persian Gulf War)?",
@@ -424,7 +463,7 @@
    }
   },
   {
-   "id": "the-1990s-m10",
+   "id": "the-1990s-m13",
    "tier": 3,
    "q": "Relax your eyes and a hidden 3D shape pops out. Pictures like this were a 1990s craze thanks to what book series?",
    "a": "What is Magic Eye?",
@@ -437,7 +476,7 @@
    }
   },
   {
-   "id": "the-1990s-m11",
+   "id": "the-1990s-m14",
    "tier": 3,
    "q": "Fireworks over Berlin's Brandenburg Gate in October 1990 celebrated what historic event?",
    "a": "What is German reunification?",
@@ -450,8 +489,8 @@
    }
   },
   {
-   "id": "the-1990s-m12",
-   "tier": 3,
+   "id": "the-1990s-m15",
+   "tier": 4,
    "q": "Name this band of brothers from Tulsa, Oklahoma, whose 1997 hit 'MMMBop' topped the charts in the US and UK.",
    "a": "Who is Hanson?",
    "media": {
@@ -463,20 +502,7 @@
    }
   },
   {
-   "id": "the-1990s-m13",
-   "tier": 4,
-   "q": "Name this bright visitor, seen here in March 1997, which stayed visible to the naked eye for a record 18 months.",
-   "a": "What is Hale–Bopp (Comet Hale–Bopp)?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Comet-Hale-Bopp-29-03-1997_hires_adj.jpg/960px-Comet-Hale-Bopp-29-03-1997_hires_adj.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Comet-Hale-Bopp-29-03-1997_hires_adj.jpg",
-    "credit": "Philipp Salzgeber",
-    "license": "CC BY-SA 2.0 at"
-   }
-  },
-  {
-   "id": "the-1990s-m14",
+   "id": "the-1990s-m16",
    "tier": 4,
    "q": "Name this man, Russia's first popularly elected head of state, who served as its president from 1991 to 1999.",
    "a": "Who is Boris Yeltsin?",
@@ -489,8 +515,21 @@
    }
   },
   {
-   "id": "the-1990s-m15",
+   "id": "the-1990s-m17",
    "tier": 4,
+   "q": "Name this famous animal, now displayed in a museum in Edinburgh, who in 1996 became the first mammal cloned from an adult cell.",
+   "a": "Who is Dolly (Dolly the sheep)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dolly_the_Sheep_National_Museum_of_Scotland.jpg/960px-Dolly_the_Sheep_National_Museum_of_Scotland.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dolly_the_Sheep_National_Museum_of_Scotland.jpg",
+    "credit": "Sgerbic",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "the-1990s-m18",
+   "tier": 5,
    "q": "Name this 'Queen of Tejano Music,' pictured in 1987, whose 1994 album 'Amor Prohibido' was a smash.",
    "a": "Who is Selena (Selena Quintanilla)?",
    "media": {
@@ -502,55 +541,29 @@
    }
   },
   {
-   "id": "the-1990s-m16",
-   "tier": 4,
-   "q": "Name this little rover, which reached Mars on July 4, 1997, as part of the Pathfinder mission.",
-   "a": "What is Sojourner?",
+   "id": "the-1990s-m19",
+   "tier": 5,
+   "q": "This giant ash cloud rose in June 1991 from which Philippine volcano, in the second-largest volcanic eruption of the 20th century?",
+   "a": "What is Mount Pinatubo (Pinatubo)?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Sojourner_on_Mars_PIA01122.jpg/960px-Sojourner_on_Mars_PIA01122.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Sojourner_on_Mars_PIA01122.jpg",
-    "credit": "NASA",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Eruption_of_Mount_Pinatubo%2C_June_15%2C_1991.jpg/960px-Eruption_of_Mount_Pinatubo%2C_June_15%2C_1991.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Eruption_of_Mount_Pinatubo,_June_15,_1991.jpg",
+    "credit": "NOAA/NGDC, R. Lapointe, U.S. Air Force.",
     "license": "Public domain"
    }
   },
   {
-   "id": "the-1990s-m17",
+   "id": "the-1990s-m20",
    "tier": 5,
-   "q": "The dark marks on Jupiter in this Hubble image were left in 1994 by fragments of what comet?",
-   "a": "What is Shoemaker–Levy 9?",
+   "q": "Seen by satellite on August 25, 1992, this storm had just struck South Florida as a Category 5. Name it.",
+   "a": "What is Hurricane Andrew?",
    "media": {
     "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Comet_Shoemaker-Levy_9_Impact_Site_on_Jupiter.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Comet_Shoemaker-Levy_9_Impact_Site_on_Jupiter.jpg",
-    "credit": "NASA Hubble",
-    "license": "CC BY 2.0"
-   }
-  },
-  {
-   "id": "the-1990s-m18",
-   "tier": 5,
-   "q": "Name this Finnish-American programmer who began writing the Linux kernel in 1991.",
-   "a": "Who is Linus Torvalds?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/LinuxCon_Europe_Linus_Torvalds_03_%28cropped%29.jpg/960px-LinuxCon_Europe_Linus_Torvalds_03_%28cropped%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg",
-    "credit": "Krd (photo), Von Sprat (crop/extraction)",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "id": "the-1990s-m19",
-   "tier": 5,
-   "q": "Seen from the back, this silver cassette recorder with a SLOW switch was a must-have 1993 toy, first made as a prop for 'Home Alone 2.' Name it.",
-   "a": "What is the Talkboy (Deluxe Talkboy)?",
-   "media": {
-    "type": "image",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Reverse_side_of_Deluxe_Talkboy_on_table.jpg/960px-Reverse_side_of_Deluxe_Talkboy_on_table.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Reverse_side_of_Deluxe_Talkboy_on_table.jpg",
-    "credit": "Y2kcrazyjoker4",
-    "license": "CC BY-SA 4.0"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Andrew_1992-08-25_2200Z.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Andrew_1992-08-25_2200Z.jpg",
+    "credit": "VAS Imagery from NOAA's GOES-7 Satellite",
+    "license": "Public domain"
    }
   }
  ]
