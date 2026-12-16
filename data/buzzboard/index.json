@@ -403,7 +403,7 @@
    "slug": "belmont",
    "name": "Belmont, MA",
    "group": "Geography",
-   "count": 65,
+   "count": 64,
    "perTier": 10
   },
   {
@@ -561,10 +561,24 @@
    "perTier": 10
   },
   {
+   "slug": "the-1980s",
+   "name": "The 1980s",
+   "group": "History",
+   "count": 70,
+   "perTier": 10
+  },
+  {
    "slug": "the-1990s",
    "name": "The 1990s",
    "group": "History",
    "count": 69,
+   "perTier": 10
+  },
+  {
+   "slug": "the-2000s",
+   "name": "The 2000s",
+   "group": "History",
+   "count": 70,
    "perTier": 10
   },
   {
