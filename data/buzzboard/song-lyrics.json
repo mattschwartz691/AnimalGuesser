@@ -1,0 +1,570 @@
+{
+ "category": "Song Lyrics",
+ "slug": "song-lyrics",
+ "group": "Entertainment",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "song-lyrics-01",
+   "q": "Elsa ends this Oscar-winning 2013 Frozen song by declaring, \"The cold never bothered me anyway.\"",
+   "a": "What is 'Let It Go'?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-02",
+   "q": "Gemini 6 astronauts played this 1857 tune, first titled \"The One Horse Open Sleigh,\" on a smuggled harmonica and bells in a 1965 space prank.",
+   "a": "What is 'Jingle Bells'?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-03",
+   "q": "In this 1981 Journey song, a city boy \"born and raised in south Detroit\" boards a midnight train with a small-town girl.",
+   "a": "What is 'Don't Stop Believin''?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-04",
+   "q": "\"Hey, I just met you, and this is crazy\" — then Carly Rae Jepsen hands over her number in this 2012 smash.",
+   "a": "What is 'Call Me Maybe'?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-05",
+   "q": "Pharrell Williams says to clap along \"if you feel like a room without a roof\" in this song from Despicable Me 2.",
+   "a": "What is 'Happy'?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-06",
+   "q": "This 1975 Queen epic asks whether life is real or \"just fantasy, caught in a landslide,\" and later name-drops Galileo and Scaramouche.",
+   "a": "What is 'Bohemian Rhapsody'?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-07",
+   "q": "Lil Nas X's chorus \"Can't nobody tell me nothing\" comes from this country-rap song that topped the Hot 100 for 19 straight weeks in 2019.",
+   "a": "What is 'Old Town Road'?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-08",
+   "q": "In this 2021 Encanto song, the Madrigal family insists they never discuss a certain uncle who could see the future.",
+   "a": "What is 'We Don't Talk About Bruno'?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-09",
+   "q": "Katy Perry opens this 2010 anthem by asking, \"Do you ever feel like a plastic bag\"?",
+   "a": "What is 'Firework'?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-10",
+   "q": "Taylor Swift sings that \"the players gonna play\" and the haters gonna hate in this 2014 lead single from her album 1989.",
+   "a": "What is 'Shake It Off'?",
+   "tier": 1
+  },
+  {
+   "id": "song-lyrics-11",
+   "q": "OutKast told listeners to \"shake it like a Polaroid picture\" in this 2003 hit — though shaking an instant photo doesn't actually make it dry faster.",
+   "a": "What is 'Hey Ya!'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-12",
+   "q": "\"You can tell by the way I use my walk\" opens this Bee Gees disco hit, whose beat is used to teach the pace of CPR chest compressions.",
+   "a": "What is 'Stayin' Alive'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-13",
+   "q": "ABBA's only Billboard Hot 100 No. 1, from 1976, celebrates a 17-year-old girl having the time of her life at the disco.",
+   "a": "What is 'Dancing Queen'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-14",
+   "q": "Survivor wrote this 1982 Rocky III theme after Queen refused to let Sylvester Stallone use \"Another One Bites the Dust.\"",
+   "a": "What is 'Eye of the Tiger'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-15",
+   "q": "Sebastian the crab tries to convince Ariel that life underwater beats life among humans in this Oscar-winning calypso from The Little Mermaid.",
+   "a": "What is 'Under the Sea'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-16",
+   "q": "BTS's first song recorded entirely in English was this upbeat 2020 disco-pop single named for an explosive.",
+   "a": "What is 'Dynamite'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-17",
+   "q": "John Denver calls a state \"almost heaven\" in the first line of this 1971 song, an official West Virginia state anthem since 2014.",
+   "a": "What is 'Take Me Home, Country Roads'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-18",
+   "q": "Sabrina Carpenter's brashly self-confident 2024 hit from Short n' Sweet shares its name with this strong shot of coffee.",
+   "a": "What is 'Espresso'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-19",
+   "q": "Smokey Robinson wrote this 1964 Temptations hit, inspired by his wife Claudette, in which the singer has sunshine on a cloudy day.",
+   "a": "What is 'My Girl'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-20",
+   "q": "Beyoncé's 2008 hit scolds a man unwilling to propose; its famous video dance was inspired by a 1969 Bob Fosse routine.",
+   "a": "What is 'Single Ladies (Put a Ring on It)'?",
+   "tier": 2
+  },
+  {
+   "id": "song-lyrics-21",
+   "q": "Paul McCartney first wrote this song as \"Hey Jules\" to comfort young Julian Lennon; it ends with a \"na-na-na\" coda over four minutes long.",
+   "a": "What is 'Hey Jude'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-22",
+   "q": "Vanilla Ice's 1990 rap hit borrowed its bassline from Queen and David Bowie's \"Under Pressure\" — without credit at first.",
+   "a": "What is 'Ice Ice Baby'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-23",
+   "q": "June Carter co-wrote this 1963 Johnny Cash hit, in which a lovestruck singer keeps falling \"down, down, down\" into the flames.",
+   "a": "What is 'Ring of Fire'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-24",
+   "q": "Bob Dylan's 1963 protest song asks how many roads a man must walk down, then answers, \"The answer, my friend, is…\"",
+   "a": "What is 'Blowin' in the Wind'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-25",
+   "q": "Earth, Wind & Fire ask, \"Do you remember the 21st night of…\" in this 1978 song; co-writer Allee Willis begged them to drop \"ba-dee-ya.\"",
+   "a": "What is 'September'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-26",
+   "q": "\"Ground Control\" talks to the doomed astronaut Major Tom in this 1969 David Bowie song, which Chris Hadfield recorded aboard the ISS in 2013.",
+   "a": "What is 'Space Oddity'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-27",
+   "q": "This anthem from Rent counts \"five hundred twenty-five thousand, six hundred minutes\" — the number of minutes in a 365-day year.",
+   "a": "What is 'Seasons of Love'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-28",
+   "q": "Fans misheard \"Got a long list of ex-lovers\" as \"all the lonely Starbucks lovers\" in this 2014 Taylor Swift song.",
+   "a": "What is 'Blank Space'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-29",
+   "q": "Leonard Cohen's 1984 song mentions \"the fourth, the fifth, the minor fall\"; John Cale's cover of it was used in Shrek.",
+   "a": "What is 'Hallelujah'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-30",
+   "q": "In this 1967 Marvin Gaye–Tammi Terrell duet, no valley is too low and no river too wide to keep the singer from you; Diana Ross took it to No. 1 in 1970.",
+   "a": "What is 'Ain't No Mountain High Enough'?",
+   "tier": 3
+  },
+  {
+   "id": "song-lyrics-31",
+   "q": "Jimi Hendrix sometimes jokingly sang \"'Scuse me while I kiss this guy\" in concert — the famous mishearing of this 1967 song's line about the sky.",
+   "a": "What is 'Purple Haze'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-32",
+   "q": "On Friends, Phoebe sings \"Hold me close, young Tony Danza,\" sure that this 1971 Elton John song was written for the Taxi star.",
+   "a": "What is 'Tiny Dancer'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-33",
+   "q": "Otis Redding began this whistle-filled song on a Sausalito houseboat and recorded it days before his 1967 death; it became the first posthumous US No. 1.",
+   "a": "What is '(Sittin' On) The Dock of the Bay'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-34",
+   "q": "Carl Perkins built this 1955 rockabilly hit on the rhyme \"One for the money, two for the show\"; Elvis Presley covered it in 1956.",
+   "a": "What is 'Blue Suede Shoes'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-35",
+   "q": "Biz Markie's 1989 hit is about a girl who insists the other guy is only this; its sung chorus borrows from Freddie Scott's \"(You) Got What I Need.\"",
+   "a": "What is 'Just a Friend'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-36",
+   "q": "Doris Day introduced this Oscar-winning song in Hitchcock's The Man Who Knew Too Much (1956); its verses follow the narrator from childhood to parenthood.",
+   "a": "What is 'Que Sera, Sera'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-37",
+   "q": "The faded glamour cat Grizabella sings this Andrew Lloyd Webber show tune in Cats, with lyrics based on poems by T. S. Eliot.",
+   "a": "What is 'Memory'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-38",
+   "q": "Simon & Garfunkel's 1966 arrangement of this old English ballad repeats the herbs \"parsley, sage, rosemary and thyme.\"",
+   "a": "What is 'Scarborough Fair'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-39",
+   "q": "The FBI spent 31 months on the Kingsmen's mumbled 1963 version of this Richard Berry song and concluded its words could not be interpreted.",
+   "a": "What is 'Louie Louie'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-40",
+   "q": "Gladys Knight & the Pips released this Motown song first, in 1967; Marvin Gaye's 1968 version topped the charts, and the California Raisins sang it in ads.",
+   "a": "What is 'I Heard It Through the Grapevine'?",
+   "tier": 4
+  },
+  {
+   "id": "song-lyrics-41",
+   "q": "Writer Sylvia Wright coined the word \"mondegreen\" after mishearing \"laid him on the green\" as \"Lady Mondegreen\" in this Scottish ballad.",
+   "a": "What is 'The Bonnie Earl o' Moray'?",
+   "tier": 5
+  },
+  {
+   "id": "song-lyrics-42",
+   "q": "HAL 9000 sings this 1892 Harry Dacre song while being shut down in 2001: A Space Odyssey; its chorus pleads, \"Give me your answer, do!\"",
+   "a": "What is 'Daisy Bell'?",
+   "tier": 5
+  },
+  {
+   "id": "song-lyrics-43",
+   "q": "John Fogerty has playfully sung \"There's a bathroom on the right\" — the famous mishearing of a line from this 1969 Creedence Clearwater Revival hit.",
+   "a": "What is 'Bad Moon Rising'?",
+   "tier": 5
+  },
+  {
+   "id": "song-lyrics-44",
+   "q": "Its first line is \"Alas, my love, you do me wrong\"; legend wrongly credits Henry VIII with this Tudor-era tune, later used for \"What Child Is This?\"",
+   "a": "What is 'Greensleeves'?",
+   "tier": 5
+  },
+  {
+   "id": "song-lyrics-45",
+   "q": "Rolling Stone called this 1955 song's \"A-wop-bop-a-loo-mop-a-lop-bam-boom!\" the most inspired rock lyric ever recorded.",
+   "a": "What is 'Tutti Frutti'?",
+   "tier": 5
+  },
+  {
+   "id": "song-lyrics-46",
+   "q": "The Penguins recorded this 1954 doo-wop ballad, which asks \"will you be mine,\" as a demo in a garage in South Central Los Angeles.",
+   "a": "What is 'Earth Angel'?",
+   "tier": 5
+  },
+  {
+   "id": "song-lyrics-47",
+   "q": "In this 1891 Charles K. Harris waltz, an uncle never wed because he saw his sweetheart kiss another man at a dance — the man was her brother.",
+   "a": "What is 'After the Ball'?",
+   "tier": 5
+  },
+  {
+   "id": "song-lyrics-48",
+   "q": "A barber, poppies sold from a tray and \"the fireman rushes in from the pouring rain\" all appear in this 1967 Beatles single.",
+   "a": "What is 'Penny Lane'?",
+   "tier": 5
+  },
+  {
+   "id": "song-lyrics-49",
+   "q": "In the 1780 version of this carol, the fourth gift was \"colly birds\" — coal-black birds — not the \"calling birds\" sung today.",
+   "a": "What is 'The Twelve Days of Christmas'?",
+   "tier": 5
+  },
+  {
+   "id": "song-lyrics-50",
+   "q": "Many fans hear \"Bruce!\" after the title line of this 1979 ELO hit, but Jeff Lynne says he sings a made-up word, \"Groos.\"",
+   "a": "What is 'Don't Bring Me Down'?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "song-lyrics-m01",
+   "tier": 1,
+   "q": "Name this singer, who covered Carl Perkins's rockabilly hit \"Blue Suede Shoes\" in 1956.",
+   "a": "Who is Elvis Presley?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Elvis_Presley_Publicity_Photo%2C_1956.jpg/960px-Elvis_Presley_Publicity_Photo%2C_1956.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_Publicity_Photo,_1956.jpg",
+    "credit": "Edward Roth",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m02",
+   "tier": 1,
+   "q": "Name this country star, who wrote both \"Jolene\" and \"I Will Always Love You.\"",
+   "a": "Who is Dolly Parton?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Dolly_Parton_-_RCA_Press_Photo_%281970%29_%28cropped%29_2.jpg/960px-Dolly_Parton_-_RCA_Press_Photo_%281970%29_%28cropped%29_2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Dolly_Parton_-_RCA_Press_Photo_(1970)_(cropped)_2.jpg",
+    "credit": "RCA Records",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m03",
+   "tier": 1,
+   "q": "Listen: name this Christmas carol, composed by Franz Xaver Gruber.",
+   "a": "What is 'Silent Night'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Silent_Night_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Silent_Night_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3",
+    "credit": "Composition: Franz Xaver Gruber; Lyrics: John F. Young; Performance: United States Air Force Band; Recording: United Sta",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m04",
+   "tier": 1,
+   "q": "Listen: name this Christmas carol, sung here by the US Air Force Singing Sergeants.",
+   "a": "What is 'Deck the Halls'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Deck_the_Halls_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Deck_the_Halls_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3",
+    "credit": "Composition: traditional, Robert Thurston; Lyrics: Thomas Oliphant; Performance: United States Air Force Band, Singing S",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m05",
+   "tier": 1,
+   "q": "Listen: name this lullaby, whose tune is the French melody \"Ah! vous dirai-je, maman.\"",
+   "a": "What is 'Twinkle, Twinkle, Little Star'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bd/Twinkle_Twinkle_Little_Star_plain.ogg/Twinkle_Twinkle_Little_Star_plain.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Twinkle_Twinkle_Little_Star_plain.ogg",
+    "credit": "CambridgeBayWeather",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m06",
+   "tier": 2,
+   "q": "Name this Queen frontman, who wrote \"Bohemian Rhapsody\" and called it a \"mock opera.\"",
+   "a": "Who is Freddie Mercury?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg/960px-Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg",
+    "credit": "Carl Lender",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "song-lyrics-m07",
+   "tier": 2,
+   "q": "Name this \"Queen of Soul,\" whose 1967 cover of Otis Redding's \"Respect\" became her signature song.",
+   "a": "Who is Aretha Franklin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Aretha_franklin_1960s_cropped_retouched.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Aretha_franklin_1960s_cropped_retouched.jpg",
+    "credit": "Atlantic Records",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "song-lyrics-m08",
+   "tier": 2,
+   "q": "Listen: name this hymn, played here on bagpipes by a US Air Force Reserve pipe band.",
+   "a": "What is 'Amazing Grace'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Amazing_Grace_%28bagpipe%29_-_Pipe_Band_-_United_States_Air_Force_Reserve_Band.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Amazing_Grace_(bagpipe)_-_Pipe_Band_-_United_States_Air_Force_Reserve_Band.mp3",
+    "credit": "Composition: traditional; Performance: Sandy Jones (bagpipe), Scott Gunn (bagpipe), United States Air Force Reserve Pipe",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m09",
+   "tier": 2,
+   "q": "Listen: name this tune, the official state song of Connecticut.",
+   "a": "What is 'Yankee Doodle'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Yankee_Doodle_-_Concert_Band_-_United_States_Air_Force_Heritage_of_America_Band.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Yankee_Doodle_-_Concert_Band_-_United_States_Air_Force_Heritage_of_America_Band.mp3",
+    "credit": "United States Air Force Heritage of America Band",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m10",
+   "tier": 2,
+   "q": "Listen: name this patriotic song, played by the US Marine Band to Samuel A. Ward's tune \"Materna.\"",
+   "a": "What is 'America the Beautiful'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0a/%22America_the_Beautiful%22%2C_performed_by_the_United_States_Marine_Band_in_the_1950s.wav/%22America_the_Beautiful%22%2C_performed_by_the_United_States_Marine_Band_in_the_1950s.wav.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:%22America_the_Beautiful%22,_performed_by_the_United_States_Marine_Band_in_the_1950s.wav",
+    "credit": "United States Marine Band",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m11",
+   "tier": 2,
+   "q": "Listen: Nellie Melba sings this Robert Burns song in 1905. It's traditionally sung at midnight on New Year's Eve.",
+   "a": "What is 'Auld Lang Syne'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/44/Auld_Lang_Syne_-_Nelly_Melba_%281905%29.ogg/Auld_Lang_Syne_-_Nelly_Melba_%281905%29.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Auld_Lang_Syne_-_Nelly_Melba_(1905).ogg",
+    "credit": "Nellie Melba with the Band of H. M. Coldstream Guards",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m12",
+   "tier": 3,
+   "q": "Name this folk singer, shown in 1963, who asked how many roads a man must walk down.",
+   "a": "Who is Bob Dylan?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bob_Dylan_in_November_1963.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Bob_Dylan_in_November_1963.jpg",
+    "credit": "Unknown author",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m13",
+   "tier": 3,
+   "q": "Name this rock and roll pioneer, who shouted \"A-wop-bop-a-loo-mop-a-lop-bam-boom!\" in 1955.",
+   "a": "Who is Little Richard?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Little_Richard_1957_%28cropped%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Little_Richard_1957_(cropped).JPG",
+    "credit": "TGC-Topps Gum Cards",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m14",
+   "tier": 3,
+   "q": "Name this soul singer, whose \"(Sittin' On) The Dock of the Bay\" became the first posthumous US No. 1 single.",
+   "a": "Who is Otis Redding?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Otis_Redding_%283%29.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Otis_Redding_(3).png",
+    "credit": "Atco Records",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m15",
+   "tier": 3,
+   "q": "Listen: name this spiritual, a New Orleans jazz standard often played at jazz funerals.",
+   "a": "What is 'When the Saints Go Marching In' ('The Saints')?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/When_the_Saints_Go_Marching_In_-_Gateway_Brass_-_United_States_Air_Force_Band_of_the_West.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:When_the_Saints_Go_Marching_In_-_Gateway_Brass_-_United_States_Air_Force_Band_of_the_West.mp3",
+    "credit": "Composition: traditional; Performance: United States Air Force Band of the West, Gateway Brass; Recording: United States",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m16",
+   "tier": 4,
+   "q": "Name the woman on the left, who co-wrote \"Ring of Fire\" and later married the man beside her.",
+   "a": "Who is June Carter (June Carter Cash)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Johnny_Cash_%26_June_Carter.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Johnny_Cash_%26_June_Carter.png",
+    "credit": "Columbia Records",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m17",
+   "tier": 4,
+   "q": "Listen: Edward M. Favor sings this 1892 song on a brown wax cylinder. Name it.",
+   "a": "What is 'Daisy Bell' ('Bicycle Built for Two')?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/Daisy_Bell_sung_by_Edward_M._Favor.ogg/Daisy_Bell_sung_by_Edward_M._Favor.ogg.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Daisy_Bell_sung_by_Edward_M._Favor.ogg",
+    "credit": "Composition: Harry Dacre; Performance: Edward M. Favor",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m18",
+   "tier": 4,
+   "q": "Listen: name this song, with 1910 words by Frederic Weatherly, set to the Irish tune \"Londonderry Air.\"",
+   "a": "What is 'Danny Boy'?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Danny_Boy_-_Celtic_Aire_-_United_States_Air_Force_Band.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Danny_Boy_-_Celtic_Aire_-_United_States_Air_Force_Band.mp3",
+    "credit": "Composition: Frederic Weatherly, traditional; Performance: United States Air Force Band, Celtic Aire; Recording: United ",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m19",
+   "tier": 5,
+   "q": "Watch: songwriter Charles K. Harris sings his own 1891 waltz, which sold millions of copies of sheet music. Name it.",
+   "a": "What is 'After the Ball'?",
+   "media": {
+    "type": "video",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Charles_K._Harris_sings_his_own_song_%22After_the_Ball%22_in_%22A_Trip_to_Chinatown%22.webm",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles_K._Harris_sings_his_own_song_%22After_the_Ball%22_in_%22A_Trip_to_Chinatown%22.webm",
+    "credit": "Charles K. Harris",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "song-lyrics-m20",
+   "tier": 5,
+   "q": "Listen: name this early-1800s American folk song, sung here a cappella by the US Air Force Singing Sergeants.",
+   "a": "What is 'Shenandoah' ('Oh Shenandoah')?",
+   "media": {
+    "type": "audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Shenandoah_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3",
+    "page": "https://commons.wikimedia.org/wiki/File:Shenandoah_-_Singing_Sergeants_-_United_States_Air_Force_Band.mp3",
+    "credit": "Composition: traditional; Arrangement: CMSgt (ret.) Floyd Werle and CMSgt Michael Davis; Performance: United States Air ",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

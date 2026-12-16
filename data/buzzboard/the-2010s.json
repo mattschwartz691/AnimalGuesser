@@ -1,0 +1,609 @@
+{
+ "category": "The 2010s",
+ "slug": "the-2010s",
+ "group": "History",
+ "source": "Written for Buzzboard",
+ "clues": [
+  {
+   "id": "the-2010s-01",
+   "q": "Steve Jobs unveiled this Apple tablet computer in January 2010; the Wi-Fi model went on sale in the US on April 3.",
+   "a": "What is the iPad?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-02",
+   "q": "Vietnamese developer Dong Nguyen pulled this maddening 2013 mobile game, where you tap to flutter between green pipes, from app stores in February 2014.",
+   "a": "What is Flappy Bird?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-03",
+   "q": "This HBO fantasy series set in Westeros ran from 2011 to 2019 and won 59 Primetime Emmy Awards, the most ever for a drama series.",
+   "a": "What is Game of Thrones?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-04",
+   "q": "Luis Fonsi and Daddy Yankee's 2017 smash, whose Spanish title means 'slowly,' was the first YouTube video to pass three, four and five billion views.",
+   "a": "What is 'Despacito'?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-05",
+   "q": "The 'Backpack Kid' performed this arm-swinging dance on Saturday Night Live with Katy Perry in 2017, and it soon became a famous Fortnite emote.",
+   "a": "What is the floss (flossing)?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-06",
+   "q": "Two-wheeled boards that balance themselves were a hot gift in 2015, until many caught fire and were recalled; most people called them by this sci-fi name.",
+   "a": "What is a hoverboard?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-07",
+   "q": "Tim Cook unveiled this smartwatch, with a 'digital crown' dial on its side, in September 2014; it went on sale in April 2015.",
+   "a": "What is the Apple Watch?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-08",
+   "q": "In this 2015 Psyonix game, players drive boost-powered cars that flip and fly to smack a giant ball into the other team's goal.",
+   "a": "What is Rocket League?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-09",
+   "q": "Apple announced these wireless earbuds in September 2016, alongside the iPhone 7, the first iPhone without a headphone jack.",
+   "a": "What are AirPods?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-10",
+   "q": "Released by Scott Cawthon in August 2014, this horror game has a night guard survive from midnight to 6 a.m. at a pizza restaurant full of animatronics.",
+   "a": "What is Five Nights at Freddy's?",
+   "tier": 1
+  },
+  {
+   "id": "the-2010s-11",
+   "q": "Pedro Pascal plays a lone bounty hunter protecting a Force-sensitive child in this series, which premiered the day Disney+ launched in November 2019.",
+   "a": "What is The Mandalorian?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-12",
+   "q": "Launched in 2014 by Shanghai-based founders Alex Zhu and Luyu Yang, this lip-syncing video app was bought by ByteDance in 2017 and merged into TikTok in 2018.",
+   "a": "What is Musical.ly?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-13",
+   "q": "Mark Ronson and Bruno Mars spent 14 straight weeks at No. 1 on the Billboard Hot 100 with this 2014 retro party song.",
+   "a": "What is 'Uptown Funk'?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-14",
+   "q": "Launched in 2006, this NASA probe flew 12,500 km above Pluto on July 14, 2015, becoming the first spacecraft to explore the dwarf planet.",
+   "a": "What is New Horizons?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-15",
+   "q": "This eyeglass-style wearable computer from a search giant went to $1,500-paying 'Explorers' in 2013 before going on public sale in 2014.",
+   "a": "What is Google Glass?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-16",
+   "q": "King released this free match-three puzzle game on Facebook in April 2012; at its peak the company reportedly earned almost $1 million a day.",
+   "a": "What is Candy Crush Saga?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-17",
+   "q": "In May 2018 Prince Harry married this American actress, who played Rachel Zane on the legal drama 'Suits,' at St George's Chapel, Windsor.",
+   "a": "Who is Meghan Markle (Meghan, Duchess of Sussex)?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-18",
+   "q": "James Park and Eric Friedman founded this company, whose wristband trackers made counting daily steps a 2010s habit; Google bought it in 2021.",
+   "a": "What is Fitbit?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-19",
+   "q": "Introducing Rey, Finn and BB-8, this 2015 film became the highest-grossing movie ever in the United States and Canada.",
+   "a": "What is Star Wars: The Force Awakens?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-20",
+   "q": "While hosting the 2014 Oscars, this comedian rounded up stars for a group selfie, snapped by Bradley Cooper, that became the most retweeted tweet ever at the time.",
+   "a": "Who is Ellen DeGeneres?",
+   "tier": 2
+  },
+  {
+   "id": "the-2010s-21",
+   "q": "In July 2018 divers rescued 12 boys from the Wild Boars junior football team, plus their coach, from this flooded cave system in northern Thailand.",
+   "a": "What is Tham Luang (Tham Luang Nang Non)?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-22",
+   "q": "At the 2017 Oscars, 'La La Land' was announced as Best Picture by mistake; the real winner was this Barry Jenkins drama.",
+   "a": "What is Moonlight?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-23",
+   "q": "In February 2012 this little-known New York Knicks guard, a Harvard grad, led a winning streak that sparked a craze named with a pun on his surname.",
+   "a": "Who is Jeremy Lin?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-24",
+   "q": "This all-electric four-door car, built in Fremont, California, starting in 2012, won Motor Trend's Car of the Year award for 2013.",
+   "a": "What is the Tesla Model S?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-25",
+   "q": "Microsoft's 2010 motion-sensing camera for the Xbox 360 let you play with no controller and set a Guinness record as the fastest-selling consumer electronics device.",
+   "a": "What is the Kinect?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-26",
+   "q": "The first Falcon Heavy launch, in February 2018, sent Elon Musk's cherry-red Tesla Roadster into orbit around the Sun with this spacesuited mannequin at the wheel.",
+   "a": "Who is Starman?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-27",
+   "q": "Norwegian comedy duo Ylvis released this 2013 viral novelty song, which wonders aloud what noise a certain bushy-tailed animal makes.",
+   "a": "What is 'The Fox (What Does the Fox Say?)'?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-28",
+   "q": "Named for a Denver Broncos quarterback, this 2011 fad meant dropping to one knee in prayer, head bowed, an arm resting on the bent knee.",
+   "a": "What is Tebowing?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-29",
+   "q": "A South Korean company recalled this 2016 big-screen phone worldwide after its batteries overheated and caught fire; many airlines banned it on board.",
+   "a": "What is the Samsung Galaxy Note 7?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-30",
+   "q": "In 2013 Jorge Mario Bergoglio of Buenos Aires became the first Jesuit and the first Latin American to lead the Catholic Church, under this name.",
+   "a": "Who is Pope Francis?",
+   "tier": 3
+  },
+  {
+   "id": "the-2010s-31",
+   "q": "In the 2015-16 season this NBA team went 73-9, breaking the 1995-96 Chicago Bulls' regular-season record, then lost the Finals after leading 3-1.",
+   "a": "What are the Golden State Warriors?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-32",
+   "q": "Nintendo's 2012 home console with a touchscreen GamePad controller sold just 13.56 million units, making it the company's lowest-selling home console.",
+   "a": "What is the Wii U?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-33",
+   "q": "Microsoft's 2014 voice assistant took its name, and its US voice actress Jen Taylor, from an artificial-intelligence character in the Halo games.",
+   "a": "What is Cortana?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-34",
+   "q": "In November 2019 New Zealand MP Chlöe Swarbrick answered an older MP who interrupted her speech in parliament with this two-word retort, then viral on TikTok.",
+   "a": "What is 'OK boomer'?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-35",
+   "q": "Palmer Luckey built this VR headset's first prototype at 18 in his parents' garage; after a 2012 Kickstarter, Facebook bought his company for $2 billion.",
+   "a": "What is the Oculus Rift?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-36",
+   "q": "The first-ever image of a black hole, released in April 2019 by the Event Horizon Telescope, showed the one at the center of this giant galaxy.",
+   "a": "What is M87 (Messier 87)?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-37",
+   "q": "Carried by the Rosetta spacecraft, this European lander bounced twice before making the first soft landing on a comet, in November 2014.",
+   "a": "What is Philae?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-38",
+   "q": "On 15 February 2013 a superbolide streaked over this Russian city in the Urals; its shock wave blew in windows, and about 1,500 people sought medical help.",
+   "a": "What is Chelyabinsk?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-39",
+   "q": "This US observatory, with detectors in Hanford, Washington, and Livingston, Louisiana, made the first direct detection of gravitational waves in September 2015.",
+   "a": "What is LIGO?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-40",
+   "q": "Belgian-Australian singer Gotye and New Zealander Kimbra topped the US Billboard Hot 100 in 2012 with this breakup duet.",
+   "a": "What is 'Somebody That I Used to Know'?",
+   "tier": 4
+  },
+  {
+   "id": "the-2010s-41",
+   "q": "Spotted by the Pan-STARRS telescope in Hawaii in October 2017, this body with a Hawaiian name was the first confirmed interstellar object seen passing through our solar system.",
+   "a": "What is 'Oumuamua?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-42",
+   "q": "On New Year's Day 2019 New Horizons flew past this Kuiper belt object, then nicknamed Ultima Thule, the farthest object ever visited by a spacecraft.",
+   "a": "What is Arrokoth?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-43",
+   "q": "In January 2019 this Chinese mission, carrying the rover Yutu-2, made the first soft landing on the far side of the Moon.",
+   "a": "What is Chang'e 4?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-44",
+   "q": "In 2012 NASA lowered the Curiosity rover onto Mars on three nylon tethers from this hovering, eight-engine rocket platform.",
+   "a": "What is the sky crane?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-45",
+   "q": "Brazilians call their 7-1 home loss to Germany in the 2014 World Cup semifinal in Belo Horizonte by this name, a play on the stadium's name, Mineirão.",
+   "a": "What is the Mineiraço (Mineirazo)?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-46",
+   "q": "On this Super Bowl LII trick play, Philadelphia quarterback Nick Foles caught a touchdown pass from tight end Trey Burton.",
+   "a": "What is the Philly Special?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-47",
+   "q": "This e-paper smartwatch raised $10.3 million from 68,929 backers on Kickstarter in 2012, then the most-funded project in the site's history.",
+   "a": "What is the Pebble?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-48",
+   "q": "In October 2010, 33 men trapped 700 meters underground for 69 days were winched up one at a time from this copper-gold dig in Chile's Atacama Desert.",
+   "a": "What is the San José Mine?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-49",
+   "q": "In February 2013 he announced he would step down, becoming the first pope to give up the office since Gregory XII in 1415.",
+   "a": "Who is Benedict XVI?",
+   "tier": 5
+  },
+  {
+   "id": "the-2010s-50",
+   "q": "In 2019 this Toronto Raptors star hit the first Game 7 buzzer-beater in NBA history, beating the Philadelphia 76ers 92-90.",
+   "a": "Who is Kawhi Leonard?",
+   "tier": 5
+  }
+ ],
+ "media": [
+  {
+   "id": "the-2010s-m01",
+   "tier": 1,
+   "q": "Name this Apple device, shown in its original Wi-Fi model, which Steve Jobs unveiled in January 2010.",
+   "a": "What is the iPad?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/IPad-WiFi-1stGen.jpg/960px-IPad-WiFi-1stGen.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IPad-WiFi-1stGen.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "the-2010s-m02",
+   "tier": 1,
+   "q": "Name these wireless earbuds and their charging case, which Apple announced in September 2016 alongside the iPhone 7.",
+   "a": "What are AirPods?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/AirPods_%28cropped%29.jpg/960px-AirPods_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AirPods_(cropped).jpg",
+    "credit": "Maurizio Pesce from Milan, Italia",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m03",
+   "tier": 1,
+   "q": "Name this two-wheeled gadget, a hot gift around 2015, many of which were later recalled because their batteries could catch fire.",
+   "a": "What is a hoverboard?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Zero_G_Hands_Free_Segway_2_Wheel_Self_Balancing_Scooter_Hoverboard_%2822033980711%29.jpg/960px-Zero_G_Hands_Free_Segway_2_Wheel_Self_Balancing_Scooter_Hoverboard_%2822033980711%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Zero_G_Hands_Free_Segway_2_Wheel_Self_Balancing_Scooter_Hoverboard_(22033980711).jpg",
+    "credit": "Soar  Boards",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m04",
+   "tier": 1,
+   "q": "Name this singer-producer, shown at Coachella in 2014 in a tall felt hat, whose 2013 song 'Happy' was the best-selling song of 2014 in the US.",
+   "a": "Who is Pharrell Williams (Pharrell)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Pharrell_Williams_%2814005929132%29_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pharrell_Williams_(14005929132)_(cropped).jpg",
+    "credit": "Shawn Ahmed",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m05",
+   "tier": 2,
+   "q": "Name this 2013 wearable computer from a search giant, with a tiny see-through display block on its frame.",
+   "a": "What is Google Glass?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Google_Glass_Explorer_Edition.jpeg/960px-Google_Glass_Explorer_Edition.jpeg",
+    "page": "https://commons.wikimedia.org/wiki/File:Google_Glass_Explorer_Edition.jpeg",
+    "credit": "Ted Eytan",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m06",
+   "tier": 2,
+   "q": "Name this motion-sensing camera bar, launched in November 2010, that let Xbox 360 players use their bodies as the controller.",
+   "a": "What is the Kinect?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Kinect_Sensor_at_E3_2010_%28front%29.jpg/960px-Kinect_Sensor_at_E3_2010_%28front%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kinect_Sensor_at_E3_2010_(front).jpg",
+    "credit": "James Pfaff (litheon)",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m07",
+   "tier": 2,
+   "q": "This true-color view of Pluto, with its pale heart-shaped plain, was made from July 2015 images taken by which NASA probe?",
+   "a": "What is New Horizons?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Pluto_in_True_Color_-_High-Res.jpg/960px-Pluto_in_True_Color_-_High-Res.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+    "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "the-2010s-m08",
+   "tier": 2,
+   "q": "Name this man, pictured in March 2013, the month he became the first Latin American head of the Catholic Church.",
+   "a": "Who is Pope Francis?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Pope_Francis_in_March_2013.jpg/960px-Pope_Francis_in_March_2013.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pope_Francis_in_March_2013.jpg",
+    "credit": "Casa Rosada",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m09",
+   "tier": 2,
+   "q": "Name this rapper, whose country-rap hit 'Old Town Road' spent 19 straight weeks at No. 1 on the Billboard Hot 100 in 2019.",
+   "a": "Who is Lil Nas X?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Lil_Nas_X_%28cropped%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lil_Nas_X_(cropped).jpg",
+    "credit": "DiFronzo",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m10",
+   "tier": 3,
+   "q": "Name this electric luxury car, shown in a 2015 version, whose series production began in Fremont, California, in June 2012.",
+   "a": "What is the Tesla Model S?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/20180630_Tesla_Model_S_70D_2015_midnight_blue_left_front.jpg/960px-20180630_Tesla_Model_S_70D_2015_midnight_blue_left_front.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:20180630_Tesla_Model_S_70D_2015_midnight_blue_left_front.jpg",
+    "credit": "Granada",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "the-2010s-m11",
+   "tier": 3,
+   "q": "Name this SpaceX rocket, shown on its first launch on February 6, 2018, with three booster cores strapped side by side.",
+   "a": "What is the Falcon Heavy?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Falcon_Heavy_Demo_Mission_%2840126461851%29.jpg/960px-Falcon_Heavy_Demo_Mission_%2840126461851%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Falcon_Heavy_Demo_Mission_(40126461851).jpg",
+    "credit": "SpaceX",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "the-2010s-m12",
+   "tier": 3,
+   "q": "Name the spacesuited mannequin at the wheel of this red Tesla Roadster, photographed with Earth behind it in February 2018.",
+   "a": "Who is Starman?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Elon_Musk%27s_Tesla_Roadster_%2840110304192%29.jpg/960px-Elon_Musk%27s_Tesla_Roadster_%2840110304192%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Elon_Musk's_Tesla_Roadster_(40110304192).jpg",
+    "credit": "SpaceX",
+    "license": "CC0"
+   }
+  },
+  {
+   "id": "the-2010s-m13",
+   "tier": 3,
+   "q": "Name this New York Knicks guard, pictured in March 2012, a month after his surprise hot streak set off a craze.",
+   "a": "Who is Jeremy Lin?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Jeremy_Lin_March_2012.jpg/960px-Jeremy_Lin_March_2012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeremy_Lin_March_2012.jpg",
+    "credit": "scott mecum",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m14",
+   "tier": 3,
+   "q": "Name this pyramid-shaped glass skyscraper in Southwark, London, designed by Renzo Piano and inaugurated in July 2012.",
+   "a": "What is the Shard?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/The_Shard_from_Southwark_Bridge%2C_2017-05-27.jpg/960px-The_Shard_from_Southwark_Bridge%2C_2017-05-27.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Shard_from_Southwark_Bridge,_2017-05-27.jpg",
+    "credit": "Lewis Hulbert",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "the-2010s-m15",
+   "tier": 4,
+   "q": "This 2019 picture, the first image ever made of a black hole, shows the giant one at the center of which galaxy?",
+   "a": "What is M87 (Messier 87)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Black_hole_-_Messier_87.jpg/960px-Black_hole_-_Messier_87.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87.jpg",
+    "credit": "Event Horizon Telescope",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "the-2010s-m16",
+   "tier": 4,
+   "q": "Name this European lander, shown in an artist's view, which touched down on comet 67P in November 2014.",
+   "a": "What is Philae?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Philae_over_a_comet.jpg/960px-Philae_over_a_comet.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Philae_over_a_comet.jpg",
+    "credit": "DLR",
+    "license": "CC BY 3.0 de"
+   }
+  },
+  {
+   "id": "the-2010s-m17",
+   "tier": 4,
+   "q": "This bright trail crossed the sky on 15 February 2013 when a meteor exploded over which Russian city?",
+   "a": "What is Chelyabinsk?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/2013_Chelyabinsk_meteor_trace.jpg/960px-2013_Chelyabinsk_meteor_trace.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:2013_Chelyabinsk_meteor_trace.jpg",
+    "credit": "Alex Alishevskikh",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m18",
+   "tier": 4,
+   "q": "Name this Toronto Raptors star, shown in 2019, whose Game 7 buzzer-beater that year knocked out the Philadelphia 76ers.",
+   "a": "Who is Kawhi Leonard?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/1_kawhi_leonard_2019.jpg/960px-1_kawhi_leonard_2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:1_kawhi_leonard_2019.jpg",
+    "credit": "Chensiyuan",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "the-2010s-m19",
+   "tier": 4,
+   "q": "Name this man, shown in Berlin in 2011, who in 2013 became the first pope to resign since Gregory XII in 1415.",
+   "a": "Who is Benedict XVI?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Papst_Benedikt_XVI_in_Berlin_2011.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Papst_Benedikt_XVI_in_Berlin_2011.jpg",
+    "credit": "WDKrause",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "id": "the-2010s-m20",
+   "tier": 5,
+   "q": "Name the first confirmed interstellar object, shown in this artist's impression, which was discovered passing through our solar system in 2017.",
+   "a": "What is 'Oumuamua?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Artist%E2%80%99s_impression_of_the_interstellar_asteroid_%60Oumuamua.jpg/960px-Artist%E2%80%99s_impression_of_the_interstellar_asteroid_%60Oumuamua.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_the_interstellar_asteroid_%60Oumuamua.jpg",
+    "credit": "ESA/Hubble, NASA, ESO, M. Kornmesser",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "the-2010s-m21",
+   "tier": 5,
+   "q": "Name this rocket-powered system, shown in an artist's concept, that lowered the Curiosity rover onto Mars on nylon tethers in 2012.",
+   "a": "What is the sky crane?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/593484main_pia14839_full_Curiosity%27s_Sky_Crane_Maneuver%2C_Artist%27s_Concept.jpg/960px-593484main_pia14839_full_Curiosity%27s_Sky_Crane_Maneuver%2C_Artist%27s_Concept.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:593484main_pia14839_full_Curiosity's_Sky_Crane_Maneuver,_Artist's_Concept.jpg",
+    "credit": "NASA/JPL-Caltech",
+    "license": "Public domain"
+   }
+  },
+  {
+   "id": "the-2010s-m22",
+   "tier": 5,
+   "q": "Name this Belo Horizonte stadium, where host Brazil lost 7-1 to Germany in a 2014 World Cup semifinal.",
+   "a": "What is the Mineirão?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Mineir%C3%A3o_A%C3%A9rea.jpg/960px-Mineir%C3%A3o_A%C3%A9rea.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mineir%C3%A3o_A%C3%A9rea.jpg",
+    "credit": "Rodrigo Lima/Portal da Copa",
+    "license": "CC BY 2.0"
+   }
+  },
+  {
+   "id": "the-2010s-m23",
+   "tier": 5,
+   "q": "Name this Kuiper belt object, imaged by New Horizons on January 1, 2019, the farthest object ever visited by a spacecraft.",
+   "a": "What is Arrokoth (Ultima Thule)?",
+   "media": {
+    "type": "image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/UltimaThule_CA06_color_20190516.png/960px-UltimaThule_CA06_color_20190516.png",
+    "page": "https://commons.wikimedia.org/wiki/File:UltimaThule_CA06_color_20190516.png",
+    "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Roman Tkachenko.",
+    "license": "Public domain"
+   }
+  }
+ ]
+}

@@ -92,6 +92,13 @@
    "perTier": 10
   },
   {
+   "slug": "song-lyrics",
+   "name": "Song Lyrics",
+   "group": "Entertainment",
+   "count": 70,
+   "perTier": 10
+  },
+  {
    "slug": "star-wars",
    "name": "Star Wars",
    "group": "Entertainment",
@@ -558,6 +565,13 @@
    "name": "The 1990s",
    "group": "History",
    "count": 69,
+   "perTier": 10
+  },
+  {
+   "slug": "the-2010s",
+   "name": "The 2010s",
+   "group": "History",
+   "count": 73,
    "perTier": 10
   },
   {
