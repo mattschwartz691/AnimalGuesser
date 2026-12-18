@@ -70,6 +70,9 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); ou
 .setupbtns button:hover:not(:disabled) { color: var(--ink); border-color: var(--accent); }
 .setupbtns .go { background: var(--accent); color: #06101f; border-color: var(--accent); font-weight: 800; }
 .setupbtns .go:disabled { opacity: .45; cursor: not-allowed; }
+.setupbtns.top { justify-content: flex-start; margin: 0 0 14px; }
+.setupbtns.top button { padding: 9px 22px; }
+.setupbtns button:disabled { opacity: .45; cursor: not-allowed; }
 .credit { color: var(--dim); font-size: .78rem; margin: 10px 0 0; max-width: 60ch; }
 
 /* ---------- board ---------- */
@@ -240,6 +243,10 @@ kbd { font: 700 .8rem var(--ui); border: 1px solid var(--line); border-bottom-wi
     <div class="step">
       <h2 id="pickhead">Pick your categories</h2>
       <p class="sub">The order you pick them is the order of the columns, left to right. Click one again to take it off.</p>
+      <div class="setupbtns top">
+        <button type="button" id="randomcats-top">Pick for me</button>
+        <button type="button" id="clearcats-top">Clear</button>
+      </div>
       <div class="cats" id="cats"></div>
       <div class="order" id="order"></div>
     </div>
@@ -396,6 +403,8 @@ function renderTitle() {
   $("pickhead").textContent = G.catCount ? `Pick ${G.catCount} categories` : "Pick your categories";
   $("randomcats").textContent = G.catCount ? `Pick ${G.catCount} for me` : "Pick for me";
   $("randomcats").disabled = !G.catCount;
+  $("randomcats-top").textContent = $("randomcats").textContent;
+  $("randomcats-top").disabled = !G.catCount;
   const cats = $("cats");
   cats.textContent = "";
   if (!CATEGORIES.length) cats.innerHTML = `<p class="sub">Loading categories…</p>`;
@@ -1055,6 +1064,8 @@ $("play").onclick = () => (G.mode === "live" && window.LIVE ? window.LIVE.openRo
 $("joinphone").onclick = () => window.LIVE && window.LIVE.phoneEntry("");
 $("randomcats").onclick = () => { if (G.catCount) { G.picked = shuffle(CATEGORIES.map(c => c.slug)).slice(0, G.catCount); renderTitle(); } };
 $("clearcats").onclick = () => { G.picked = []; renderTitle(); };
+$("randomcats-top").onclick = () => $("randomcats").onclick();
+$("clearcats-top").onclick = () => $("clearcats").onclick();
 $("newboard").onclick = () => startGame(true);
 $("finalbtn").onclick = startFinal;
 $("opt-timer").onchange = e => { G.timerOn = e.target.checked; renderTitle(); };
