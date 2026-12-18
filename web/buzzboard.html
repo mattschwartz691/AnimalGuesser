@@ -518,6 +518,7 @@ function renderAll() {
 }
 function squaresLeft() { return G.board ? G.board.length * VALUES.length - Object.keys(G.used).length : 0; }
 function renderBoard() {
+  stopMusic();
   G.view = "board";
   const stage = $("stage");
   stage.textContent = "";
@@ -582,7 +583,7 @@ function openClue(c, r) {
   if (isDouble(`${c}-${r}`) && !G.used[`${c}-${r}`] && G.teams.length) {
     G.dd = { c, r, team: pickerOn() ? G.picker : 0, bet: null };
     G.lastKey = `${c}-${r}`; G.used[G.lastKey] = true;
-    renderDD(); beepUp();
+    renderDD(); ddSound();
     return;
   }
   // in competitive mode live.js runs its own buzz-in and answer clocks
@@ -788,6 +789,83 @@ function beepUp() {
     });
   } catch (e) {}
 }
+// Double Down: a rising whoosh, then a "ta-DA!" chord.
+function ddSound() {
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    audio.resume && audio.resume();
+    const t = audio.currentTime, out = audio.createGain();
+    out.gain.value = .7; out.connect(audio.destination);
+    const sw = audio.createOscillator(), sg = audio.createGain();
+    sw.type = "sawtooth"; sw.frequency.setValueAtTime(180, t); sw.frequency.exponentialRampToValueAtTime(1400, t + .38);
+    sg.gain.setValueAtTime(.0001, t); sg.gain.exponentialRampToValueAtTime(.06, t + .3); sg.gain.exponentialRampToValueAtTime(.0001, t + .42);
+    sw.connect(sg).connect(out); sw.start(t); sw.stop(t + .45);
+    [[.45, .12], [.62, .9]].forEach(([d, len]) => [523, 659, 784, 1047].forEach(f => {
+      const o = audio.createOscillator(), g = audio.createGain();
+      o.type = "square"; o.frequency.value = f;
+      g.gain.setValueAtTime(.035, t + d); g.gain.setValueAtTime(.035, t + d + len * .6); g.gain.exponentialRampToValueAtTime(.0001, t + d + len);
+      o.connect(g).connect(out); o.start(t + d); o.stop(t + d + len + .02);
+    }));
+  } catch (e) {}
+}
+
+/* ------------------------------------------------------------------ final-round music */
+// An original 30-second "thinking" tune: ticking clock, bouncy bass, light melody, ending on a big chord.
+let music = null;
+function stopMusic() {
+  if (!music) return;
+  const m = music; music = null;
+  try {
+    const t = audio.currentTime;
+    m.out.gain.cancelScheduledValues(t); m.out.gain.setValueAtTime(m.out.gain.value, t); m.out.gain.linearRampToValueAtTime(0, t + .4);
+    setTimeout(() => { m.oscs.forEach(o => { try { o.stop(); } catch (e) {} }); try { m.out.disconnect(); } catch (e) {} }, 500);
+  } catch (e) {}
+}
+function playFinalMusic() {
+  stopMusic();
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    audio.resume && audio.resume();
+    const beat = 60 / 132, t0 = audio.currentTime + .08, out = audio.createGain(), oscs = [];
+    out.gain.value = .55; out.connect(audio.destination);
+    music = { out, oscs };
+    const hz = n => 440 * Math.pow(2, (n - 69) / 12);
+    const note = (at, n, len, type, vol) => {
+      const o = audio.createOscillator(), g = audio.createGain(), s = t0 + at * beat, e = s + len * beat;
+      o.type = type; o.frequency.value = hz(n);
+      g.gain.setValueAtTime(.0001, s); g.gain.exponentialRampToValueAtTime(vol, s + .015); g.gain.exponentialRampToValueAtTime(.0001, Math.max(s + .05, e - .01));
+      o.connect(g).connect(out); o.start(s); o.stop(e + .02); oscs.push(o);
+    };
+    // chords, one per bar (MIDI root and chord tones)
+    const C = [48, 60, 64, 67], Am = [45, 57, 60, 64], F = [41, 57, 60, 65], G7 = [43, 55, 59, 65], Dm = [38, 57, 62, 65];
+    const bars = [C, Am, F, G7, C, Am, Dm, G7, C, Am, F, G7, C, Am, Dm, G7];
+    const A = [
+      [[0, 76, 1], [1, 79, 1], [2, 76, .5], [2.5, 74, .5], [3, 72, 1]],
+      [[0, 69, 1], [1, 72, 1], [2, 76, 1], [3, 74, .5], [3.5, 72, .5]],
+      [[0, 77, 1], [1, 81, 1], [2, 79, .5], [2.5, 77, .5], [3, 76, 1]],
+      [[0, 74, 2], [2, 71, 1], [3, 67, 1]],
+      [[0, 79, 1], [1, 76, .5], [1.5, 79, .5], [2, 84, 2]],
+      [[0, 83, 1], [1, 81, 1], [2, 79, 1], [3, 76, 1]],
+      [[0, 77, 1], [1, 76, 1], [2, 74, 1], [3, 77, 1]],
+      [[0, 76, 1], [1, 74, 3]]
+    ];
+    const B = A.slice(0, 6).concat([[[0, 77, 1], [1, 76, 1], [2, 74, 1], [3, 72, 1]], [[0, 74, 1], [1, 71, 1], [2, 74, 1], [3, 77, 1]]]);
+    const mel = A.concat(B);
+    bars.forEach((ch, b) => {
+      const at = b * 4, root = ch[0];
+      [0, 1, 2, 3].forEach(k => {
+        note(at + k, k % 2 ? 96 : 100, .12, "square", .012);                 // tick, tock
+        note(at + k, [root, root + 7, root + 12, root + 7][k], .9, "triangle", .2);    // bass
+      });
+      [1, 3].forEach(k => ch.slice(1).forEach(n => note(at + k, n, .35, "square", .018))); // off-beat chord stabs
+      mel[b].forEach(([d, n, len]) => note(at + d, n, len * .95, "triangle", .13));
+    });
+    // big ending chord on the last beat
+    [36, 48, 60, 64, 67, 72, 76, 84].forEach(n => note(64, n, 2.4, n < 50 ? "triangle" : "square", n < 50 ? .2 : .02));
+    note(64, 84, 2.4, "triangle", .12);
+    setTimeout(() => { if (music && music.out === out) music = null; }, (66 * beat + 1) * 1000);
+  } catch (e) {}
+}
 function ddGo() {
   const D = G.dd;
   if (!D) return;
@@ -901,7 +979,7 @@ function renderFinal() {
     });
     const go = document.createElement("button");
     go.type = "button"; go.className = "btn go keybtn"; go.textContent = "Show the question";
-    go.onclick = () => { F.phase = "clue"; F.deadline = G.timerOn && !isLive() ? Date.now() + FINAL_SECS * 1000 : 0; if (isLive()) F.answers = G.teams.map(() => null); renderFinal(); };
+    go.onclick = () => { playFinalMusic(); F.phase = "clue"; F.deadline = G.timerOn && !isLive() ? Date.now() + FINAL_SECS * 1000 : 0; if (isLive()) F.answers = G.teams.map(() => null); renderFinal(); };
     box.append(bets, go);
     stage.append(box);
     $("left").textContent = "Final round: type in the bets";
@@ -962,6 +1040,7 @@ function toggleFinalAnswer() {
   const F = G.final;
   if (G.view !== "final" || !F || F.phase !== "clue") return;
   F.shown = !F.shown; F.stopped = true;
+  stopMusic();
   renderFinal();
 }
 function judgeFinal(i, right) {
@@ -971,6 +1050,7 @@ function judgeFinal(i, right) {
   renderTeams(); renderFinal();
 }
 function renderDone() {
+  stopMusic();
   G.view = "done";
   const stage = $("stage");
   const order = G.teams.map(t => t).sort((a, b) => b.score - a.score);
@@ -1058,7 +1138,7 @@ function addScore(i, sign) {
 }
 
 /* ------------------------------------------------------------------ wiring */
-function toTitle() { if (isLive()) window.LIVE.closeRoom(); G.view = "title"; G.open = null; renderAll(); }
+function toTitle() { stopMusic(); if (isLive()) window.LIVE.closeRoom(); G.view = "title"; G.open = null; renderAll(); }
 function save() { store.set("buzzboard-game", G); if (isLive()) window.LIVE.sync(); }
 $("play").onclick = () => (G.mode === "live" && window.LIVE ? window.LIVE.openRoom() : startGame(false));
 $("joinphone").onclick = () => window.LIVE && window.LIVE.phoneEntry("");

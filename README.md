@@ -43,7 +43,7 @@ switcher at the top right (Animals · Things · Buzzboard) moves between all thr
   categories is drawn. Each team bets up to its score (0 if it's at or below zero),
   everyone answers the same hard clue (30 s on the timer), and the host marks each
   team right or wrong to add or take away its bet.
-- **Picture, sound and video clues:** every category has about 20, a few have 40 to 60 (2,543 in all:
+- **Picture, sound and video clues:** every category has about 20, a few have 40 to 60 (2,531 in all:
   photos, paintings, maps, flags, bird calls, instrument recordings, national
   anthems, classical pieces, frog calls, historic speeches, NASA and nature videos). Every board puts exactly
   one in each column, at a random point value. They all come from Wikimedia
